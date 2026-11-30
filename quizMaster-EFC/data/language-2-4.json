@@ -1,0 +1,341 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Cuál es la sílaba tónica de «teléfono»?",
+   "o": [
+    "Le",
+    "Fo",
+    "No",
+    "Té"
+   ],
+   "a": 3,
+   "e": "La tilde marca la sílaba tónica: té-le-fo-no.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se clasifica «cántaro» por la posición de su sílaba tónica?",
+   "o": [
+    "Llana",
+    "Aguda",
+    "Esdrújula",
+    "Monosílaba"
+   ],
+   "a": 2,
+   "e": "Cántaro se acentúa en la antepenúltima sílaba.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas palabras es aguda con tilde?",
+   "o": [
+    "Árbol",
+    "Lápiz",
+    "Música",
+    "Canción"
+   ],
+   "a": 3,
+   "e": "Canción se acentúa en la última sílaba y termina en n.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué función tiene la coma en «Pedro, ven aquí»?",
+   "o": [
+    "Enumeración",
+    "Aposición",
+    "Vocativo",
+    "Condicional"
+   ],
+   "a": 2,
+   "e": "La coma separa el nombre de la persona a la que nos dirigimos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un hiato?",
+   "o": [
+    "Dos consonantes juntas",
+    "Una vocal con tilde",
+    "Dos vocales seguidas que se pronuncian en sílabas distintas",
+    "Una palabra monosílaba"
+   ],
+   "a": 2,
+   "e": "En «país» las vocales a-í van en sílabas separadas.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el verbo en infinitivo de «canté»?",
+   "o": [
+    "Cantir",
+    "Cantor",
+    "Cantar",
+    "Cantear"
+   ],
+   "a": 2,
+   "e": "Canté es una forma del verbo cantar.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué quiere decir el prefijo «anti-» en «antibiótico»?",
+   "o": [
+    "Antes",
+    "Dentro",
+    "Mucho",
+    "Contra"
+   ],
+   "a": 3,
+   "e": "Anti- indica oposición.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra es compuesta?",
+   "o": [
+    "Mesa",
+    "Paraguas",
+    "Ventana",
+    "Cuchillo"
+   ],
+   "a": 1,
+   "e": "Paraguas viene de parar y aguas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una preposición?",
+   "o": [
+    "Un verbo conjugado",
+    "Una frase hecha",
+    "Un nombre propio",
+    "Una palabra invariable que enlaza elementos como «a», «de» o «con»"
+   ],
+   "a": 3,
+   "e": "Las preposiciones relacionan palabras dentro de la oración.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué refrán completa «A caballo regalado ...»?",
+   "o": [
+    "No le mires el diente",
+    "Se le da pienso",
+    "Se le mira la crin",
+    "Lo cabalgas más"
+   ],
+   "a": 0,
+   "e": "Significa que no se debe criticar un regalo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa «efímero»?",
+   "o": [
+    "Que dura siempre",
+    "Que es muy grande",
+    "Que dura muy poco",
+    "Que es muy antiguo"
+   ],
+   "a": 2,
+   "e": "Efímero se aplica a lo pasajero.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra es sinónimo de «enorme»?",
+   "o": [
+    "Gigantesco",
+    "Diminuto",
+    "Escaso",
+    "Lento"
+   ],
+   "a": 0,
+   "e": "Enorme y gigantesco expresan gran tamaño.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el sujeto en «Los niños juegan en el parque»?",
+   "o": [
+    "Juegan",
+    "En el parque",
+    "El parque",
+    "Los niños"
+   ],
+   "a": 3,
+   "e": "El sujeto es quien realiza la acción del verbo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de palabra es «y»?",
+   "o": [
+    "Conjunción",
+    "Preposición",
+    "Adverbio",
+    "Sustantivo"
+   ],
+   "a": 0,
+   "e": "Une palabras o frases.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el participio de «romper»?",
+   "o": [
+    "Rompido",
+    "Rompiendo",
+    "Roto",
+    "Rotado"
+   ],
+   "a": 2,
+   "e": "Romper tiene participio irregular: roto.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra es el antónimo de «escaso»?",
+   "o": [
+    "Poco",
+    "Insuficiente",
+    "Abundante",
+    "Raro"
+   ],
+   "a": 2,
+   "e": "Escaso y abundante son opuestos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el tiempo verbal de «hablaré»?",
+   "o": [
+    "Pretérito perfecto",
+    "Presente",
+    "Condicional",
+    "Futuro simple"
+   ],
+   "a": 3,
+   "e": "«Hablaré» expresa una acción que ocurrirá más adelante.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra es un gentilicio?",
+   "o": [
+    "Madrileño",
+    "Madrid",
+    "Madera",
+    "Madrugada"
+   ],
+   "a": 0,
+   "e": "Un gentilicio indica el origen de una persona.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué quiere decir «efusivo»?",
+   "o": [
+    "Que es tímido",
+    "Que es lento",
+    "Que muestra cariño con entusiasmo",
+    "Que es muy frío"
+   ],
+   "a": 2,
+   "e": "Efusivo se aplica a quien expresa sus sentimientos con intensidad.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa «ágil»?",
+   "o": [
+    "Que es muy pesado",
+    "Que duerme mucho",
+    "Que habla bajo",
+    "Que se mueve con facilidad"
+   ],
+   "a": 3,
+   "e": "Ágil expresa soltura y rapidez.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué clase de palabra es «ellos»?",
+   "o": [
+    "Verbo",
+    "Adverbio",
+    "Adjetivo",
+    "Pronombre"
+   ],
+   "a": 3,
+   "e": "Los pronombres personales sustituyen a nombres.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el antónimo de «frágil»?",
+   "o": [
+    "Resistente",
+    "Débil",
+    "Quebradizo",
+    "Delicado"
+   ],
+   "a": 0,
+   "e": "Frágil y resistente son opuestos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa «cauto»?",
+   "o": [
+    "Prudente",
+    "Impulsivo",
+    "Alegre",
+    "Veloz"
+   ],
+   "a": 0,
+   "e": "Cauto es quien actúa con precaución.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el plural de «el menú»?",
+   "o": [
+    "Los menúes",
+    "Los menus sin tilde",
+    "Los menús",
+    "Los menúes con diéresis"
+   ],
+   "a": 2,
+   "e": "La RAE recomienda menús como plural de menú.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la sílaba que se pronuncia con más fuerza?",
+   "o": [
+    "Sílaba átona",
+    "Sílaba tónica",
+    "Sílaba muda",
+    "Sílaba triple"
+   ],
+   "a": 1,
+   "e": "La sílaba tónica lleva el acento prosódico.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué diferencia hay entre «tuvo» y «tubo»?",
+   "o": [
+    "Significan lo mismo",
+    "Son homófonas con significados distintos",
+    "Son sinónimos",
+    "Son antónimos"
+   ],
+   "a": 1,
+   "e": "«Tuvo» es del verbo tener y «tubo» es un cilindro hueco.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el femenino de «poeta»?",
+   "o": [
+    "Poeta",
+    "Poetriz",
+    "Poetisa",
+    "Poetora"
+   ],
+   "a": 2,
+   "e": "La RAE admite «poetisa», aunque también se usa «la poeta».",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos son los modos verbales?",
+   "o": [
+    "Dos",
+    "Cinco",
+    "Tres: indicativo, subjuntivo e imperativo",
+    "Ocho"
+   ],
+   "a": 2,
+   "e": "El español tiene tres modos.",
+   "l": 2
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué gas es el más abundante en el Sol?",
+   "o": [
+    "Oxígeno",
+    "Hidrógeno",
+    "Nitrógeno",
+    "Carbono"
+   ],
+   "a": 1,
+   "e": "El Sol es aproximadamente un 73 % hidrógeno y un 25 % helio.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el rover que la NASA posó en Marte en 2012?",
+   "o": [
+    "Spirit",
+    "Sojourner",
+    "Curiosity",
+    "Pathfinder"
+   ],
+   "a": 2,
+   "e": "Curiosity llegó al cráter Gale en agosto de 2012.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la luna más grande de Saturno?",
+   "o": [
+    "Europa",
+    "Ganímedes",
+    "Titán",
+    "Tritón"
+   ],
+   "a": 2,
+   "e": "Titán tiene una atmósfera densa y lagos de metano líquido.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuáles son las cuatro lunas galileanas de Júpiter?",
+   "o": [
+    "Fobos y Deimos",
+    "Titán y Encélado",
+    "Tritón y Nereida",
+    "Ío, Europa, Ganímedes y Calisto"
+   ],
+   "a": 3,
+   "e": "Galileo las descubrió en 1610 con su telescopio.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta tiene el volcán más alto del sistema solar, el Monte Olimpo?",
+   "o": [
+    "Venus",
+    "Marte",
+    "Mercurio",
+    "Júpiter"
+   ],
+   "a": 1,
+   "e": "El Monte Olimpo mide cerca de 22 km de altura.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué astrónomo defendió en 1543 que los planetas giran alrededor del Sol?",
+   "o": [
+    "Ptolomeo",
+    "Aristóteles",
+    "Tycho Brahe",
+    "Copérnico"
+   ],
+   "a": 3,
+   "e": "Copérnico publicó «De revolutionibus orbium coelestium» defendiendo el heliocentrismo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuánto tarda aproximadamente la luz del Sol en llegar a la Tierra?",
+   "o": [
+    "Unos 8 segundos",
+    "Unas 8 horas",
+    "Unos 8 minutos",
+    "Unos 8 días"
+   ],
+   "a": 2,
+   "e": "La luz recorre unos 150 millones de km a unos 300.000 km por segundo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué misión llevó a los primeros humanos a la Luna en 1969?",
+   "o": [
+    "Apolo 11",
+    "Apolo 13",
+    "Gemini 4",
+    "Vostok 1"
+   ],
+   "a": 0,
+   "e": "Apolo 11 aterrizó en el Mar de la Tranquilidad.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el cinturón de asteroides?",
+   "o": [
+    "Un anillo de Saturno",
+    "Una zona más allá de Neptuno",
+    "Una región entre Marte y Júpiter",
+    "Una capa de la atmósfera"
+   ],
+   "a": 2,
+   "e": "Allí se concentra la mayoría de los asteroides del sistema solar.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué cometa famoso se ve desde la Tierra cada 76 años aproximadamente?",
+   "o": [
+    "Hale-Bopp",
+    "Halley",
+    "Shoemaker-Levy",
+    "Encke"
+   ],
+   "a": 1,
+   "e": "El cometa Halley volverá a verse en 2061.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un eclipse lunar?",
+   "o": [
+    "La Luna tapa al Sol",
+    "La Tierra proyecta su sombra sobre la Luna",
+    "El Sol se apaga",
+    "Marte tapa la Luna"
+   ],
+   "a": 1,
+   "e": "Ocurre en luna llena cuando Sol, Tierra y Luna están alineados.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta gira más rápido sobre sí mismo, con un día de unas 10 horas?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "Venus",
+    "Júpiter"
+   ],
+   "a": 3,
+   "e": "Júpiter gira muy rápido a pesar de su enorme tamaño.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué sonda lanzada en 1977 salió del sistema solar y es el objeto humano más lejano de la Tierra?",
+   "o": [
+    "Sputnik 2",
+    "Mariner 2",
+    "Hubble",
+    "Voyager 1"
+   ],
+   "a": 3,
+   "e": "La Voyager 1 entró en el espacio interestelar en 2012.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién desarrolló la teoría de la relatividad general?",
+   "o": [
+    "Albert Einstein",
+    "Isaac Newton",
+    "Galileo Galilei",
+    "Johannes Kepler"
+   ],
+   "a": 0,
+   "e": "Einstein la publicó en 1915 y explica la gravedad como curvatura del espacio-tiempo.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién formuló tres leyes sobre el movimiento de los planetas?",
+   "o": [
+    "Johannes Kepler",
+    "Edwin Hubble",
+    "Carl Sagan",
+    "Stephen Hawking"
+   ],
+   "a": 0,
+   "e": "Las leyes de Kepler describen las órbitas elípticas planetarias.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos satélites naturales tiene Marte?",
+   "o": [
+    "Uno",
+    "Dos",
+    "Cuatro",
+    "Ninguno"
+   ],
+   "a": 1,
+   "e": "Marte tiene dos lunas pequeñas: Fobos y Deimos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué constelación contiene las tres estrellas llamadas Tres Marías?",
+   "o": [
+    "Osa Mayor",
+    "Casiopea",
+    "Escorpio",
+    "Orión"
+   ],
+   "a": 3,
+   "e": "Las Tres Marías forman el cinturón de Orión.",
+   "l": 2
+  },
+  {
+   "q": "¿Desde qué año orbita la Tierra la Estación Espacial Internacional, con su primer módulo?",
+   "o": [
+    "1969",
+    "1986",
+    "1998",
+    "2011"
+   ],
+   "a": 2,
+   "e": "El primer módulo, Zariá, se lanzó en 1998 y la ISS se ha ido ampliando desde entonces.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el planeta más denso del sistema solar?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "La Tierra",
+    "Júpiter"
+   ],
+   "a": 2,
+   "e": "La Tierra tiene una densidad media de unos 5,5 g/cm³, ligeramente superior a la de Mercurio.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el punto de la órbita terrestre más cercano al Sol?",
+   "o": [
+    "Perihelio",
+    "Afelio",
+    "Apogeo",
+    "Cenit"
+   ],
+   "a": 0,
+   "e": "El perihelio se produce a comienzos de enero.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento óptico usó Galileo para ver los cráteres de la Luna?",
+   "o": [
+    "Un microscopio",
+    "Un telescopio refractor",
+    "Un sextante",
+    "Un radiotelescopio"
+   ],
+   "a": 1,
+   "e": "Galileo usó lentes de cristal en un tubo para ampliar la imagen.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el planeta enano más famoso, antes considerado el noveno planeta?",
+   "o": [
+    "Ceres",
+    "Eris",
+    "Haumea",
+    "Plutón"
+   ],
+   "a": 3,
+   "e": "Plutón fue reclasificado como planeta enano en 2006.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué satélite de Júpiter tiene volcanes activos?",
+   "o": [
+    "Europa",
+    "Calisto",
+    "Ganímedes",
+    "Ío"
+   ],
+   "a": 3,
+   "e": "Ío es el cuerpo con más actividad volcánica del sistema solar.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la teoría de Copérnico que coloca al Sol en el centro?",
+   "o": [
+    "Geocentrismo",
+    "Heliocentrismo",
+    "Evolución",
+    "Deriva continental"
+   ],
+   "a": 1,
+   "e": "Helios significa Sol en griego.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué modelo del universo defendía Ptolomeo?",
+   "o": [
+    "Heliocentrismo",
+    "Big Bang",
+    "Multiverso",
+    "Geocentrismo"
+   ],
+   "a": 3,
+   "e": "Ptolomeo situaba la Tierra en el centro del universo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el mayor volcán del sistema solar?",
+   "o": [
+    "Etna",
+    "Mauna Loa",
+    "Monte Olimpo",
+    "Krakatoa"
+   ],
+   "a": 2,
+   "e": "El Monte Olimpo está en Marte y tiene unos 22 km de altura.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico descubrió los cráteres de la Luna con un telescopio en 1609?",
+   "o": [
+    "Isaac Newton",
+    "Johannes Kepler",
+    "Galileo Galilei",
+    "Edwin Hubble"
+   ],
+   "a": 2,
+   "e": "Galileo dibujó montañas y cráteres lunares.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué telescopio español de 10,4 metros está en La Palma?",
+   "o": [
+    "Calar Alto",
+    "Arecibo",
+    "Hubble",
+    "Gran Telescopio Canarias"
+   ],
+   "a": 3,
+   "e": "Está en el Roque de los Muchachos.",
+   "l": 2
+  }
+ ]
+}

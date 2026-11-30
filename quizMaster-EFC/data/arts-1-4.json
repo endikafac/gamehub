@@ -1,0 +1,341 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿En qué museo de París se exhibe la «Mona Lisa»?",
+   "o": [
+    "El Prado",
+    "El Orsay",
+    "El Reina Sofía",
+    "El Louvre"
+   ],
+   "a": 3,
+   "e": "La Gioconda está en el Museo del Louvre.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pintor es famoso por «La noche estrellada»?",
+   "o": [
+    "Vincent van Gogh",
+    "Salvador Dalí",
+    "Pablo Picasso",
+    "Joan Miró"
+   ],
+   "a": 0,
+   "e": "Van Gogh la pintó en 1889.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento se toca con un arco y es más grande que un violín y se apoya en el suelo?",
+   "o": [
+    "Flauta",
+    "Trompeta",
+    "Ukelele",
+    "Violonchelo"
+   ],
+   "a": 3,
+   "e": "El violonchelo se sostiene entre las piernas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas teclas blancas tiene aproximadamente un piano estándar?",
+   "o": [
+    "52",
+    "20",
+    "10",
+    "100"
+   ],
+   "a": 0,
+   "e": "Un piano de 88 teclas tiene 52 blancas y 36 negras.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué película de animación incluye la canción «Let It Go»?",
+   "o": [
+    "Moana",
+    "Bambi",
+    "Cenicienta",
+    "Frozen"
+   ],
+   "a": 3,
+   "e": "«Libre soy» es de Frozen (2013).",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un museo?",
+   "o": [
+    "Una fábrica de juguetes",
+    "Un tipo de instrumento",
+    "Un lugar donde se conservan y muestran obras",
+    "Un género de cine"
+   ],
+   "a": 2,
+   "e": "Los museos guardan obras de arte, objetos históricos o científicos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la danza clásica de puntas y tutú?",
+   "o": [
+    "Ballet",
+    "Flamenco",
+    "Tango",
+    "Hip hop"
+   ],
+   "a": 0,
+   "e": "El ballet clásico se baila con puntas y tutú.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento de viento metal tocan los trompetistas?",
+   "o": [
+    "Oboe",
+    "Clarinete",
+    "Trompeta",
+    "Flauta travesera"
+   ],
+   "a": 2,
+   "e": "La trompeta es de metal.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento se asocia a la música del flamenco?",
+   "o": [
+    "Arpa",
+    "Guitarra",
+    "Saxofón",
+    "Violonchelo"
+   ],
+   "a": 1,
+   "e": "La guitarra acompaña al cante y al baile flamenco.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el cuento de la muñeca de madera que se hace niño?",
+   "o": [
+    "Pinocho",
+    "Peter Pan",
+    "Aladino",
+    "El Gato con Botas"
+   ],
+   "a": 0,
+   "e": "Pinocho es una marioneta de madera creada por Gepetto.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué autor escribió «El principito»?",
+   "o": [
+    "Julio Verne",
+    "Roald Dahl",
+    "Hans Christian Andersen",
+    "Antoine de Saint-Exupéry"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1943.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué personaje de Walt Disney tiene una nariz que crece al mentir?",
+   "o": [
+    "Aladino",
+    "Pinocho",
+    "Dumbo",
+    "Mickey"
+   ],
+   "a": 1,
+   "e": "La nariz de Pinocho crece cuando dice mentiras.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué cantante famoso fue apodado el Rey del Pop?",
+   "o": [
+    "Michael Jackson",
+    "Elvis Presley",
+    "Freddie Mercury",
+    "Bob Marley"
+   ],
+   "a": 0,
+   "e": "Michael Jackson lanzó «Thriller» en 1982.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pintor es famoso por sus «Girasoles»?",
+   "o": [
+    "Vincent van Gogh",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "Claude Monet"
+   ],
+   "a": 0,
+   "e": "Pintó varias versiones de «Los girasoles» en 1888-1889.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué país es típico el flamenco?",
+   "o": [
+    "Brasil",
+    "Rusia",
+    "Japón",
+    "España"
+   ],
+   "a": 3,
+   "e": "El flamenco nació en Andalucía.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ciudad italiana tiene una torre inclinada famosa?",
+   "o": [
+    "Pisa",
+    "Venecia",
+    "Roma",
+    "Milán"
+   ],
+   "a": 0,
+   "e": "La Torre de Pisa se inclina porque el terreno cedió.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué bailarina rusa es famosa por «La muerte del cisne»?",
+   "o": [
+    "Isadora Duncan",
+    "Martha Graham",
+    "Maya Plisétskaya",
+    "Anna Pávlova"
+   ],
+   "a": 3,
+   "e": "Pávlova popularizó esa pieza.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el director de orquesta con una varita?",
+   "o": [
+    "Violín",
+    "Batuta",
+    "Partitura",
+    "Atril"
+   ],
+   "a": 1,
+   "e": "La batuta marca el ritmo de la orquesta.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué obra de teatro cuenta la historia de Romeo y Julieta?",
+   "o": [
+    "Una novela de Dickens",
+    "Una ópera de Verdi",
+    "Un cuento de Andersen",
+    "Una tragedia de Shakespeare"
+   ],
+   "a": 3,
+   "e": "Shakespeare la escribió hacia 1595.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué técnica usa témperas o acuarelas para pintar?",
+   "o": [
+    "Escultura",
+    "Fotografía",
+    "Pintura",
+    "Arquitectura"
+   ],
+   "a": 2,
+   "e": "La pintura aplica colores sobre una superficie.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento de la orquesta tiene forma de triángulo y suena «tin»?",
+   "o": [
+    "Piano",
+    "Violonchelo",
+    "Oboe",
+    "Triángulo"
+   ],
+   "a": 3,
+   "e": "El triángulo es de metal.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué compositor austriaco fue un niño prodigio que dio conciertos de pequeño?",
+   "o": [
+    "Mozart",
+    "Beethoven",
+    "Bach",
+    "Vivaldi"
+   ],
+   "a": 0,
+   "e": "Mozart comenzó a componer con cinco años.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento tocaba Mozart de niño?",
+   "o": [
+    "La batería",
+    "El clavicémbalo y el violín",
+    "La guitarra eléctrica",
+    "El saxofón"
+   ],
+   "a": 1,
+   "e": "Mozart tocaba el clavicémbalo y el violín desde muy pequeño.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué país es la ópera?",
+   "o": [
+    "De Japón",
+    "De Egipto",
+    "De Italia",
+    "De México"
+   ],
+   "a": 2,
+   "e": "La ópera nació en Italia a finales del siglo XVI.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el muñeco de madera de un cuento italiano?",
+   "o": [
+    "Pinocho",
+    "Pulgarcito",
+    "Aladino",
+    "Peter Pan"
+   ],
+   "a": 0,
+   "e": "Pinocho fue creado por Carlo Collodi.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pintor español nació en Málaga y creó el «Guernica»?",
+   "o": [
+    "Joan Miró",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "Francisco de Goya"
+   ],
+   "a": 1,
+   "e": "Picasso nació en Málaga en 1881.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento de la orquesta tiene forma de campana larga y suena grave como el «tuuu»?",
+   "o": [
+    "Flauta",
+    "Violín",
+    "Arpa",
+    "Tuba"
+   ],
+   "a": 3,
+   "e": "La tuba es el instrumento de metal más grave.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el cantante de «Bohemian Rhapsody»?",
+   "o": [
+    "Freddie Mercury",
+    "Elton John",
+    "David Bowie",
+    "Mick Jagger"
+   ],
+   "a": 0,
+   "e": "Era el cantante de Queen.",
+   "l": 1
+  }
+ ]
+}

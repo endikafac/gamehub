@@ -1,0 +1,341 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué planeta es conocido por la Gran Mancha Roja?",
+   "o": [
+    "Júpiter",
+    "Marte",
+    "Saturno",
+    "Venus"
+   ],
+   "a": 0,
+   "e": "La Gran Mancha Roja es una enorme tormenta de Júpiter que dura siglos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto tarda la Tierra en girar sobre sí misma?",
+   "o": [
+    "Un mes",
+    "Un año",
+    "Una semana",
+    "Un día"
+   ],
+   "a": 3,
+   "e": "La rotación terrestre dura unas 24 horas y produce el día y la noche.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién fue el primer hombre en pisar la Luna?",
+   "o": [
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "John Glenn"
+   ],
+   "a": 1,
+   "e": "Armstrong pisó la Luna el 20 de julio de 1969 en la misión Apolo 11.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién fue el primer ser humano en viajar al espacio?",
+   "o": [
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Alan Shepard",
+    "Buzz Aldrin"
+   ],
+   "a": 0,
+   "e": "Gagarin orbitó la Tierra el 12 de abril de 1961.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué provoca las estaciones del año en la Tierra?",
+   "o": [
+    "La distancia a la Luna",
+    "La inclinación del eje terrestre",
+    "Las manchas solares",
+    "El viento solar"
+   ],
+   "a": 1,
+   "e": "El eje inclinado hace que cada hemisferio reciba más o menos luz según la época.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué satélite natural tiene la Tierra?",
+   "o": [
+    "Fobos",
+    "La Luna",
+    "Titán",
+    "Europa"
+   ],
+   "a": 1,
+   "e": "La Luna es nuestro único satélite natural.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta es el más lejano del Sol en nuestro sistema solar?",
+   "o": [
+    "Urano",
+    "Saturno",
+    "Neptuno",
+    "Júpiter"
+   ],
+   "a": 2,
+   "e": "Neptuno es el octavo planeta, a unos 4.500 millones de kilómetros del Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es la Vía Láctea?",
+   "o": [
+    "Un río del espacio",
+    "Una constelación",
+    "Un cometa famoso",
+    "La galaxia donde está el sistema solar"
+   ],
+   "a": 3,
+   "e": "Es una galaxia espiral formada por cientos de miles de millones de estrellas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué científico mejoró el telescopio y descubrió las lunas de Júpiter?",
+   "o": [
+    "Galileo Galilei",
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Marie Curie"
+   ],
+   "a": 0,
+   "e": "Galileo observó cuatro lunas de Júpiter en 1610.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un eclipse solar?",
+   "o": [
+    "La Tierra tapa a la Luna",
+    "Marte tapa al Sol",
+    "El Sol se apaga",
+    "La Luna se coloca entre el Sol y la Tierra"
+   ],
+   "a": 3,
+   "e": "Durante un eclipse solar la Luna oculta total o parcialmente al Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta tiene el eje casi tumbado y parece rodar alrededor del Sol?",
+   "o": [
+    "Marte",
+    "Urano",
+    "Venus",
+    "Mercurio"
+   ],
+   "a": 1,
+   "e": "Urano está inclinado unos 98 grados respecto a su órbita.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué estrella se usa para orientarse hacia el norte?",
+   "o": [
+    "Sirio",
+    "La Estrella Polar",
+    "Betelgeuse",
+    "Vega"
+   ],
+   "a": 1,
+   "e": "La Estrella Polar casi no se mueve en el cielo y señala el norte.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas fases principales se suelen contar en la Luna?",
+   "o": [
+    "Dos",
+    "Siete",
+    "Doce",
+    "Cuatro"
+   ],
+   "a": 3,
+   "e": "Son luna nueva, cuarto creciente, luna llena y cuarto menguante.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un año luz?",
+   "o": [
+    "Un periodo de 365 días",
+    "Una velocidad",
+    "Una distancia",
+    "Un tipo de estrella"
+   ],
+   "a": 2,
+   "e": "Es la distancia que recorre la luz en un año, unos 9,5 billones de kilómetros.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué agencia espacial estadounidense llevó astronautas a la Luna?",
+   "o": [
+    "ESA",
+    "Roscosmos",
+    "NASA",
+    "JAXA"
+   ],
+   "a": 2,
+   "e": "La NASA llevó doce astronautas a la Luna entre 1969 y 1972.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto formado por el Sol, los planetas y otros cuerpos que giran a su alrededor?",
+   "o": [
+    "Vía Láctea",
+    "Cinturón de Orión",
+    "Sistema solar",
+    "Nebulosa"
+   ],
+   "a": 2,
+   "e": "Es el conjunto de cuerpos ligados por la gravedad del Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el planeta que tiene vientos muy fuertes y color azul intenso?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "Neptuno",
+    "Venus"
+   ],
+   "a": 2,
+   "e": "Neptuno es azul por el metano de su atmósfera y tiene los vientos más veloces del sistema solar.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace que los objetos caigan al suelo en la Tierra?",
+   "o": [
+    "La gravedad",
+    "El magnetismo solar",
+    "El viento",
+    "La luz"
+   ],
+   "a": 0,
+   "e": "La gravedad es la fuerza que atrae los objetos hacia el centro de la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué día del año tiene más horas de luz en el hemisferio norte?",
+   "o": [
+    "El solsticio de invierno",
+    "El equinoccio de otoño",
+    "Año Nuevo",
+    "El solsticio de verano"
+   ],
+   "a": 3,
+   "e": "Alrededor del 21 de junio el Sol alcanza su punto más alto en el hemisferio norte.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué nombre recibe la forma de la Luna cuando no se ve desde la Tierra?",
+   "o": [
+    "Luna llena",
+    "Cuarto creciente",
+    "Luna roja",
+    "Luna nueva"
+   ],
+   "a": 3,
+   "e": "En luna nueva la cara iluminada queda del lado opuesto a la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué estrella es el centro del sistema solar?",
+   "o": [
+    "Sirio",
+    "El Sol",
+    "Polaris",
+    "Vega"
+   ],
+   "a": 1,
+   "e": "Todos los planetas giran alrededor del Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta tiene un día muy largo y gira al revés que casi todos?",
+   "o": [
+    "Marte",
+    "Júpiter",
+    "Venus",
+    "Neptuno"
+   ],
+   "a": 2,
+   "e": "Venus rota en sentido contrario a casi todos los planetas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la capital espacial de Estados Unidos conocida por los lanzamientos desde Florida, Cabo...?",
+   "o": [
+    "Kennedy",
+    "Cañaveral",
+    "Hubble",
+    "Gagarin"
+   ],
+   "a": 1,
+   "e": "Cabo Cañaveral es la base desde donde se lanzan muchos cohetes de EE. UU.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento usan los astrónomos para observar las estrellas?",
+   "o": [
+    "Estetoscopio",
+    "Microscopio",
+    "Telescopio",
+    "Termómetro"
+   ],
+   "a": 2,
+   "e": "El telescopio recoge la luz de objetos lejanos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el robot que estudia Marte y se mueve por su superficie?",
+   "o": [
+    "Dron submarino",
+    "Robot de cocina",
+    "Rover",
+    "Tractor lunar"
+   ],
+   "a": 2,
+   "e": "Los rovers son vehículos robóticos que exploran otros mundos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta conocido como gigante helado tiene un color azul verdoso?",
+   "o": [
+    "Mercurio",
+    "Venus",
+    "Marte",
+    "Urano"
+   ],
+   "a": 3,
+   "e": "Urano es azul verdoso por el metano de su atmósfera.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué celebración se produce cuando la Tierra completa una vuelta alrededor del Sol?",
+   "o": [
+    "Un día",
+    "El cumpleaños de la Tierra, un año",
+    "Un mes",
+    "Una semana"
+   ],
+   "a": 1,
+   "e": "Una vuelta completa dura aproximadamente 365 días, un año.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el cinturón de tres estrellas de una famosa constelación?",
+   "o": [
+    "Cinturón de Orión",
+    "Cinturón de Escorpio",
+    "Cinturón de Tauro",
+    "Cinturón de Géminis"
+   ],
+   "a": 0,
+   "e": "Orión tiene tres estrellas alineadas que forman su cinturón.",
+   "l": 1
+  }
+ ]
+}

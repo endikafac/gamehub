@@ -1,0 +1,341 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿Qué dictador gobernó España desde 1939 hasta su muerte?",
+   "o": [
+    "Miguel Primo de Rivera",
+    "Francisco Largo Caballero",
+    "Francisco Franco",
+    "Manuel Azaña"
+   ],
+   "a": 2,
+   "e": "Franco murió el 20 de noviembre de 1975.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué año murió Franco?",
+   "o": [
+    "1969",
+    "1981",
+    "1978",
+    "1975"
+   ],
+   "a": 3,
+   "e": "Franco murió el 20 de noviembre de 1975.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué año asesinaron al presidente Kennedy?",
+   "o": [
+    "1968",
+    "1963",
+    "1959",
+    "1972"
+   ],
+   "a": 1,
+   "e": "Kennedy fue asesinado en Dallas el 22 de noviembre de 1963.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué año se construyó el Muro de Berlín?",
+   "o": [
+    "1945",
+    "1989",
+    "1961",
+    "1953"
+   ],
+   "a": 2,
+   "e": "Se levantó en agosto de 1961.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué año se celebraron las primeras elecciones generales democráticas tras Franco?",
+   "o": [
+    "1975",
+    "1982",
+    "1979",
+    "1977"
+   ],
+   "a": 3,
+   "e": "Se celebraron el 15 de junio de 1977.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué plan de estabilización de 1959 abrió la economía española?",
+   "o": [
+    "Plan Marshall",
+    "Plan Badajoz",
+    "Plan de Estabilización",
+    "Plan Nacional"
+   ],
+   "a": 2,
+   "e": "El plan de 1959 liberalizó parcialmente la economía.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué guerra se dio en la península coreana entre 1950 y 1953?",
+   "o": [
+    "La guerra de Vietnam",
+    "La guerra de Corea",
+    "La guerra del Golfo",
+    "La guerra de Crimea"
+   ],
+   "a": 1,
+   "e": "Terminó con un armisticio.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué organización internacional se fundó en 1945 tras la guerra?",
+   "o": [
+    "La ONU",
+    "La OTAN",
+    "La Liga de Naciones",
+    "La OPEP"
+   ],
+   "a": 0,
+   "e": "La ONU se fundó en San Francisco el 24 de octubre de 1945.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el primer presidente del Gobierno de la Segunda República tras proclamarse?",
+   "o": [
+    "Niceto Alcalá-Zamora",
+    "Manuel Azaña",
+    "Alejandro Lerroux",
+    "Francisco Largo Caballero"
+   ],
+   "a": 0,
+   "e": "Alcalá-Zamora presidió el Gobierno provisional.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué suceso ocurrió en España el 23 de febrero de 1981?",
+   "o": [
+    "Un intento de golpe de Estado",
+    "Las primeras elecciones",
+    "La entrada en la OTAN",
+    "El referéndum de la Constitución"
+   ],
+   "a": 0,
+   "e": "Tejero entró en el Congreso de los Diputados.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso transatlántico se hundió en 1912?",
+   "o": [
+    "El Lusitania",
+    "El Queen Mary",
+    "El Titanic",
+    "El Bismarck"
+   ],
+   "a": 2,
+   "e": "El Titanic se hundió el 15 de abril de 1912.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hecho de 1936 inició la Guerra Civil, un 18 de julio?",
+   "o": [
+    "La proclamación de la República",
+    "La caída de Madrid",
+    "El bombardeo de Guernica",
+    "El golpe militar"
+   ],
+   "a": 3,
+   "e": "Se inició con el alzamiento militar.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué célebre bombardeo de 1937 inspiró un cuadro de Picasso?",
+   "o": [
+    "Barcelona",
+    "Guernica",
+    "Madrid",
+    "Valencia"
+   ],
+   "a": 1,
+   "e": "Picasso pintó el Guernica para el Pabellón español de París.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué evento deportivo se celebró en España en 1982?",
+   "o": [
+    "Los Juegos Olímpicos",
+    "La Copa Davis",
+    "El Mundial de fútbol",
+    "El Tour de Francia"
+   ],
+   "a": 2,
+   "e": "España organizó el Mundial de 1982.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué político fue presidente del Gobierno español tras Aznar en 2004?",
+   "o": [
+    "José Luis Rodríguez Zapatero",
+    "Mariano Rajoy",
+    "Felipe González",
+    "Pedro Sánchez"
+   ],
+   "a": 0,
+   "e": "Zapatero ganó las elecciones de marzo de 2004.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál era la moneda de España hasta 2002?",
+   "o": [
+    "El real",
+    "La peseta",
+    "El duro",
+    "La libra"
+   ],
+   "a": 1,
+   "e": "La peseta fue sustituida por el euro.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué presidente estadounidense dimitió en 1974 tras el caso Watergate?",
+   "o": [
+    "Richard Nixon",
+    "Gerald Ford",
+    "Lyndon Johnson",
+    "Jimmy Carter"
+   ],
+   "a": 0,
+   "e": "Nixon renunció el 9 de agosto de 1974.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mujer fue la primera primera ministra del Reino Unido?",
+   "o": [
+    "Margaret Thatcher",
+    "Theresa May",
+    "Isabel II",
+    "Indira Gandhi"
+   ],
+   "a": 0,
+   "e": "Thatcher gobernó de 1979 a 1990.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país invadió Kuwait en 1990?",
+   "o": [
+    "Irán",
+    "Siria",
+    "Egipto",
+    "Irak"
+   ],
+   "a": 3,
+   "e": "La invasión provocó la guerra del Golfo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué año llegó la televisión a España con emisiones regulares?",
+   "o": [
+    "1956",
+    "1936",
+    "1966",
+    "1975"
+   ],
+   "a": 0,
+   "e": "TVE comenzó emisiones regulares en 1956.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso político francés fundó la Quinta República en 1958?",
+   "o": [
+    "François Mitterrand",
+    "Georges Pompidou",
+    "Charles de Gaulle",
+    "Jacques Chirac"
+   ],
+   "a": 2,
+   "e": "De Gaulle fue su primer presidente.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué conflicto entre Argentina y Reino Unido ocurrió en 1982?",
+   "o": [
+    "La guerra del Chaco",
+    "La guerra de Crimea",
+    "La guerra del Pacífico",
+    "La guerra de las Malvinas"
+   ],
+   "a": 3,
+   "e": "Duró de abril a junio de 1982.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué primera ministra india fue asesinada en 1984?",
+   "o": [
+    "Sonia Gandhi",
+    "Benazir Bhutto",
+    "Golda Meir",
+    "Indira Gandhi"
+   ],
+   "a": 3,
+   "e": "Fue asesinada por sus guardaespaldas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico anunció la teoría de la relatividad general en 1915?",
+   "o": [
+    "Niels Bohr",
+    "Albert Einstein",
+    "Max Planck",
+    "Ernest Rutherford"
+   ],
+   "a": 1,
+   "e": "La presentó en la Academia Prusiana.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué evento puso fin a la Segunda Guerra Mundial en Europa el 8 de mayo de 1945?",
+   "o": [
+    "La caída de Roma",
+    "El armisticio de Compiègne",
+    "La rendición alemana",
+    "El tratado de Brest-Litovsk"
+   ],
+   "a": 2,
+   "e": "Fue el día de la Victoria en Europa.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué primer ministro soviético inició la perestroika?",
+   "o": [
+    "Leonid Brézhnev",
+    "Nikita Jrushchov",
+    "Yuri Andrópov",
+    "Mijaíl Gorbachov"
+   ],
+   "a": 3,
+   "e": "Gorbachov impulsó reformas desde 1985.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué máquina creada por James Watt impulsó la Revolución Industrial?",
+   "o": [
+    "El motor de explosión",
+    "La máquina de vapor",
+    "La dinamo",
+    "El telar eléctrico"
+   ],
+   "a": 1,
+   "e": "Watt perfeccionó la máquina de vapor en el siglo XVIII.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué evento tuvo lugar el 11 de septiembre de 2001?",
+   "o": [
+    "La caída del Muro",
+    "La llegada del euro",
+    "Los atentados contra las Torres Gemelas",
+    "La guerra del Golfo"
+   ],
+   "a": 2,
+   "e": "Los atentados ocurrieron en Nueva York y Washington.",
+   "l": 5
+  }
+ ]
+}

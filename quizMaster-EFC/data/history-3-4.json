@@ -1,0 +1,341 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿En qué año terminó la Segunda Guerra Mundial?",
+   "o": [
+    "1939",
+    "1945",
+    "1950",
+    "1918"
+   ],
+   "a": 1,
+   "e": "La guerra terminó en 1945 con la rendición de Alemania y Japón.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tratado puso fin oficialmente a la Primera Guerra Mundial con Alemania?",
+   "o": [
+    "El Tratado de Utrecht",
+    "El Tratado de Versalles",
+    "El de Tordesillas",
+    "El de Viena de 1815"
+   ],
+   "a": 1,
+   "e": "Se firmó en 1919.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué político alemán fue canciller en 1933?",
+   "o": [
+    "Adolf Hitler",
+    "Otto von Bismarck",
+    "Konrad Adenauer",
+    "Willy Brandt"
+   ],
+   "a": 0,
+   "e": "Hitler fue nombrado canciller en enero de 1933.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué día cayó el Muro de Berlín?",
+   "o": [
+    "9 de noviembre de 1989",
+    "13 de agosto de 1961",
+    "3 de octubre de 1990",
+    "1 de enero de 1990"
+   ],
+   "a": 0,
+   "e": "El muro cayó en la noche del 9 de noviembre de 1989.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué evento provocó el inicio de la Primera Guerra Mundial en 1914?",
+   "o": [
+    "La caída de Constantinopla",
+    "La Revolución rusa",
+    "El asesinato del archiduque Francisco Fernando",
+    "El hundimiento del Titanic"
+   ],
+   "a": 2,
+   "e": "El magnicidio en Sarajevo fue el detonante.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién lideró la Revolución cubana de 1959?",
+   "o": [
+    "Che Guevara únicamente",
+    "Fulgencio Batista",
+    "Salvador Allende",
+    "Fidel Castro"
+   ],
+   "a": 3,
+   "e": "Castro entró en La Habana en enero de 1959.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué político británico lideró el Reino Unido durante la mayor parte de la Segunda Guerra Mundial?",
+   "o": [
+    "Winston Churchill",
+    "Neville Chamberlain",
+    "Margaret Thatcher",
+    "Clement Attlee"
+   ],
+   "a": 0,
+   "e": "Churchill fue primer ministro de 1940 a 1945.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país lanzó la bomba atómica sobre Hiroshima?",
+   "o": [
+    "Alemania",
+    "Unión Soviética",
+    "Reino Unido",
+    "Estados Unidos"
+   ],
+   "a": 3,
+   "e": "La bomba cayó el 6 de agosto de 1945.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué evento económico de 1929 provocó una gran depresión?",
+   "o": [
+    "El crac de Wall Street",
+    "La Peste Negra",
+    "La caída del Muro",
+    "El Plan Marshall"
+   ],
+   "a": 0,
+   "e": "El crac bursátil de 1929 inició la Gran Depresión.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué líder indio promovió la resistencia pacífica contra el dominio británico?",
+   "o": [
+    "Nehru",
+    "Jinnah",
+    "Indira Gandhi",
+    "Mahatma Gandhi"
+   ],
+   "a": 3,
+   "e": "Gandhi lideró el movimiento de no violencia.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué político sudafricano fue encarcelado 27 años y luego presidente?",
+   "o": [
+    "Desmond Tutu",
+    "Nelson Mandela",
+    "Jacob Zuma",
+    "Thabo Mbeki"
+   ],
+   "a": 1,
+   "e": "Mandela fue presidente entre 1994 y 1999.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué crisis de 1962 estuvo a punto de causar una guerra nuclear entre EE. UU. y la URSS?",
+   "o": [
+    "La guerra de Corea",
+    "El bloqueo de Berlín",
+    "La crisis de los misiles de Cuba",
+    "La crisis del petróleo"
+   ],
+   "a": 2,
+   "e": "Duró trece días en octubre de 1962.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué año se proclamó la Segunda República española?",
+   "o": [
+    "1936",
+    "1931",
+    "1923",
+    "1939"
+   ],
+   "a": 1,
+   "e": "La República se proclamó el 14 de abril de 1931.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué año comenzó la Guerra Civil española?",
+   "o": [
+    "1936",
+    "1931",
+    "1939",
+    "1940"
+   ],
+   "a": 0,
+   "e": "Comenzó en julio de 1936 con el golpe de Estado.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué año terminó la Guerra Civil española?",
+   "o": [
+    "1936",
+    "1945",
+    "1939",
+    "1931"
+   ],
+   "a": 2,
+   "e": "Terminó el 1 de abril de 1939.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué rey de España abdicó en 2014?",
+   "o": [
+    "Alfonso XIII",
+    "Juan Carlos I",
+    "Felipe V",
+    "Carlos IV"
+   ],
+   "a": 1,
+   "e": "Juan Carlos I abdicó en favor de su hijo Felipe VI.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién fue la primera mujer en ganar un premio Nobel?",
+   "o": [
+    "Marie Curie",
+    "Rosalind Franklin",
+    "Dorothy Hodgkin",
+    "Irène Joliot-Curie"
+   ],
+   "a": 0,
+   "e": "Curie ganó el de Física en 1903.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué año se firmó la Declaración de Independencia de EE. UU.?",
+   "o": [
+    "1776",
+    "1789",
+    "1812",
+    "1865"
+   ],
+   "a": 0,
+   "e": "La declaración se aprobó el 4 de julio de 1776.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién fue el presidente de EE. UU. durante la Guerra de Secesión?",
+   "o": [
+    "Abraham Lincoln",
+    "Ulysses Grant",
+    "Andrew Jackson",
+    "Theodore Roosevelt"
+   ],
+   "a": 0,
+   "e": "Lincoln gobernó de 1861 a 1865.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país fue gobernado por Mao Zedong tras 1949?",
+   "o": [
+    "Japón",
+    "India",
+    "Vietnam",
+    "China"
+   ],
+   "a": 3,
+   "e": "Mao proclamó la República Popular China en 1949.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué evento tuvo lugar en 1969 y fue visto por millones por televisión?",
+   "o": [
+    "La caída del Muro de Berlín",
+    "El hundimiento del Titanic",
+    "La llegada del hombre a la Luna",
+    "La Revolución francesa"
+   ],
+   "a": 2,
+   "e": "El Apolo 11 alunizó el 20 de julio.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico descubrió la estructura del ADN junto a Watson en 1953?",
+   "o": [
+    "Louis Pasteur",
+    "Gregor Mendel",
+    "Alexander Fleming",
+    "Francis Crick"
+   ],
+   "a": 3,
+   "e": "Watson y Crick propusieron la doble hélice en 1953.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué entidad creó la Unión Soviética en 1922?",
+   "o": [
+    "Los zares",
+    "Los bolcheviques",
+    "Los nazis",
+    "Los otomanos"
+   ],
+   "a": 1,
+   "e": "La URSS se formó tras la revolución rusa y la guerra civil.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué político español fue presidente del Gobierno de 1982 a 1996?",
+   "o": [
+    "Adolfo Suárez",
+    "José María Aznar",
+    "Felipe González",
+    "Leopoldo Calvo-Sotelo"
+   ],
+   "a": 2,
+   "e": "González gobernó 13 años.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país inició la Segunda Guerra Mundial invadiendo Polonia en 1939?",
+   "o": [
+    "Italia",
+    "Japón",
+    "Alemania",
+    "Rusia"
+   ],
+   "a": 2,
+   "e": "La invasión alemana empezó el 1 de septiembre de 1939.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ataque en diciembre de 1941 llevó a EE. UU. a la guerra?",
+   "o": [
+    "Dunkerque",
+    "Pearl Harbor",
+    "Stalingrado",
+    "Normandía"
+   ],
+   "a": 1,
+   "e": "Japón atacó Pearl Harbor el 7 de diciembre.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué día se produjo el desembarco de Normandía?",
+   "o": [
+    "11 de noviembre de 1918",
+    "8 de mayo de 1945",
+    "6 de junio de 1944",
+    "1 de septiembre de 1939"
+   ],
+   "a": 2,
+   "e": "El Día D fue el 6 de junio de 1944.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué reina de Inglaterra reinó más de 70 años, entre 1952 y 2022?",
+   "o": [
+    "Victoria",
+    "Ana",
+    "Isabel I",
+    "Isabel II"
+   ],
+   "a": 3,
+   "e": "Isabel II fue la monarca británica más longeva.",
+   "l": 3
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Qué hormona regula el azúcar en sangre y falta en la diabetes tipo 1?",
+   "o": [
+    "Adrenalina",
+    "Insulina",
+    "Tiroxina",
+    "Melatonina"
+   ],
+   "a": 1,
+   "e": "La insulina permite que las células usen la glucosa.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió la película El Padrino (1972)?",
+   "o": [
+    "Martin Scorsese",
+    "Steven Spielberg",
+    "Francis Ford Coppola",
+    "Brian De Palma"
+   ],
+   "a": 2,
+   "e": "Coppola dirigió El Padrino, basada en la novela de Mario Puzo.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántos pares de cromosomas tiene la especie humana?",
+   "o": [
+    "46",
+    "12",
+    "23",
+    "32"
+   ],
+   "a": 2,
+   "e": "Tenemos 23 pares, es decir, 46 cromosomas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué inventó Samuel Morse?",
+   "o": [
+    "El telégrafo y el código que lleva su nombre",
+    "El teléfono",
+    "La radio",
+    "El fonógrafo"
+   ],
+   "a": 0,
+   "e": "Morse desarrolló el telégrafo eléctrico y el código Morse.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director rodó 2001: Una odisea del espacio?",
+   "o": [
+    "Stanley Kubrick",
+    "George Lucas",
+    "Ridley Scott",
+    "James Cameron"
+   ],
+   "a": 0,
+   "e": "Kubrick la dirigió en 1968.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué número romano representa 500?",
+   "o": [
+    "D",
+    "C",
+    "L",
+    "M"
+   ],
+   "a": 0,
+   "e": "D vale 500 en numeración romana.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el miedo a los espacios cerrados?",
+   "o": [
+    "Agorafobia",
+    "Acrofobia",
+    "Claustrofobia",
+    "Hidrofobia"
+   ],
+   "a": 2,
+   "e": "La claustrofobia es el miedo a los espacios cerrados.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué actriz protagonizó Con faldas y a lo loco (1959) junto a Jack Lemmon?",
+   "o": [
+    "Rita Hayworth",
+    "Elizabeth Taylor",
+    "Doris Day",
+    "Marilyn Monroe"
+   ],
+   "a": 3,
+   "e": "Marilyn Monroe interpretó a Sugar Kane en la comedia de Billy Wilder.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué nutrientes forman principalmente los músculos?",
+   "o": [
+    "Proteínas",
+    "Grasas saturadas",
+    "Azúcares simples",
+    "Sales minerales"
+   ],
+   "a": 0,
+   "e": "Las proteínas forman y reparan los tejidos como el músculo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué franjas tiene la bandera de España?",
+   "o": [
+    "Roja, amarilla y roja",
+    "Roja, blanca y azul",
+    "Verde, blanca y roja",
+    "Amarilla, azul y roja"
+   ],
+   "a": 0,
+   "e": "La bandera española tiene tres franjas: roja, amarilla (doble) y roja.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué inventor impulsó la corriente alterna frente a Edison?",
+   "o": [
+    "Benjamin Franklin",
+    "Michael Faraday",
+    "Nikola Tesla",
+    "Alessandro Volta"
+   ],
+   "a": 2,
+   "e": "Tesla impulsó la corriente alterna, que acabó imponiéndose.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pieza de ajedrez se mueve en forma de L?",
+   "o": [
+    "La torre",
+    "El alfil",
+    "El caballo",
+    "El peón"
+   ],
+   "a": 2,
+   "e": "El caballo se mueve en L y puede saltar piezas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se clasifica la vitamina C respecto al agua?",
+   "o": [
+    "Liposoluble",
+    "Insoluble",
+    "Hidrosoluble",
+    "Gaseosa"
+   ],
+   "a": 2,
+   "e": "La vitamina C se disuelve en agua y no se almacena bien.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió La lista de Schindler (1993)?",
+   "o": [
+    "Oliver Stone",
+    "Roman Polanski",
+    "Clint Eastwood",
+    "Steven Spielberg"
+   ],
+   "a": 3,
+   "e": "Spielberg ganó el Óscar a mejor director por esta película.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué célula sanguínea transporta oxígeno?",
+   "o": [
+    "El glóbulo blanco",
+    "El glóbulo rojo",
+    "La plaqueta",
+    "El linfocito"
+   ],
+   "a": 1,
+   "e": "Los glóbulos rojos contienen hemoglobina que transporta oxígeno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué nombre recibe el miedo a las alturas?",
+   "o": [
+    "Acrofobia",
+    "Claustrofobia",
+    "Aracnofobia",
+    "Fotofobia"
+   ],
+   "a": 0,
+   "e": "La acrofobia es el miedo intenso a las alturas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el nombre común del ácido ascórbico?",
+   "o": [
+    "Vitamina A",
+    "Vitamina B1",
+    "Vitamina C",
+    "Vitamina K"
+   ],
+   "a": 2,
+   "e": "El ácido ascórbico es la vitamina C.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué número romano equivale a 1000?",
+   "o": [
+    "D",
+    "M",
+    "C",
+    "X"
+   ],
+   "a": 1,
+   "e": "M vale 1000 en numeración romana.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién creó el personaje de Mortadelo y Filemón?",
+   "o": [
+    "Quino",
+    "Herge",
+    "Jan",
+    "Francisco Ibáñez"
+   ],
+   "a": 3,
+   "e": "Ibáñez creó a los agentes de la T.I.A. en 1958.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué personaje de cómic argentino de Quino es famoso por odiar la sopa?",
+   "o": [
+    "Mafalda",
+    "Susanita",
+    "Libertad",
+    "Manolito"
+   ],
+   "a": 0,
+   "e": "Mafalda detesta la sopa y sueña con un mundo mejor.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué órgano sufre cirrosis?",
+   "o": [
+    "El corazón",
+    "El hígado",
+    "El pulmón",
+    "El riñón"
+   ],
+   "a": 1,
+   "e": "La cirrosis es una cicatrización crónica del hígado.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el sistema de numeración que usa solo ceros y unos?",
+   "o": [
+    "Binario",
+    "Decimal",
+    "Romano",
+    "Hexagesimal"
+   ],
+   "a": 0,
+   "e": "El sistema binario se usa en los ordenadores.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué técnica de conservación inventó Louis Pasteur calentando líquidos?",
+   "o": [
+    "Liofilización",
+    "Ahumado",
+    "Pasteurización",
+    "Encurtido"
+   ],
+   "a": 2,
+   "e": "Louis Pasteur ideó calentar líquidos para destruir microbios.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué hormona se llama «de la huida o lucha» y se libera ante el estrés?",
+   "o": [
+    "Insulina",
+    "Adrenalina",
+    "Melatonina",
+    "Oxitocina"
+   ],
+   "a": 1,
+   "e": "La adrenalina prepara al cuerpo para reaccionar rápido.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió Tiempos modernos (1936)?",
+   "o": [
+    "Orson Welles",
+    "Fritz Lang",
+    "Buster Keaton",
+    "Charles Chaplin"
+   ],
+   "a": 3,
+   "e": "Chaplin escribió, dirigió y protagonizó la película.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué famoso detective creado por Arthur Conan Doyle vivía en Baker Street?",
+   "o": [
+    "Hercule Poirot",
+    "Philip Marlowe",
+    "Sherlock Holmes",
+    "Miss Marple"
+   ],
+   "a": 2,
+   "e": "Holmes vivía en el 221B de Baker Street.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué detective belga creó Agatha Christie?",
+   "o": [
+    "Hercule Poirot",
+    "Sherlock Holmes",
+    "Maigret",
+    "Auguste Dupin"
+   ],
+   "a": 0,
+   "e": "Poirot aparece en Asesinato en el Orient Express.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director español dirigió Todo sobre mi madre (1999)?",
+   "o": [
+    "Alejandro Amenábar",
+    "Álex de la Iglesia",
+    "Pedro Almodóvar",
+    "Fernando León de Aranoa"
+   ],
+   "a": 2,
+   "e": "Almodóvar ganó el Óscar a mejor película extranjera con ella.",
+   "l": 3
+  }
+ ]
+}

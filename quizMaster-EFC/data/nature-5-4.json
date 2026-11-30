@@ -1,0 +1,341 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué ave anuncia la primavera y viaja desde África cada año a nuestras casas?",
+   "o": [
+    "El gorrión",
+    "La golondrina",
+    "El pato",
+    "La paloma"
+   ],
+   "a": 1,
+   "e": "Las golondrinas migran miles de kilómetros y regresan a nidificar.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué insecto produce cera y miel y vive en colmenas?",
+   "o": [
+    "La avispa asiática",
+    "La abeja melífera",
+    "El abejorro solitario",
+    "La libélula"
+   ],
+   "a": 1,
+   "e": "La abeja melífera vive en colmenas organizadas con una reina.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué árbol da almendras?",
+   "o": [
+    "El almendro",
+    "El olivo",
+    "El castaño",
+    "El avellano"
+   ],
+   "a": 0,
+   "e": "El almendro florece muy pronto, a finales del invierno.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planta se usa para infusiones relajantes y tiene flores blancas con centro amarillo?",
+   "o": [
+    "La manzanilla",
+    "La ortiga",
+    "El romero",
+    "El laurel"
+   ],
+   "a": 0,
+   "e": "La manzanilla se emplea tradicionalmente para el malestar digestivo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planta aromática se usa mucho en la cocina mediterránea y tiene hojas estrechas y olor intenso?",
+   "o": [
+    "El nenúfar",
+    "El trigo",
+    "La lechuga",
+    "El romero"
+   ],
+   "a": 3,
+   "e": "El romero es un arbusto aromático muy común en el monte mediterráneo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal es el más grande de la fauna ibérica y vive en el Pirineo y la cordillera Cantábrica?",
+   "o": [
+    "El lince",
+    "El oso pardo",
+    "El jabalí",
+    "El ciervo"
+   ],
+   "a": 1,
+   "e": "El oso pardo habita sobre todo en la cordillera Cantábrica y en los Pirineos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal hace una gran labor controlando plagas de roedores y duerme de día?",
+   "o": [
+    "El pavo real",
+    "La lechuza",
+    "La paloma",
+    "El loro"
+   ],
+   "a": 1,
+   "e": "La lechuza es una rapaz nocturna que se alimenta de roedores.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ave pone sus huevos en nidos ajenos?",
+   "o": [
+    "El cuco",
+    "La golondrina",
+    "El gorrión",
+    "El mirlo"
+   ],
+   "a": 0,
+   "e": "El cuco deposita sus huevos en nidos de otras aves.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué estación suele marcar el tiempo de la cosecha de las uvas en España?",
+   "o": [
+    "El otoño",
+    "La primavera",
+    "El verano pleno",
+    "El invierno"
+   ],
+   "a": 0,
+   "e": "La vendimia se hace en general entre finales de agosto y octubre.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué fenómeno atmosférico precede al trueno?",
+   "o": [
+    "La niebla",
+    "La helada",
+    "El granizo",
+    "El relámpago"
+   ],
+   "a": 3,
+   "e": "La luz viaja más rápido que el sonido y vemos antes el relámpago.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos segundos aproximados hay entre rayo y trueno por cada kilómetro de distancia?",
+   "o": [
+    "Un segundo exacto",
+    "Unos 10 segundos",
+    "Ninguno",
+    "Unos 3 segundos"
+   ],
+   "a": 3,
+   "e": "El sonido recorre aproximadamente 340 metros por segundo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué se forma cuando el vapor de agua se enfría cerca del suelo y reduce la visibilidad?",
+   "o": [
+    "El granizo",
+    "El arcoíris",
+    "La niebla",
+    "El rayo"
+   ],
+   "a": 2,
+   "e": "La niebla es una nube a ras de suelo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hace la rotación de la cosecha en los cultivos?",
+   "o": [
+    "Aumenta las plagas",
+    "Elimina el agua",
+    "Quema las semillas",
+    "Evita el agotamiento del suelo alternando cultivos"
+   ],
+   "a": 3,
+   "e": "Alternar cultivos conserva los nutrientes y reduce las enfermedades.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es el animal doméstico más antiguo, domesticado hace más de 15.000 años?",
+   "o": [
+    "El gato",
+    "La vaca",
+    "La gallina",
+    "El perro"
+   ],
+   "a": 3,
+   "e": "El perro desciende del lobo y es el primer animal domesticado.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hacen las lombrices de tierra en el suelo?",
+   "o": [
+    "Lo secan",
+    "Lo congelan",
+    "Lo airean y lo fertilizan",
+    "Lo contaminan"
+   ],
+   "a": 2,
+   "e": "Las galerías mejoran la entrada de aire y agua y sus deyecciones fertilizan.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué flor es símbolo de los Países Bajos?",
+   "o": [
+    "La rosa",
+    "El girasol",
+    "El clavel",
+    "El tulipán"
+   ],
+   "a": 3,
+   "e": "Los tulipanes se cultivan masivamente en los Países Bajos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué pájaro es famoso por su canto y se cría en jaula, siendo de color amarillo?",
+   "o": [
+    "El loro",
+    "El flamenco",
+    "El pelícano",
+    "El canario"
+   ],
+   "a": 3,
+   "e": "El canario doméstico es famoso por su canto.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal vive en la cordillera de los Andes y da lana muy fina?",
+   "o": [
+    "El ciervo",
+    "La cabra montés",
+    "La alpaca",
+    "El jabalí"
+   ],
+   "a": 2,
+   "e": "La alpaca produce fibra suave y cálida.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planta carnívora atrapa insectos con trampas?",
+   "o": [
+    "El girasol",
+    "La rosa",
+    "La venus atrapamoscas",
+    "El cactus"
+   ],
+   "a": 2,
+   "e": "La Venus atrapamoscas cierra sus hojas al detectar a un insecto.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué beneficio principal tienen los árboles en la ciudad?",
+   "o": [
+    "Dan sombra y reducen la contaminación",
+    "Aumentan el calor",
+    "Aumentan el ruido",
+    "Emiten CO2 neto"
+   ],
+   "a": 0,
+   "e": "Los árboles absorben contaminantes y refrescan el aire.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué estación suele tener los días más cortos en el hemisferio norte?",
+   "o": [
+    "El verano",
+    "La primavera",
+    "El otoño",
+    "El invierno"
+   ],
+   "a": 3,
+   "e": "En torno al 21 de diciembre ocurre el día más corto del año.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué pez migra desde el mar hasta los ríos para desovar y salta cascadas?",
+   "o": [
+    "El atún",
+    "El salmón",
+    "La sardina",
+    "El bacalao"
+   ],
+   "a": 1,
+   "e": "El salmón nace en río, vive en el mar y vuelve al río a reproducirse.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el crecimiento de una planta hacia la luz?",
+   "o": [
+    "Geotropismo",
+    "Hibernación",
+    "Fototropismo",
+    "Germinación"
+   ],
+   "a": 2,
+   "e": "El fototropismo es el crecimiento hacia la luz.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es la ave más rápida del mundo en picado?",
+   "o": [
+    "El águila real",
+    "El halcón peregrino",
+    "La paloma",
+    "El avestruz"
+   ],
+   "a": 1,
+   "e": "El halcón peregrino supera los 300 km/h en picado.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué anfibio, símbolo de lluvia, canta mucho en las charcas de noche?",
+   "o": [
+    "La lagartija",
+    "El gorrión",
+    "La serpiente",
+    "La rana"
+   ],
+   "a": 3,
+   "e": "Las ranas macho cantan para atraer a las hembras.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal domesticado da leche y es muy común en las granjas españolas, junto a la vaca?",
+   "o": [
+    "El pavo real",
+    "La cabra",
+    "El águila",
+    "El erizo"
+   ],
+   "a": 1,
+   "e": "La leche de cabra se usa mucho para hacer quesos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué fruto seco produce el castaño y se asa en otoño?",
+   "o": [
+    "La castaña",
+    "La nuez",
+    "La almendra",
+    "El pistacho"
+   ],
+   "a": 0,
+   "e": "Las castañas se recogen en otoño y se asan en muchas zonas de España.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué insecto se considera símbolo de laboriosidad y trabaja en grupo en un hormiguero?",
+   "o": [
+    "La mariposa",
+    "La libélula",
+    "La hormiga",
+    "El escarabajo"
+   ],
+   "a": 2,
+   "e": "Las hormigas se reparten el trabajo en la colonia.",
+   "l": 5
+  }
+ ]
+}

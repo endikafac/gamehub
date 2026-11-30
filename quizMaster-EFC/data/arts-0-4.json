@@ -1,0 +1,341 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Con qué se pinta un cuadro?",
+   "o": [
+    "Tenedores",
+    "Peines",
+    "Tijeras",
+    "Pinceles y pintura"
+   ],
+   "a": 3,
+   "e": "Los pintores usan pinceles y colores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento se toca soplando?",
+   "o": [
+    "Tambor",
+    "Flauta",
+    "Piano",
+    "Arpa"
+   ],
+   "a": 1,
+   "e": "La flauta suena al soplar aire por ella.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento se golpea con palillos?",
+   "o": [
+    "Violín",
+    "Tambor",
+    "Guitarra",
+    "Trompeta"
+   ],
+   "a": 1,
+   "e": "El tambor suena al golpearlo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas cuerdas tiene normalmente una guitarra española?",
+   "o": [
+    "Dos",
+    "Seis",
+    "Tres",
+    "Diez"
+   ],
+   "a": 1,
+   "e": "La guitarra clásica tiene seis cuerdas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacen los bailarines?",
+   "o": [
+    "Cocinan",
+    "Pescan",
+    "Barren",
+    "Bailan"
+   ],
+   "a": 3,
+   "e": "Los bailarines se mueven al compás de la música.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué ponen en el cine?",
+   "o": [
+    "Tartas",
+    "Zapatos",
+    "Semillas",
+    "Películas"
+   ],
+   "a": 3,
+   "e": "En el cine se ven películas en una gran pantalla.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es un color primario?",
+   "o": [
+    "Marrón",
+    "Gris",
+    "Rojo",
+    "Rosa"
+   ],
+   "a": 2,
+   "e": "El rojo, el azul y el amarillo son los colores primarios.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué mezcla de colores da verde?",
+   "o": [
+    "Rojo y blanco",
+    "Negro y rojo",
+    "Azul y amarillo",
+    "Rosa y gris"
+   ],
+   "a": 2,
+   "e": "Azul más amarillo da verde.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué mezcla de colores da naranja?",
+   "o": [
+    "Azul y blanco",
+    "Rojo y amarillo",
+    "Verde y negro",
+    "Rosa y azul"
+   ],
+   "a": 1,
+   "e": "Rojo más amarillo da naranja.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el que canta en una obra de música?",
+   "o": [
+    "Panadero",
+    "Piloto",
+    "Cantante",
+    "Jardinero"
+   ],
+   "a": 2,
+   "e": "Los cantantes usan su voz para hacer música.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento tiene un arco y cuerdas y suena muy agudo?",
+   "o": [
+    "Tambor",
+    "Pandereta",
+    "Violín",
+    "Trompeta"
+   ],
+   "a": 2,
+   "e": "El violín se toca frotando las cuerdas con un arco.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde se cuentan cuentos en voz alta a los niños?",
+   "o": [
+    "En el mar",
+    "En un volcán",
+    "En una cueva de hielo",
+    "En una biblioteca"
+   ],
+   "a": 3,
+   "e": "Las bibliotecas tienen libros y a veces cuentacuentos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el lugar donde se ven cuadros famosos?",
+   "o": [
+    "Museo",
+    "Panadería",
+    "Gasolinera",
+    "Estadio"
+   ],
+   "a": 0,
+   "e": "En un museo se guardan y exponen obras de arte.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento hace «ta-ta-ta» al agitarlo con semillas dentro?",
+   "o": [
+    "Violonchelo",
+    "Piano",
+    "Maracas",
+    "Trompeta"
+   ],
+   "a": 2,
+   "e": "Las maracas llevan semillas o bolitas que suenan al agitarlas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos con las manos para dar aplausos?",
+   "o": [
+    "Esconderlas",
+    "Lavarlas",
+    "Chocarlas",
+    "Cerrarlas"
+   ],
+   "a": 2,
+   "e": "Aplaudir es golpear las palmas entre sí.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién canta el «Cumpleaños feliz»?",
+   "o": [
+    "Todos los invitados",
+    "Solo el pastel",
+    "El perro",
+    "Nadie"
+   ],
+   "a": 0,
+   "e": "La canción se canta en las fiestas de cumpleaños.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento suena al agitar cascabeles y se golpea con la mano?",
+   "o": [
+    "Piano",
+    "Flauta dulce",
+    "Pandereta",
+    "Arpa"
+   ],
+   "a": 2,
+   "e": "La pandereta tiene sonajas metálicas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el papel donde se escriben las notas de la música?",
+   "o": [
+    "Servilleta",
+    "Partitura",
+    "Postal",
+    "Mantel"
+   ],
+   "a": 1,
+   "e": "La partitura recoge las notas de una canción.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué personaje de Disney es un ratón con orejas redondas?",
+   "o": [
+    "Pluto",
+    "Goofy",
+    "Mickey Mouse",
+    "Donald"
+   ],
+   "a": 2,
+   "e": "Mickey es el ratón más famoso de Disney.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Simba en «El rey león»?",
+   "o": [
+    "Un elefante",
+    "Un león",
+    "Un oso",
+    "Un mono"
+   ],
+   "a": 1,
+   "e": "Simba es un cachorro de león.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el cuento de la niña con capa roja y un lobo?",
+   "o": [
+    "La Cenicienta",
+    "Caperucita Roja",
+    "Blancanieves",
+    "La Bella Durmiente"
+   ],
+   "a": 1,
+   "e": "Caperucita Roja visita a su abuelita en el bosque.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacen los payasos en el circo?",
+   "o": [
+    "Hacen reír",
+    "Reparan coches",
+    "Cocinan sopa",
+    "Conducen trenes"
+   ],
+   "a": 0,
+   "e": "Los payasos hacen gracias para divertir.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento tiene muchos tubos y se toca en las iglesias grandes?",
+   "o": [
+    "Violín",
+    "Ukelele",
+    "Pandereta",
+    "Órgano"
+   ],
+   "a": 3,
+   "e": "El órgano de tubos suena con aire que pasa por tubos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llaman los dibujos que se mueven en la tele?",
+   "o": [
+    "Dibujos animados",
+    "Fotos fijas",
+    "Mapas",
+    "Pinturas"
+   ],
+   "a": 0,
+   "e": "Los dibujos animados dan sensación de movimiento al pasar muchas imágenes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué color se obtiene mezclando blanco y negro?",
+   "o": [
+    "Rojo",
+    "Verde",
+    "Gris",
+    "Naranja"
+   ],
+   "a": 2,
+   "e": "El blanco con el negro da gris.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se pone un bailarín de ballet en los pies?",
+   "o": [
+    "Botas de agua",
+    "Chanclas de playa",
+    "Esquís",
+    "Zapatillas"
+   ],
+   "a": 3,
+   "e": "Las zapatillas de ballet son ligeras y flexibles.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos cuando dibujamos?",
+   "o": [
+    "Cantar una canción",
+    "Correr una carrera",
+    "Hacer imágenes con lápices o colores",
+    "Ordenar los juguetes"
+   ],
+   "a": 2,
+   "e": "Dibujar es crear imágenes sobre papel.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento de cuerda se toca con los dedos y tiene un cuerpo en forma de ocho?",
+   "o": [
+    "Guitarra",
+    "Tambor",
+    "Trompeta",
+    "Flauta"
+   ],
+   "a": 0,
+   "e": "La guitarra tiene un cuerpo con forma de ocho.",
+   "l": 0
+  }
+ ]
+}

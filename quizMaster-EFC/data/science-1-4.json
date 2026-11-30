@@ -1,0 +1,341 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Cómo se llama el paso del agua líquida a vapor al calentarla?",
+   "o": [
+    "Congelación",
+    "Evaporación",
+    "Fusión",
+    "Condensación"
+   ],
+   "a": 1,
+   "e": "La evaporación ocurre cuando el agua líquida se convierte en gas por el calor.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el órgano que bombea la sangre?",
+   "o": [
+    "El hígado",
+    "El corazón",
+    "El riñón",
+    "El estómago"
+   ],
+   "a": 1,
+   "e": "El corazón funciona como una bomba que mueve la sangre por el cuerpo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué gas necesitan las plantas para hacer la fotosíntesis?",
+   "o": [
+    "Dióxido de carbono",
+    "Helio",
+    "Neón",
+    "Metano"
+   ],
+   "a": 0,
+   "e": "Las plantas absorben dióxido de carbono y lo usan con la luz y el agua para fabricar su alimento.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el estado de la materia que tiene forma propia y no fluye?",
+   "o": [
+    "Sólido",
+    "Líquido",
+    "Gas",
+    "Plasma"
+   ],
+   "a": 0,
+   "e": "Los sólidos mantienen su forma y su volumen.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento sirve para medir la temperatura?",
+   "o": [
+    "El termómetro",
+    "La balanza",
+    "La regla",
+    "El reloj"
+   ],
+   "a": 0,
+   "e": "El termómetro indica cuánto calor o frío hace.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué órgano filtra el aire que respiramos y lo lleva a la sangre?",
+   "o": [
+    "El hígado",
+    "Los pulmones",
+    "El páncreas",
+    "La vejiga"
+   ],
+   "a": 1,
+   "e": "En los pulmones el oxígeno pasa del aire a la sangre.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de energía produce el Sol?",
+   "o": [
+    "Solo sonido",
+    "Solo viento",
+    "Solo electricidad estática",
+    "Luz y calor"
+   ],
+   "a": 3,
+   "e": "El Sol emite energía en forma de luz y calor.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué le ocurre al agua a 0 grados centígrados?",
+   "o": [
+    "Se congela",
+    "Hierve",
+    "Se vuelve gas",
+    "Desaparece"
+   ],
+   "a": 0,
+   "e": "El agua pura se congela a 0 grados al nivel del mar.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un imán?",
+   "o": [
+    "Un tipo de pila",
+    "Un objeto que atrae el hierro",
+    "Un tipo de lente",
+    "Una bombilla"
+   ],
+   "a": 1,
+   "e": "Los imanes crean un campo magnético que atrae ciertos metales.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el ruido que se oye después de un rayo?",
+   "o": [
+    "El eco",
+    "El susurro",
+    "El silbido",
+    "El trueno"
+   ],
+   "a": 3,
+   "e": "El trueno es el ruido producido por el calentamiento brusco del aire en un rayo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué viaja más rápido, la luz o el sonido?",
+   "o": [
+    "La luz",
+    "El sonido",
+    "Van igual",
+    "Depende del color"
+   ],
+   "a": 0,
+   "e": "Por eso vemos el relámpago antes de oír el trueno.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace la fotosíntesis?",
+   "o": [
+    "Produce lluvia",
+    "Mueve las nubes",
+    "Fabrica alimento con la luz",
+    "Crea imanes"
+   ],
+   "a": 2,
+   "e": "Las plantas usan luz, agua y CO2 para fabricar azúcares.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estos materiales conduce bien la electricidad?",
+   "o": [
+    "La madera seca",
+    "El plástico",
+    "El cobre",
+    "El cristal"
+   ],
+   "a": 2,
+   "e": "Los metales como el cobre dejan pasar la corriente eléctrica fácilmente.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué órgano del cuerpo digiere los alimentos con jugos ácidos?",
+   "o": [
+    "El corazón",
+    "El estómago",
+    "El pulmón",
+    "La oreja"
+   ],
+   "a": 1,
+   "e": "El estómago mezcla la comida con jugos gástricos para descomponerla.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué parte del ojo se agranda o se encoge según la luz que hay?",
+   "o": [
+    "La pupila",
+    "La retina",
+    "El nervio óptico",
+    "El cristalino"
+   ],
+   "a": 0,
+   "e": "La pupila regula la cantidad de luz que entra en el ojo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué científico descubrió la ley de la gravedad al ver caer una manzana, según la leyenda?",
+   "o": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Galileo Galilei",
+    "Marie Curie"
+   ],
+   "a": 0,
+   "e": "Newton formuló la ley de la gravitación universal.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mezcla de colores da la luz blanca?",
+   "o": [
+    "Todos los colores del arcoíris",
+    "Solo el rojo",
+    "Solo el negro",
+    "Solo el verde"
+   ],
+   "a": 0,
+   "e": "La luz blanca contiene todos los colores, como muestra un prisma.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de energía tiene una pelota que se mueve?",
+   "o": [
+    "Nuclear",
+    "Química",
+    "Cinética",
+    "Térmica"
+   ],
+   "a": 2,
+   "e": "La energía cinética es la del movimiento.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué sustancia necesitamos beber para hidratarnos?",
+   "o": [
+    "Aceite",
+    "Gasolina",
+    "Alcohol",
+    "Agua"
+   ],
+   "a": 3,
+   "e": "El agua es esencial para que el cuerpo funcione bien.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estos es un ser vivo?",
+   "o": [
+    "Una roca",
+    "Una bicicleta",
+    "Un roble",
+    "Un vaso"
+   ],
+   "a": 2,
+   "e": "Los seres vivos nacen, crecen, se reproducen y mueren.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos planetas del sistema solar están más cerca del Sol que la Tierra?",
+   "o": [
+    "Dos",
+    "Uno",
+    "Tres",
+    "Cuatro"
+   ],
+   "a": 0,
+   "e": "Mercurio y Venus están antes que la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué huesos protegen los pulmones y el corazón?",
+   "o": [
+    "Los dedos",
+    "Las costillas",
+    "La rótula",
+    "Las vértebras del cuello"
+   ],
+   "a": 1,
+   "e": "Las costillas forman la caja torácica.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento mide la lluvia caída?",
+   "o": [
+    "El pluviómetro",
+    "El termómetro",
+    "El barómetro",
+    "El cronómetro"
+   ],
+   "a": 0,
+   "e": "El pluviómetro recoge el agua de lluvia y la mide.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de energía utiliza una bombilla para dar luz?",
+   "o": [
+    "Eólica",
+    "Hidráulica",
+    "Muscular",
+    "Eléctrica"
+   ],
+   "a": 3,
+   "e": "La bombilla convierte electricidad en luz y calor.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un circuito eléctrico?",
+   "o": [
+    "Un camino cerrado por el que circula la electricidad",
+    "Un tipo de pila",
+    "Un tipo de imán",
+    "Un cable roto"
+   ],
+   "a": 0,
+   "e": "La corriente solo fluye si el circuito está cerrado.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué material es aislante de la electricidad?",
+   "o": [
+    "El cobre",
+    "El plástico",
+    "El hierro",
+    "La plata"
+   ],
+   "a": 1,
+   "e": "Los plásticos no dejan pasar la corriente.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué le sucede a la sombra cuando la luz se pone justo encima de un objeto?",
+   "o": [
+    "Se hace más larga",
+    "Se hace más corta",
+    "Desaparece siempre",
+    "Cambia de color"
+   ],
+   "a": 1,
+   "e": "Con el sol alto al mediodía las sombras son cortas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la capa de gas que rodea la Tierra?",
+   "o": [
+    "Corteza",
+    "Atmósfera",
+    "Manto",
+    "Núcleo"
+   ],
+   "a": 1,
+   "e": "La atmósfera contiene el aire que respiramos.",
+   "l": 1
+  }
+ ]
+}

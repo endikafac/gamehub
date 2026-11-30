@@ -1,0 +1,341 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué usas para escribir en un ordenador?",
+   "o": [
+    "El teclado",
+    "El altavoz",
+    "La pantalla",
+    "La webcam"
+   ],
+   "a": 0,
+   "e": "El teclado tiene letras, números y teclas para escribir.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato usas para mover la flecha en la pantalla?",
+   "o": [
+    "El ratón",
+    "El micrófono",
+    "El altavoz",
+    "El cargador"
+   ],
+   "a": 0,
+   "e": "El ratón mueve el puntero por la pantalla.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde ves las imágenes de un ordenador?",
+   "o": [
+    "En el teclado",
+    "En la pantalla",
+    "En el cable",
+    "En el ratón"
+   ],
+   "a": 1,
+   "e": "La pantalla muestra lo que hace el ordenador.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato usas para hablar con alguien lejos?",
+   "o": [
+    "El martillo",
+    "La escoba",
+    "La lupa",
+    "El teléfono"
+   ],
+   "a": 3,
+   "e": "El teléfono permite hablar a distancia.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato sirve para hacer fotos?",
+   "o": [
+    "La batidora",
+    "La plancha",
+    "La cámara",
+    "La regla"
+   ],
+   "a": 2,
+   "e": "La cámara guarda imágenes de lo que ve.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato te permite ver dibujos animados en casa?",
+   "o": [
+    "La nevera",
+    "El horno",
+    "La lavadora",
+    "La televisión"
+   ],
+   "a": 3,
+   "e": "La tele muestra imágenes y sonidos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usas para escuchar música sin molestar a los demás?",
+   "o": [
+    "La lupa",
+    "Los auriculares",
+    "La regla",
+    "El pincel"
+   ],
+   "a": 1,
+   "e": "Los auriculares llevan el sonido solo a tus oídos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato mantiene fría la comida?",
+   "o": [
+    "El horno",
+    "La tostadora",
+    "El secador",
+    "La nevera"
+   ],
+   "a": 3,
+   "e": "La nevera conserva los alimentos fríos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un robot en las películas?",
+   "o": [
+    "Hace tareas como una máquina",
+    "Pone huevos",
+    "Da leche",
+    "Crece como una planta"
+   ],
+   "a": 0,
+   "e": "Un robot es una máquina que realiza tareas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué necesita un móvil para funcionar cuando no está enchufado?",
+   "o": [
+    "Aceite",
+    "Agua",
+    "Arena",
+    "Batería"
+   ],
+   "a": 3,
+   "e": "La batería guarda energía eléctrica.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usas para cargar la batería del móvil?",
+   "o": [
+    "El peine",
+    "El cargador",
+    "La cuchara",
+    "El lápiz"
+   ],
+   "a": 1,
+   "e": "El cargador lleva electricidad a la batería.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo vuela por el aire y lleva pasajeros?",
+   "o": [
+    "El tren",
+    "El avión",
+    "La bicicleta",
+    "El barco"
+   ],
+   "a": 1,
+   "e": "Los aviones vuelan gracias a sus alas y motores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo va por el agua?",
+   "o": [
+    "La bicicleta",
+    "El barco",
+    "El autobús",
+    "El camión"
+   ],
+   "a": 1,
+   "e": "Los barcos flotan y se desplazan sobre el agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un semáforo en rojo?",
+   "o": [
+    "Dice que hay que correr",
+    "Dice que hay que cantar",
+    "Dice que hay que saltar",
+    "Dice que hay que parar"
+   ],
+   "a": 3,
+   "e": "El rojo significa parar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué inventó Edison que da luz en casa?",
+   "o": [
+    "El paraguas",
+    "El lápiz",
+    "La almohada",
+    "La bombilla"
+   ],
+   "a": 3,
+   "e": "La bombilla eléctrica dio luz sin llamas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usas para ver cosas muy lejanas, como las estrellas?",
+   "o": [
+    "El peine",
+    "El telescopio",
+    "La cuchara",
+    "El vaso"
+   ],
+   "a": 1,
+   "e": "El telescopio acerca los objetos lejanos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usas para ver cosas muy pequeñas?",
+   "o": [
+    "Una cuerda",
+    "Una pelota",
+    "Una lupa",
+    "Un balón"
+   ],
+   "a": 2,
+   "e": "La lupa agranda lo que miras.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato te dice la hora?",
+   "o": [
+    "El reloj",
+    "La escoba",
+    "La mesa",
+    "El cojín"
+   ],
+   "a": 0,
+   "e": "El reloj marca las horas y los minutos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato te ayuda a cortar papel con cuidado?",
+   "o": [
+    "El teclado",
+    "La almohada",
+    "Las tijeras",
+    "El altavoz"
+   ],
+   "a": 2,
+   "e": "Las tijeras cortan papel; hay que usarlas con cuidado.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un altavoz?",
+   "o": [
+    "Imprime fotos",
+    "Hace sonar la música y las voces",
+    "Corta el pan",
+    "Mide el peso"
+   ],
+   "a": 1,
+   "e": "El altavoz convierte señales eléctricas en sonido.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué máquina usa una persona para volar muy alto en el espacio?",
+   "o": [
+    "La bicicleta",
+    "El tractor",
+    "El cohete",
+    "El patinete"
+   ],
+   "a": 2,
+   "e": "El cohete lleva naves y astronautas al espacio.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato sirve para planchar la ropa arrugada?",
+   "o": [
+    "La plancha",
+    "La batidora",
+    "El micrófono",
+    "La tostadora"
+   ],
+   "a": 0,
+   "e": "La plancha calienta y alisa las telas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué máquina cava la tierra en las obras?",
+   "o": [
+    "El patinete",
+    "La excavadora",
+    "La bicicleta",
+    "El triciclo"
+   ],
+   "a": 1,
+   "e": "La excavadora tiene una pala grande para mover tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato sirve para hablar y que se oiga más fuerte?",
+   "o": [
+    "El peine",
+    "El micrófono",
+    "La tijera",
+    "El cepillo"
+   ],
+   "a": 1,
+   "e": "El micrófono capta la voz y la envía a un altavoz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato usamos para tomar la temperatura si estamos malitos?",
+   "o": [
+    "El teclado",
+    "El altavoz",
+    "El ratón",
+    "El termómetro"
+   ],
+   "a": 3,
+   "e": "El termómetro dice si tenemos fiebre.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato usamos para hacer palomitas rápidamente?",
+   "o": [
+    "El microondas",
+    "La plancha",
+    "La aspiradora",
+    "El ventilador"
+   ],
+   "a": 0,
+   "e": "El microondas calienta rápido los alimentos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato sirve para limpiar la alfombra aspirando el polvo?",
+   "o": [
+    "La aspiradora",
+    "La nevera",
+    "La tostadora",
+    "La radio"
+   ],
+   "a": 0,
+   "e": "La aspiradora succiona el polvo con aire.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato nos da aire fresco en verano?",
+   "o": [
+    "La plancha",
+    "La tostadora",
+    "El ventilador",
+    "La tele"
+   ],
+   "a": 2,
+   "e": "El ventilador mueve el aire y refresca.",
+   "l": 0
+  }
+ ]
+}

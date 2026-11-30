@@ -1,0 +1,341 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Cuál es el número atómico del carbono?",
+   "o": [
+    "12",
+    "8",
+    "14",
+    "6"
+   ],
+   "a": 3,
+   "e": "El carbono tiene 6 protones; 12 es su masa atómica aproximada.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elemento tiene el símbolo Pb?",
+   "o": [
+    "Platino",
+    "Fósforo",
+    "Potasio",
+    "Plomo"
+   ],
+   "a": 3,
+   "e": "Pb procede del latín plumbum.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué grupo de la tabla periódica forman el helio, el neón y el argón?",
+   "o": [
+    "Halógenos",
+    "Gases nobles",
+    "Metales alcalinos",
+    "Alcalinotérreos"
+   ],
+   "a": 1,
+   "e": "Los gases nobles son muy poco reactivos por tener su capa externa completa.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de enlace une los átomos de sodio y cloro en la sal común?",
+   "o": [
+    "Covalente apolar",
+    "Iónico",
+    "Metálico",
+    "De hidrógeno"
+   ],
+   "a": 1,
+   "e": "El sodio cede un electrón al cloro y los iones se atraen.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué enunciado recoge la primera ley de Newton?",
+   "o": [
+    "Un cuerpo mantiene su estado de reposo o movimiento si no actúa una fuerza",
+    "La fuerza es igual a masa por aceleración",
+    "A cada acción corresponde una reacción",
+    "La energía no se crea ni se destruye"
+   ],
+   "a": 0,
+   "e": "Es la ley de la inercia.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué expresa la segunda ley de Newton?",
+   "o": [
+    "E = m · c²",
+    "V = I · R",
+    "F = m · a",
+    "P = F / A"
+   ],
+   "a": 2,
+   "e": "La fuerza neta es igual a la masa por la aceleración.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto vale aproximadamente la aceleración de la gravedad en la superficie terrestre?",
+   "o": [
+    "1,6 m/s²",
+    "9,8 m/s²",
+    "98 m/s²",
+    "3,7 m/s²"
+   ],
+   "a": 1,
+   "e": "Un cuerpo en caída libre gana unos 9,8 m/s de velocidad cada segundo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estudia la termodinámica?",
+   "o": [
+    "Solo el sonido",
+    "Las relaciones entre calor, trabajo y energía",
+    "Solo la luz",
+    "El movimiento de los planetas"
+   ],
+   "a": 1,
+   "e": "Sus leyes describen cómo se transforma y transfiere la energía.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué molécula se descompone para liberar energía en la respiración celular?",
+   "o": [
+    "El ADN",
+    "El colesterol",
+    "La clorofila",
+    "La glucosa"
+   ],
+   "a": 3,
+   "e": "La glucosa reacciona con oxígeno para producir ATP, CO2 y agua.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántos cromosomas tiene una célula humana normal?",
+   "o": [
+    "23",
+    "46",
+    "48",
+    "44 pares"
+   ],
+   "a": 1,
+   "e": "Las células somáticas tienen 23 pares, es decir, 46 cromosomas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué proceso de división celular produce gametos?",
+   "o": [
+    "Mitosis",
+    "Meiosis",
+    "Fisión binaria",
+    "Gemación"
+   ],
+   "a": 1,
+   "e": "La meiosis reduce a la mitad el número de cromosomas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico propuso la teoría de la selección natural?",
+   "o": [
+    "Gregor Mendel",
+    "Louis Pasteur",
+    "Alexander Fleming",
+    "Charles Darwin"
+   ],
+   "a": 3,
+   "e": "Darwin la publicó en El origen de las especies en 1859.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién es considerado el padre de la genética por sus experimentos con guisantes?",
+   "o": [
+    "Charles Darwin",
+    "James Watson",
+    "Linus Pauling",
+    "Gregor Mendel"
+   ],
+   "a": 3,
+   "e": "Mendel descubrió las leyes básicas de la herencia.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué hormona regula el nivel de glucosa en sangre y se produce en el páncreas?",
+   "o": [
+    "Adrenalina",
+    "Insulina",
+    "Tiroxina",
+    "Melatonina"
+   ],
+   "a": 1,
+   "e": "La insulina permite que las células absorban glucosa.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de reacción es la combustión?",
+   "o": [
+    "Una reacción de neutralización",
+    "Una oxidación rápida con desprendimiento de calor",
+    "Una fusión nuclear",
+    "Un cambio de estado"
+   ],
+   "a": 1,
+   "e": "En la combustión un combustible reacciona con oxígeno y libera energía.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué se obtiene al neutralizar un ácido con una base?",
+   "o": [
+    "Solo un gas",
+    "Sal y agua",
+    "Un metal",
+    "Un ácido más fuerte"
+   ],
+   "a": 1,
+   "e": "Por ejemplo, HCl más NaOH da NaCl y H2O.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científica descubrió el polonio y el radio?",
+   "o": [
+    "Rosalind Franklin",
+    "Lise Meitner",
+    "Ada Lovelace",
+    "Marie Curie"
+   ],
+   "a": 3,
+   "e": "Marie Curie recibió dos premios Nobel, de Física y de Química.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué fenómeno explica que una cuchara parezca doblada en un vaso de agua?",
+   "o": [
+    "La reflexión total",
+    "La difracción",
+    "La refracción",
+    "La inducción"
+   ],
+   "a": 2,
+   "e": "La luz cambia de dirección al pasar de un medio a otro.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de radiación electromagnética tiene mayor energía?",
+   "o": [
+    "Ondas de radio",
+    "Microondas",
+    "Luz visible",
+    "Rayos gamma"
+   ],
+   "a": 3,
+   "e": "Los rayos gamma tienen la frecuencia más alta y la longitud de onda más corta.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la densidad?",
+   "o": [
+    "El volumen por unidad de masa",
+    "La fuerza por unidad de área",
+    "La energía por unidad de tiempo",
+    "La masa por unidad de volumen"
+   ],
+   "a": 3,
+   "e": "La densidad se calcula dividiendo la masa entre el volumen.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ocurre con el volumen de un gas si aumenta su presión a temperatura constante?",
+   "o": [
+    "Aumenta",
+    "No cambia",
+    "Se duplica siempre",
+    "Disminuye"
+   ],
+   "a": 3,
+   "e": "Es la ley de Boyle: presión y volumen son inversamente proporcionales.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué célula del sistema inmunitario produce anticuerpos?",
+   "o": [
+    "El linfocito B",
+    "El glóbulo rojo",
+    "La plaqueta",
+    "La neurona"
+   ],
+   "a": 0,
+   "e": "Los linfocitos B se transforman en células plasmáticas que fabrican anticuerpos.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el principal gas responsable del efecto invernadero causado por la actividad humana?",
+   "o": [
+    "Oxígeno",
+    "Nitrógeno",
+    "Dióxido de carbono",
+    "Argón"
+   ],
+   "a": 2,
+   "e": "El CO2 procede sobre todo de quemar combustibles fósiles.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un catalizador?",
+   "o": [
+    "Un producto final",
+    "Un reactivo que se gasta",
+    "Una sustancia que acelera una reacción sin consumirse",
+    "Un tipo de ácido"
+   ],
+   "a": 2,
+   "e": "Los catalizadores reducen la energía de activación.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de energía almacena un muelle comprimido?",
+   "o": [
+    "Cinética",
+    "Potencial elástica",
+    "Nuclear",
+    "Térmica"
+   ],
+   "a": 1,
+   "e": "La energía se libera cuando el muelle recupera su forma.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elemento tiene símbolo W?",
+   "o": [
+    "Vanadio",
+    "Wolframio",
+    "Wolfranio",
+    "Waterio"
+   ],
+   "a": 1,
+   "e": "W procede de Wolfram, el nombre alemán del wolframio o tungsteno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elemento tiene símbolo Sn?",
+   "o": [
+    "Estaño",
+    "Silicio",
+    "Selenio",
+    "Azufre"
+   ],
+   "a": 0,
+   "e": "Sn procede del latín stannum.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elemento tiene símbolo Ag?",
+   "o": [
+    "Argón",
+    "Aluminio",
+    "Arsénico",
+    "Plata"
+   ],
+   "a": 3,
+   "e": "Ag procede del latín argentum.",
+   "l": 3
+  }
+ ]
+}

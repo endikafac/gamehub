@@ -1,0 +1,341 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Cómo se llamó el primer satélite artificial de la historia?",
+   "o": [
+    "Explorer 1",
+    "Sputnik 1",
+    "Telstar",
+    "Vanguard"
+   ],
+   "a": 1,
+   "e": "La Unión Soviética lo lanzó el 4 de octubre de 1957.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué astronauta se quedó en órbita lunar durante el alunizaje de Apolo 11?",
+   "o": [
+    "Buzz Aldrin",
+    "Michael Collins",
+    "Alan Shepard",
+    "Frank Borman"
+   ],
+   "a": 1,
+   "e": "Collins pilotó el módulo de mando Columbia mientras sus compañeros bajaban a la Luna.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famosa frase dijo Neil Armstrong al pisar la Luna?",
+   "o": [
+    "Houston, tenemos un problema",
+    "Hemos llegado a casa",
+    "La Tierra es azul",
+    "Un pequeño paso para el hombre, un gran salto para la humanidad"
+   ],
+   "a": 3,
+   "e": "Es la frase más célebre de la carrera espacial.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué misión tuvo un fallo y volvió a la Tierra con la famosa frase «Houston, tenemos un problema»?",
+   "o": [
+    "Apolo 11",
+    "Apolo 13",
+    "Apolo 8",
+    "Apolo 17"
+   ],
+   "a": 1,
+   "e": "La explosión de un tanque de oxígeno obligó a abortar el alunizaje en 1970.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué perra fue el primer ser vivo en orbitar la Tierra?",
+   "o": [
+    "Laika",
+    "Belka",
+    "Strelka",
+    "Dolly"
+   ],
+   "a": 0,
+   "e": "Laika viajó en el Sputnik 2 en noviembre de 1957.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cometa se vio en 1986 y fue visitado por la sonda europea Giotto?",
+   "o": [
+    "Hale-Bopp",
+    "Kohoutek",
+    "Halley",
+    "Swift-Tuttle"
+   ],
+   "a": 2,
+   "e": "Fue la visita más famosa del cometa en el siglo XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama la ciudad británica por la que pasa el meridiano cero?",
+   "o": [
+    "Oxford",
+    "Liverpool",
+    "Greenwich",
+    "Cambridge"
+   ],
+   "a": 2,
+   "e": "El meridiano de Greenwich sirve como referencia de longitud desde 1884.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué estrella marca el norte en la Osa Menor?",
+   "o": [
+    "Sirio",
+    "Polaris",
+    "Vega",
+    "Capella"
+   ],
+   "a": 1,
+   "e": "Polaris, la Estrella Polar, está casi sobre el eje de rotación terrestre.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué nombre recibe el grupo de siete estrellas famosas del cielo que forman un carro?",
+   "o": [
+    "Orión",
+    "Casiopea",
+    "Cruz del Sur",
+    "Osa Mayor"
+   ],
+   "a": 3,
+   "e": "Las siete estrellas principales forman el Carro o Gran Cazo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mujer soviética fue la primera en viajar al espacio?",
+   "o": [
+    "Valentina Tereshkova",
+    "Svetlana Savítskaya",
+    "Sally Ride",
+    "Helen Sharman"
+   ],
+   "a": 0,
+   "e": "Voló en junio de 1963 en el Vostok 6.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico italiano fue juzgado por la Inquisición por defender que la Tierra gira alrededor del Sol?",
+   "o": [
+    "Galileo Galilei",
+    "Giordano Bruno",
+    "Leonardo da Vinci",
+    "Marco Polo"
+   ],
+   "a": 0,
+   "e": "Fue condenado en 1633 y obligado a retractarse.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llamaba la estación espacial soviética que estuvo en órbita de 1986 a 2001?",
+   "o": [
+    "Skylab",
+    "Salyut 1",
+    "Mir",
+    "Tiangong"
+   ],
+   "a": 2,
+   "e": "Mir fue la primera estación de larga duración.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hecho astronómico se celebró en 1969 en todo el mundo por televisión?",
+   "o": [
+    "El paso del cometa Halley",
+    "Un eclipse total de Sol",
+    "La llegada del hombre a la Luna",
+    "El lanzamiento del Sputnik"
+   ],
+   "a": 2,
+   "e": "Millones de personas siguieron la llegada de Apolo 11.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué misión de la NASA lanzó en 1977 dos discos de oro con sonidos de la Tierra?",
+   "o": [
+    "Apolo",
+    "Gemini",
+    "Voyager",
+    "Mariner"
+   ],
+   "a": 2,
+   "e": "Los Discos de Oro de las Voyager incluyen saludos, música e imágenes de nuestro planeta.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cometa causó gran expectación en 1910 cuando la Tierra pasó por su cola?",
+   "o": [
+    "Hale-Bopp",
+    "Halley",
+    "Encke",
+    "Swift-Tuttle"
+   ],
+   "a": 1,
+   "e": "Muchos temieron los gases de la cola, pero no hubo efectos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planeta se conocía como el lucero del alba o lucero de la tarde?",
+   "o": [
+    "Marte",
+    "Venus",
+    "Mercurio",
+    "Júpiter"
+   ],
+   "a": 1,
+   "e": "Venus es muy brillante al amanecer o al anochecer.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el famoso observatorio de California que tuvo el mayor telescopio del mundo entre 1917 y 1948?",
+   "o": [
+    "Monte Palomar",
+    "Mauna Kea",
+    "Monte Wilson",
+    "Cerro Tololo"
+   ],
+   "a": 2,
+   "e": "El telescopio Hooker de 2,5 m de Monte Wilson permitió los descubrimientos de Hubble.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué día de 1969 pisó el hombre la Luna?",
+   "o": [
+    "4 de julio",
+    "20 de julio",
+    "12 de octubre",
+    "1 de enero"
+   ],
+   "a": 1,
+   "e": "El alunizaje fue el 20 de julio de 1969.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué constelación del hemisferio sur ayudó a los marineros a orientarse?",
+   "o": [
+    "Osa Mayor",
+    "Casiopea",
+    "Cruz del Sur",
+    "Cisne"
+   ],
+   "a": 2,
+   "e": "La Cruz del Sur señala el polo sur celeste.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se conoce a Marte por su color?",
+   "o": [
+    "El planeta rojo",
+    "El planeta verde",
+    "El planeta azul",
+    "El planeta blanco"
+   ],
+   "a": 0,
+   "e": "Se debe al óxido de hierro en su superficie.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué era el Skylab?",
+   "o": [
+    "Una sonda a Marte",
+    "La primera estación espacial de EE. UU.",
+    "Un telescopio óptico",
+    "Un cohete lunar"
+   ],
+   "a": 1,
+   "e": "Skylab orbitó la Tierra entre 1973 y 1979.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué relación existe entre la Luna y las mareas?",
+   "o": [
+    "La Luna las provoca con su gravedad",
+    "No hay ninguna relación",
+    "La Luna las frena con su luz",
+    "Solo influyen las nubes"
+   ],
+   "a": 0,
+   "e": "La atracción lunar sube y baja el nivel del mar.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué pasa en un eclipse total de Sol?",
+   "o": [
+    "Se vuelve verde el cielo",
+    "Llueven estrellas",
+    "Se hace de noche por unos minutos",
+    "Desaparece la Luna"
+   ],
+   "a": 2,
+   "e": "La Luna cubre totalmente al Sol y se oscurece el cielo durante unos minutos.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto tiempo tarda la Luna en dar una vuelta a la Tierra?",
+   "o": [
+    "Unos 27 días",
+    "Un día",
+    "Un año",
+    "Una semana"
+   ],
+   "a": 0,
+   "e": "La Luna completa su órbita en unos 27,3 días.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llamaba la nave del primer viaje espacial de Yuri Gagarin?",
+   "o": [
+    "Vostok 1",
+    "Soyuz 1",
+    "Mercury",
+    "Apolo 11"
+   ],
+   "a": 0,
+   "e": "Gagarin viajó en la nave Vostok 1 en 1961.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llamaba el módulo lunar de Apolo 11?",
+   "o": [
+    "Columbia",
+    "Odyssey",
+    "Challenger",
+    "Eagle"
+   ],
+   "a": 3,
+   "e": "El Águila alunizó con Armstrong y Aldrin.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué misión de transbordador espacial se desintegró en 1986 poco después del despegue?",
+   "o": [
+    "Challenger",
+    "Columbia",
+    "Discovery",
+    "Atlantis"
+   ],
+   "a": 0,
+   "e": "Murieron siete tripulantes el 28 de enero de 1986.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué tipo de nave soviética llevaba cosmonautas desde 1967?",
+   "o": [
+    "Vostok",
+    "Mercury",
+    "Gemini",
+    "Soyuz"
+   ],
+   "a": 3,
+   "e": "La Soyuz sigue utilizándose hoy.",
+   "l": 5
+  }
+ ]
+}

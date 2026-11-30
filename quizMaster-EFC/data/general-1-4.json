@@ -1,0 +1,341 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Qué invento de Gutenberg del siglo XV cambió la difusión de los libros?",
+   "o": [
+    "La bombilla",
+    "El teléfono",
+    "La imprenta de tipos móviles",
+    "La brújula"
+   ],
+   "a": 2,
+   "e": "Gutenberg impulsó en Europa la imprenta de tipos móviles.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento usamos para saber la hora?",
+   "o": [
+    "El termómetro",
+    "El reloj",
+    "La balanza",
+    "La regla"
+   ],
+   "a": 1,
+   "e": "El reloj mide y muestra la hora.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué vitamina produce la piel con la luz del sol?",
+   "o": [
+    "La vitamina D",
+    "La vitamina C",
+    "La vitamina K",
+    "La vitamina B12"
+   ],
+   "a": 0,
+   "e": "La piel produce vitamina D al recibir luz solar.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué grupo de alimentos forman los garbanzos y las lentejas?",
+   "o": [
+    "Frutas",
+    "Legumbres",
+    "Lácteos",
+    "Dulces"
+   ],
+   "a": 1,
+   "e": "Las legumbres son semillas comestibles ricas en proteínas y fibra.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo termina el refrán «A caballo regalado...»?",
+   "o": [
+    "Se le pone silla",
+    "Hay que darle agua",
+    "Se le da avena",
+    "No le mires el dentado"
+   ],
+   "a": 3,
+   "e": "El refrán dice que no se critica un regalo.",
+   "l": 1
+  },
+  {
+   "q": "¿Con qué órganos respiramos?",
+   "o": [
+    "Los pulmones",
+    "Los riñones",
+    "El hígado",
+    "El páncreas"
+   ],
+   "a": 0,
+   "e": "Los pulmones llevan oxígeno a la sangre.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos colores tiene el arcoíris según la tradición?",
+   "o": [
+    "Cinco",
+    "Siete",
+    "Tres",
+    "Nueve"
+   ],
+   "a": 1,
+   "e": "Tradicionalmente se cuentan siete colores en el arcoíris.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué electrodoméstico calienta alimentos rápidamente con ondas?",
+   "o": [
+    "El microondas",
+    "La nevera",
+    "La lavadora",
+    "El ventilador"
+   ],
+   "a": 0,
+   "e": "El microondas calienta usando ondas electromagnéticas.",
+   "l": 1
+  },
+  {
+   "q": "¿Con qué ingrediente principal se hace el queso?",
+   "o": [
+    "Harina de trigo",
+    "Huevos",
+    "Leche",
+    "Azúcar"
+   ],
+   "a": 2,
+   "e": "El queso se elabora cuajando la leche.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué sentido nos permite oler?",
+   "o": [
+    "El olfato",
+    "El tacto",
+    "La vista",
+    "El oído"
+   ],
+   "a": 0,
+   "e": "La nariz capta los olores gracias al olfato.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos días tiene un año normal?",
+   "o": [
+    "360",
+    "364",
+    "365",
+    "366"
+   ],
+   "a": 2,
+   "e": "Un año normal tiene 365 días y el bisiesto 366.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué forma tiene la señal de Stop?",
+   "o": [
+    "Triangular",
+    "Circular",
+    "Octogonal",
+    "Cuadrada"
+   ],
+   "a": 2,
+   "e": "La señal de Stop tiene forma de octógono rojo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué aparato sirve para hablar con alguien lejano?",
+   "o": [
+    "El teléfono",
+    "El tenedor",
+    "El paraguas",
+    "El ascensor"
+   ],
+   "a": 0,
+   "e": "El teléfono transmite la voz a distancia.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mineral necesitan los huesos para fortalecerse?",
+   "o": [
+    "El calcio",
+    "El hierro",
+    "El sodio",
+    "El cobre"
+   ],
+   "a": 0,
+   "e": "El calcio es clave para huesos y dientes.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el lugar donde se prestan libros?",
+   "o": [
+    "Panadería",
+    "Gasolinera",
+    "Biblioteca",
+    "Farmacia"
+   ],
+   "a": 2,
+   "e": "La biblioteca presta y conserva libros.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué profesional levanta muros en una obra?",
+   "o": [
+    "El astronauta",
+    "El pastelero",
+    "El albañil",
+    "El cartero"
+   ],
+   "a": 2,
+   "e": "El albañil levanta muros y estructuras.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué significa DNI en España?",
+   "o": [
+    "Documento Nacional de Identidad",
+    "Dinero Nacional Interior",
+    "Diploma Nacional Infantil",
+    "Documento Nacional Informático"
+   ],
+   "a": 0,
+   "e": "El DNI identifica a los ciudadanos españoles.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace el cartero?",
+   "o": [
+    "Apaga fuegos",
+    "Reparte cartas y paquetes",
+    "Cuida jardines",
+    "Conduce autobuses escolares"
+   ],
+   "a": 1,
+   "e": "El cartero lleva la correspondencia a las casas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal simboliza la paz?",
+   "o": [
+    "La paloma",
+    "El buitre",
+    "El lobo",
+    "El tigre"
+   ],
+   "a": 0,
+   "e": "La paloma con una rama de olivo simboliza la paz.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué sentido usamos con la lengua?",
+   "o": [
+    "La vista",
+    "El oído",
+    "El gusto",
+    "El olfato"
+   ],
+   "a": 2,
+   "e": "La lengua detecta dulce, salado, ácido y amargo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué aceite es típico de la dieta mediterránea?",
+   "o": [
+    "Aceite de motor",
+    "Aceite de ricino industrial",
+    "Aceite de oliva",
+    "Aceite de coco refinado de uso exclusivo"
+   ],
+   "a": 2,
+   "e": "El aceite de oliva es la grasa básica de la dieta mediterránea.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ropa se pone una persona para dormir?",
+   "o": [
+    "El bañador",
+    "El abrigo",
+    "El pijama",
+    "El chándal de gala"
+   ],
+   "a": 2,
+   "e": "El pijama es la ropa cómoda para dormir.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué utensilio sirve para tomar la sopa?",
+   "o": [
+    "El cuchillo",
+    "El palillo",
+    "El destornillador",
+    "La cuchara"
+   ],
+   "a": 3,
+   "e": "La cuchara es ideal para los líquidos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué órgano del cuerpo piensa, recuerda y controla lo que hacemos?",
+   "o": [
+    "El estómago",
+    "El corazón",
+    "El pulmón",
+    "El cerebro"
+   ],
+   "a": 3,
+   "e": "El cerebro dirige el cuerpo y guarda los recuerdos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal es el símbolo de Estados Unidos en su sello nacional?",
+   "o": [
+    "El oso pardo",
+    "El bisonte",
+    "El águila calva",
+    "El lobo"
+   ],
+   "a": 2,
+   "e": "El águila calva aparece en el gran sello de EE. UU.",
+   "l": 1
+  },
+  {
+   "q": "¿Con qué instrumento se mide el peso?",
+   "o": [
+    "El termómetro",
+    "La regla",
+    "El reloj",
+    "La balanza"
+   ],
+   "a": 3,
+   "e": "La balanza compara el peso de los objetos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hacemos con los residuos de papel para reciclarlos en España?",
+   "o": [
+    "Los echamos al contenedor azul",
+    "Los echamos al contenedor amarillo",
+    "Los echamos al verde",
+    "Los echamos al gris"
+   ],
+   "a": 0,
+   "e": "El contenedor azul se usa para papel y cartón.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué contenedor español se usa para los envases de plástico?",
+   "o": [
+    "El azul",
+    "El verde",
+    "El amarillo",
+    "El rojo"
+   ],
+   "a": 2,
+   "e": "El contenedor amarillo es para envases de plástico, latas y briks.",
+   "l": 1
+  }
+ ]
+}

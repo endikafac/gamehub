@@ -1,0 +1,341 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Qué cantante apodado «El Rey» popularizó el rock and roll?",
+   "o": [
+    "Frank Sinatra",
+    "Bing Crosby",
+    "Chuck Berry",
+    "Elvis Presley"
+   ],
+   "a": 3,
+   "e": "Presley fue célebre desde mediados de los años 50.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué grupo de Liverpool lanzó «Sgt. Pepper's Lonely Hearts Club Band» en 1967?",
+   "o": [
+    "The Rolling Stones",
+    "The Beatles",
+    "The Who",
+    "Pink Floyd"
+   ],
+   "a": 1,
+   "e": "Fue el álbum más célebre de la banda.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién cantó «La vie en rose»?",
+   "o": [
+    "Juliette Gréco",
+    "Édith Piaf",
+    "Dalida",
+    "Mireille Mathieu"
+   ],
+   "a": 1,
+   "e": "Édith Piaf la hizo famosa en 1947.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué soprano greco-estadounidense fue apodada La Divina?",
+   "o": [
+    "Montserrat Caballé",
+    "Maria Callas",
+    "Renata Tebaldi",
+    "Joan Sutherland"
+   ],
+   "a": 1,
+   "e": "Callas brilló en la ópera de mediados del siglo XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué tenor español es una de las Tres Tenores junto a Pavarotti y Carreras?",
+   "o": [
+    "Alfredo Kraus",
+    "Jaume Aragall",
+    "Miguel Fleta",
+    "Plácido Domingo"
+   ],
+   "a": 3,
+   "e": "Los tres tenores actuaron juntos por primera vez en 1990.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué soprano española nacida en Barcelona cantó «Barcelona» con Freddie Mercury?",
+   "o": [
+    "Victoria de los Ángeles",
+    "Montserrat Caballé",
+    "Teresa Berganza",
+    "Pilar Lorengar"
+   ],
+   "a": 1,
+   "e": "Fue un éxito mundial en 1987.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué director de cine rodó «Ben-Hur» (1959)?",
+   "o": [
+    "Cecil B. DeMille",
+    "David Lean",
+    "John Ford",
+    "William Wyler"
+   ],
+   "a": 3,
+   "e": "Ganó once Óscar.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué director de cine rodó «Lawrence de Arabia»?",
+   "o": [
+    "David Lean",
+    "Alfred Hitchcock",
+    "Billy Wilder",
+    "Elia Kazan"
+   ],
+   "a": 0,
+   "e": "Se estrenó en 1962.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor interpretó a Charlot en el cine mudo?",
+   "o": [
+    "Buster Keaton",
+    "Harold Lloyd",
+    "Stan Laurel",
+    "Charles Chaplin"
+   ],
+   "a": 3,
+   "e": "Charlot es el vagabundo creado por Chaplin.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué película de 1939 presenta a Dorothy y a un camino de baldosas amarillas?",
+   "o": [
+    "Lo que el viento se llevó",
+    "El mago de Oz",
+    "Blancanieves",
+    "Pinocho"
+   ],
+   "a": 1,
+   "e": "Se rodó en Technicolor.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué primera película de animación en largometraje estrenó Walt Disney en 1937?",
+   "o": [
+    "Bambi",
+    "Pinocho",
+    "Blancanieves y los siete enanitos",
+    "Dumbo"
+   ],
+   "a": 2,
+   "e": "Fue el primer largometraje de animación cel con sonido y color.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién pintó «La ronda de noche»?",
+   "o": [
+    "Rembrandt",
+    "Vermeer",
+    "Rubens",
+    "Hals"
+   ],
+   "a": 0,
+   "e": "Está en el Rijksmuseum de Ámsterdam.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién pintó «La maja desnuda»?",
+   "o": [
+    "Diego Velázquez",
+    "Francisco de Goya",
+    "El Greco",
+    "Zurbarán"
+   ],
+   "a": 1,
+   "e": "Goya la pintó hacia 1797-1800.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ballet de Chaikovski incluye la «Danza del Hada de Azúcar»?",
+   "o": [
+    "El lago de los cisnes",
+    "El cascanueces",
+    "La bella durmiente",
+    "Giselle"
+   ],
+   "a": 1,
+   "e": "Se estrenó en 1892.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué compositor escribió «Claro de luna», sonata para piano?",
+   "o": [
+    "Chopin",
+    "Liszt",
+    "Brahms",
+    "Ludwig van Beethoven"
+   ],
+   "a": 3,
+   "e": "Es la Sonata n.º 14 compuesta en 1801.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién compuso «Las bodas de Fígaro»?",
+   "o": [
+    "Rossini",
+    "Mozart",
+    "Verdi",
+    "Haydn"
+   ],
+   "a": 1,
+   "e": "Se estrenó en Viena en 1786.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué escritor inglés escribió «Oliver Twist»?",
+   "o": [
+    "Thomas Hardy",
+    "Oscar Wilde",
+    "Charles Dickens",
+    "Rudyard Kipling"
+   ],
+   "a": 2,
+   "e": "Se publicó en 1838.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué museo de Ámsterdam tiene una amplia colección de Van Gogh?",
+   "o": [
+    "Museo del Prado",
+    "Museo Van Gogh",
+    "Museo del Louvre",
+    "Museo Británico"
+   ],
+   "a": 1,
+   "e": "Se inauguró en 1973.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué arquitecto diseñó la Torre Eiffel?",
+   "o": [
+    "Antoni Gaudí",
+    "Le Corbusier",
+    "Gustave Eiffel",
+    "Frank Lloyd Wright"
+   ],
+   "a": 2,
+   "e": "Se inauguró en 1889 para la Exposición Universal de París.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el cantante de tangos conocido como «El Zorzal Criollo»?",
+   "o": [
+    "Carlos Gardel",
+    "Astor Piazzolla",
+    "Julio Sosa",
+    "Aníbal Troilo"
+   ],
+   "a": 0,
+   "e": "Gardel murió en 1935.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor interpretó a Don Corleone en «El padrino»?",
+   "o": [
+    "Al Pacino",
+    "Marlon Brando",
+    "Robert De Niro",
+    "Robert Duvall"
+   ],
+   "a": 1,
+   "e": "Brando ganó el Óscar por este papel.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz protagonizó «Vacaciones en Roma» (1953)?",
+   "o": [
+    "Audrey Hepburn",
+    "Grace Kelly",
+    "Marilyn Monroe",
+    "Ingrid Bergman"
+   ],
+   "a": 0,
+   "e": "Hepburn ganó el Óscar por ese papel.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz protagonizó «La ventana indiscreta» de Hitchcock?",
+   "o": [
+    "Kim Novak",
+    "Tippi Hedren",
+    "Eva Marie Saint",
+    "Grace Kelly"
+   ],
+   "a": 3,
+   "e": "Grace Kelly también trabajó con Hitchcock en «Atrapa a un ladrón».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué director rodó «Lo que el viento se llevó» (1939), con Victor Fleming?",
+   "o": [
+    "George Cukor",
+    "Frank Capra",
+    "Victor Fleming",
+    "Orson Welles"
+   ],
+   "a": 2,
+   "e": "Fleming dirigió «Lo que el viento se llevó» y «El mago de Oz».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué clásico del cine español dirigió Luis García Berlanga en 1953?",
+   "o": [
+    "El verdugo",
+    "La escopeta nacional",
+    "Bienvenido, Mister Marshall",
+    "Plácido"
+   ],
+   "a": 2,
+   "e": "Se rodó en Guadalix de la Sierra.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante de ópera española es conocida como «La Caballé»?",
+   "o": [
+    "Teresa Berganza",
+    "Victoria de los Ángeles",
+    "Pilar Lorengar",
+    "Montserrat Caballé"
+   ],
+   "a": 3,
+   "e": "Cantó «Barcelona» con Freddie Mercury.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante de flamenco es considerado un genio del cante, conocido como «Camarón»?",
+   "o": [
+    "Antonio Mairena",
+    "José Monje Cruz",
+    "Enrique Morente",
+    "Juan Valderrama"
+   ],
+   "a": 1,
+   "e": "Camarón de la Isla revolucionó el flamenco.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué obra pictórica de Velázquez retrata a la infanta Margarita en un salón de palacio?",
+   "o": [
+    "La fragua de Vulcano",
+    "La rendición de Breda",
+    "Las hilanderas",
+    "Las Meninas"
+   ],
+   "a": 3,
+   "e": "«Las Meninas» es de 1656.",
+   "l": 5
+  }
+ ]
+}

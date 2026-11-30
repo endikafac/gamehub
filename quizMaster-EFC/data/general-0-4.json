@@ -1,0 +1,341 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Cuántos ojos tiene una persona normalmente?",
+   "o": [
+    "Dos",
+    "Uno",
+    "Tres",
+    "Cuatro"
+   ],
+   "a": 0,
+   "e": "Las personas tenemos dos ojos, uno a cada lado de la nariz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué bebida sale de las vacas?",
+   "o": [
+    "Zumo",
+    "Leche",
+    "Refresco",
+    "Agua"
+   ],
+   "a": 1,
+   "e": "Las vacas dan leche que luego bebemos o usamos para hacer queso.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué te pones en los pies antes de los zapatos?",
+   "o": [
+    "Guantes",
+    "Bufanda",
+    "Calcetines",
+    "Gorro"
+   ],
+   "a": 2,
+   "e": "Los calcetines van en los pies y abrigan.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para ver cuando está oscuro?",
+   "o": [
+    "Un paraguas",
+    "Una mochila",
+    "Un cojín",
+    "Una linterna"
+   ],
+   "a": 3,
+   "e": "La linterna da luz cuando está oscuro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué fruta crece en el manzano?",
+   "o": [
+    "La banana",
+    "La sandía",
+    "La uva",
+    "La manzana"
+   ],
+   "a": 3,
+   "e": "El manzano da manzanas, que pueden ser rojas, verdes o amarillas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué medio de transporte vuela por el cielo?",
+   "o": [
+    "El tren",
+    "El avión",
+    "El barco",
+    "La bicicleta"
+   ],
+   "a": 1,
+   "e": "El avión tiene alas y viaja por el aire.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién nos cura cuando estamos enfermos?",
+   "o": [
+    "El panadero",
+    "El bombero",
+    "El médico",
+    "El cartero"
+   ],
+   "a": 2,
+   "e": "El médico ayuda a curar a las personas enfermas.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién apaga los incendios?",
+   "o": [
+    "El maestro",
+    "El bombero",
+    "El cocinero",
+    "El pintor"
+   ],
+   "a": 1,
+   "e": "Los bomberos apagan fuegos y rescatan personas.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién nos enseña en el colegio?",
+   "o": [
+    "El pescador",
+    "El piloto",
+    "El carpintero",
+    "El maestro"
+   ],
+   "a": 3,
+   "e": "Los maestros enseñan a leer, escribir y mucho más.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué ponemos en la cama para apoyar la cabeza al dormir?",
+   "o": [
+    "La sartén",
+    "El balón",
+    "El plato",
+    "La almohada"
+   ],
+   "a": 3,
+   "e": "La almohada sostiene la cabeza al dormir.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué color sale al mezclar amarillo y azul?",
+   "o": [
+    "Verde",
+    "Rojo",
+    "Negro",
+    "Rosa"
+   ],
+   "a": 0,
+   "e": "Amarillo y azul mezclados dan verde.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué significa el semáforo en rojo?",
+   "o": [
+    "Que corramos",
+    "Que saltemos",
+    "Que paremos",
+    "Que cantemos"
+   ],
+   "a": 2,
+   "e": "El rojo significa parar y esperar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué dulce se hace con cacao?",
+   "o": [
+    "El limón",
+    "La sal",
+    "El chocolate",
+    "El ajo"
+   ],
+   "a": 2,
+   "e": "El chocolate se elabora con semillas de cacao.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué llevamos cuando llueve para no mojarnos?",
+   "o": [
+    "Un paraguas",
+    "Unas gafas de sol",
+    "Un bañador",
+    "Una bufanda de verano"
+   ],
+   "a": 0,
+   "e": "El paraguas nos protege de la lluvia.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal se llama «el mejor amigo del hombre»?",
+   "o": [
+    "El lobo",
+    "El león",
+    "El tiburón",
+    "El perro"
+   ],
+   "a": 3,
+   "e": "Al perro se le llama así por su compañía y lealtad.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se usa para cortar el papel?",
+   "o": [
+    "Las tijeras",
+    "El pincel",
+    "La esponja",
+    "El vaso"
+   ],
+   "a": 0,
+   "e": "Las tijeras cortan papel y tela.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal ladra?",
+   "o": [
+    "El perro",
+    "El gato",
+    "La rana",
+    "El pollito"
+   ],
+   "a": 0,
+   "e": "El perro ladra y dice «guau».",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal pone huevos y hace «quiquiriquí»?",
+   "o": [
+    "La oveja",
+    "El burro",
+    "La rana",
+    "El gallo"
+   ],
+   "a": 3,
+   "e": "El gallo canta al amanecer y la gallina pone los huevos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué fruta es amarilla y ácida y se usa para hacer limonada?",
+   "o": [
+    "La fresa",
+    "La cereza",
+    "El limón",
+    "La ciruela"
+   ],
+   "a": 2,
+   "e": "El limón es amarillo y muy ácido.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se pone una persona en la cabeza para protegerse del sol?",
+   "o": [
+    "Un sombrero",
+    "Un calcetín",
+    "Un guante",
+    "Un zapato"
+   ],
+   "a": 0,
+   "e": "El sombrero da sombra y protege del sol.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace la abeja con las flores?",
+   "o": [
+    "Hace pan",
+    "Hace leche",
+    "Hace queso",
+    "Hace miel"
+   ],
+   "a": 3,
+   "e": "Las abejas recogen néctar y lo convierten en miel.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué verdura es naranja y los conejos comen mucho?",
+   "o": [
+    "El pepino",
+    "La zanahoria",
+    "La lechuga",
+    "La cebolla"
+   ],
+   "a": 1,
+   "e": "La zanahoria es naranja y crece bajo la tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué día de la semana va después del lunes?",
+   "o": [
+    "El domingo",
+    "El viernes",
+    "El martes",
+    "El jueves"
+   ],
+   "a": 2,
+   "e": "Después del lunes viene el martes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se enciende en la tarta de cumpleaños?",
+   "o": [
+    "Las lámparas",
+    "Los faros",
+    "Los coches",
+    "Las velas"
+   ],
+   "a": 3,
+   "e": "En los cumpleaños se soplan velas para pedir un deseo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para cavar un hoyo en la arena de la playa?",
+   "o": [
+    "Una pala",
+    "Un cuchillo",
+    "Un libro",
+    "Una taza"
+   ],
+   "a": 0,
+   "e": "Con la pala de playa se cava la arena.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la casa del perro?",
+   "o": [
+    "El nido",
+    "La caseta",
+    "La colmena",
+    "La madriguera"
+   ],
+   "a": 1,
+   "e": "La caseta es el refugio del perro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vive en una colmena?",
+   "o": [
+    "El oso",
+    "La abeja",
+    "El pato",
+    "El caballo"
+   ],
+   "a": 1,
+   "e": "Las abejas viven en colmenas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué bebida es blanca y se toma en el desayuno?",
+   "o": [
+    "El vino",
+    "La leche",
+    "La gasolina",
+    "El aceite"
+   ],
+   "a": 1,
+   "e": "La leche es un alimento muy nutritivo.",
+   "l": 0
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué es una relación de mutualismo?",
+   "o": [
+    "Una en la que una sale perjudicada",
+    "Una relación en la que ambas especies se benefician",
+    "Una en la que una se alimenta de la otra",
+    "Una competencia por alimento"
+   ],
+   "a": 1,
+   "e": "El pez payaso y la anémona son un ejemplo clásico.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el parasitismo?",
+   "o": [
+    "Dos especies se benefician",
+    "Una especie caza a otra para comerla de inmediato",
+    "Dos especies compiten por agua",
+    "Una especie vive a costa de otra perjudicándola"
+   ],
+   "a": 3,
+   "e": "Las pulgas y las garrapatas son parásitos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué gas de efecto invernadero emiten en gran cantidad los rumiantes?",
+   "o": [
+    "Ozono",
+    "Helio",
+    "Argón",
+    "Metano"
+   ],
+   "a": 3,
+   "e": "El metano se produce en la digestión de vacas y ovejas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama la capa de la atmósfera donde se produce el tiempo meteorológico?",
+   "o": [
+    "Estratosfera",
+    "Mesosfera",
+    "Troposfera",
+    "Exosfera"
+   ],
+   "a": 2,
+   "e": "La troposfera llega hasta unos 10-15 kilómetros de altura.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué fenómeno climático consiste en un calentamiento anormal del Pacífico ecuatorial?",
+   "o": [
+    "La Niña",
+    "El monzón",
+    "El Niño",
+    "La brisa marina"
+   ],
+   "a": 2,
+   "e": "El Niño altera las lluvias y temperaturas en muchas regiones.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué plantas se caracterizan por tener semillas protegidas dentro de un fruto?",
+   "o": [
+    "Las angiospermas",
+    "Las gimnospermas",
+    "Los helechos",
+    "Los musgos"
+   ],
+   "a": 0,
+   "e": "Las angiospermas son las plantas con flor.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué grupo de plantas se reproduce mediante esporas?",
+   "o": [
+    "Los pinos",
+    "Los rosales",
+    "Los girasoles",
+    "Los helechos"
+   ],
+   "a": 3,
+   "e": "Los helechos y musgos liberan esporas en lugar de semillas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué animal es el mamífero terrestre más grande?",
+   "o": [
+    "El rinoceronte blanco",
+    "El hipopótamo",
+    "La jirafa",
+    "El elefante africano"
+   ],
+   "a": 3,
+   "e": "El elefante de sabana puede pesar unas seis toneladas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas cámaras tiene el estómago de una vaca?",
+   "o": [
+    "Una",
+    "Dos",
+    "Tres",
+    "Cuatro"
+   ],
+   "a": 3,
+   "e": "El estómago de los rumiantes tiene rumen, retículo, omaso y abomaso.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el bosque tropical más extenso del planeta?",
+   "o": [
+    "La Amazonía",
+    "La selva del Congo",
+    "La taiga siberiana",
+    "La selva de Borneo"
+   ],
+   "a": 0,
+   "e": "La Amazonía abarca la mayor parte de la cuenca del río Amazonas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el río de mayor caudal del mundo?",
+   "o": [
+    "El Amazonas",
+    "El Nilo",
+    "El Misisipi",
+    "El Yangtsé"
+   ],
+   "a": 0,
+   "e": "El Amazonas vierte más agua al mar que ningún otro río.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la taiga?",
+   "o": [
+    "Un bosque de coníferas en latitudes altas",
+    "Un desierto frío",
+    "Un pastizal tropical",
+    "Un manglar"
+   ],
+   "a": 0,
+   "e": "La taiga es el mayor bioma terrestre de bosque.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué son los arrecifes de coral?",
+   "o": [
+    "Estructuras formadas por colonias de pólipos",
+    "Rocas volcánicas",
+    "Algas gigantes",
+    "Bancos de arena"
+   ],
+   "a": 0,
+   "e": "Los corales construyen un esqueleto de carbonato de calcio.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué animal es el único que puede volar hacia atrás entre las aves?",
+   "o": [
+    "El águila",
+    "El colibrí",
+    "La paloma",
+    "El cuervo"
+   ],
+   "a": 1,
+   "e": "Los colibríes baten las alas tan rápido que pueden quedarse quietos y retroceder.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué mamífero tiene el período de gestación más largo?",
+   "o": [
+    "El caballo",
+    "El elefante",
+    "La vaca",
+    "El delfín"
+   ],
+   "a": 1,
+   "e": "La gestación del elefante dura casi 22 meses.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de animal es un cocodrilo?",
+   "o": [
+    "Anfibio",
+    "Reptil",
+    "Mamífero",
+    "Pez"
+   ],
+   "a": 1,
+   "e": "Los cocodriles son reptiles de sangre fría.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el proceso de cambio de oruga a mariposa?",
+   "o": [
+    "Metamorfosis",
+    "Mitosis",
+    "Hibernación",
+    "Migración"
+   ],
+   "a": 0,
+   "e": "Es una transformación completa con fases de huevo, larva, pupa y adulto.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué mamífero pasa la mayor parte de su vida colgado de los árboles y es famoso por su lentitud?",
+   "o": [
+    "El mono aullador",
+    "El perezoso",
+    "El koala",
+    "El orangután"
+   ],
+   "a": 1,
+   "e": "Los perezosos se mueven despacio para ahorrar energía.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué especie de oso se alimenta casi exclusivamente de bambú?",
+   "o": [
+    "El oso pardo",
+    "El oso polar",
+    "El panda gigante",
+    "El oso negro"
+   ],
+   "a": 2,
+   "e": "El panda come hasta unos 12 kilos de bambú al día.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué animal marino utiliza la ecolocalización para orientarse?",
+   "o": [
+    "El atún",
+    "La tortuga marina",
+    "La medusa",
+    "El delfín"
+   ],
+   "a": 3,
+   "e": "Los delfines emiten clics y interpretan los ecos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué gas aumenta en el mar y provoca su acidificación?",
+   "o": [
+    "El dióxido de carbono",
+    "El oxígeno",
+    "El nitrógeno",
+    "El helio"
+   ],
+   "a": 0,
+   "e": "El CO2 disuelto forma ácido carbónico y baja el pH del océano.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué recurso natural es renovable?",
+   "o": [
+    "La energía solar",
+    "El petróleo",
+    "El carbón",
+    "El gas natural"
+   ],
+   "a": 0,
+   "e": "El Sol seguirá brillando durante miles de millones de años.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ave rapaz nocturna tiene un disco facial que le ayuda a localizar sonidos?",
+   "o": [
+    "El halcón peregrino",
+    "El búho",
+    "El buitre",
+    "El águila pescadora"
+   ],
+   "a": 1,
+   "e": "El búho posee discos faciales que dirigen el sonido hacia sus oídos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué fenómeno ocurre cuando una especie se adapta a un entorno distinto y se diversifica en muchas formas?",
+   "o": [
+    "Hibernación",
+    "Estivación",
+    "Sucesión primaria",
+    "Radiación adaptativa"
+   ],
+   "a": 3,
+   "e": "Los pinzones de Darwin son un ejemplo de radiación adaptativa.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la simbiosis entre un hongo y un alga que forma un liquen?",
+   "o": [
+    "Parasitismo",
+    "Mutualismo",
+    "Depredación",
+    "Competencia"
+   ],
+   "a": 1,
+   "e": "El hongo protege y el alga hace la fotosíntesis.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de animal es un erizo de mar?",
+   "o": [
+    "Molusco",
+    "Pez",
+    "Equinodermo",
+    "Crustáceo"
+   ],
+   "a": 2,
+   "e": "Los equinodermos tienen simetría radial y piel espinosa.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un animal ectotermo?",
+   "o": [
+    "Uno que genera calor interno constante",
+    "Uno que no come",
+    "Uno que regula su temperatura con el ambiente",
+    "Uno que hiberna siempre"
+   ],
+   "a": 2,
+   "e": "Reptiles y peces son ectotermos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ecosistema marino es famoso por su gran biodiversidad en aguas cálidas y poco profundas?",
+   "o": [
+    "El arrecife de coral",
+    "La fosa abisal",
+    "El mar helado",
+    "La plataforma polar"
+   ],
+   "a": 0,
+   "e": "Los arrecifes acogen alrededor del 25 por ciento de las especies marinas.",
+   "l": 3
+  }
+ ]
+}

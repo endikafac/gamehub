@@ -1,0 +1,341 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Cómo termina el refrán «Quien a buen árbol se arrima...»?",
+   "o": [
+    "Buena sombra le cobija",
+    "Mejor fruto recoge",
+    "Nunca se moja",
+    "Siempre da higos"
+   ],
+   "a": 0,
+   "e": "El refrán señala la ventaja de buenas compañías.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo termina el refrán «Dime con quién andas...»?",
+   "o": [
+    "Y te diré dónde vas",
+    "Y sabrás a dónde",
+    "Y te diré quién eres",
+    "Y seremos amigos"
+   ],
+   "a": 2,
+   "e": "Indica que las compañías reflejan el carácter.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo termina el refrán «No hay mal que...»?",
+   "o": [
+    "Cien años dure",
+    "Dure siempre",
+    "Por bien no venga",
+    "Sea pequeño"
+   ],
+   "a": 2,
+   "e": "Significa que de lo malo puede salir algo bueno.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo termina el refrán «Ojos que no ven...»?",
+   "o": [
+    "Manos que no tocan",
+    "Corazón que no siente",
+    "Boca que no habla",
+    "Pies que no andan"
+   ],
+   "a": 1,
+   "e": "Lo que no se ve apenas duele.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo termina el refrán «Camarón que se duerme...»?",
+   "o": [
+    "Se lo lleva la corriente",
+    "Pierde su caparazón",
+    "Se vuelve rojo",
+    "Duerme en el fondo"
+   ],
+   "a": 0,
+   "e": "Advierte contra el descuido.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién protagonizó el papel del alcalde en Bienvenido, Mister Marshall (1953)?",
+   "o": [
+    "Pepe Isbert",
+    "José Luis López Vázquez",
+    "Fernando Rey",
+    "Paco Martínez Soria"
+   ],
+   "a": 0,
+   "e": "Isbert fue el alcalde de Villar del Río en la película de Berlanga.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué serie española de 1981 dirigió Antonio Mercero y transcurre en un pueblo costero durante el verano?",
+   "o": [
+    "Curro Jiménez",
+    "Los Serrano",
+    "Verano azul",
+    "Farmacia de guardia"
+   ],
+   "a": 2,
+   "e": "Verano azul se emitió en 1981 y se hizo muy popular.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué serie española de aventuras con un bandolero se emitió en los años 70?",
+   "o": [
+    "Cuéntame",
+    "Curro Jiménez",
+    "Médico de familia",
+    "Farmacia de guardia"
+   ],
+   "a": 1,
+   "e": "Curro Jiménez se emitió entre 1976 y 1979.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz protagonizó El último cuplé (1957)?",
+   "o": [
+    "Concha Velasco",
+    "Carmen Sevilla",
+    "Paquita Rico",
+    "Sara Montiel"
+   ],
+   "a": 3,
+   "e": "Sara Montiel triunfó con la película y sus canciones.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor mexicano fue famoso por el personaje de Cantinflas?",
+   "o": [
+    "Pedro Infante",
+    "Jorge Negrete",
+    "Mario Moreno",
+    "Germán Valdés"
+   ],
+   "a": 2,
+   "e": "Mario Moreno creó el personaje de Cantinflas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué concurso de TVE se hizo famoso con la frase «Un, dos, tres... responda otra vez»?",
+   "o": [
+    "Un, dos, tres",
+    "Cifras y letras",
+    "Saber y ganar",
+    "La ruleta de la fortuna"
+   ],
+   "a": 0,
+   "e": "Fue un concurso mítico emitido desde 1972.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué moneda española se usó hasta la llegada del euro?",
+   "o": [
+    "La peseta",
+    "El real de plata",
+    "El duro de oro",
+    "La corona"
+   ],
+   "a": 0,
+   "e": "La peseta circuló hasta 2002.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué medio fue el gran entretenimiento de los hogares españoles de los años cuarenta y cincuenta?",
+   "o": [
+    "El teléfono móvil",
+    "Internet",
+    "El correo electrónico",
+    "La radio"
+   ],
+   "a": 3,
+   "e": "La radio era el principal entretenimiento en los hogares.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato portátil de Sony popularizó en 1979 escuchar casetes con auriculares?",
+   "o": [
+    "El Discman",
+    "El Walkman",
+    "El iPod",
+    "El gramófono"
+   ],
+   "a": 1,
+   "e": "El Walkman permitió escuchar música en cualquier lugar.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso torero murió en 1947 en Linares?",
+   "o": [
+    "Joselito",
+    "Manolete",
+    "Belmonte",
+    "El Cordobés"
+   ],
+   "a": 1,
+   "e": "Manolete murió por la cornada del toro Islero.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo termina el refrán «De tal palo...»?",
+   "o": [
+    "Tal astilla",
+    "Tal leña",
+    "Tal rama",
+    "Tal árbol"
+   ],
+   "a": 0,
+   "e": "Significa que los hijos se parecen a sus padres.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué tenor español formó parte de Los Tres Tenores junto a Carreras y Pavarotti?",
+   "o": [
+    "Alfredo Kraus",
+    "Plácido Domingo",
+    "Jaume Aragall",
+    "Pedro Lavirgen"
+   ],
+   "a": 1,
+   "e": "Plácido Domingo actuó junto a José Carreras y Luciano Pavarotti.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué enfermedad infantil causada por falta de vitamina D deforma los huesos?",
+   "o": [
+    "El escorbuto",
+    "El beriberi",
+    "La pelagra",
+    "El raquitismo"
+   ],
+   "a": 3,
+   "e": "La falta de vitamina D debilita los huesos de los niños.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planta se toma tradicionalmente en España como infusión digestiva?",
+   "o": [
+    "Té negro",
+    "Café",
+    "Manzanilla",
+    "Cacao"
+   ],
+   "a": 2,
+   "e": "La manzanilla se toma como infusión digestiva.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo termina el refrán «A quien madruga...»?",
+   "o": [
+    "Todo le sale mal",
+    "Le cuesta el día",
+    "Dios le ayuda",
+    "Duerme de día"
+   ],
+   "a": 2,
+   "e": "Se usa para elogiar el madrugar.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato reproduce discos de vinilo?",
+   "o": [
+    "El tocadiscos",
+    "El proyector",
+    "La máquina de escribir",
+    "La fotocopiadora"
+   ],
+   "a": 0,
+   "e": "El tocadiscos hace girar el disco y lo lee con una aguja.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué programa familiar de TVE presentaba Chicho Ibáñez Serrador, creador del Un, dos, tres?",
+   "o": [
+    "Cifras y letras",
+    "Un, dos, tres... responda otra vez",
+    "Gran Prix",
+    "El hormiguero"
+   ],
+   "a": 1,
+   "e": "Chicho Ibáñez Serrador creó y dirigió el programa.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué refrán dice «Perro ladrador...»?",
+   "o": [
+    "Siempre fiero",
+    "Nunca dormido",
+    "Buen guardián",
+    "Poco mordedor"
+   ],
+   "a": 3,
+   "e": "Indica que quien mucho amenaza suele hacer poco.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante español de copla fue conocido como «La Faraona»?",
+   "o": [
+    "Isabel Pantoja",
+    "Lola Flores",
+    "Rocío Jurado",
+    "Marifé de Triana"
+   ],
+   "a": 1,
+   "e": "Lola Flores recibió ese apodo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué torero cuya rivalidad con Joselito marcó la Edad de Oro del toreo?",
+   "o": [
+    "Juan Belmonte",
+    "Manolete",
+    "Paquirri",
+    "Antonio Ordóñez"
+   ],
+   "a": 0,
+   "e": "Belmonte y Joselito protagonizaron la Edad de Oro del toreo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cuento tradicional narra la historia de una niña con caperuza que visita a su abuela?",
+   "o": [
+    "Blancanieves",
+    "La Cenicienta",
+    "La Bella Durmiente",
+    "Caperucita Roja"
+   ],
+   "a": 3,
+   "e": "Es un cuento clásico recopilado por Perrault y los hermanos Grimm.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué instrumento de cuerda es el símbolo del flamenco?",
+   "o": [
+    "La guitarra",
+    "El arpa",
+    "El violonchelo",
+    "La zanfona"
+   ],
+   "a": 0,
+   "e": "La guitarra acompaña el cante y el baile flamenco.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué plato se prepara tradicionalmente con garbanzos, carne y verduras en Madrid?",
+   "o": [
+    "El cocido",
+    "La fabada",
+    "El gazpacho",
+    "La paella"
+   ],
+   "a": 0,
+   "e": "El cocido madrileño es un plato tradicional.",
+   "l": 5
+  }
+ ]
+}

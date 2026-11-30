@@ -1,0 +1,341 @@
+{
+ "cat": "sports",
+ "items": [
+  {
+   "q": "¿Qué se usa para jugar al tenis?",
+   "o": [
+    "Un palo de golf",
+    "Un bate",
+    "Una raqueta",
+    "Una red de pesca"
+   ],
+   "a": 2,
+   "e": "En tenis se golpea la pelota con una raqueta.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde se nada?",
+   "o": [
+    "En el sofá",
+    "En la piscina",
+    "En la cocina",
+    "En el garaje"
+   ],
+   "a": 1,
+   "e": "La natación se practica en piscinas, mar o ríos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal lleva el jinete en las carreras?",
+   "o": [
+    "El caballo",
+    "El gato",
+    "El pez",
+    "La rana"
+   ],
+   "a": 0,
+   "e": "Los jinetes montan a caballo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay que meter en la canasta de baloncesto?",
+   "o": [
+    "Un balón",
+    "Un zapato",
+    "Un libro",
+    "Un gorro"
+   ],
+   "a": 0,
+   "e": "En baloncesto se encesta el balón en el aro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué deporte se juega en la nieve con tablas largas en los pies?",
+   "o": [
+    "La natación",
+    "El esquí",
+    "El tenis",
+    "El ciclismo de pista"
+   ],
+   "a": 1,
+   "e": "Se esquía sobre nieve con dos esquís.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos para estar sanos y fuertes?",
+   "o": [
+    "Comer solo dulces",
+    "Dormir todo el día",
+    "Hacer ejercicio",
+    "Mirar siempre la pantalla"
+   ],
+   "a": 2,
+   "e": "El ejercicio y la comida sana nos hacen fuertes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué deporte se hace con una bici?",
+   "o": [
+    "La natación",
+    "El ciclismo",
+    "El judo",
+    "El tenis"
+   ],
+   "a": 1,
+   "e": "El ciclismo se practica sobre una bicicleta.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se necesita para jugar al fútbol?",
+   "o": [
+    "Una cuerda de saltar",
+    "Un patín",
+    "Un casco de moto",
+    "Un balón"
+   ],
+   "a": 3,
+   "e": "El balón es lo esencial del fútbol.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué deporte se juega con una pelota amarilla y una red en el centro?",
+   "o": [
+    "El fútbol",
+    "El rugby",
+    "El golf",
+    "El tenis"
+   ],
+   "a": 3,
+   "e": "En el tenis la pelota pasa sobre la red.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué prenda llevamos en la piscina?",
+   "o": [
+    "La bufanda",
+    "El abrigo",
+    "Las botas de nieve",
+    "El bañador"
+   ],
+   "a": 3,
+   "e": "El bañador sirve para nadar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacen los árbitros en un partido?",
+   "o": [
+    "Cuidan que se cumplan las reglas",
+    "Marcan todos los goles",
+    "Venden entradas",
+    "Cantan canciones"
+   ],
+   "a": 0,
+   "e": "El árbitro hace respetar las reglas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos jugadores hay en un equipo de baloncesto en la pista?",
+   "o": [
+    "Once",
+    "Tres",
+    "Cinco",
+    "Ocho"
+   ],
+   "a": 2,
+   "e": "Cada equipo juega con cinco jugadores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacen los patinadores?",
+   "o": [
+    "Nadan",
+    "Vuelan",
+    "Cavan",
+    "Patinan"
+   ],
+   "a": 3,
+   "e": "Los patinadores se deslizan con patines.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se golpea en el golf?",
+   "o": [
+    "Un balón de playa",
+    "Un globo",
+    "Una pelota pequeña",
+    "Un disco volador"
+   ],
+   "a": 2,
+   "e": "En golf se golpea una pelotita con un palo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos antes de hacer ejercicio para no hacernos daño?",
+   "o": [
+    "Dormir",
+    "Calentar",
+    "Comer mucho",
+    "Beber refresco"
+   ],
+   "a": 1,
+   "e": "Calentar prepara los músculos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué color tiene la tarjeta que muestra el árbitro para expulsar a un jugador?",
+   "o": [
+    "Verde",
+    "Azul",
+    "Rosa",
+    "Roja"
+   ],
+   "a": 3,
+   "e": "La tarjeta roja significa expulsión.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué deporte se hace saltando sobre una cuerda?",
+   "o": [
+    "El rugby",
+    "Saltar a la comba",
+    "El tiro con arco",
+    "El esquí"
+   ],
+   "a": 1,
+   "e": "Saltar a la comba es un juego y un ejercicio.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué deporte se practica en un ring con guantes?",
+   "o": [
+    "El boxeo",
+    "El ajedrez",
+    "La natación",
+    "El tenis de mesa"
+   ],
+   "a": 0,
+   "e": "En boxeo se usan guantes y se pelea en un ring.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay que hacer después de correr mucho?",
+   "o": [
+    "Comer muchas chuches",
+    "No beber nada",
+    "Dormirse de pie",
+    "Beber agua"
+   ],
+   "a": 3,
+   "e": "Hay que hidratarse después del ejercicio.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas personas juegan al tenis en un partido individual?",
+   "o": [
+    "Cuatro",
+    "Dos",
+    "Seis",
+    "Una"
+   ],
+   "a": 1,
+   "e": "Un partido individual enfrenta a dos jugadores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se lleva en la cabeza al ir en bici para protegerse?",
+   "o": [
+    "La gorra de visera",
+    "El casco",
+    "Las gafas de buceo",
+    "El gorro de baño"
+   ],
+   "a": 1,
+   "e": "El casco protege la cabeza si nos caemos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué deporte se juega con una raqueta pequeña y una pluma?",
+   "o": [
+    "El golf",
+    "El bádminton",
+    "El fútbol",
+    "El judo"
+   ],
+   "a": 1,
+   "e": "En bádminton se golpea un volante con plumas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace el portero en el fútbol?",
+   "o": [
+    "Defiende la portería",
+    "Cobra las entradas",
+    "Pita faltas",
+    "Pinta las líneas"
+   ],
+   "a": 0,
+   "e": "El portero evita que entre el balón.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué deporte consiste en meter el balón en una portería?",
+   "o": [
+    "El tenis",
+    "El ajedrez",
+    "El fútbol",
+    "El golf"
+   ],
+   "a": 2,
+   "e": "En fútbol se marcan goles.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué deporte se juega en una piscina y con un balón y porterías?",
+   "o": [
+    "El waterpolo",
+    "El baloncesto",
+    "El tenis",
+    "El golf"
+   ],
+   "a": 0,
+   "e": "En waterpolo se juega con balón dentro del agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos con un balón de baloncesto?",
+   "o": [
+    "Cocinarlo",
+    "Plantarlo",
+    "Leerlo",
+    "Botarlo"
+   ],
+   "a": 3,
+   "e": "Se bota el balón al avanzar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un corredor de maratón?",
+   "o": [
+    "Salta con pértiga",
+    "Corre mucho",
+    "Lanza un peso",
+    "Nada"
+   ],
+   "a": 1,
+   "e": "La maratón es una carrera muy larga.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace el árbitro con su silbato?",
+   "o": [
+    "Toca una canción",
+    "Llama a un taxi",
+    "Mide el viento",
+    "Para o inicia el juego"
+   ],
+   "a": 3,
+   "e": "El silbato indica el inicio, la pausa o las faltas.",
+   "l": 0
+  }
+ ]
+}

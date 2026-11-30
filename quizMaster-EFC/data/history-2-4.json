@@ -1,0 +1,341 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿Qué año comenzó la Revolución francesa?",
+   "o": [
+    "1492",
+    "1815",
+    "1789",
+    "1914"
+   ],
+   "a": 2,
+   "e": "La toma de la Bastilla fue el 14 de julio de 1789.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué año llegó Colón a América?",
+   "o": [
+    "1520",
+    "1492",
+    "1453",
+    "1588"
+   ],
+   "a": 1,
+   "e": "Colón llegó a la isla de Guanahaní el 12 de octubre de 1492.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué reino musulmán tuvo su último bastión en Granada hasta 1492?",
+   "o": [
+    "El reino nazarí",
+    "El califato omeya",
+    "El imperio almorávide",
+    "El reino visigodo"
+   ],
+   "a": 0,
+   "e": "Granada, último reino musulmán de la península, cayó en 1492.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué documento firmaron los nobles ingleses y el rey Juan sin Tierra en 1215?",
+   "o": [
+    "La Declaración de Independencia",
+    "La Biblia de Gutenberg",
+    "La Carta Magna",
+    "El Tratado de Versalles"
+   ],
+   "a": 2,
+   "e": "La Carta Magna limitó el poder real.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién fue Carlos I de España y V de Alemania?",
+   "o": [
+    "Un papa",
+    "Un general romano",
+    "Un faraón",
+    "Un rey de la casa de Habsburgo"
+   ],
+   "a": 3,
+   "e": "Carlos I fue rey de España y emperador del Sacro Imperio.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué ciudad italiana fue cuna del Renacimiento?",
+   "o": [
+    "Venecia",
+    "Milán",
+    "Florencia",
+    "Nápoles"
+   ],
+   "a": 2,
+   "e": "Florencia fue el centro del Renacimiento con los Médici.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué general cartaginés cruzó los Alpes con elefantes?",
+   "o": [
+    "Escipión",
+    "Julio César",
+    "Aníbal",
+    "Pompeyo"
+   ],
+   "a": 2,
+   "e": "Aníbal invadió Italia en la Segunda Guerra Púnica.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué imperio fue gobernado por Atila, «el azote de Dios»?",
+   "o": [
+    "El otomano",
+    "El persa",
+    "El mongol",
+    "El huno"
+   ],
+   "a": 3,
+   "e": "Atila dirigió a los hunos en el siglo V.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué batalla naval de 1805 enfrentó a Nelson contra franceses y españoles?",
+   "o": [
+    "Lepanto",
+    "Actium",
+    "Trafalgar",
+    "Salamina"
+   ],
+   "a": 2,
+   "e": "Nelson murió en Trafalgar el 21 de octubre de 1805.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué batalla naval de 1571 frenó el avance otomano en el Mediterráneo?",
+   "o": [
+    "Trafalgar",
+    "Jutlandia",
+    "Lepanto",
+    "Midway"
+   ],
+   "a": 2,
+   "e": "En Lepanto luchó Miguel de Cervantes.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién fue el líder independentista que liberó Venezuela, Colombia y Ecuador?",
+   "o": [
+    "José de San Martín",
+    "Benito Juárez",
+    "Pancho Villa",
+    "Simón Bolívar"
+   ],
+   "a": 3,
+   "e": "Bolívar es llamado el Libertador.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué líder liberó Argentina, Chile y Perú, cruzando los Andes?",
+   "o": [
+    "Simón Bolívar",
+    "Miguel Hidalgo",
+    "Emiliano Zapata",
+    "José de San Martín"
+   ],
+   "a": 3,
+   "e": "San Martín cruzó los Andes en 1817.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico propuso que la Tierra gira alrededor del Sol, en 1543?",
+   "o": [
+    "Nicolás Copérnico",
+    "Aristóteles",
+    "Ptolomeo",
+    "Tycho Brahe"
+   ],
+   "a": 0,
+   "e": "Copérnico publicó su teoría heliocéntrica en 1543.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «La Odisea» y «La Ilíada» según la tradición?",
+   "o": [
+    "Sófocles",
+    "Virgilio",
+    "Homero",
+    "Esquilo"
+   ],
+   "a": 2,
+   "e": "Homero es el autor tradicional de ambos poemas épicos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué emperador romano dividió el imperio en Oriente y Occidente en 395?",
+   "o": [
+    "Nerón",
+    "Augusto",
+    "Constantino",
+    "Teodosio"
+   ],
+   "a": 3,
+   "e": "A la muerte de Teodosio el imperio se dividió entre sus hijos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué año cayó el Imperio romano de Occidente?",
+   "o": [
+    "1492",
+    "330",
+    "476",
+    "800"
+   ],
+   "a": 2,
+   "e": "En 476 fue depuesto Rómulo Augústulo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué ciudad fue la capital del Imperio bizantino?",
+   "o": [
+    "Roma",
+    "Constantinopla",
+    "Atenas",
+    "Alejandría"
+   ],
+   "a": 1,
+   "e": "Constantinopla es la actual Estambul.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué año cayó Constantinopla en manos otomanas?",
+   "o": [
+    "1492",
+    "1066",
+    "1453",
+    "1215"
+   ],
+   "a": 2,
+   "e": "Mehmed II tomó Constantinopla en 1453.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál fue la dinastía que reinó en España desde Felipe V en 1700?",
+   "o": [
+    "Los Habsburgo",
+    "Los Trastámara",
+    "Los Tudor",
+    "Los Borbones"
+   ],
+   "a": 3,
+   "e": "Felipe V inauguró la dinastía borbónica en España.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué reina inglesa venció a la Armada Invencible en 1588?",
+   "o": [
+    "Victoria",
+    "María I",
+    "Isabel I",
+    "Ana"
+   ],
+   "a": 2,
+   "e": "Isabel I reinaba cuando fracasó la Armada de Felipe II.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país inventó el sistema de escritura alfabético fenicio, base del nuestro?",
+   "o": [
+    "China",
+    "Egipto",
+    "Fenicia",
+    "Roma"
+   ],
+   "a": 2,
+   "e": "El alfabeto fenicio es el antecesor del griego y del latino.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué enfermedad devastó Europa a mediados del siglo XIV?",
+   "o": [
+    "La gripe española",
+    "El sarampión",
+    "La peste negra",
+    "La malaria"
+   ],
+   "a": 2,
+   "e": "La peste negra mató a un tercio de la población europea.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué epidemia mundial ocurrió en 1918?",
+   "o": [
+    "El cólera",
+    "La viruela",
+    "El sida",
+    "La gripe española"
+   ],
+   "a": 3,
+   "e": "La gripe de 1918 causó millones de muertes.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué movimiento religioso inició Martín Lutero en 1517?",
+   "o": [
+    "La Contrarreforma",
+    "La Reforma protestante",
+    "El Cisma de Oriente",
+    "Las Cruzadas"
+   ],
+   "a": 1,
+   "e": "Lutero publicó sus 95 tesis en 1517.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué guerra europea duró de 1618 a 1648?",
+   "o": [
+    "La de los Cien Años",
+    "La de los Siete Años",
+    "La de las Dos Rosas",
+    "La de los Treinta Años"
+   ],
+   "a": 3,
+   "e": "Terminó con la Paz de Westfalia.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué año se produjo la Revolución rusa de octubre?",
+   "o": [
+    "1917",
+    "1905",
+    "1939",
+    "1945"
+   ],
+   "a": 0,
+   "e": "La revolución bolchevique triunfó en 1917.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país era Prusia, base del futuro Imperio alemán?",
+   "o": [
+    "Una isla del Caribe",
+    "Una región de Italia",
+    "Un reino del norte de Alemania",
+    "Un imperio asiático"
+   ],
+   "a": 2,
+   "e": "Prusia lideró la unificación alemana de 1871.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico inglés formuló la ley de la gravitación universal?",
+   "o": [
+    "Charles Darwin",
+    "Michael Faraday",
+    "Isaac Newton",
+    "Stephen Hawking"
+   ],
+   "a": 2,
+   "e": "Newton publicó sus Principia en 1687.",
+   "l": 2
+  }
+ ]
+}

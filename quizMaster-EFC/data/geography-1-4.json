@@ -1,0 +1,341 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Cuál es el río más caudaloso de España?",
+   "o": [
+    "El Tajo",
+    "El Duero",
+    "El Guadiana",
+    "El Ebro"
+   ],
+   "a": 3,
+   "e": "El Ebro es el más caudaloso de España.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué continente es el más grande?",
+   "o": [
+    "Asia",
+    "África",
+    "Europa",
+    "Oceanía"
+   ],
+   "a": 0,
+   "e": "Asia es el continente más extenso y poblado.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el océano más grande del mundo?",
+   "o": [
+    "El Atlántico",
+    "El Índico",
+    "El Ártico",
+    "El Pacífico"
+   ],
+   "a": 3,
+   "e": "El océano Pacífico ocupa casi un tercio del planeta.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país se encuentra la Gran Muralla?",
+   "o": [
+    "India",
+    "China",
+    "Japón",
+    "Corea"
+   ],
+   "a": 1,
+   "e": "La Gran Muralla se extiende por el norte de China.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la montaña más alta de la Tierra sobre el nivel del mar?",
+   "o": [
+    "El Mont Blanc",
+    "El Aconcagua",
+    "El Teide",
+    "El Everest"
+   ],
+   "a": 3,
+   "e": "El Everest mide unos 8.849 m.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el pico más alto de España?",
+   "o": [
+    "El Mulhacén",
+    "El Teide",
+    "El Aneto",
+    "El Veleta"
+   ],
+   "a": 1,
+   "e": "El Teide, en Tenerife, alcanza 3.715 m.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la comunidad autónoma española con más superficie?",
+   "o": [
+    "Andalucía",
+    "Aragón",
+    "Castilla-La Mancha",
+    "Castilla y León"
+   ],
+   "a": 3,
+   "e": "Castilla y León es la mayor por extensión.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas comunidades autónomas tiene España?",
+   "o": [
+    "10",
+    "19",
+    "17",
+    "25"
+   ],
+   "a": 2,
+   "e": "España tiene 17 comunidades autónomas y 2 ciudades autónomas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué islas pertenecen a España en el océano Atlántico?",
+   "o": [
+    "Las Baleares",
+    "Las Canarias",
+    "Las Azores",
+    "Las Malvinas"
+   ],
+   "a": 1,
+   "e": "Las Canarias están en el Atlántico, frente a África.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué islas españolas están en el Mediterráneo?",
+   "o": [
+    "Las Canarias",
+    "Las Feroe",
+    "Las Baleares",
+    "Las Hébridas"
+   ],
+   "a": 2,
+   "e": "Las Baleares incluyen Mallorca, Menorca e Ibiza.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué desierto es el más grande de África?",
+   "o": [
+    "El Gobi",
+    "El Kalahari",
+    "El Atacama",
+    "El Sáhara"
+   ],
+   "a": 3,
+   "e": "El Sáhara cubre gran parte del norte de África.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el continente más frío?",
+   "o": [
+    "La Antártida",
+    "Asia",
+    "Europa",
+    "Oceanía"
+   ],
+   "a": 0,
+   "e": "La Antártida tiene las temperaturas más bajas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país tiene forma de bota y se llama también «la Bota»?",
+   "o": [
+    "Grecia",
+    "Portugal",
+    "Italia",
+    "Turquía"
+   ],
+   "a": 2,
+   "e": "Italia es conocida como «la Bota».",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país está la ciudad de Roma?",
+   "o": [
+    "Italia",
+    "Grecia",
+    "España",
+    "Francia"
+   ],
+   "a": 0,
+   "e": "Roma es la capital de Italia.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país se encuentra la ciudad de Londres?",
+   "o": [
+    "Irlanda",
+    "Francia",
+    "Escocia",
+    "Reino Unido"
+   ],
+   "a": 3,
+   "e": "Londres está en Inglaterra, parte del Reino Unido.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país está la ciudad de Sídney?",
+   "o": [
+    "Nueva Zelanda",
+    "Australia",
+    "Sudáfrica",
+    "Canadá"
+   ],
+   "a": 1,
+   "e": "Sídney es la ciudad más grande de Australia.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país está la ciudad de Río de Janeiro?",
+   "o": [
+    "Argentina",
+    "Brasil",
+    "Portugal",
+    "Chile"
+   ],
+   "a": 1,
+   "e": "Río de Janeiro es famosa por el Cristo Redentor.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país está la ciudad de Venecia?",
+   "o": [
+    "Francia",
+    "Italia",
+    "Grecia",
+    "Croacia"
+   ],
+   "a": 1,
+   "e": "Venecia se asienta sobre canales en el norte de Italia.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país se encuentra la ciudad de Lima?",
+   "o": [
+    "Colombia",
+    "Ecuador",
+    "Chile",
+    "Perú"
+   ],
+   "a": 3,
+   "e": "Lima es la capital peruana.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país se encuentra la ciudad de Atenas?",
+   "o": [
+    "Italia",
+    "Turquía",
+    "Chipre",
+    "Grecia"
+   ],
+   "a": 3,
+   "e": "Atenas es la capital de Grecia.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país tiene la forma de una bota, con Sicilia a su lado?",
+   "o": [
+    "Grecia",
+    "Portugal",
+    "Croacia",
+    "Italia"
+   ],
+   "a": 3,
+   "e": "Italia incluye la isla de Sicilia.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país está la ciudad de Casablanca?",
+   "o": [
+    "Túnez",
+    "Marruecos",
+    "Egipto",
+    "Argelia"
+   ],
+   "a": 1,
+   "e": "Casablanca es la mayor ciudad marroquí.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país tiene frontera con España al oeste?",
+   "o": [
+    "Portugal",
+    "Francia",
+    "Andorra",
+    "Italia"
+   ],
+   "a": 0,
+   "e": "Portugal limita con España al oeste.",
+   "l": 1
+  },
+  {
+   "q": "¿Con qué país limita España al noreste a través de los Pirineos?",
+   "o": [
+    "Italia",
+    "Portugal",
+    "Francia",
+    "Suiza"
+   ],
+   "a": 2,
+   "e": "Francia limita con España por los Pirineos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pequeño país está entre España y Francia en los Pirineos?",
+   "o": [
+    "Andorra",
+    "Mónaco",
+    "Luxemburgo",
+    "Liechtenstein"
+   ],
+   "a": 0,
+   "e": "Andorra está en los Pirineos entre ambos países.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mar baña la costa de Cataluña y Valencia?",
+   "o": [
+    "El Cantábrico",
+    "El Mediterráneo",
+    "El Báltico",
+    "El mar del Norte"
+   ],
+   "a": 1,
+   "e": "El Mediterráneo baña la costa este peninsular.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mar baña la costa de Asturias y Cantabria?",
+   "o": [
+    "El Mediterráneo",
+    "El Cantábrico",
+    "El Caribe",
+    "El Rojo"
+   ],
+   "a": 1,
+   "e": "El Cantábrico baña el norte de España.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué océano baña la costa de Portugal?",
+   "o": [
+    "El Índico",
+    "El Atlántico",
+    "El Pacífico",
+    "El Ártico"
+   ],
+   "a": 1,
+   "e": "Portugal tiene costa atlántica.",
+   "l": 1
+  }
+ ]
+}

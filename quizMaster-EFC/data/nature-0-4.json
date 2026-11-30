@@ -1,0 +1,341 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué animal da la lana?",
+   "o": [
+    "La oveja",
+    "El delfín",
+    "La rana",
+    "El pez"
+   ],
+   "a": 0,
+   "e": "La lana se obtiene del pelo de las ovejas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal produce la miel?",
+   "o": [
+    "La mariposa",
+    "La abeja",
+    "La hormiga",
+    "La araña"
+   ],
+   "a": 1,
+   "e": "Las abejas hacen miel con el néctar de las flores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal nada y tiene aletas?",
+   "o": [
+    "El pájaro",
+    "El conejo",
+    "La jirafa",
+    "El pez"
+   ],
+   "a": 3,
+   "e": "Los peces usan las aletas para moverse en el agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vive en una concha y es muy lento?",
+   "o": [
+    "El tigre",
+    "El caracol",
+    "El águila",
+    "El delfín"
+   ],
+   "a": 1,
+   "e": "El caracol lleva su casa a cuestas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal se convierte en rana?",
+   "o": [
+    "El renacuajo",
+    "La oruga",
+    "El cachorro",
+    "El polluelo"
+   ],
+   "a": 0,
+   "e": "El renacuajo crece, le salen patas y pierde la cola.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué parte de la planta es verde y está en las ramas?",
+   "o": [
+    "Las raíces",
+    "Las semillas",
+    "Las piedras",
+    "Las hojas"
+   ],
+   "a": 3,
+   "e": "Las hojas hacen la comida de la planta con la luz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vuela y hace «pío pío»?",
+   "o": [
+    "El pez",
+    "El pajarito",
+    "El cerdo",
+    "El caballo"
+   ],
+   "a": 1,
+   "e": "Los pajarillos tienen plumas y alas.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es la mayor parte del cielo despejado de día?",
+   "o": [
+    "Rojo",
+    "Verde",
+    "Negro",
+    "Azul"
+   ],
+   "a": 3,
+   "e": "El cielo parece azul porque el aire dispersa mucho la luz azul.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué estación suelen caer las hojas de los árboles?",
+   "o": [
+    "En otoño",
+    "En primavera",
+    "En verano pleno",
+    "En ninguna"
+   ],
+   "a": 0,
+   "e": "Muchos árboles pierden las hojas en otoño.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal salta y vive en las charcas?",
+   "o": [
+    "La rana",
+    "El león",
+    "El elefante",
+    "La jirafa"
+   ],
+   "a": 0,
+   "e": "Las ranas saltan con sus fuertes patas traseras.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene una concha dura y camina muy despacio?",
+   "o": [
+    "El conejo",
+    "El caballo",
+    "La tortuga",
+    "El guepardo"
+   ],
+   "a": 2,
+   "e": "La concha de la tortuga la protege.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es muy grande, vive en el mar y no es un pez?",
+   "o": [
+    "El atún",
+    "La sardina",
+    "El pulpo",
+    "La ballena"
+   ],
+   "a": 3,
+   "e": "La ballena es un mamífero, respira aire y amamanta a sus crías.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué necesitan los animales para vivir?",
+   "o": [
+    "Solo juguetes",
+    "Comida y agua",
+    "Solo música",
+    "Solo zapatos"
+   ],
+   "a": 1,
+   "e": "Todos los seres vivos necesitan alimento y agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacen las abejas en las flores?",
+   "o": [
+    "Duermen",
+    "Pintan",
+    "Recogen néctar",
+    "Cantan"
+   ],
+   "a": 2,
+   "e": "Las abejas toman néctar y polen de las flores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene muchas patas y teje telarañas?",
+   "o": [
+    "La mariposa",
+    "La araña",
+    "La gallina",
+    "El caballo"
+   ],
+   "a": 1,
+   "e": "Las arañas tejen telas con seda para atrapar insectos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es la fruta amarilla y curva que comen los monos?",
+   "o": [
+    "La fresa",
+    "La manzana",
+    "La uva",
+    "El plátano"
+   ],
+   "a": 3,
+   "e": "El plátano es una fruta amarilla con piel que se pela.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal cuida a sus crías en una bolsa en la barriga?",
+   "o": [
+    "El pingüino",
+    "El canguro",
+    "La rana",
+    "La serpiente"
+   ],
+   "a": 1,
+   "e": "Las crías de canguro viven un tiempo en el marsupio.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en el cielo de noche que brilla pequeñito?",
+   "o": [
+    "Las nubes",
+    "Las hojas",
+    "Las estrellas",
+    "Los peces"
+   ],
+   "a": 2,
+   "e": "Las estrellas son soles muy lejanos que vemos como puntos de luz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene joroba en el lomo y vive en el desierto?",
+   "o": [
+    "El pingüino",
+    "El delfín",
+    "El camello",
+    "La foca"
+   ],
+   "a": 2,
+   "e": "El camello almacena grasa en la joroba y aguanta días sin beber.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal hace «kikirikí» por la mañana?",
+   "o": [
+    "El cerdo",
+    "El pato",
+    "El gallo",
+    "El burro"
+   ],
+   "a": 2,
+   "e": "El gallo canta al amanecer.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal hace «guau guau»?",
+   "o": [
+    "El pollo",
+    "La rana",
+    "El perro",
+    "El caballo"
+   ],
+   "a": 2,
+   "e": "El perro ladra.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal hace «croac croac»?",
+   "o": [
+    "El caballo",
+    "La oveja",
+    "La rana",
+    "La paloma"
+   ],
+   "a": 2,
+   "e": "Las ranas croan cerca del agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal hace «bee bee»?",
+   "o": [
+    "El cerdo",
+    "La oveja",
+    "El gato",
+    "El pez"
+   ],
+   "a": 1,
+   "e": "Las ovejas balan.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene una cola con forma de abanico y lo muestra para presumir?",
+   "o": [
+    "El pavo real",
+    "El gorrión",
+    "El cuervo",
+    "El pelícano"
+   ],
+   "a": 0,
+   "e": "El pavo real macho abre su vistosa cola.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es muy lento y duerme colgado de un árbol?",
+   "o": [
+    "El guepardo",
+    "El caballo",
+    "El conejo",
+    "El perezoso"
+   ],
+   "a": 3,
+   "e": "El perezoso se mueve muy despacio.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal salta y lleva a su cría en la bolsa?",
+   "o": [
+    "El canguro",
+    "La cebra",
+    "El pez",
+    "El cerdo"
+   ],
+   "a": 0,
+   "e": "El canguro vive en Australia.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal ayuda a buscar a la gente perdida y tiene muy buen olfato?",
+   "o": [
+    "El perro",
+    "La tortuga",
+    "El pez",
+    "El pato"
+   ],
+   "a": 0,
+   "e": "Los perros huelen muy bien.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal nada y salta en el mar y es muy listo?",
+   "o": [
+    "El gato",
+    "El delfín",
+    "El conejo",
+    "El loro"
+   ],
+   "a": 1,
+   "e": "Los delfines son mamíferos marinos muy inteligentes.",
+   "l": 0
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "math",
+ "items": [
+  {
+   "q": "Resuelve: 2x - 5 = 11. ¿Cuánto vale x?",
+   "o": [
+    "3",
+    "6",
+    "16",
+    "8"
+   ],
+   "a": 3,
+   "e": "2x = 16, así que x = 8.",
+   "l": 3
+  },
+  {
+   "q": "Resuelve: 5x + 3 = 28. ¿Cuánto vale x?",
+   "o": [
+    "6",
+    "4",
+    "5",
+    "25"
+   ],
+   "a": 2,
+   "e": "5x = 25, así que x = 5.",
+   "l": 3
+  },
+  {
+   "q": "Resuelve: x/4 = 7. ¿Cuánto vale x?",
+   "o": [
+    "28",
+    "11",
+    "3",
+    "1,75"
+   ],
+   "a": 0,
+   "e": "x = 7 x 4 = 28.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es (x + 3)² desarrollado?",
+   "o": [
+    "x² + 9",
+    "x² + 3x + 9",
+    "x² + 6x + 9",
+    "x² + 6x + 6"
+   ],
+   "a": 2,
+   "e": "Es el cuadrado de una suma: a² + 2ab + b².",
+   "l": 3
+  },
+  {
+   "q": "¿Cuáles son las soluciones de x² = 49?",
+   "o": [
+    "Solo 7",
+    "49 y -49",
+    "7 y -7",
+    "24,5"
+   ],
+   "a": 2,
+   "e": "Tanto 7 como -7 elevados al cuadrado dan 49.",
+   "l": 3
+  },
+  {
+   "q": "Teorema de Pitágoras: ¿cuánto mide la hipotenusa de un triángulo rectángulo con catetos 6 y 8?",
+   "o": [
+    "14",
+    "10",
+    "12",
+    "9"
+   ],
+   "a": 1,
+   "e": "6² + 8² = 36 + 64 = 100, cuya raíz es 10.",
+   "l": 3
+  },
+  {
+   "q": "En un triángulo rectángulo con hipotenusa 13 y un cateto 5, ¿cuánto mide el otro cateto?",
+   "o": [
+    "8",
+    "11",
+    "9",
+    "12"
+   ],
+   "a": 3,
+   "e": "13² - 5² = 169 - 25 = 144 y su raíz es 12.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto vale la longitud de una circunferencia de radio 5 en función de π?",
+   "o": [
+    "5π",
+    "25π",
+    "10π",
+    "20π"
+   ],
+   "a": 2,
+   "e": "La longitud es 2πr = 2π x 5.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el volumen de una caja de 3 x 4 x 5 cm?",
+   "o": [
+    "12 cm³",
+    "60 cm³",
+    "47 cm³",
+    "120 cm³"
+   ],
+   "a": 1,
+   "e": "3 x 4 x 5 = 60.",
+   "l": 3
+  },
+  {
+   "q": "Si tiras un dado de 6 caras, ¿cuál es la probabilidad de sacar un número par?",
+   "o": [
+    "1/3",
+    "1/6",
+    "2/3",
+    "1/2"
+   ],
+   "a": 3,
+   "e": "Hay 3 resultados pares (2, 4, 6) entre 6 posibles.",
+   "l": 3
+  },
+  {
+   "q": "Si tiras una moneda dos veces, ¿cuál es la probabilidad de obtener dos caras?",
+   "o": [
+    "1/2",
+    "1/3",
+    "3/4",
+    "1/4"
+   ],
+   "a": 3,
+   "e": "Cada tirada es 1/2 y 1/2 x 1/2 = 1/4.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas formas hay de ordenar 3 letras distintas?",
+   "o": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "a": 1,
+   "e": "3! = 3 x 2 x 1 = 6.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es 5! (cinco factorial)?",
+   "o": [
+    "120",
+    "25",
+    "60",
+    "720"
+   ],
+   "a": 0,
+   "e": "5 x 4 x 3 x 2 x 1 = 120.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la media de 4, 8 y 12?",
+   "o": [
+    "7",
+    "10",
+    "8",
+    "12"
+   ],
+   "a": 2,
+   "e": "Suma 24 entre 3 datos da 8.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la mediana de 3, 9, 5, 7, 1?",
+   "o": [
+    "7",
+    "9",
+    "5",
+    "4,5"
+   ],
+   "a": 2,
+   "e": "Ordenados: 1, 3, 5, 7, 9; el central es el 5.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el precio final de un artículo de 150 euros con un 20 % de descuento?",
+   "o": [
+    "130 euros",
+    "30 euros",
+    "170 euros",
+    "120 euros"
+   ],
+   "a": 3,
+   "e": "El 20 % de 150 es 30, y 150 - 30 = 120.",
+   "l": 3
+  },
+  {
+   "q": "Un precio sube un 10 % de 200 euros. ¿Cuál es el nuevo precio?",
+   "o": [
+    "210 euros",
+    "202 euros",
+    "220 euros",
+    "230 euros"
+   ],
+   "a": 2,
+   "e": "El 10 % de 200 es 20, y 200 + 20 = 220.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el ángulo suplementario de 70°?",
+   "o": [
+    "20°",
+    "290°",
+    "110°",
+    "100°"
+   ],
+   "a": 2,
+   "e": "Dos ángulos suplementarios suman 180°.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el ángulo complementario de 35°?",
+   "o": [
+    "55°",
+    "145°",
+    "65°",
+    "45°"
+   ],
+   "a": 0,
+   "e": "Dos ángulos complementarios suman 90°.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto suman los ángulos interiores de un pentágono?",
+   "o": [
+    "360°",
+    "720°",
+    "450°",
+    "540°"
+   ],
+   "a": 3,
+   "e": "La suma es (n - 2) x 180 = 3 x 180 = 540.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es (x - 2)(x + 2)?",
+   "o": [
+    "x al cuadrado menos 4",
+    "x al cuadrado más 4",
+    "x al cuadrado menos 2x menos 4",
+    "x al cuadrado menos 4x más 4"
+   ],
+   "a": 0,
+   "e": "Es suma por diferencia: a al cuadrado menos b al cuadrado.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuáles son las raíces de x^2 - 5x + 6 = 0?",
+   "o": [
+    "2 y 3",
+    "menos 2 y menos 3",
+    "1 y 6",
+    "menos 1 y 6"
+   ],
+   "a": 0,
+   "e": "Se factoriza como (x - 2)(x - 3).",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la ordenada en el origen de y = -2x + 7?",
+   "o": [
+    "2",
+    "7",
+    "5",
+    "9"
+   ],
+   "a": 1,
+   "e": "Cuando x vale 0, y vale 7.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es 10 elevado a menos 2?",
+   "o": [
+    "0,1",
+    "100",
+    "menos 100",
+    "0,01"
+   ],
+   "a": 3,
+   "e": "Un exponente negativo equivale a dividir: 1/100 = 0,01.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el valor absoluto de menos 9?",
+   "o": [
+    "menos 9",
+    "9",
+    "0",
+    "1/9"
+   ],
+   "a": 1,
+   "e": "El valor absoluto es la distancia al cero y siempre es positivo.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto mide cada ángulo interior de un triángulo equilátero?",
+   "o": [
+    "45 grados",
+    "90 grados",
+    "30 grados",
+    "60 grados"
+   ],
+   "a": 3,
+   "e": "Tres ángulos iguales que suman 180 grados.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es la hipotenusa de un triángulo rectángulo con catetos 9 y 12?",
+   "o": [
+    "15",
+    "21",
+    "13",
+    "17"
+   ],
+   "a": 0,
+   "e": "81 + 144 = 225, cuya raíz es 15.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el volumen de un cilindro de radio 2 y altura 5 en función de pi?",
+   "o": [
+    "10 pi",
+    "40 pi",
+    "25 pi",
+    "20 pi"
+   ],
+   "a": 3,
+   "e": "Volumen = pi por radio al cuadrado por altura = 4 x 5 x pi.",
+   "l": 3
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "sports",
+ "items": [
+  {
+   "q": "¿Cada cuántos años se celebra la Copa Mundial de Fútbol masculino?",
+   "o": [
+    "Cada 2 años",
+    "Cada 3 años",
+    "Cada 4 años",
+    "Cada 5 años"
+   ],
+   "a": 2,
+   "e": "El Mundial se celebra cada cuatro años.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué selección ganó el Mundial de Fútbol 2010?",
+   "o": [
+    "Países Bajos",
+    "España",
+    "Alemania",
+    "Brasil"
+   ],
+   "a": 1,
+   "e": "España ganó 1-0 a Países Bajos en Sudáfrica.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué selección ganó el Mundial de Fútbol de 2014?",
+   "o": [
+    "Argentina",
+    "Brasil",
+    "Países Bajos",
+    "Alemania"
+   ],
+   "a": 3,
+   "e": "Alemania ganó 1-0 a Argentina.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué selección ha ganado más Copas del Mundo masculinas?",
+   "o": [
+    "Alemania",
+    "Italia",
+    "Argentina",
+    "Brasil"
+   ],
+   "a": 3,
+   "e": "Brasil tiene cinco títulos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué jugador es conocido como «O Rei» y ganó tres Mundiales con Brasil?",
+   "o": [
+    "Maradona",
+    "Ronaldo",
+    "Pelé",
+    "Garrincha"
+   ],
+   "a": 2,
+   "e": "Pelé ganó los Mundiales de 1958, 1962 y 1970.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué jugador argentino ganó el Mundial de 1986?",
+   "o": [
+    "Lionel Messi",
+    "Mario Kempes",
+    "Diego Maradona",
+    "Gabriel Batistuta"
+   ],
+   "a": 2,
+   "e": "Maradona lideró a Argentina en México 1986.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué deporte hay una prueba llamada decatlón?",
+   "o": [
+    "Natación",
+    "Ciclismo",
+    "Atletismo",
+    "Esquí"
+   ],
+   "a": 2,
+   "e": "El decatlón son diez pruebas de atletismo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántas pruebas incluye el decatlón?",
+   "o": [
+    "Cinco",
+    "Diez",
+    "Siete",
+    "Doce"
+   ],
+   "a": 1,
+   "e": "Deca significa diez.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántas pruebas incluye el heptatlón?",
+   "o": [
+    "Cinco",
+    "Siete",
+    "Diez",
+    "Nueve"
+   ],
+   "a": 1,
+   "e": "Hepta significa siete.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos kilómetros tiene una maratón?",
+   "o": [
+    "21 km",
+    "10 km",
+    "50 km",
+    "42,195 km"
+   ],
+   "a": 3,
+   "e": "La distancia oficial es de 42,195 km.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país organizó los Juegos Olímpicos de Pekín en 2008?",
+   "o": [
+    "Japón",
+    "China",
+    "Corea del Sur",
+    "Rusia"
+   ],
+   "a": 1,
+   "e": "Se celebraron en Pekín en agosto de 2008.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué nadador estadounidense ha ganado más medallas de oro olímpicas?",
+   "o": [
+    "Mark Spitz",
+    "Ryan Lochte",
+    "Ian Thorpe",
+    "Michael Phelps"
+   ],
+   "a": 3,
+   "e": "Michael Phelps suma 23 oros olímpicos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué velocista jamaicano ostenta el récord mundial de 100 metros con 9,58 s?",
+   "o": [
+    "Usain Bolt",
+    "Yohan Blake",
+    "Asafa Powell",
+    "Justin Gatlin"
+   ],
+   "a": 0,
+   "e": "Bolt lo logró en Berlín 2009.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tenista español ha ganado más títulos de Roland Garros?",
+   "o": [
+    "Carlos Moyá",
+    "Manolo Santana",
+    "Alex Corretja",
+    "Rafael Nadal"
+   ],
+   "a": 3,
+   "e": "Nadal ganó 14 veces en París.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué superficie se juega Roland Garros?",
+   "o": [
+    "Tierra batida",
+    "Hierba",
+    "Cemento",
+    "Moqueta"
+   ],
+   "a": 0,
+   "e": "Roland Garros se juega sobre arcilla.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué superficie se juega el torneo de Wimbledon?",
+   "o": [
+    "Tierra batida",
+    "Cemento",
+    "Hierba",
+    "Madera"
+   ],
+   "a": 2,
+   "e": "Wimbledon se juega sobre hierba.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estos torneos es de tenis?",
+   "o": [
+    "Tour de Francia",
+    "Masters de Augusta",
+    "Daytona 500",
+    "Wimbledon"
+   ],
+   "a": 3,
+   "e": "Wimbledon es uno de los cuatro Grand Slam.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos Grand Slam hay al año en tenis?",
+   "o": [
+    "Dos",
+    "Cuatro",
+    "Seis",
+    "Tres"
+   ],
+   "a": 1,
+   "e": "Son Abierto de Australia, Roland Garros, Wimbledon y US Open.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué deporte se juega en el estadio Camp Nou?",
+   "o": [
+    "Rugby",
+    "Fútbol",
+    "Ciclismo",
+    "Natación"
+   ],
+   "a": 1,
+   "e": "El Camp Nou es el estadio del FC Barcelona.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué equipo juega en el estadio Santiago Bernabéu?",
+   "o": [
+    "Atlético de Madrid",
+    "Real Madrid",
+    "Sevilla",
+    "Valencia"
+   ],
+   "a": 1,
+   "e": "El Bernabéu es la casa del Real Madrid.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué equipo juega en el estadio de Mestalla?",
+   "o": [
+    "Valencia CF",
+    "Villarreal",
+    "Betis",
+    "Levante"
+   ],
+   "a": 0,
+   "e": "Mestalla es el campo del Valencia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué equipo juega en San Mamés?",
+   "o": [
+    "Real Sociedad",
+    "Osasuna",
+    "Alavés",
+    "Athletic Club"
+   ],
+   "a": 3,
+   "e": "San Mamés es la casa del Athletic de Bilbao.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué deporte tiene la jugada llamada «mate»?",
+   "o": [
+    "Fútbol",
+    "Baloncesto",
+    "Rugby",
+    "Voleibol"
+   ],
+   "a": 1,
+   "e": "El mate es meter el balón de arriba a abajo en el aro.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué deporte tiene la jugada llamada «ace»?",
+   "o": [
+    "Baloncesto",
+    "Fútbol",
+    "Tenis",
+    "Golf"
+   ],
+   "a": 2,
+   "e": "Un ace es un saque que el rival no toca.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué piloto español ganó dos Mundiales de Fórmula 1 en 2005 y 2006?",
+   "o": [
+    "Fernando Alonso",
+    "Carlos Sainz",
+    "Pedro de la Rosa",
+    "Marc Gené"
+   ],
+   "a": 0,
+   "e": "Alonso fue campeón con Renault.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué deporte se practica en el Giro de Italia?",
+   "o": [
+    "Atletismo",
+    "Ciclismo",
+    "Natación",
+    "Remo"
+   ],
+   "a": 1,
+   "e": "El Giro es una gran vuelta ciclista.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la vuelta ciclista española por etapas?",
+   "o": [
+    "El Giro",
+    "El Tour",
+    "La Vuelta a España",
+    "La Vuelta a Cataluña únicamente"
+   ],
+   "a": 2,
+   "e": "La Vuelta a España se disputa cada año.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país gana tradicionalmente el Mundial de rugby con el «haka»?",
+   "o": [
+    "Australia",
+    "Nueva Zelanda",
+    "Francia",
+    "Inglaterra"
+   ],
+   "a": 1,
+   "e": "Los All Blacks realizan el haka antes de cada partido.",
+   "l": 2
+  }
+ ]
+}

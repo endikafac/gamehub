@@ -1,0 +1,341 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Qué figura retórica es «Tus ojos son dos luceros»?",
+   "o": [
+    "Hipérbole",
+    "Aliteración",
+    "Metáfora",
+    "Onomatopeya"
+   ],
+   "a": 2,
+   "e": "Se identifica un elemento con otro sin usar «como».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué figura retórica es «Llevo siglos esperándote»?",
+   "o": [
+    "Símil",
+    "Antítesis",
+    "Hipérbole",
+    "Epíteto"
+   ],
+   "a": 2,
+   "e": "Exagera para dar énfasis.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué figura se da en «Mi corazón es duro como una roca»?",
+   "o": [
+    "Metáfora",
+    "Símil",
+    "Personificación",
+    "Elipsis"
+   ],
+   "a": 1,
+   "e": "Compara dos elementos con la palabra «como».",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la tilde diacrítica en «tú»?",
+   "o": [
+    "Indica palabra esdrújula",
+    "Distingue el pronombre del posesivo «tu»",
+    "Señala un hiato",
+    "Marca una palabra aguda"
+   ],
+   "a": 1,
+   "e": "«Tú» (pronombre) lleva tilde y «tu» (posesivo) no.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la frase correcta?",
+   "o": [
+    "Hubieron muchos problemas",
+    "Habían muchos problemas",
+    "Hubimos muchos problemas",
+    "Hubo muchos problemas"
+   ],
+   "a": 3,
+   "e": "Haber, como impersonal, no varía con el complemento: hubo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra escribió Miguel de Cervantes en 1605?",
+   "o": [
+    "Don Quijote de la Mancha (primera parte)",
+    "La Celestina",
+    "El lazarillo de Tormes",
+    "La vida es sueño"
+   ],
+   "a": 0,
+   "e": "La primera parte del Quijote se publicó en 1605.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué autor es el creador de «Fuenteovejuna»?",
+   "o": [
+    "Calderón",
+    "Tirso de Molina",
+    "Lope de Vega",
+    "Cervantes"
+   ],
+   "a": 2,
+   "e": "Lope de Vega escribió «Fuenteovejuna» hacia 1612.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la sinécdoque?",
+   "o": [
+    "Designar el todo por la parte",
+    "Repetir sonidos",
+    "Exagerar sin límite",
+    "Contraponer ideas"
+   ],
+   "a": 0,
+   "e": "Decir «cien velas» por «cien barcos» es una sinécdoque.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué función tiene el pronombre «se» en «Se lavó las manos»?",
+   "o": [
+    "Impersonal",
+    "Pasivo reflejo",
+    "Reflexivo",
+    "Posesivo"
+   ],
+   "a": 2,
+   "e": "La acción recae sobre el propio sujeto.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué rasgo caracteriza una oración subordinada?",
+   "o": [
+    "Tiene dos verbos en infinitivo",
+    "Depende de una oración principal",
+    "Carece de verbo",
+    "Es siempre interrogativa"
+   ],
+   "a": 1,
+   "e": "Una subordinada no tiene sentido completo sin la principal.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué quiere decir «sempiterno»?",
+   "o": [
+    "Pasajero",
+    "Eterno",
+    "Joven",
+    "Silencioso"
+   ],
+   "a": 1,
+   "e": "Sempiterno es lo que dura para siempre.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el origen del término «ojalá»?",
+   "o": [
+    "Árabe",
+    "Griego",
+    "Alemán",
+    "Quechua"
+   ],
+   "a": 0,
+   "e": "Procede de la expresión árabe «law šā' llāh».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué lengua origina la palabra «chocolate»?",
+   "o": [
+    "Náhuatl",
+    "Árabe",
+    "Griego",
+    "Francés"
+   ],
+   "a": 0,
+   "e": "Procede del náhuatl xocolatl.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra escribió Gabriel García Márquez en 1967?",
+   "o": [
+    "Cien años de soledad",
+    "El amor en los tiempos del cólera",
+    "La casa de los espíritus",
+    "Pedro Páramo"
+   ],
+   "a": 0,
+   "e": "Es la novela clave del realismo mágico.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra escribió Federico García Lorca en 1933 y estrenó ese año?",
+   "o": [
+    "Don Juan Tenorio",
+    "La Regenta",
+    "Marianela",
+    "Bodas de sangre"
+   ],
+   "a": 3,
+   "e": "«Bodas de sangre» se estrenó en 1933 en Madrid.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué recurso es «El silencio de la noche susurra»?",
+   "o": [
+    "Antítesis",
+    "Personificación",
+    "Hipérbaton",
+    "Pleonasmo"
+   ],
+   "a": 1,
+   "e": "Se atribuye una acción humana a algo inanimado.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la forma correcta del imperativo de «ir» en segunda persona del singular?",
+   "o": [
+    "Ves",
+    "Ve",
+    "Iba",
+    "Fue"
+   ],
+   "a": 1,
+   "e": "«Ve» es el imperativo de ir: «ve a casa».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa la expresión latina «a priori»?",
+   "o": [
+    "Después de la experiencia",
+    "Por error",
+    "Con retraso",
+    "Antes de la experiencia"
+   ],
+   "a": 3,
+   "e": "«A priori» se opone a «a posteriori».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué quiere decir «ex libris»?",
+   "o": [
+    "Sin libros",
+    "Libros nuevos",
+    "Entre libros",
+    "De los libros de"
+   ],
+   "a": 3,
+   "e": "Se coloca en los libros para indicar su propietario.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un extranjerismo?",
+   "o": [
+    "Un error sintáctico",
+    "Una figura retórica",
+    "Una rima",
+    "Una palabra tomada de otra lengua"
+   ],
+   "a": 3,
+   "e": "«Software» es un extranjerismo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué palabra viene del árabe?",
+   "o": [
+    "Mesa",
+    "Almohada",
+    "Cuchara",
+    "Camino"
+   ],
+   "a": 1,
+   "e": "Almohada procede de al-mijadda.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué idioma da origen a «canoa» y «huracán»?",
+   "o": [
+    "Taíno",
+    "Latín",
+    "Griego",
+    "Alemán"
+   ],
+   "a": 0,
+   "e": "Son palabras de las lenguas caribeñas, introducidas por el contacto con los españoles.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué palabra procede del náhuatl?",
+   "o": [
+    "Hospital",
+    "Mesa",
+    "Camino",
+    "Aguacate"
+   ],
+   "a": 3,
+   "e": "Aguacate viene del náhuatl ahuacatl.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué figura es «El silencio es oro»?",
+   "o": [
+    "Pleonasmo",
+    "Elipsis",
+    "Metáfora",
+    "Onomatopeya"
+   ],
+   "a": 2,
+   "e": "Se identifica el silencio con el oro.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una onomatopeya?",
+   "o": [
+    "Palabra con tilde",
+    "Palabra con tres sílabas",
+    "Una comparación",
+    "Palabra que imita un sonido"
+   ],
+   "a": 3,
+   "e": "«Miau» o «tic-tac» son onomatopeyas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una aliteración?",
+   "o": [
+    "Repetición de sonidos en una frase",
+    "Omisión de un verbo",
+    "Cambio del orden de palabras",
+    "Exageración"
+   ],
+   "a": 0,
+   "e": "«El ruido con que rueda la ronca tempestad» repite sonidos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra escribió Lope de Vega que trata sobre un pueblo que mata a su comendador?",
+   "o": [
+    "Fuenteovejuna",
+    "El caballero de Olmedo",
+    "La dama boba",
+    "El perro del hortelano"
+   ],
+   "a": 0,
+   "e": "Se estrenó hacia 1614.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué recurso se usa en «Érase un hombre a una nariz pegado»?",
+   "o": [
+    "Hipérbole",
+    "Símil",
+    "Elipsis",
+    "Aliteración"
+   ],
+   "a": 0,
+   "e": "Quevedo exagera el tamaño de la nariz.",
+   "l": 3
+  }
+ ]
+}

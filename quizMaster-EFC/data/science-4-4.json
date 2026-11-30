@@ -1,0 +1,341 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Qué principio establece que no se puede conocer a la vez con exactitud la posición y el momento de una partícula?",
+   "o": [
+    "Principio de exclusión de Pauli",
+    "Principio de incertidumbre de Heisenberg",
+    "Principio de Arquímedes",
+    "Principio de Le Chatelier"
+   ],
+   "a": 1,
+   "e": "Es una base de la mecánica cuántica formulada en 1927.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ecuación relaciona la energía con la masa?",
+   "o": [
+    "E = mc²",
+    "F = ma",
+    "PV = nRT",
+    "V = IR"
+   ],
+   "a": 0,
+   "e": "La ecuación de Einstein expresa la equivalencia entre masa y energía.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de reacción nuclear alimenta al Sol?",
+   "o": [
+    "Fusión de hidrógeno en helio",
+    "Fisión del uranio",
+    "Combustión del carbono",
+    "Desintegración beta del plomo"
+   ],
+   "a": 0,
+   "e": "En el núcleo solar los núcleos de hidrógeno se fusionan y liberan energía.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué partícula transmite la fuerza electromagnética?",
+   "o": [
+    "El gluón",
+    "El bosón W",
+    "El gravitón",
+    "El fotón"
+   ],
+   "a": 3,
+   "e": "El fotón es el portador de la interacción electromagnética.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué partícula se asoció al campo de Higgs y fue detectada en el CERN en 2012?",
+   "o": [
+    "El bosón de Higgs",
+    "El neutrino",
+    "El quark top",
+    "El muón"
+   ],
+   "a": 0,
+   "e": "Su descubrimiento confirmó el mecanismo que da masa a otras partículas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué enzima corta el ADN en secuencias específicas y se usa en ingeniería genética?",
+   "o": [
+    "Enzima de restricción",
+    "Amilasa",
+    "Pepsina",
+    "Lipasa"
+   ],
+   "a": 0,
+   "e": "Las enzimas de restricción cortan el ADN en dianas concretas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué técnica amplifica fragmentos de ADN mediante ciclos de temperatura?",
+   "o": [
+    "Electroforesis",
+    "Cromatografía",
+    "Centrifugación",
+    "PCR"
+   ],
+   "a": 3,
+   "e": "La reacción en cadena de la polimerasa genera millones de copias de un fragmento.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estructura tiene la molécula de ADN?",
+   "o": [
+    "Hélice triple",
+    "Doble hélice",
+    "Lámina plana",
+    "Anillo sencillo"
+   ],
+   "a": 1,
+   "e": "Watson y Crick propusieron la doble hélice en 1953.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué bases nitrogenadas se aparean en el ADN?",
+   "o": [
+    "Adenina con citosina y timina con guanina",
+    "Adenina con guanina",
+    "Timina con uracilo",
+    "Adenina con timina y citosina con guanina"
+   ],
+   "a": 3,
+   "e": "Las parejas A-T y C-G se unen por puentes de hidrógeno.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué base nitrogenada del ARN sustituye a la timina?",
+   "o": [
+    "Uracilo",
+    "Adenina",
+    "Citosina",
+    "Guanina"
+   ],
+   "a": 0,
+   "e": "El ARN contiene uracilo en lugar de timina.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué orgánulo sintetiza proteínas?",
+   "o": [
+    "El aparato de Golgi",
+    "El lisosoma",
+    "El centrosoma",
+    "El ribosoma"
+   ],
+   "a": 3,
+   "e": "Los ribosomas traducen el ARN mensajero en cadenas de aminoácidos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué neurotransmisor se asocia sobre todo con la sensación de recompensa?",
+   "o": [
+    "Insulina",
+    "Dopamina",
+    "Adrenalina",
+    "Tiroxina"
+   ],
+   "a": 1,
+   "e": "La dopamina interviene en la motivación y el placer.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué establece la primera ley de la termodinámica?",
+   "o": [
+    "La energía se conserva",
+    "La entropía disminuye siempre",
+    "La masa desaparece",
+    "La temperatura es constante"
+   ],
+   "a": 0,
+   "e": "La energía total de un sistema aislado permanece constante.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué magnitud mide el desorden de un sistema en termodinámica?",
+   "o": [
+    "Entalpía",
+    "Entropía",
+    "Presión",
+    "Densidad"
+   ],
+   "a": 1,
+   "e": "Según la segunda ley, la entropía de un sistema aislado tiende a aumentar.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el cero absoluto en la escala Celsius?",
+   "o": [
+    "-273,15 °C",
+    "-100 °C",
+    "-373,15 °C",
+    "0 °C"
+   ],
+   "a": 0,
+   "e": "El cero absoluto es la temperatura mínima teórica, 0 K.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué elemento tiene el mayor punto de fusión entre los metales?",
+   "o": [
+    "Hierro",
+    "Wolframio",
+    "Plomo",
+    "Cobre"
+   ],
+   "a": 1,
+   "e": "El wolframio funde a unos 3.422 °C, por eso se usó en filamentos de bombillas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué metal es líquido a temperatura ambiente?",
+   "o": [
+    "Plata",
+    "Estaño",
+    "Mercurio",
+    "Zinc"
+   ],
+   "a": 2,
+   "e": "El mercurio es líquido a unos 20 °C, algo que lo hacía útil en los termómetros clásicos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué gas se produce al reaccionar un ácido con carbonato de calcio?",
+   "o": [
+    "Hidrógeno",
+    "Dióxido de carbono",
+    "Oxígeno",
+    "Cloro"
+   ],
+   "a": 1,
+   "e": "El carbonato reacciona con el ácido y libera CO2 con efervescencia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué elemento es esencial en la molécula de hemoglobina para unir oxígeno?",
+   "o": [
+    "Cobre",
+    "Magnesio",
+    "Hierro",
+    "Zinc"
+   ],
+   "a": 2,
+   "e": "El grupo hemo contiene un átomo de hierro.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué elemento está en el centro de la molécula de clorofila?",
+   "o": [
+    "Hierro",
+    "Calcio",
+    "Magnesio",
+    "Sodio"
+   ],
+   "a": 2,
+   "e": "El magnesio ocupa el centro del anillo de porfirina.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama el efecto por el que la frecuencia de una onda cambia si la fuente se mueve?",
+   "o": [
+    "Efecto Joule",
+    "Efecto Compton",
+    "Efecto Doppler",
+    "Efecto Zeeman"
+   ],
+   "a": 2,
+   "e": "Por eso la sirena de una ambulancia suena más aguda al acercarse.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico formuló las leyes del movimiento planetario?",
+   "o": [
+    "Nicolás Copérnico",
+    "Edwin Hubble",
+    "Tycho Brahe",
+    "Johannes Kepler"
+   ],
+   "a": 3,
+   "e": "Kepler describió órbitas elípticas con el Sol en un foco.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico descubrió la penicilina?",
+   "o": [
+    "Louis Pasteur",
+    "Robert Koch",
+    "Edward Jenner",
+    "Alexander Fleming"
+   ],
+   "a": 3,
+   "e": "Fleming observó en 1928 que un moho inhibía el crecimiento de bacterias.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué unidad mide la intensidad de corriente eléctrica?",
+   "o": [
+    "Voltio",
+    "Amperio",
+    "Ohmio",
+    "Culombio"
+   ],
+   "a": 1,
+   "e": "El amperio mide la carga que circula por segundo.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos electrones de valencia tiene un átomo de oxígeno?",
+   "o": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "a": 2,
+   "e": "El oxígeno tiene 6 electrones en su capa externa y tiende a ganar 2.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ley describe que la fuerza entre dos cargas eléctricas es inversamente proporcional al cuadrado de la distancia?",
+   "o": [
+    "Ley de Coulomb",
+    "Ley de Ohm",
+    "Ley de Faraday",
+    "Ley de Ampère"
+   ],
+   "a": 0,
+   "e": "La ley de Coulomb se parece a la de la gravitación.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico propuso la teoría de la relatividad general en 1915?",
+   "o": [
+    "Max Planck",
+    "Niels Bohr",
+    "Albert Einstein",
+    "Erwin Schrödinger"
+   ],
+   "a": 2,
+   "e": "La relatividad general explica la gravedad como curvatura del espacio-tiempo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué experimento de Rutherford reveló la existencia del núcleo atómico?",
+   "o": [
+    "El de la doble rendija",
+    "El de la lámina de oro",
+    "El del péndulo",
+    "El de las gotas de aceite"
+   ],
+   "a": 1,
+   "e": "Algunas partículas alfa rebotaron al chocar con el núcleo.",
+   "l": 4
+  }
+ ]
+}

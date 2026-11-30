@@ -1,0 +1,341 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿De qué color se dibuja el Sol en los cuentos?",
+   "o": [
+    "Amarillo",
+    "Azul",
+    "Verde",
+    "Morado"
+   ],
+   "a": 0,
+   "e": "El Sol se dibuja amarillo, aunque su luz en realidad es blanca.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué brilla en el cielo durante la noche junto a las estrellas?",
+   "o": [
+    "La Luna",
+    "El arcoíris",
+    "Un charco",
+    "Un rayo de sol"
+   ],
+   "a": 0,
+   "e": "La Luna se ve de noche y brilla porque refleja la luz del Sol.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué nos da luz y calor durante el día?",
+   "o": [
+    "La Luna",
+    "Una estrella fugaz",
+    "El Sol",
+    "Un cometa"
+   ],
+   "a": 2,
+   "e": "El Sol es la estrella que ilumina y calienta nuestro planeta.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué forma tiene la Luna llena?",
+   "o": [
+    "Cuadrada",
+    "Triangular",
+    "Redonda",
+    "De estrella"
+   ],
+   "a": 2,
+   "e": "La Luna llena se ve como un círculo luminoso en el cielo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el vehículo que lleva a los astronautas al espacio?",
+   "o": [
+    "Tractor",
+    "Submarino",
+    "Bicicleta",
+    "Cohete"
+   ],
+   "a": 3,
+   "e": "Los cohetes tienen mucha fuerza para salir de la Tierra y llegar al espacio.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuándo se ven mejor las estrellas?",
+   "o": [
+    "De noche",
+    "A mediodía",
+    "Al desayunar",
+    "En el recreo de la mañana"
+   ],
+   "a": 0,
+   "e": "De día la luz del Sol es tan fuerte que no vemos las estrellas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta tiene grandes anillos a su alrededor?",
+   "o": [
+    "Mercurio",
+    "Saturno",
+    "Marte",
+    "La Tierra"
+   ],
+   "a": 1,
+   "e": "Saturno es famoso por sus anillos de hielo y roca.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para ver las estrellas más de cerca?",
+   "o": [
+    "Una cuchara",
+    "Un paraguas",
+    "Un telescopio",
+    "Un peine"
+   ],
+   "a": 2,
+   "e": "El telescopio hace que las cosas lejanas se vean más grandes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta es el más grande de todos?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "Júpiter",
+    "La Tierra"
+   ],
+   "a": 2,
+   "e": "Júpiter es tan grande que cabrían más de mil Tierras dentro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sale por el horizonte cuando amanece?",
+   "o": [
+    "La Luna llena",
+    "Un volcán",
+    "Un cohete",
+    "El Sol"
+   ],
+   "a": 3,
+   "e": "Al amanecer el Sol aparece por el horizonte y empieza el día.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde viven los astronautas cuando pasan meses en órbita?",
+   "o": [
+    "En una estación espacial",
+    "En una cueva",
+    "En un castillo de arena",
+    "En un barco"
+   ],
+   "a": 0,
+   "e": "La Estación Espacial Internacional da vueltas alrededor de la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la galaxia en la que está nuestro Sol?",
+   "o": [
+    "Vía Rápida",
+    "Camino Blanco",
+    "Vía Láctea",
+    "Río de Leche"
+   ],
+   "a": 2,
+   "e": "La Vía Láctea tiene cientos de miles de millones de estrellas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué estrella vemos de día?",
+   "o": [
+    "Sirio",
+    "La Estrella Polar",
+    "Vega",
+    "El Sol"
+   ],
+   "a": 3,
+   "e": "El Sol es la única estrella que vemos de día porque está muy cerca de nosotros.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llaman los cambios de forma que vemos en la Luna?",
+   "o": [
+    "Fases",
+    "Estaciones",
+    "Mareas",
+    "Olas"
+   ],
+   "a": 0,
+   "e": "Las fases dependen de cuánta parte iluminada de la Luna vemos desde la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué perra viajó al espacio en 1957 en una nave soviética?",
+   "o": [
+    "Lassie",
+    "Rin Tin Tin",
+    "Laika",
+    "Pluto"
+   ],
+   "a": 2,
+   "e": "Laika fue el primer ser vivo en orbitar la Tierra a bordo del Sputnik 2.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la capa de aire que rodea la Tierra?",
+   "o": [
+    "Galaxia",
+    "Atmósfera",
+    "Cráter",
+    "Órbita"
+   ],
+   "a": 1,
+   "e": "La atmósfera nos permite respirar y nos protege del espacio.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se ponen los astronautas para salir de la nave?",
+   "o": [
+    "Un pijama",
+    "Un traje espacial",
+    "Un bañador",
+    "Un disfraz de pirata"
+   ],
+   "a": 1,
+   "e": "El traje espacial les da aire y los protege del frío y del calor.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué necesitan llevar los astronautas para respirar en el espacio?",
+   "o": [
+    "Una bufanda",
+    "Un paraguas",
+    "Un gorro de lana",
+    "Aire en el traje"
+   ],
+   "a": 3,
+   "e": "En el espacio no hay aire, así que lo llevan consigo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta se llama como la diosa romana del amor y brilla mucho en el cielo?",
+   "o": [
+    "Plutón",
+    "Venus",
+    "Urano",
+    "Saturno"
+   ],
+   "a": 1,
+   "e": "Venus brilla mucho al atardecer o al amanecer.",
+   "l": 0
+  },
+  {
+   "q": "¿De dónde viene la luz de la Luna?",
+   "o": [
+    "De una bombilla gigante",
+    "De las luciérnagas",
+    "Del fuego de un volcán",
+    "Del Sol, que la ilumina"
+   ],
+   "a": 3,
+   "e": "La Luna no tiene luz propia: refleja la luz del Sol.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas estrellas hay en el universo?",
+   "o": [
+    "Solo diez",
+    "Solo cinco",
+    "Exactamente cien",
+    "Muchísimas, millones de millones"
+   ],
+   "a": 3,
+   "e": "Hay un número enorme de estrellas, imposible de contar a ojo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sale cada mañana y nos da luz?",
+   "o": [
+    "Una estrella fugaz",
+    "La Luna",
+    "El Sol",
+    "Un cohete"
+   ],
+   "a": 2,
+   "e": "Cada mañana el Sol sale por el este.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el aparato con el que los astronautas llegaron a la Luna en 1969?",
+   "o": [
+    "Autobús",
+    "Nave espacial",
+    "Barco pirata",
+    "Globo de feria"
+   ],
+   "a": 1,
+   "e": "Una nave espacial lleva a los astronautas fuera de la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en el cielo cuando no es de día?",
+   "o": [
+    "Mariposas",
+    "Estrellas",
+    "Nubes de algodón",
+    "Barcos"
+   ],
+   "a": 1,
+   "e": "De noche se ven las estrellas y a veces la Luna.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es la Tierra vista desde el espacio?",
+   "o": [
+    "Roja y amarilla",
+    "Azul y verde con nubes blancas",
+    "Toda marrón",
+    "Toda gris"
+   ],
+   "a": 1,
+   "e": "Los océanos se ven azules y los continentes verdes y marrones.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el planeta que es azul y está muy lejos del Sol?",
+   "o": [
+    "Mercurio",
+    "Neptuno",
+    "Venus",
+    "Marte"
+   ],
+   "a": 1,
+   "e": "Neptuno es azul y es el planeta más lejano.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pasa cuando la Luna tapa al Sol por un rato?",
+   "o": [
+    "Un arcoíris",
+    "Una nevada",
+    "Un eclipse",
+    "Un terremoto"
+   ],
+   "a": 2,
+   "e": "Esto se llama eclipse solar y el cielo se oscurece.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la forma de cuando la Luna parece una uña?",
+   "o": [
+    "Luna creciente o menguante",
+    "Luna cuadrada",
+    "Luna de fuego",
+    "Luna de agua"
+   ],
+   "a": 0,
+   "e": "En esas fases solo vemos una franja de la Luna iluminada.",
+   "l": 0
+  }
+ ]
+}

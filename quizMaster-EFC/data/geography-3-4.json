@@ -1,0 +1,341 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Cuál es la capital de República Checa?",
+   "o": [
+    "Brno",
+    "Ostrava",
+    "Praga",
+    "Pilsen"
+   ],
+   "a": 2,
+   "e": "Praga es la capital checa.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estrecho separa Asia de América del Norte?",
+   "o": [
+    "El de Gibraltar",
+    "El estrecho de Bering",
+    "El de Magallanes",
+    "El de Mesina"
+   ],
+   "a": 1,
+   "e": "El estrecho de Bering une el Pacífico y el Ártico.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estrecho separa Europa de Asia en Estambul?",
+   "o": [
+    "El de Dover",
+    "El de Mesina",
+    "El de Ormuz",
+    "El Bósforo"
+   ],
+   "a": 3,
+   "e": "El Bósforo une el mar Negro con el de Mármara.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el lago más profundo del mundo?",
+   "o": [
+    "El Baikal",
+    "El Superior",
+    "El Titicaca",
+    "El Victoria"
+   ],
+   "a": 0,
+   "e": "El Baikal en Rusia supera los 1.600 m de profundidad.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué lago comparten Bolivia y Perú?",
+   "o": [
+    "El Maracaibo",
+    "El Titicaca",
+    "El Nicaragua",
+    "El Argentino"
+   ],
+   "a": 1,
+   "e": "El Titicaca se halla en los Andes.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la mayor isla del mundo?",
+   "o": [
+    "Madagascar",
+    "Borneo",
+    "Groenlandia",
+    "Nueva Guinea"
+   ],
+   "a": 2,
+   "e": "Groenlandia ronda los 2,1 millones de km².",
+   "l": 3
+  },
+  {
+   "q": "¿Qué isla se encuentra al sur de Italia y tiene el volcán Etna?",
+   "o": [
+    "Sicilia",
+    "Cerdeña",
+    "Córcega",
+    "Malta"
+   ],
+   "a": 0,
+   "e": "El Etna es un volcán activo en Sicilia.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país tiene una forma alargada y limita con los Andes y el Pacífico?",
+   "o": [
+    "Chile",
+    "Uruguay",
+    "Bolivia",
+    "Paraguay"
+   ],
+   "a": 0,
+   "e": "Chile mide más de 4.000 km de largo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país es el más poblado de Sudamérica?",
+   "o": [
+    "Argentina",
+    "Colombia",
+    "Brasil",
+    "Perú"
+   ],
+   "a": 2,
+   "e": "Brasil tiene más de 200 millones de habitantes.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país no tiene salida al mar y está en Sudamérica?",
+   "o": [
+    "Perú",
+    "Chile",
+    "Bolivia",
+    "Ecuador"
+   ],
+   "a": 2,
+   "e": "Bolivia y Paraguay son los dos países sudamericanos sin litoral.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país atraviesa la línea del ecuador y de ahí toma su nombre?",
+   "o": [
+    "Ecuador",
+    "Perú",
+    "Bolivia",
+    "Uruguay"
+   ],
+   "a": 0,
+   "e": "Ecuador toma su nombre de la línea ecuatorial.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ciudad de Italia se asienta sobre canales y lagunas?",
+   "o": [
+    "Verona",
+    "Génova",
+    "Bolonia",
+    "Venecia"
+   ],
+   "a": 3,
+   "e": "Venecia está construida sobre islotes en una laguna.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué clima predomina en el centro de España?",
+   "o": [
+    "Ecuatorial",
+    "Polar",
+    "Mediterráneo continentalizado",
+    "Tropical húmedo"
+   ],
+   "a": 2,
+   "e": "Veranos calurosos e inviernos fríos en la Meseta.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué clima tiene la costa cantábrica?",
+   "o": [
+    "Oceánico",
+    "Desértico",
+    "Polar",
+    "Ecuatorial"
+   ],
+   "a": 0,
+   "e": "Lluvias abundantes y temperaturas suaves.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué viento cálido y seco sopla desde el Sáhara hacia el Mediterráneo?",
+   "o": [
+    "Mistral",
+    "Tramontana",
+    "Siroco",
+    "Monzón"
+   ],
+   "a": 2,
+   "e": "El siroco procede del desierto del Sáhara.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué cordillera española se sitúa al sur de la Meseta y tiene el Mulhacén?",
+   "o": [
+    "Sierra Nevada",
+    "Pirineos",
+    "Cordillera Cantábrica",
+    "Sistema Ibérico"
+   ],
+   "a": 0,
+   "e": "El Mulhacén es el pico más alto de la península (3.479 m).",
+   "l": 3
+  },
+  {
+   "q": "¿Qué cadena montañosa separa Europa y Asia en Rusia?",
+   "o": [
+    "Los Alpes",
+    "Los Urales",
+    "Los Cárpatos",
+    "El Cáucaso"
+   ],
+   "a": 1,
+   "e": "Los Urales marcan el límite convencional entre ambos continentes.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué océano baña la costa este de África?",
+   "o": [
+    "El Atlántico",
+    "El Pacífico",
+    "El Ártico",
+    "El Índico"
+   ],
+   "a": 3,
+   "e": "El Índico baña la costa oriental africana.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué país está la ciudad de Tombuctú?",
+   "o": [
+    "Níger",
+    "Malí",
+    "Chad",
+    "Argelia"
+   ],
+   "a": 1,
+   "e": "Tombuctú es una antigua ciudad comercial del Sahel.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué país está la ciudad de Samarcanda?",
+   "o": [
+    "Uzbekistán",
+    "Kazajistán",
+    "Turkmenistán",
+    "Tayikistán"
+   ],
+   "a": 0,
+   "e": "Samarcanda fue un gran centro de la Ruta de la Seda.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué país se encuentra Petra?",
+   "o": [
+    "Israel",
+    "Siria",
+    "Líbano",
+    "Jordania"
+   ],
+   "a": 3,
+   "e": "Petra es una ciudad excavada en roca en Jordania.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué país se encuentra Angkor Wat?",
+   "o": [
+    "Tailandia",
+    "Vietnam",
+    "Laos",
+    "Camboya"
+   ],
+   "a": 3,
+   "e": "Angkor Wat es un gran templo en Camboya.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué país está el Taj Mahal?",
+   "o": [
+    "Pakistán",
+    "India",
+    "Nepal",
+    "Bangladés"
+   ],
+   "a": 1,
+   "e": "El Taj Mahal está en Agra.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué país está el monte Fuji?",
+   "o": [
+    "China",
+    "Corea",
+    "Japón",
+    "Filipinas"
+   ],
+   "a": 2,
+   "e": "El Fuji es el pico más alto de Japón.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué país está la ciudad de Tombuctú, famosa por sus manuscritos?",
+   "o": [
+    "Senegal",
+    "Mauritania",
+    "Níger",
+    "Malí"
+   ],
+   "a": 3,
+   "e": "Tombuctú conserva manuscritos históricos.",
+   "l": 3
+  },
+  {
+   "q": "¿De qué país es capital Abu Dabi?",
+   "o": [
+    "Catar",
+    "Kuwait",
+    "Omán",
+    "Emiratos Árabes Unidos"
+   ],
+   "a": 3,
+   "e": "Abu Dabi es la capital de los EAU, aunque Dubái es más conocida.",
+   "l": 3
+  },
+  {
+   "q": "¿De qué país es capital Doha?",
+   "o": [
+    "Baréin",
+    "Kuwait",
+    "Catar",
+    "Omán"
+   ],
+   "a": 2,
+   "e": "Doha es la capital de Catar.",
+   "l": 3
+  },
+  {
+   "q": "¿De qué país es capital Quito?",
+   "o": [
+    "Bolivia",
+    "Perú",
+    "Colombia",
+    "Ecuador"
+   ],
+   "a": 3,
+   "e": "Quito es la capital ecuatoriana.",
+   "l": 3
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "sports",
+ "items": [
+  {
+   "q": "¿Qué piloto ganó el campeonato de F1 de 2021 tras una polémica final?",
+   "o": [
+    "Lewis Hamilton",
+    "Sebastian Vettel",
+    "Fernando Alonso",
+    "Max Verstappen"
+   ],
+   "a": 3,
+   "e": "Verstappen ganó en Abu Dabi 2021.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué selección ganó la primera Copa del Mundo de fútbol en 1930?",
+   "o": [
+    "Uruguay",
+    "Argentina",
+    "Brasil",
+    "Italia"
+   ],
+   "a": 0,
+   "e": "Uruguay organizó y ganó el primer Mundial.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué selección ganó el Mundial de 1966 en casa?",
+   "o": [
+    "Alemania",
+    "Inglaterra",
+    "Brasil",
+    "Argentina"
+   ],
+   "a": 1,
+   "e": "Inglaterra ganó 4-2 a Alemania Federal.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué selección ganó el Mundial de 1970 con Pelé?",
+   "o": [
+    "Italia",
+    "Alemania",
+    "Brasil",
+    "Uruguay"
+   ],
+   "a": 2,
+   "e": "Brasil ganó 4-1 a Italia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué selección ganó la primera Eurocopa en 1960?",
+   "o": [
+    "La Unión Soviética",
+    "España",
+    "Yugoslavia",
+    "Francia"
+   ],
+   "a": 0,
+   "e": "La URSS ganó 2-1 a Yugoslavia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país organizó el Mundial de fútbol de 2002 junto a Corea del Sur?",
+   "o": [
+    "China",
+    "Japón",
+    "Tailandia",
+    "Australia"
+   ],
+   "a": 1,
+   "e": "Fue el primer Mundial en Asia y con dos sedes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué equipo ha ganado más Ligas españolas?",
+   "o": [
+    "Real Madrid",
+    "Barcelona",
+    "Atlético de Madrid",
+    "Athletic Club"
+   ],
+   "a": 0,
+   "e": "El Real Madrid ha ganado más Ligas.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién fue el máximo goleador histórico del Mundial hasta 2022?",
+   "o": [
+    "Pelé",
+    "Ronaldo Nazário",
+    "Gerd Müller",
+    "Miroslav Klose"
+   ],
+   "a": 3,
+   "e": "Klose marcó 16 goles en Mundiales.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué jugador ganó el Balón de Oro 2008 con el Manchester United?",
+   "o": [
+    "Lionel Messi",
+    "Kaká",
+    "Cristiano Ronaldo",
+    "Xavi Hernández"
+   ],
+   "a": 2,
+   "e": "Cristiano ganó el Balón de Oro en 2008.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ciudad acogió los Juegos Olímpicos de 2012?",
+   "o": [
+    "Atenas",
+    "Río de Janeiro",
+    "Londres",
+    "Pekín"
+   ],
+   "a": 2,
+   "e": "Londres 2012 fue la tercera vez que la ciudad los albergó.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ciudad acogió los Juegos Olímpicos de 2016?",
+   "o": [
+    "Londres",
+    "Tokio",
+    "Río de Janeiro",
+    "Pekín"
+   ],
+   "a": 2,
+   "e": "Fue la primera vez en Sudamérica.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ciudad acogió los Juegos Olímpicos de 2020, celebrados en 2021?",
+   "o": [
+    "Tokio",
+    "París",
+    "Los Ángeles",
+    "Pekín"
+   ],
+   "a": 0,
+   "e": "Se aplazaron por la pandemia.",
+   "l": 4
+  },
+  {
+   "q": "¿Dónde se celebraron los Juegos Olímpicos de 2024?",
+   "o": [
+    "Londres",
+    "Roma",
+    "París",
+    "Tokio"
+   ],
+   "a": 2,
+   "e": "París los albergó cien años después de 1924.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué ciudad nacieron los Juegos Olímpicos modernos en 1896?",
+   "o": [
+    "París",
+    "Londres",
+    "Atenas",
+    "Roma"
+   ],
+   "a": 2,
+   "e": "Los primeros Juegos de la era moderna fueron en Atenas.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién impulsó el renacimiento de los Juegos Olímpicos modernos?",
+   "o": [
+    "Pierre de Coubertin",
+    "Juan Antonio Samaranch",
+    "Avery Brundage",
+    "Thomas Bach"
+   ],
+   "a": 0,
+   "e": "Coubertin fundó el Comité Olímpico Internacional en 1894.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué español presidió el Comité Olímpico Internacional de 1980 a 2001?",
+   "o": [
+    "Alejandro Blanco",
+    "Juan Antonio Samaranch",
+    "Alfredo Di Stéfano",
+    "Santiago Bernabéu"
+   ],
+   "a": 1,
+   "e": "Samaranch presidió el COI durante 21 años.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué selección ganó la Eurocopa de 1992, sorprendiendo al mundo?",
+   "o": [
+    "Dinamarca",
+    "Alemania",
+    "Países Bajos",
+    "Suecia"
+   ],
+   "a": 0,
+   "e": "Dinamarca entró como sustituta de Yugoslavia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué selección ganó la Eurocopa de 2004?",
+   "o": [
+    "Portugal",
+    "Francia",
+    "Grecia",
+    "Italia"
+   ],
+   "a": 2,
+   "e": "Grecia venció 1-0 a Portugal.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pista de tierra batida acoge el Masters de Madrid?",
+   "o": [
+    "El Camp Nou",
+    "El Palau Sant Jordi",
+    "La Caja Mágica",
+    "El Wanda"
+   ],
+   "a": 2,
+   "e": "El Mutua Madrid Open se disputa en la Caja Mágica.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué selección ganó la Eurocopa 2024?",
+   "o": [
+    "Inglaterra",
+    "Francia",
+    "Alemania",
+    "España"
+   ],
+   "a": 3,
+   "e": "España ganó 2-1 a Inglaterra en Berlín.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el deporte nacional de Canadá en verano?",
+   "o": [
+    "Lacrosse",
+    "Béisbol",
+    "Fútbol",
+    "Críquet"
+   ],
+   "a": 0,
+   "e": "El lacrosse es el deporte nacional de verano de Canadá.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el deporte nacional de Canadá en invierno?",
+   "o": [
+    "Curling",
+    "Esquí",
+    "Patinaje",
+    "Hockey sobre hielo"
+   ],
+   "a": 3,
+   "e": "El hockey sobre hielo es el deporte nacional de invierno.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto mide la portería de fútbol reglamentaria?",
+   "o": [
+    "5 por 2 m",
+    "10 por 3 m",
+    "7,32 por 2,44 m",
+    "6 por 1,8 m"
+   ],
+   "a": 2,
+   "e": "La portería mide 7,32 m de ancho y 2,44 m de alto.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto debe medir el diámetro del aro de baloncesto?",
+   "o": [
+    "30 cm",
+    "60 cm",
+    "80 cm",
+    "45 cm"
+   ],
+   "a": 3,
+   "e": "El aro mide 45 cm de diámetro y está a 3,05 m del suelo.",
+   "l": 4
+  },
+  {
+   "q": "¿A qué altura está el aro de baloncesto?",
+   "o": [
+    "3,05 metros",
+    "2,5 metros",
+    "4 metros",
+    "2 metros"
+   ],
+   "a": 0,
+   "e": "El aro está a 3,05 m (10 pies).",
+   "l": 4
+  },
+  {
+   "q": "¿Qué músculo se ejercita principalmente al hacer sentadillas?",
+   "o": [
+    "Bíceps",
+    "Deltoides",
+    "Cuádriceps y glúteos",
+    "Dorsales"
+   ],
+   "a": 2,
+   "e": "Las sentadillas trabajan piernas y glúteos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué frecuencia cardíaca es habitual en reposo en un adulto sano?",
+   "o": [
+    "20 a 30",
+    "150 a 180",
+    "60 a 100 pulsaciones por minuto",
+    "200 a 220"
+   ],
+   "a": 2,
+   "e": "La frecuencia en reposo normal es de 60 a 100 lpm.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mineral perdemos al sudar y es importante reponer?",
+   "o": [
+    "Mercurio",
+    "Plomo",
+    "Sodio",
+    "Uranio"
+   ],
+   "a": 2,
+   "e": "El sudor contiene sales como el sodio.",
+   "l": 4
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Cómo termina el refrán «Más vale pájaro en mano...»?",
+   "o": [
+    "Que dos en el nido",
+    "Que un gato en casa",
+    "Que ciento volando",
+    "Que cielo despejado"
+   ],
+   "a": 2,
+   "e": "El refrán recomienda valorar lo seguro frente a lo incierto.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué órganos filtran la sangre y producen la orina?",
+   "o": [
+    "El bazo",
+    "El corazón",
+    "El intestino grueso",
+    "Los riñones"
+   ],
+   "a": 3,
+   "e": "Los riñones filtran la sangre y eliminan residuos.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién patentó el teléfono en 1876?",
+   "o": [
+    "Alexander Graham Bell",
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Guglielmo Marconi"
+   ],
+   "a": 0,
+   "e": "Bell patentó el teléfono en 1876.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué nutrientes aportan principalmente el pan, el arroz y la pasta?",
+   "o": [
+    "Grasas",
+    "Vitaminas",
+    "Hidratos de carbono",
+    "Proteínas"
+   ],
+   "a": 2,
+   "e": "Pan, arroz y pasta son ricos en hidratos de carbono.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal aparece junto a un madroño en el escudo de Madrid?",
+   "o": [
+    "Un oso",
+    "Un león",
+    "Un toro",
+    "Un águila"
+   ],
+   "a": 0,
+   "e": "El oso y el madroño son símbolos clásicos de Madrid.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué actor interpretó a Charlot, el vagabundo del cine mudo?",
+   "o": [
+    "Charles Chaplin",
+    "Buster Keaton",
+    "Harold Lloyd",
+    "Stan Laurel"
+   ],
+   "a": 0,
+   "e": "Chaplin creó y encarnó al personaje de Charlot.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué inventor desarrolló la bombilla incandescente comercial en 1879?",
+   "o": [
+    "Alexander Bell",
+    "Thomas Edison",
+    "James Watt",
+    "Samuel Morse"
+   ],
+   "a": 1,
+   "e": "Edison desarrolló una bombilla práctica y comercial en 1879.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento mide la temperatura corporal?",
+   "o": [
+    "El termómetro",
+    "El barómetro",
+    "El higrómetro",
+    "El anemómetro"
+   ],
+   "a": 0,
+   "e": "El termómetro mide la temperatura.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué invento presentaron los hermanos Lumière en 1895?",
+   "o": [
+    "La radio",
+    "La televisión",
+    "El cinematógrafo",
+    "El gramófono"
+   ],
+   "a": 2,
+   "e": "Los Lumière proyectaron el cinematógrafo en París en 1895.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento indica el norte con una aguja imantada?",
+   "o": [
+    "La brújula",
+    "El sextante",
+    "El astrolabio",
+    "El cronómetro"
+   ],
+   "a": 0,
+   "e": "La brújula señala el norte magnético.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué hace un sumiller?",
+   "o": [
+    "Cocina postres",
+    "Repara tuberías",
+    "Asesora sobre vinos",
+    "Pilota barcos"
+   ],
+   "a": 2,
+   "e": "El sumiller es el especialista en vinos de un restaurante.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo termina el refrán «Al mal tiempo...»?",
+   "o": [
+    "Buen paraguas",
+    "Buena cara",
+    "Mejor abrigo",
+    "Pocas prisas"
+   ],
+   "a": 1,
+   "e": "«Al mal tiempo, buena cara» aconseja afrontar las dificultades con ánimo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué ingredientes principales tiene la tortilla española?",
+   "o": [
+    "Huevos y patata",
+    "Arroz y pollo",
+    "Harina y levadura",
+    "Queso y jamón"
+   ],
+   "a": 0,
+   "e": "La tortilla española se hace con huevo y patata.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué símbolo químico tiene el oro?",
+   "o": [
+    "Ag",
+    "Au",
+    "Or",
+    "Go"
+   ],
+   "a": 1,
+   "e": "Au viene del latín aurum.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pintó el techo de la Capilla Sixtina?",
+   "o": [
+    "Rafael",
+    "Miguel Ángel",
+    "Leonardo da Vinci",
+    "Botticelli"
+   ],
+   "a": 1,
+   "e": "Miguel Ángel pintó los frescos del techo entre 1508 y 1512.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos jugadores de cada equipo juegan en el campo en un partido de fútbol?",
+   "o": [
+    "Nueve",
+    "Doce",
+    "Once",
+    "Diez"
+   ],
+   "a": 2,
+   "e": "Cada equipo juega con once jugadores.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué profesional realiza operaciones en un quirófano?",
+   "o": [
+    "El notario",
+    "El electricista",
+    "El contable",
+    "El cirujano"
+   ],
+   "a": 3,
+   "e": "El cirujano realiza operaciones quirúrgicas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico descubrió que las vacunas podían prevenir la viruela en 1796?",
+   "o": [
+    "Alexander Fleming",
+    "Marie Curie",
+    "Edward Jenner",
+    "Santiago Ramón y Cajal"
+   ],
+   "a": 2,
+   "e": "Jenner desarrolló la primera vacuna usando la viruela de las vacas.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el sistema de escritura de puntos en relieve para personas ciegas?",
+   "o": [
+    "Morse",
+    "Braille",
+    "Cirílico",
+    "Rúnico"
+   ],
+   "a": 1,
+   "e": "Louis Braille lo ideó en el siglo XIX.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico alemán inventó los rayos X que permitieron ver los huesos?",
+   "o": [
+    "Max Planck",
+    "Heinrich Hertz",
+    "Wilhelm Röntgen",
+    "Robert Koch"
+   ],
+   "a": 2,
+   "e": "Röntgen descubrió los rayos X en 1895.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién inventó el cinematógrafo junto a su hermano Auguste?",
+   "o": [
+    "Louis Lumière",
+    "Georges Méliès",
+    "Thomas Edison",
+    "Charles Pathé"
+   ],
+   "a": 0,
+   "e": "Los hermanos Lumière hicieron la primera proyección pública en 1895.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué famoso cineasta creó a Mickey Mouse?",
+   "o": [
+    "Max Fleischer",
+    "Walt Disney",
+    "Tex Avery",
+    "Walter Lantz"
+   ],
+   "a": 1,
+   "e": "Walt Disney creó a Mickey Mouse junto a Ub Iwerks en 1928.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento de viento de madera tiene una lengüeta simple y es típico del jazz?",
+   "o": [
+    "El saxofón",
+    "La trompeta",
+    "El trombón",
+    "La tuba"
+   ],
+   "a": 0,
+   "e": "El saxofón fue inventado por Adolphe Sax.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué se conmemora el 12 de octubre en España?",
+   "o": [
+    "La Fiesta Nacional",
+    "El día de la Constitución",
+    "El Año Nuevo",
+    "El día del Trabajo"
+   ],
+   "a": 0,
+   "e": "El 12 de octubre es la Fiesta Nacional de España.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué se celebra el 6 de diciembre en España?",
+   "o": [
+    "La Fiesta Nacional",
+    "El Día de la Constitución",
+    "La Asunción",
+    "San José"
+   ],
+   "a": 1,
+   "e": "El 6 de diciembre se conmemora la Constitución de 1978.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué profesional estudia la historia mediante restos materiales antiguos?",
+   "o": [
+    "Geólogo",
+    "Zoólogo",
+    "Arqueólogo",
+    "Meteorólogo"
+   ],
+   "a": 2,
+   "e": "El arqueólogo excava y analiza restos del pasado.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué plato valenciano se prepara con arroz, aceite, azafrán y verduras?",
+   "o": [
+    "El gazpacho",
+    "La fabada",
+    "El pulpo a feira",
+    "La paella"
+   ],
+   "a": 3,
+   "e": "La paella nació en la zona de la Albufera de Valencia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué producto básico lleva el gazpacho andaluz?",
+   "o": [
+    "Tomate",
+    "Judías blancas",
+    "Garbanzos",
+    "Arroz"
+   ],
+   "a": 0,
+   "e": "El gazpacho es una sopa fría de tomate y verduras.",
+   "l": 2
+  }
+ ]
+}

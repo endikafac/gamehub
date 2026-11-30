@@ -1,0 +1,341 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Quién compuso la «Novena Sinfonía», con el «Himno a la Alegría»?",
+   "o": [
+    "Wolfgang A. Mozart",
+    "Johann S. Bach",
+    "Ludwig van Beethoven",
+    "Franz Schubert"
+   ],
+   "a": 2,
+   "e": "Beethoven la compuso estando casi sordo, en 1824.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pintor español pintó «El Guernica»?",
+   "o": [
+    "Salvador Dalí",
+    "Pablo Picasso",
+    "Joan Miró",
+    "Diego Velázquez"
+   ],
+   "a": 1,
+   "e": "Picasso lo pintó en 1937.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué compositor escribió «La flauta mágica»?",
+   "o": [
+    "Verdi",
+    "Mozart",
+    "Wagner",
+    "Haydn"
+   ],
+   "a": 1,
+   "e": "Es una ópera de 1791.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la parte de una orquesta que incluye violines, violas y violonchelos?",
+   "o": [
+    "Viento madera",
+    "Viento metal",
+    "Percusión",
+    "Cuerda"
+   ],
+   "a": 3,
+   "e": "La cuerda frotada es el núcleo de la orquesta.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué famoso museo de Madrid exhibe «Las Meninas»?",
+   "o": [
+    "Museo Thyssen",
+    "Museo Reina Sofía",
+    "Museo del Prado",
+    "Museo Sorolla"
+   ],
+   "a": 2,
+   "e": "Las Meninas está en el Prado.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estilo artístico identifica a la catedral de Notre-Dame?",
+   "o": [
+    "Gótico",
+    "Románico",
+    "Barroco",
+    "Renacentista"
+   ],
+   "a": 0,
+   "e": "Notre-Dame de París es una obra maestra del gótico.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pintor holandés es famoso por «La ronda de noche»?",
+   "o": [
+    "Vermeer",
+    "Van Gogh",
+    "Rubens",
+    "Rembrandt"
+   ],
+   "a": 3,
+   "e": "Rembrandt la pintó en 1642.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué grupo británico tenía a Freddie Mercury como cantante?",
+   "o": [
+    "The Beatles",
+    "The Rolling Stones",
+    "Queen",
+    "Pink Floyd"
+   ],
+   "a": 2,
+   "e": "Queen lanzó «Bohemian Rhapsody» en 1975.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué director de cine dirigió «Tiburón» (1975)?",
+   "o": [
+    "George Lucas",
+    "Francis Ford Coppola",
+    "Steven Spielberg",
+    "Martin Scorsese"
+   ],
+   "a": 2,
+   "e": "Spielberg dirigió «Tiburón» a los 27 años.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué novela escribió Mary Shelley en 1818?",
+   "o": [
+    "Frankenstein",
+    "Drácula",
+    "La isla del tesoro",
+    "Jane Eyre"
+   ],
+   "a": 0,
+   "e": "La obra narra la creación de una criatura por el doctor Frankenstein.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué escultor creó «El pensador»?",
+   "o": [
+    "Auguste Rodin",
+    "Miguel Ángel",
+    "Donatello",
+    "Bernini"
+   ],
+   "a": 0,
+   "e": "Rodin lo concibió como parte de «La puerta del Infierno».",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pintor pintó «El grito»?",
+   "o": [
+    "Gustav Klimt",
+    "Edvard Munch",
+    "Egon Schiele",
+    "Paul Cézanne"
+   ],
+   "a": 1,
+   "e": "«El grito» es de 1893.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la danza argentina de pareja que Carlos Gardel hizo famosa?",
+   "o": [
+    "Vals",
+    "Samba",
+    "Tango",
+    "Salsa"
+   ],
+   "a": 2,
+   "e": "Gardel popularizó el tango en todo el mundo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pintor es el creador de «La persistencia de la memoria»?",
+   "o": [
+    "Joan Miró",
+    "Salvador Dalí",
+    "Pablo Picasso",
+    "Francisco de Goya"
+   ],
+   "a": 1,
+   "e": "Dalí pintó los relojes blandos en 1931.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué compositor ruso escribió «El lago de los cisnes»?",
+   "o": [
+    "Stravinski",
+    "Chaikovski",
+    "Rajmáninov",
+    "Músorgski"
+   ],
+   "a": 1,
+   "e": "El ballet se estrenó en 1877.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento de cuerda se toca con las dos manos y tiene forma de triángulo curvo?",
+   "o": [
+    "Arpa",
+    "Violín",
+    "Guitarra",
+    "Violonchelo"
+   ],
+   "a": 0,
+   "e": "El arpa se toca pulsando las cuerdas con los dedos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estilo pictórico se asocia a Claude Monet?",
+   "o": [
+    "Cubismo",
+    "Barroco",
+    "Impresionismo",
+    "Surrealismo"
+   ],
+   "a": 2,
+   "e": "Monet dio nombre al movimiento con «Impresión, sol naciente».",
+   "l": 2
+  },
+  {
+   "q": "¿Qué famoso monumento indio es un mausoleo de mármol blanco?",
+   "o": [
+    "Alhambra",
+    "Partenón",
+    "Coliseo",
+    "Taj Mahal"
+   ],
+   "a": 3,
+   "e": "Lo mandó construir Shah Jahan en memoria de su esposa.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué película de Disney tiene a una leona llamada Nala?",
+   "o": [
+    "Aladdín",
+    "La sirenita",
+    "El rey león",
+    "Mulán"
+   ],
+   "a": 2,
+   "e": "Nala es la amiga de Simba.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué película cuenta las aventuras de un ogro verde?",
+   "o": [
+    "Shrek",
+    "Toy Story",
+    "Los Increíbles",
+    "Cars"
+   ],
+   "a": 0,
+   "e": "Shrek se estrenó en 2001.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento típico de Escocia suena con una bolsa de aire?",
+   "o": [
+    "Oboe",
+    "Acordeón",
+    "Arpa celta",
+    "Gaita"
+   ],
+   "a": 3,
+   "e": "La gaita escocesa tiene una bolsa y varios tubos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué técnica de pintura usa pigmentos sobre yeso fresco?",
+   "o": [
+    "Acuarela",
+    "Fresco",
+    "Óleo",
+    "Pastel"
+   ],
+   "a": 1,
+   "e": "El fresco se pinta sobre una pared húmeda de yeso.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué baile originario de Cuba mezcla ritmos africanos y españoles?",
+   "o": [
+    "Vals",
+    "Polca",
+    "Mazurca",
+    "Son"
+   ],
+   "a": 3,
+   "e": "El son cubano es base de la salsa.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la ópera de Bizet que cuenta la historia de una gitana?",
+   "o": [
+    "Aida",
+    "Carmen",
+    "Tosca",
+    "La traviata"
+   ],
+   "a": 1,
+   "e": "Carmen se estrenó en París en 1875.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién compuso «Claro de luna», pieza para piano de 1890?",
+   "o": [
+    "Beethoven",
+    "Chopin",
+    "Liszt",
+    "Claude Debussy"
+   ],
+   "a": 3,
+   "e": "Debussy la incluyó en su «Suite bergamasque».",
+   "l": 2
+  },
+  {
+   "q": "¿Qué escultor español hizo «El Cristo yacente»?",
+   "o": [
+    "Gregorio Fernández",
+    "Alonso Berruguete",
+    "Juan de Juni",
+    "Pedro de Mena"
+   ],
+   "a": 0,
+   "e": "Es un destacado imaginero barroco de Valladolid.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué famoso pintor impresionista pintó «Los nenúfares»?",
+   "o": [
+    "Pierre-Auguste Renoir",
+    "Edgar Degas",
+    "Camille Pissarro",
+    "Claude Monet"
+   ],
+   "a": 3,
+   "e": "Monet pintó series en su jardín de Giverny.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué director rodó «La guerra de las galaxias» (1977)?",
+   "o": [
+    "Steven Spielberg",
+    "George Lucas",
+    "Ridley Scott",
+    "James Cameron"
+   ],
+   "a": 1,
+   "e": "Lucas creó la saga en 1977.",
+   "l": 2
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Qué vitamina se sintetiza en la piel con la exposición al sol?",
+   "o": [
+    "Vitamina C",
+    "Vitamina D",
+    "Vitamina K",
+    "Vitamina B12"
+   ],
+   "a": 1,
+   "e": "La vitamina D ayuda a absorber el calcio y a mantener los huesos fuertes.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mineral es clave para la salud de los huesos?",
+   "o": [
+    "Calcio",
+    "Yodo",
+    "Cobre",
+    "Potasio"
+   ],
+   "a": 0,
+   "e": "El calcio es el principal componente mineral de huesos y dientes.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué enfermedad ósea hace que los huesos se vuelvan frágiles con la edad?",
+   "o": [
+    "Artritis reumatoide aguda",
+    "Gripe",
+    "Anemia",
+    "Osteoporosis"
+   ],
+   "a": 3,
+   "e": "La osteoporosis reduce la densidad ósea y aumenta el riesgo de fracturas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué órgano del cuerpo filtra la sangre y produce la orina?",
+   "o": [
+    "El hígado",
+    "El bazo",
+    "El riñón",
+    "El corazón"
+   ],
+   "a": 2,
+   "e": "Los riñones eliminan desechos y regulan el agua del cuerpo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué medida se toma con un tensiómetro?",
+   "o": [
+    "La glucosa",
+    "La temperatura",
+    "El peso",
+    "La presión arterial"
+   ],
+   "a": 3,
+   "e": "El tensiómetro mide la fuerza de la sangre sobre las paredes de las arterias.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico creó la primera vacuna, la de la viruela?",
+   "o": [
+    "Alexander Fleming",
+    "Robert Koch",
+    "Santiago Ramón y Cajal",
+    "Edward Jenner"
+   ],
+   "a": 3,
+   "e": "Jenner usó la viruela vacuna en 1796 para proteger frente a la viruela humana.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué español ganó el Premio Nobel de Medicina en 1906 por estudiar las neuronas?",
+   "o": [
+    "Severo Ochoa",
+    "Santiago Ramón y Cajal",
+    "Gregorio Marañón",
+    "Carlos Jiménez Díaz"
+   ],
+   "a": 1,
+   "e": "Ramón y Cajal describió la neurona como unidad del sistema nervioso.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué español ganó el Nobel de Medicina en 1959 por sintetizar ARN?",
+   "o": [
+    "Santiago Ramón y Cajal",
+    "Jacinto Benavente",
+    "Severo Ochoa",
+    "Federico García Lorca"
+   ],
+   "a": 2,
+   "e": "Ochoa compartió el premio con Arthur Kornberg.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato inventado en el siglo XX permite ver el interior del cuerpo con ondas de sonido?",
+   "o": [
+    "El telescopio",
+    "El microscopio óptico",
+    "El ecógrafo",
+    "El barómetro"
+   ],
+   "a": 2,
+   "e": "La ecografía usa ultrasonidos y es inocua para ver órganos y fetos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué inventó Wilhelm Röntgen en 1895 que permitió ver los huesos?",
+   "o": [
+    "Los rayos X",
+    "El electrocardiograma",
+    "La resonancia magnética",
+    "El láser"
+   ],
+   "a": 0,
+   "e": "Los rayos X atraviesan los tejidos blandos y se detienen en los huesos.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántas calorías o energía aporta aproximadamente un gramo de grasa?",
+   "o": [
+    "4 kilocalorías",
+    "1 kilocaloría",
+    "20 kilocalorías",
+    "9 kilocalorías"
+   ],
+   "a": 3,
+   "e": "La grasa aporta unas 9 kcal por gramo, más del doble que hidratos y proteínas.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama la pérdida de audición ligada a la edad?",
+   "o": [
+    "Presbiacusia",
+    "Presbicia",
+    "Catarata",
+    "Vértigo"
+   ],
+   "a": 0,
+   "e": "La presbiacusia aparece por el desgaste de las células sensoriales del oído interno.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama la pérdida de visión cercana asociada a la edad?",
+   "o": [
+    "Presbicia",
+    "Miopía",
+    "Daltonismo",
+    "Astigmatismo"
+   ],
+   "a": 0,
+   "e": "La presbicia o vista cansada aparece porque el cristalino pierde flexibilidad.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué opacidad del cristalino del ojo es común en personas mayores?",
+   "o": [
+    "Glaucoma",
+    "Catarata",
+    "Conjuntivitis",
+    "Orzuelo"
+   ],
+   "a": 1,
+   "e": "La catarata se trata con una operación sencilla y muy eficaz.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué gas esencial para vivir forma aproximadamente el 21 por ciento del aire?",
+   "o": [
+    "Nitrógeno",
+    "Oxígeno",
+    "Hidrógeno",
+    "Helio"
+   ],
+   "a": 1,
+   "e": "El nitrógeno es el 78 por ciento y el oxígeno el 21 por ciento aproximado.",
+   "l": 5
+  },
+  {
+   "q": "¿Para qué sirve el jabón al lavarse las manos?",
+   "o": [
+    "Arrastra la grasa y los microbios",
+    "Calienta las manos",
+    "Cura todas las enfermedades",
+    "Hace desaparecer el agua"
+   ],
+   "a": 0,
+   "e": "El jabón disuelve la grasa de la piel y ayuda a eliminar los gérmenes.",
+   "l": 5
+  },
+  {
+   "q": "¿A qué temperatura corporal se considera que hay fiebre en un adulto?",
+   "o": [
+    "36,5 °C",
+    "Por encima de unos 38 °C",
+    "35 °C",
+    "37 °C exactos"
+   ],
+   "a": 1,
+   "e": "Una temperatura de 38 °C o más suele considerarse fiebre.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué es una proteína, desde el punto de vista químico?",
+   "o": [
+    "Una cadena de azúcares",
+    "Una cadena de aminoácidos",
+    "Un tipo de grasa",
+    "Una sal mineral"
+   ],
+   "a": 1,
+   "e": "Las proteínas son largas cadenas de aminoácidos con funciones vitales.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué inventó Alexander Graham Bell en 1876?",
+   "o": [
+    "La radio",
+    "La televisión",
+    "El teléfono",
+    "El microondas"
+   ],
+   "a": 2,
+   "e": "Bell patentó el teléfono en 1876.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué invento de 1928 permitió combatir infecciones bacterianas gracias a un moho?",
+   "o": [
+    "La anestesia",
+    "El marcapasos",
+    "La vacuna de la gripe",
+    "Los antibióticos"
+   ],
+   "a": 3,
+   "e": "La penicilina procede del moho Penicillium.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué invento de Marconi permitió enviar señales sin cables?",
+   "o": [
+    "El teléfono fijo",
+    "El telégrafo con cables",
+    "La radio",
+    "La imprenta"
+   ],
+   "a": 2,
+   "e": "Marconi desarrolló la telegrafía sin hilos a finales del siglo XIX.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué electrodoméstico calienta alimentos mediante ondas electromagnéticas?",
+   "o": [
+    "El microondas",
+    "El frigorífico",
+    "La lavadora",
+    "La tostadora"
+   ],
+   "a": 0,
+   "e": "El microondas agita las moléculas de agua de los alimentos y los calienta.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico demostró que los microbios causan enfermedades y creó la pasteurización?",
+   "o": [
+    "Isaac Newton",
+    "Galileo Galilei",
+    "Nikola Tesla",
+    "Louis Pasteur"
+   ],
+   "a": 3,
+   "e": "Pasteur desarrolló el calentamiento moderado para eliminar microbios en leche y otros líquidos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mide el termómetro clínico habitual?",
+   "o": [
+    "La temperatura corporal",
+    "La presión arterial",
+    "El azúcar en sangre",
+    "La altura"
+   ],
+   "a": 0,
+   "e": "El termómetro clínico indica si hay fiebre.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué elemento se añade a la sal de mesa para prevenir el bocio?",
+   "o": [
+    "Hierro",
+    "Flúor",
+    "Yodo",
+    "Calcio"
+   ],
+   "a": 2,
+   "e": "El yodo es necesario para que la tiroides produzca sus hormonas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico descubrió los rayos X?",
+   "o": [
+    "Wilhelm Röntgen",
+    "Marie Curie",
+    "Thomas Edison",
+    "Alexander Fleming"
+   ],
+   "a": 0,
+   "e": "Röntgen los descubrió en 1895 y ganó el primer Nobel de Física.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico inventó el primer termómetro de mercurio usado en la práctica, con una escala que lleva su nombre?",
+   "o": [
+    "Anders Celsius",
+    "Daniel Fahrenheit",
+    "Lord Kelvin",
+    "Galileo"
+   ],
+   "a": 1,
+   "e": "Fahrenheit desarrolló la escala en el siglo XVIII.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es la temperatura normal del cuerpo humano aproximadamente?",
+   "o": [
+    "30 grados Celsius",
+    "36 a 37 grados Celsius",
+    "40 grados Celsius",
+    "45 grados Celsius"
+   ],
+   "a": 1,
+   "e": "Alrededor de 36,5 °C en reposo.",
+   "l": 5
+  }
+ ]
+}

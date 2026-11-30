@@ -1,0 +1,341 @@
+{
+ "cat": "sports",
+ "items": [
+  {
+   "q": "¿Cuántos jugadores juegan en un equipo de fútbol dentro del campo?",
+   "o": [
+    "Siete",
+    "Nueve",
+    "Quince",
+    "Once"
+   ],
+   "a": 3,
+   "e": "Cada equipo alinea once jugadores.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto dura un partido de fútbol profesional?",
+   "o": [
+    "60 minutos",
+    "90 minutos",
+    "45 minutos",
+    "120 minutos"
+   ],
+   "a": 1,
+   "e": "Se juegan dos tiempos de 45 minutos.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué deporte se utiliza una canasta?",
+   "o": [
+    "Voleibol",
+    "Baloncesto",
+    "Fútbol",
+    "Rugby"
+   ],
+   "a": 1,
+   "e": "En baloncesto se encesta en un aro con red.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos sets se necesitan ganar para vencer un partido de voleibol clásico a cinco sets?",
+   "o": [
+    "Tres",
+    "Dos",
+    "Cuatro",
+    "Cinco"
+   ],
+   "a": 0,
+   "e": "El voleibol se juega al mejor de cinco, o sea, tres sets ganados.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué deporte se juega con un bate y una pequeña pelota y es muy popular en EE. UU.?",
+   "o": [
+    "Críquet",
+    "Golf",
+    "Fútbol",
+    "Béisbol"
+   ],
+   "a": 3,
+   "e": "El béisbol es muy popular en Estados Unidos.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué deporte hay saque, red y sets?",
+   "o": [
+    "Tenis",
+    "Fútbol",
+    "Natación",
+    "Ciclismo"
+   ],
+   "a": 0,
+   "e": "El tenis se juega en sets con una red central.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué estilo de natación se hace boca abajo, con brazos alternos?",
+   "o": [
+    "Mariposa",
+    "Espalda",
+    "Braza",
+    "Crol"
+   ],
+   "a": 3,
+   "e": "El crol se nada con brazadas alternas.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué deporte se hacen saltos con una pértiga?",
+   "o": [
+    "Natación",
+    "Atletismo",
+    "Judo",
+    "Boxeo"
+   ],
+   "a": 1,
+   "e": "El salto con pértiga es una prueba de atletismo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué prueba atlética tiene vallas?",
+   "o": [
+    "La maratón",
+    "Los 110 metros vallas",
+    "El lanzamiento de jabalina",
+    "El salto de longitud"
+   ],
+   "a": 1,
+   "e": "Los vallistas saltan obstáculos mientras corren.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos jugadores hay en un equipo de voleibol en pista?",
+   "o": [
+    "Cinco",
+    "Siete",
+    "Nueve",
+    "Seis"
+   ],
+   "a": 3,
+   "e": "Un equipo de voleibol tiene seis jugadores en pista.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué deporte se juega en un campo con hoyos y bastones?",
+   "o": [
+    "Golf",
+    "Hockey",
+    "Tenis",
+    "Béisbol"
+   ],
+   "a": 0,
+   "e": "En golf se llevan palos para meter la bola en hoyos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué deporte olímpico usa un arco y flechas?",
+   "o": [
+    "Tiro con arco",
+    "Esgrima",
+    "Remo",
+    "Halterofilia"
+   ],
+   "a": 0,
+   "e": "Se dispara a una diana con arco y flechas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué deporte se juega sobre hielo con un disco y palos?",
+   "o": [
+    "Curling",
+    "Patinaje artístico",
+    "Esquí",
+    "Hockey sobre hielo"
+   ],
+   "a": 3,
+   "e": "Se juega con un disco llamado puck.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país organiza la competición ciclista del Tour?",
+   "o": [
+    "España",
+    "Italia",
+    "Bélgica",
+    "Francia"
+   ],
+   "a": 3,
+   "e": "El Tour de Francia se disputa cada julio.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué color tiene el maillot del líder del Tour de Francia?",
+   "o": [
+    "Rojo",
+    "Verde",
+    "Rosa",
+    "Amarillo"
+   ],
+   "a": 3,
+   "e": "El líder del Tour viste de amarillo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos jugadores tiene un equipo de balonmano en pista contando al portero?",
+   "o": [
+    "Siete",
+    "Cinco",
+    "Once",
+    "Nueve"
+   ],
+   "a": 0,
+   "e": "Un equipo de balonmano tiene seis jugadores y un portero.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué deporte combina natación, ciclismo y carrera?",
+   "o": [
+    "Triatlón",
+    "Biatlón",
+    "Pentatlón",
+    "Decatlón"
+   ],
+   "a": 0,
+   "e": "El triatlón combina las tres disciplinas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué deporte oriental se practica con kimono y es de origen japonés?",
+   "o": [
+    "Taekwondo coreano",
+    "Kung-fu",
+    "Muay thai",
+    "Judo"
+   ],
+   "a": 3,
+   "e": "El judo nació en Japón en 1882.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento mide el tiempo en las carreras?",
+   "o": [
+    "La brújula",
+    "La balanza",
+    "El cronómetro",
+    "El termómetro"
+   ],
+   "a": 2,
+   "e": "El cronómetro mide tiempos con precisión.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos anillos tiene el símbolo olímpico?",
+   "o": [
+    "Cinco",
+    "Cuatro",
+    "Seis",
+    "Siete"
+   ],
+   "a": 0,
+   "e": "Los cinco anillos representan los continentes.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ciudad acogió los Juegos Olímpicos de 1992?",
+   "o": [
+    "Madrid",
+    "Barcelona",
+    "Sevilla",
+    "Valencia"
+   ],
+   "a": 1,
+   "e": "Barcelona fue sede en 1992.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país inventó el fútbol moderno?",
+   "o": [
+    "Brasil",
+    "Italia",
+    "España",
+    "Inglaterra"
+   ],
+   "a": 3,
+   "e": "Las reglas modernas se fijaron en Inglaterra en 1863.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país inventó el baloncesto?",
+   "o": [
+    "Canadá",
+    "Estados Unidos",
+    "Reino Unido",
+    "Francia"
+   ],
+   "a": 1,
+   "e": "James Naismith lo inventó en 1891.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué deporte se juega con un tablero de 64 casillas?",
+   "o": [
+    "Parchís",
+    "Ajedrez",
+    "Dominó",
+    "Bingo"
+   ],
+   "a": 1,
+   "e": "El ajedrez se juega en un tablero de 8x8.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué número de camiseta suele llevar el portero titular?",
+   "o": [
+    "El 9",
+    "El 7",
+    "El 1",
+    "El 10"
+   ],
+   "a": 2,
+   "e": "Tradicionalmente el portero lleva el 1.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace un árbitro de fútbol cuando señala penalti?",
+   "o": [
+    "Cambia de equipo",
+    "Señala el punto de penalti",
+    "Para el reloj una hora",
+    "Expulsa al público"
+   ],
+   "a": 1,
+   "e": "El penalti se lanza desde 11 metros.",
+   "l": 1
+  },
+  {
+   "q": "¿A cuántos metros se lanza un penalti?",
+   "o": [
+    "5 metros",
+    "20 metros",
+    "30 metros",
+    "11 metros"
+   ],
+   "a": 3,
+   "e": "El punto de penalti está a 11 metros de la portería.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué deporte es tradicional del País Vasco y consiste en golpear una pelota contra un frontón?",
+   "o": [
+    "El curling",
+    "La pelota vasca",
+    "El críquet",
+    "El lacrosse"
+   ],
+   "a": 1,
+   "e": "La pelota vasca se juega en un frontón.",
+   "l": 1
+  }
+ ]
+}

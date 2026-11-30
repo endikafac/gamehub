@@ -1,0 +1,341 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿Qué dinastía reinó en China hasta 1912?",
+   "o": [
+    "Qing",
+    "Han",
+    "Ming",
+    "Tang"
+   ],
+   "a": 0,
+   "e": "La dinastía Qing cayó con la revolución de 1911-1912.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué rey visigodo se convirtió al catolicismo en 589?",
+   "o": [
+    "Rodrigo",
+    "Recaredo",
+    "Leovigildo",
+    "Wamba"
+   ],
+   "a": 1,
+   "e": "Recaredo abjuró del arrianismo en el III Concilio de Toledo.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué año se produjo la batalla de Covadonga?",
+   "o": [
+    "711",
+    "722",
+    "1085",
+    "1212"
+   ],
+   "a": 1,
+   "e": "Se suele fechar hacia el año 722.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué batalla de 1212 fue clave en la Reconquista?",
+   "o": [
+    "Guadalete",
+    "Las Navas de Tolosa",
+    "Clavijo",
+    "Sagrajas"
+   ],
+   "a": 1,
+   "e": "Las Navas de Tolosa supuso un gran triunfo cristiano.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué rey firmó el Edicto de Granada de 1492?",
+   "o": [
+    "Alfonso XI",
+    "Pedro I",
+    "Carlos III",
+    "Fernando II de Aragón y la reina Isabel"
+   ],
+   "a": 3,
+   "e": "Los Reyes Católicos decretaron la expulsión de los judíos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué privado de Felipe III y IV, el conde-duque, tuvo gran influencia?",
+   "o": [
+    "El duque de Alba",
+    "El conde-duque de Olivares",
+    "El marqués de la Ensenada",
+    "El conde de Floridablanca"
+   ],
+   "a": 1,
+   "e": "Olivares fue valido de Felipe IV.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué año se firmó la Paz de Westfalia?",
+   "o": [
+    "1648",
+    "1713",
+    "1815",
+    "1492"
+   ],
+   "a": 0,
+   "e": "Puso fin a la Guerra de los Treinta Años.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tratado puso fin a la Guerra de Sucesión española?",
+   "o": [
+    "Versalles",
+    "Utrecht",
+    "Tordesillas",
+    "Viena"
+   ],
+   "a": 1,
+   "e": "La paz de Utrecht de 1713 reconoció a Felipe V.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué rey ilustrado reformó Madrid en el siglo XVIII?",
+   "o": [
+    "Carlos III",
+    "Carlos II",
+    "Fernando VI",
+    "Felipe III"
+   ],
+   "a": 0,
+   "e": "Carlos III impulsó mejoras urbanas y reformas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hecho ocurrió el 2 de mayo de 1808 en Madrid?",
+   "o": [
+    "La proclamación de la República",
+    "Un levantamiento contra los franceses",
+    "La firma de la Constitución",
+    "La coronación de Isabel II"
+   ],
+   "a": 1,
+   "e": "El pueblo madrileño se alzó contra las tropas napoleónicas.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién fue el último rey de la Corona de Aragón y Castilla de la casa de Habsburgo en España?",
+   "o": [
+    "Carlos II",
+    "Felipe IV",
+    "Felipe III",
+    "Carlos I"
+   ],
+   "a": 0,
+   "e": "Carlos II murió en 1700 sin descendencia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué reina española del siglo XIX reinó tras Fernando VII?",
+   "o": [
+    "Victoria Eugenia",
+    "Isabel de Farnesio",
+    "Isabel II",
+    "María Cristina de Habsburgo"
+   ],
+   "a": 2,
+   "e": "Isabel II reinó de 1833 a 1868.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué desastre de 1898 hizo que España perdiera Cuba, Puerto Rico y Filipinas?",
+   "o": [
+    "La guerra con Estados Unidos",
+    "La guerra de África",
+    "La Guerra Carlista",
+    "La crisis del petróleo"
+   ],
+   "a": 0,
+   "e": "Se firmó el Tratado de París.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué acontecimiento internacional se celebró en Barcelona y Sevilla en 1992?",
+   "o": [
+    "Mundial de fútbol",
+    "Cumbre del G7",
+    "Juegos Olímpicos y Expo",
+    "Exposición Colonial"
+   ],
+   "a": 2,
+   "e": "Barcelona acogió los Juegos y Sevilla la Expo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué constitución española se aprobó por referéndum el 6 de diciembre de 1978?",
+   "o": [
+    "La Constitución de 1978",
+    "La de 1812",
+    "La de 1931",
+    "La de 1876"
+   ],
+   "a": 0,
+   "e": "Fue aprobada por amplia mayoría.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién ocupó el cargo de Presidente del Gobierno de España tras el intento de golpe del 23-F?",
+   "o": [
+    "Felipe González",
+    "José María Aznar",
+    "Leopoldo Calvo-Sotelo",
+    "Adolfo Suárez"
+   ],
+   "a": 2,
+   "e": "Calvo-Sotelo fue investido durante el asalto al Congreso.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué reina egipcia gobernó como faraón y construyó su templo en Deir el-Bahari?",
+   "o": [
+    "Nefertiti",
+    "Hatshepsut",
+    "Cleopatra",
+    "Nefertari"
+   ],
+   "a": 1,
+   "e": "Hatshepsut reinó en el siglo XV a. C.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué civilización construyó Petra, ciudad excavada en la roca?",
+   "o": [
+    "Los hititas",
+    "Los nabateos",
+    "Los fenicios",
+    "Los persas"
+   ],
+   "a": 1,
+   "e": "Petra fue capital de los nabateos, en la actual Jordania.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué imperio fundó Gengis Kan?",
+   "o": [
+    "El otomano",
+    "El persa",
+    "El mongol",
+    "El mogol"
+   ],
+   "a": 2,
+   "e": "Gengis Kan unificó las tribus mongolas en 1206.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué texto babilónico, de Hammurabi, es uno de los primeros códigos legales?",
+   "o": [
+    "El Código Civil",
+    "La Carta Magna",
+    "El Código de Hammurabi",
+    "La Torá"
+   ],
+   "a": 2,
+   "e": "Se grabó en una estela hacia el 1750 a. C.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué filósofo escribió «La República»?",
+   "o": [
+    "Aristóteles",
+    "Platón",
+    "Epicuro",
+    "Heráclito"
+   ],
+   "a": 1,
+   "e": "Platón describe una ciudad ideal.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué general ateniense venció a los persas en Maratón en el 490 a. C.?",
+   "o": [
+    "Leónidas",
+    "Temístocles",
+    "Milcíades",
+    "Pericles"
+   ],
+   "a": 2,
+   "e": "Milcíades lideró a los atenienses en Maratón.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué rey espartano murió defendiendo las Termópilas?",
+   "o": [
+    "Pericles",
+    "Agamenón",
+    "Filipo",
+    "Leónidas"
+   ],
+   "a": 3,
+   "e": "Leónidas resistió a los persas en el 480 a. C.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué emperador romano promulgó el Edicto de Milán permitiendo el cristianismo?",
+   "o": [
+    "Nerón",
+    "Constantino",
+    "Diocleciano",
+    "Vespasiano"
+   ],
+   "a": 1,
+   "e": "El edicto se promulgó en el 313.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ciudad fue destruida por la erupción del Vesubio en el 79 d. C.?",
+   "o": [
+    "Pompeya",
+    "Atenas",
+    "Cartago",
+    "Esparta"
+   ],
+   "a": 0,
+   "e": "Pompeya quedó sepultada bajo cenizas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pensador alemán publicó «El capital»?",
+   "o": [
+    "Karl Marx",
+    "Friedrich Engels solo",
+    "Hegel",
+    "Nietzsche"
+   ],
+   "a": 0,
+   "e": "Marx publicó el primer volumen en 1867.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué naturalista publicó «El origen de las especies» en 1859?",
+   "o": [
+    "Charles Darwin",
+    "Gregor Mendel",
+    "Carl Linneo",
+    "Alfred Wallace"
+   ],
+   "a": 0,
+   "e": "Darwin expuso la selección natural.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué político fundó el Imperio alemán en 1871 como canciller?",
+   "o": [
+    "Konrad Adenauer",
+    "Otto von Bismarck",
+    "Helmut Kohl",
+    "Paul von Hindenburg"
+   ],
+   "a": 1,
+   "e": "Bismarck unificó Alemania bajo Prusia.",
+   "l": 4
+  }
+ ]
+}

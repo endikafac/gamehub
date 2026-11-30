@@ -1,0 +1,341 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué es un archivo?",
+   "o": [
+    "Una pieza de un coche",
+    "Un tipo de cable",
+    "Una parte del teclado",
+    "Información guardada en un ordenador"
+   ],
+   "a": 3,
+   "e": "Los documentos, fotos y vídeos son archivos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace la memoria de un ordenador?",
+   "o": [
+    "Corta cosas",
+    "Da luz",
+    "Lava la ropa",
+    "Guarda datos"
+   ],
+   "a": 3,
+   "e": "La memoria almacena información, temporal o permanentemente.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es el «cerebro» de un ordenador?",
+   "o": [
+    "El teclado",
+    "El cable",
+    "El procesador",
+    "El altavoz"
+   ],
+   "a": 2,
+   "e": "La CPU ejecuta las instrucciones de los programas.",
+   "l": 1
+  },
+  {
+   "q": "¿Para qué sirve un buscador como Google?",
+   "o": [
+    "Para cocinar",
+    "Para pesar cosas",
+    "Para planchar",
+    "Para encontrar información en internet"
+   ],
+   "a": 3,
+   "e": "Un buscador muestra páginas relacionadas con lo que escribes.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una impresora?",
+   "o": [
+    "Una máquina que pasa documentos al papel",
+    "Un aparato que da luz",
+    "Un tipo de ratón",
+    "Un tipo de altavoz"
+   ],
+   "a": 0,
+   "e": "La impresora imprime textos e imágenes.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué significa Wi-Fi, en términos sencillos?",
+   "o": [
+    "Un tipo de cable",
+    "Un enchufe",
+    "Un videojuego",
+    "Conexión inalámbrica a internet"
+   ],
+   "a": 3,
+   "e": "El Wi-Fi permite conectar dispositivos sin cables.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién inventó la bombilla eléctrica práctica en 1879?",
+   "o": [
+    "Thomas Edison",
+    "Albert Einstein",
+    "Isaac Newton",
+    "Marie Curie"
+   ],
+   "a": 0,
+   "e": "Edison desarrolló una bombilla duradera y comercial.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué inventaron los hermanos Wright?",
+   "o": [
+    "El submarino",
+    "El automóvil",
+    "El avión",
+    "El tren"
+   ],
+   "a": 2,
+   "e": "En 1903 realizaron el primer vuelo con motor.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué inventó Johannes Gutenberg alrededor de 1450?",
+   "o": [
+    "El ordenador",
+    "El teléfono",
+    "La radio",
+    "La imprenta de tipos móviles"
+   ],
+   "a": 3,
+   "e": "La imprenta permitió producir libros en gran cantidad.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una app?",
+   "o": [
+    "Un programa para móviles y tabletas",
+    "Un tipo de cable",
+    "Una batería",
+    "Un enchufe"
+   ],
+   "a": 0,
+   "e": "App es la abreviatura de aplicación.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace el botón de apagado de un ordenador?",
+   "o": [
+    "Hace fotos",
+    "Sube el volumen",
+    "Apaga el equipo",
+    "Imprime"
+   ],
+   "a": 2,
+   "e": "Hay que apagar correctamente para no perder datos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es el «copia y pega»?",
+   "o": [
+    "Borrar un archivo",
+    "Duplicar algo de un lugar y ponerlo en otro",
+    "Apagar el ordenador",
+    "Cambiar de pantalla"
+   ],
+   "a": 1,
+   "e": "Se hace con Ctrl+C y Ctrl+V.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué vehículo usa el motor de combustión interna?",
+   "o": [
+    "Una bicicleta",
+    "Un patinete sin motor",
+    "Un barco de vela",
+    "Un coche de gasolina"
+   ],
+   "a": 3,
+   "e": "Los coches clásicos queman gasolina o diésel.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué máquina sirve para tejer ropa en las fábricas?",
+   "o": [
+    "La lavadora",
+    "El microondas",
+    "El telar",
+    "La tostadora"
+   ],
+   "a": 2,
+   "e": "El telar entrelaza hilos para formar tela.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace un panel solar?",
+   "o": [
+    "Convierte la luz del sol en electricidad",
+    "Calienta pan",
+    "Lava ropa",
+    "Enfría bebidas"
+   ],
+   "a": 0,
+   "e": "Los paneles fotovoltaicos producen corriente eléctrica.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mide un velocímetro de coche?",
+   "o": [
+    "La temperatura exterior",
+    "El peso",
+    "La distancia al Sol",
+    "La velocidad"
+   ],
+   "a": 3,
+   "e": "El velocímetro indica los kilómetros por hora.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace un GPS?",
+   "o": [
+    "Lava platos",
+    "Dice dónde estás y cómo llegar a un lugar",
+    "Hace pan",
+    "Corta el césped"
+   ],
+   "a": 1,
+   "e": "El GPS usa satélites para localizar la posición.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tecnología hace que los coches eléctricos funcionen?",
+   "o": [
+    "Un caballo",
+    "Un molino de agua",
+    "Una vela",
+    "Una batería y un motor eléctrico"
+   ],
+   "a": 3,
+   "e": "Los coches eléctricos no queman gasolina.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tecla se usa para borrar la letra anterior?",
+   "o": [
+    "Enter",
+    "Escape",
+    "Retroceso",
+    "Mayúsculas"
+   ],
+   "a": 2,
+   "e": "La tecla de retroceso borra hacia atrás.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué botón del ratón se usa normalmente para seleccionar o abrir algo?",
+   "o": [
+    "La rueda",
+    "El cable",
+    "El botón de la pantalla",
+    "El botón izquierdo"
+   ],
+   "a": 3,
+   "e": "El clic izquierdo abre o selecciona.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué significa la sigla PDF?",
+   "o": [
+    "Programa de datos fijos",
+    "Pantalla de fotos digitales",
+    "Formato de documento portátil",
+    "Proceso de descarga final"
+   ],
+   "a": 2,
+   "e": "Los PDF se ven igual en cualquier dispositivo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos bits forman un byte?",
+   "o": [
+    "Ocho",
+    "Cuatro",
+    "Diez",
+    "Dos"
+   ],
+   "a": 0,
+   "e": "Un byte son ocho bits.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué lenguaje se usa para construir la estructura de una página web?",
+   "o": [
+    "Excel",
+    "Word",
+    "Paint",
+    "HTML"
+   ],
+   "a": 3,
+   "e": "HTML define títulos, párrafos e imágenes.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el programa que protege el ordenador de virus?",
+   "o": [
+    "Navegador",
+    "Procesador de texto",
+    "Reproductor",
+    "Antivirus"
+   ],
+   "a": 3,
+   "e": "Un antivirus detecta y elimina programas dañinos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la pantalla principal de un ordenador con iconos?",
+   "o": [
+    "Papelera",
+    "Garaje",
+    "Cocina",
+    "Escritorio"
+   ],
+   "a": 3,
+   "e": "El escritorio muestra accesos a programas y archivos.",
+   "l": 1
+  },
+  {
+   "q": "¿Dónde van los archivos que borras en el ordenador antes de eliminarlos del todo?",
+   "o": [
+    "En el teclado",
+    "En la papelera",
+    "En el altavoz",
+    "En la impresora"
+   ],
+   "a": 1,
+   "e": "La papelera guarda los archivos hasta que se vacía.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de archivo es una canción?",
+   "o": [
+    "Audio",
+    "Texto",
+    "Hoja de cálculo",
+    "Programa"
+   ],
+   "a": 0,
+   "e": "Los archivos de audio contienen sonido.",
+   "l": 1
+  },
+  {
+   "q": "¿Para qué sirve una memoria USB?",
+   "o": [
+    "Para guardar y llevar archivos",
+    "Para cortar papel",
+    "Para cocinar",
+    "Para pesar"
+   ],
+   "a": 0,
+   "e": "Un pendrive guarda datos y se conecta al ordenador.",
+   "l": 1
+  }
+ ]
+}

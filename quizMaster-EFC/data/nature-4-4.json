@@ -1,0 +1,341 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué convenio internacional de 1987 regula las sustancias que dañan la capa de ozono?",
+   "o": [
+    "El Protocolo de Kioto",
+    "El Acuerdo de París",
+    "El Convenio de Basilea",
+    "El Protocolo de Montreal"
+   ],
+   "a": 3,
+   "e": "El Protocolo de Montreal eliminó gradualmente los CFC.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué ciudad se adoptó en 2015 el acuerdo climático que busca limitar el calentamiento global por debajo de 2 °C?",
+   "o": [
+    "Kioto",
+    "París",
+    "Río de Janeiro",
+    "Estocolmo"
+   ],
+   "a": 1,
+   "e": "El Acuerdo de París pretende limitar el aumento y, si es posible, quedarse en 1,5 °C.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la eutrofización?",
+   "o": [
+    "La falta de oxígeno en la atmósfera",
+    "La pérdida de suelo por erosión",
+    "El exceso de nutrientes en el agua que provoca un crecimiento excesivo de algas",
+    "La acidificación del suelo"
+   ],
+   "a": 2,
+   "e": "Con la descomposición de las algas se agota el oxígeno del agua.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué animal, reintroducido en Yellowstone en 1995, desencadenó una cascada trófica?",
+   "o": [
+    "El oso pardo",
+    "El bisonte",
+    "El lobo gris",
+    "El alce"
+   ],
+   "a": 2,
+   "e": "El regreso del lobo cambió el comportamiento de los alces y regeneró la vegetación.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué gas se libera cuando se talan y queman bosques en gran cantidad?",
+   "o": [
+    "Helio",
+    "Dióxido de carbono",
+    "Oxígeno puro",
+    "Neón"
+   ],
+   "a": 1,
+   "e": "La quema libera el carbono almacenado en la madera.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de contaminación produce el exceso de luz artificial nocturna?",
+   "o": [
+    "Contaminación lumínica",
+    "Contaminación acústica",
+    "Contaminación térmica",
+    "Contaminación radiactiva"
+   ],
+   "a": 0,
+   "e": "Afecta a aves migratorias, insectos y observación del cielo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué isla es famosa por sus especies endémicas que estudió Darwin?",
+   "o": [
+    "Hawái",
+    "Tenerife",
+    "Galápagos",
+    "Sicilia"
+   ],
+   "a": 2,
+   "e": "Darwin visitó las Galápagos en 1835 y observó pinzones y tortugas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué familia de aves son los pinzones de Darwin?",
+   "o": [
+    "Rapaces",
+    "Palmípedas",
+    "Passeriformes",
+    "Zancudas"
+   ],
+   "a": 2,
+   "e": "Son aves paseriformes cuyos picos se adaptaron a distintos alimentos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué selva tropical se extiende por el sureste asiático y es famosa por el orangután?",
+   "o": [
+    "Amazonia",
+    "Congo",
+    "Daintree",
+    "Borneo"
+   ],
+   "a": 3,
+   "e": "Los orangutanes viven en Borneo y Sumatra.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué animal puede vivir más tiempo, entre los vertebrados de gran tamaño, superando los 200 años?",
+   "o": [
+    "El elefante",
+    "La ballena de Groenlandia",
+    "La tortuga de caja",
+    "El loro"
+   ],
+   "a": 1,
+   "e": "Se estima que la ballena de Groenlandia puede superar los 200 años.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué molécula transporta el oxígeno en la sangre de los vertebrados?",
+   "o": [
+    "Hemoglobina",
+    "Clorofila",
+    "Queratina",
+    "Colágeno"
+   ],
+   "a": 0,
+   "e": "La hemoglobina de los glóbulos rojos se une al oxígeno.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hongo se usa tradicionalmente para fermentar el pan y la cerveza?",
+   "o": [
+    "El champiñón",
+    "La seta de ostra",
+    "El moho",
+    "La levadura"
+   ],
+   "a": 3,
+   "e": "Saccharomyces cerevisiae produce CO2 y alcohol al fermentar azúcares.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estructura de la hoja controla el intercambio de gases?",
+   "o": [
+    "Los pelos radicales",
+    "Los sépalos",
+    "Las anteras",
+    "Los estomas"
+   ],
+   "a": 3,
+   "e": "Los estomas se abren y cierran regulando la entrada de CO2 y la salida de vapor.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tejido de las plantas transporta el agua y las sales desde la raíz?",
+   "o": [
+    "El floema",
+    "El súber",
+    "La epidermis",
+    "El xilema"
+   ],
+   "a": 3,
+   "e": "El xilema lleva la savia bruta hacia las hojas.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama la capa más externa del bosque, formada por las copas de los árboles?",
+   "o": [
+    "Dosel",
+    "Sotobosque",
+    "Mantillo",
+    "Subsuelo"
+   ],
+   "a": 0,
+   "e": "El dosel capta la mayor parte de la luz del sol.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué especie de tortuga marina es la más grande?",
+   "o": [
+    "La tortuga laúd",
+    "La tortuga boba",
+    "La tortuga verde",
+    "La tortuga carey"
+   ],
+   "a": 0,
+   "e": "La laúd puede superar los 500 kilos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un acuífero?",
+   "o": [
+    "Un tipo de nube",
+    "Un río superficial",
+    "Una formación subterránea que almacena agua",
+    "Un glaciar"
+   ],
+   "a": 2,
+   "e": "Los acuíferos se recargan con agua de lluvia que se filtra.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué fenómeno ocurre cuando el hielo marino se derrite y refleja menos radiación solar?",
+   "o": [
+    "Aumento del albedo",
+    "Efecto Doppler",
+    "Inversión térmica",
+    "Disminución del albedo"
+   ],
+   "a": 3,
+   "e": "El hielo claro refleja mucha luz; el agua oscura absorbe más calor.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mamífero acuático es herbívoro y se conoce como «vaca marina»?",
+   "o": [
+    "La foca",
+    "El manatí",
+    "La morsa",
+    "El delfín"
+   ],
+   "a": 1,
+   "e": "Los manatíes se alimentan de plantas acuáticas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué insecto es el principal vector del paludismo (malaria)?",
+   "o": [
+    "La mosca doméstica",
+    "El mosquito Anopheles",
+    "La pulga",
+    "La cucaracha"
+   ],
+   "a": 1,
+   "e": "El mosquito hembra del género Anopheles transmite el parásito Plasmodium.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mineral forma la mayor parte de la arena de playa?",
+   "o": [
+    "Mica",
+    "Azufre",
+    "Sal",
+    "Cuarzo"
+   ],
+   "a": 3,
+   "e": "El cuarzo es muy resistente a la erosión.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de roca se forma cuando el magma se enfría?",
+   "o": [
+    "Sedimentaria",
+    "Metamórfica",
+    "Ígnea",
+    "Orgánica"
+   ],
+   "a": 2,
+   "e": "Granito y basalto son rocas ígneas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué clima predomina en el sur y este de España peninsular, con veranos secos y calurosos?",
+   "o": [
+    "Oceánico",
+    "Mediterráneo",
+    "Polar",
+    "Ecuatorial"
+   ],
+   "a": 1,
+   "e": "El clima mediterráneo se caracteriza por veranos secos y lluvias en otoño y primavera.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué nombre recibe el proceso en el que las bacterias convierten el nitrógeno atmosférico en compuestos utilizables por las plantas?",
+   "o": [
+    "Fotólisis",
+    "Transpiración",
+    "Fijación del nitrógeno",
+    "Sublimación"
+   ],
+   "a": 2,
+   "e": "Bacterias como Rhizobium viven en las raíces de leguminosas y fijan nitrógeno.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué gas, además del CO2, es un potente gas de efecto invernadero emitido por arrozales y ganadería?",
+   "o": [
+    "Neón",
+    "Helio",
+    "Metano",
+    "Argón"
+   ],
+   "a": 2,
+   "e": "El metano retiene mucho más calor que el CO2 en el corto plazo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa que una especie sea «bioindicadora»?",
+   "o": [
+    "Es la más grande",
+    "Es carnívora",
+    "Su presencia o ausencia informa sobre la calidad del ambiente",
+    "Es de agua dulce"
+   ],
+   "a": 2,
+   "e": "Los líquenes indican la calidad del aire.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mamífero del Mediterráneo, ya casi desaparecido, se llama foca monje?",
+   "o": [
+    "Phoca vitulina",
+    "Halichoerus grypus",
+    "Monachus monachus",
+    "Pusa hispida"
+   ],
+   "a": 2,
+   "e": "La foca monje del Mediterráneo es de las más amenazadas del mundo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué parque nacional español alberga marismas donde invernan miles de aves?",
+   "o": [
+    "Ordesa",
+    "Timanfaya",
+    "Doñana",
+    "Teide"
+   ],
+   "a": 2,
+   "e": "Doñana es una de las mayores reservas de aves de Europa.",
+   "l": 4
+  }
+ ]
+}

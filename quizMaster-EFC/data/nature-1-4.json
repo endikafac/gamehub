@@ -1,0 +1,341 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué tipo de animal es el murciélago?",
+   "o": [
+    "Un ave",
+    "Un mamífero",
+    "Un reptil",
+    "Un insecto"
+   ],
+   "a": 1,
+   "e": "Los murciélagos son los únicos mamíferos que vuelan de verdad.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué comen los herbívoros?",
+   "o": [
+    "Carne",
+    "Plantas",
+    "Insectos solo",
+    "Piedras"
+   ],
+   "a": 1,
+   "e": "Herbívoro significa que se alimenta de vegetales.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué comen los carnívoros?",
+   "o": [
+    "Hojas",
+    "Frutas",
+    "Carne",
+    "Semillas"
+   ],
+   "a": 2,
+   "e": "Los carnívoros cazan otros animales.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llaman los animales que comen tanto plantas como carne?",
+   "o": [
+    "Herbívoros",
+    "Carnívoros",
+    "Omnívoros",
+    "Insectívoros"
+   ],
+   "a": 2,
+   "e": "El ser humano y los osos son omnívoros.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal tiene plumas y no puede volar y vive en la Antártida?",
+   "o": [
+    "El águila",
+    "La golondrina",
+    "El pingüino",
+    "El loro"
+   ],
+   "a": 2,
+   "e": "Los pingüinos son aves nadadoras con alas convertidas en aletas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el proceso por el que el agua sube a la atmósfera, forma nubes y vuelve a caer?",
+   "o": [
+    "Ciclo del carbono",
+    "Ciclo del agua",
+    "Ciclo de la roca",
+    "Ciclo del viento"
+   ],
+   "a": 1,
+   "e": "El agua se evapora, se condensa y precipita.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué gas respiran los peces a través de las branquias?",
+   "o": [
+    "Helio",
+    "Oxígeno disuelto en el agua",
+    "Hidrógeno puro",
+    "Nada"
+   ],
+   "a": 1,
+   "e": "Las branquias extraen oxígeno del agua.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal es un reptil?",
+   "o": [
+    "La rana",
+    "La serpiente",
+    "El delfín",
+    "El gorrión"
+   ],
+   "a": 1,
+   "e": "Los reptiles tienen la piel cubierta de escamas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal es un anfibio?",
+   "o": [
+    "El lagarto",
+    "El cocodrilo",
+    "La salamandra",
+    "El pingüino"
+   ],
+   "a": 2,
+   "e": "Los anfibios viven parte de su vida en el agua y parte en tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Dónde vive el oso polar?",
+   "o": [
+    "En el desierto del Sahara",
+    "En el Ártico",
+    "En la selva amazónica",
+    "En la sabana africana"
+   ],
+   "a": 1,
+   "e": "El oso polar vive entre el hielo del Ártico.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el hogar donde vive un animal?",
+   "o": [
+    "Alimento",
+    "Hoja",
+    "Semilla",
+    "Hábitat"
+   ],
+   "a": 3,
+   "e": "El hábitat reúne todo lo que el animal necesita para vivir.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hacen las hojas de los árboles con la luz del sol?",
+   "o": [
+    "Fabrican nubes",
+    "Fabrican huevos",
+    "Fabrican arena",
+    "Fabrican alimento"
+   ],
+   "a": 3,
+   "e": "Es el proceso de la fotosíntesis.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal fabrica seda?",
+   "o": [
+    "La abeja",
+    "La hormiga",
+    "El gusano de seda",
+    "El grillo"
+   ],
+   "a": 2,
+   "e": "El gusano de seda teje un capullo con un hilo continuo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el mamífero marino más grande?",
+   "o": [
+    "El delfín mular",
+    "La ballena azul",
+    "La foca",
+    "El tiburón blanco"
+   ],
+   "a": 1,
+   "e": "La ballena azul es el animal más grande que ha existido.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llaman los animales que se alimentan sobre todo de insectos?",
+   "o": [
+    "Herbívoros",
+    "Frugívoros",
+    "Carroñeros",
+    "Insectívoros"
+   ],
+   "a": 3,
+   "e": "Los insectívoros, como el erizo o el chotacabras, comen principalmente insectos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué insecto vive en colonias con una reina?",
+   "o": [
+    "La mariposa monarca",
+    "La hormiga",
+    "El escarabajo",
+    "La mosca"
+   ],
+   "a": 1,
+   "e": "Las hormigas organizan su hormiguero con una reina que pone los huevos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de árbol pierde sus hojas en otoño?",
+   "o": [
+    "El caducifolio",
+    "El perenne",
+    "La palmera",
+    "El cactus"
+   ],
+   "a": 0,
+   "e": "Los árboles de hoja caduca pierden las hojas en la estación fría.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planta crece en el desierto y almacena agua?",
+   "o": [
+    "El nenúfar",
+    "El cactus",
+    "El helecho",
+    "La hierba"
+   ],
+   "a": 1,
+   "e": "El cactus guarda agua en el tallo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué aves migran al sur en invierno desde Europa?",
+   "o": [
+    "Los gorriones",
+    "Las golondrinas",
+    "Las gallinas",
+    "Los patos de granja"
+   ],
+   "a": 1,
+   "e": "Las golondrinas viajan a África para pasar el invierno.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué parte de la tierra cubre la mayor parte de la superficie del planeta?",
+   "o": [
+    "Los desiertos",
+    "Los bosques",
+    "Las montañas",
+    "El agua de los océanos"
+   ],
+   "a": 3,
+   "e": "Los océanos cubren cerca del 71 por ciento de la superficie terrestre.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de animal es la ballena?",
+   "o": [
+    "Pez",
+    "Reptil",
+    "Anfibio",
+    "Mamífero"
+   ],
+   "a": 3,
+   "e": "Respira aire con pulmones y alimenta a sus crías con leche.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué estación del año es la más calurosa en el hemisferio norte?",
+   "o": [
+    "El verano",
+    "El invierno",
+    "El otoño",
+    "La primavera"
+   ],
+   "a": 0,
+   "e": "En verano los rayos solares llegan más directos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace el reciclaje con la basura?",
+   "o": [
+    "Aumenta la basura",
+    "Reduce los residuos al reutilizar materiales",
+    "Contamina más el mar",
+    "Quema el bosque"
+   ],
+   "a": 1,
+   "e": "Reciclar permite fabricar nuevos objetos con materiales usados.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal es el mayor felino de Asia con rayas?",
+   "o": [
+    "El leopardo",
+    "El tigre",
+    "El gato doméstico",
+    "El lince"
+   ],
+   "a": 1,
+   "e": "El tigre es el felino más grande del mundo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el continente más frío de la Tierra?",
+   "o": [
+    "La Antártida",
+    "África",
+    "Asia",
+    "Europa"
+   ],
+   "a": 0,
+   "e": "La Antártida está cubierta casi toda por hielo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mamífero tiene un pico parecido al de un pato y pone huevos?",
+   "o": [
+    "El castor",
+    "La nutria",
+    "El tejón",
+    "El ornitorrinco"
+   ],
+   "a": 3,
+   "e": "El ornitorrinco es un mamífero muy peculiar de Australia.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal construye presas en los ríos con troncos?",
+   "o": [
+    "La nutria",
+    "El castor",
+    "El zorro",
+    "El jabalí"
+   ],
+   "a": 1,
+   "e": "Los castores crean diques con ramas y barro.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas patas tiene un cangrejo?",
+   "o": [
+    "Cuatro",
+    "Seis",
+    "Dos",
+    "Diez"
+   ],
+   "a": 3,
+   "e": "Los cangrejos son decápodos, con diez patas.",
+   "l": 1
+  }
+ ]
+}

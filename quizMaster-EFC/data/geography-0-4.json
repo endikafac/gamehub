@@ -1,0 +1,341 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Cómo se llama el país donde vivimos si estamos en Madrid?",
+   "o": [
+    "Francia",
+    "España",
+    "Italia",
+    "Portugal"
+   ],
+   "a": 1,
+   "e": "Madrid es la capital de España.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en el mar que se mueve y llega a la playa?",
+   "o": [
+    "Las montañas",
+    "Las nubes de cristal",
+    "Los árboles",
+    "Las olas"
+   ],
+   "a": 3,
+   "e": "Las olas llegan a la orilla de la playa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué color tiene el agua del mar normalmente?",
+   "o": [
+    "Rojo",
+    "Azul",
+    "Naranja",
+    "Rosa"
+   ],
+   "a": 1,
+   "e": "El mar se ve azul por cómo refleja la luz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en el desierto en gran cantidad?",
+   "o": [
+    "Nieve",
+    "Arena",
+    "Hierba verde",
+    "Agua de lluvia"
+   ],
+   "a": 1,
+   "e": "Los desiertos son muy secos y tienen arena o piedras.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el lugar muy alto de tierra con la punta cubierta de nieve?",
+   "o": [
+    "Montaña",
+    "Playa",
+    "Lago",
+    "Isla"
+   ],
+   "a": 0,
+   "e": "Las montañas altas suelen tener nieve en la cima.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama un trozo de tierra rodeado de agua?",
+   "o": [
+    "Montaña",
+    "Isla",
+    "Valle",
+    "Desierto"
+   ],
+   "a": 1,
+   "e": "Una isla está rodeada de agua por todos lados.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué fluye por un río?",
+   "o": [
+    "Arena seca",
+    "Agua",
+    "Fuego",
+    "Nieve en polvo"
+   ],
+   "a": 1,
+   "e": "Los ríos llevan agua hasta el mar.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde hace mucho frío y viven los osos polares?",
+   "o": [
+    "En el Polo Norte",
+    "En el desierto",
+    "En la selva",
+    "En la playa tropical"
+   ],
+   "a": 0,
+   "e": "Los osos polares viven en el Ártico.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vive en el Polo Sur y no vuela?",
+   "o": [
+    "El loro",
+    "El pingüino",
+    "La jirafa",
+    "El león"
+   ],
+   "a": 1,
+   "e": "Los pingüinos viven en el hemisferio sur.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué selva es la más grande del mundo?",
+   "o": [
+    "La del Congo",
+    "La de Borneo",
+    "La de Madagascar",
+    "La Amazonia"
+   ],
+   "a": 3,
+   "e": "La Amazonia está en Sudamérica.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en una playa?",
+   "o": [
+    "Mucho hielo y trineos",
+    "Altos edificios de cristal",
+    "Un volcán de lava",
+    "Arena y mar"
+   ],
+   "a": 3,
+   "e": "En la playa hay arena junto al mar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué cae del cielo cuando hace mucho frío en invierno y es blanca?",
+   "o": [
+    "Arena",
+    "Hojas verdes",
+    "Pétalos",
+    "Nieve"
+   ],
+   "a": 3,
+   "e": "La nieve cae en forma de copos.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué país está la Torre Eiffel?",
+   "o": [
+    "Francia",
+    "Italia",
+    "España",
+    "Alemania"
+   ],
+   "a": 0,
+   "e": "La Torre Eiffel está en París.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué país es famoso por las pirámides?",
+   "o": [
+    "Japón",
+    "Canadá",
+    "Egipto",
+    "Noruega"
+   ],
+   "a": 2,
+   "e": "Las pirámides famosas están en Guiza, Egipto.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vive en la sabana africana y tiene el cuello muy largo?",
+   "o": [
+    "El oso polar",
+    "La jirafa",
+    "El pingüino",
+    "El delfín"
+   ],
+   "a": 1,
+   "e": "La jirafa vive en la sabana africana.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento nos ayuda a encontrar el camino en un viaje?",
+   "o": [
+    "El mapa",
+    "El tenedor",
+    "El pincel",
+    "La almohada"
+   ],
+   "a": 0,
+   "e": "Un mapa muestra los lugares y las rutas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el mar que está al sur de España?",
+   "o": [
+    "Mar Negro",
+    "Mar Rojo",
+    "Mar del Norte",
+    "Mediterráneo"
+   ],
+   "a": 3,
+   "e": "El Mediterráneo baña el sur y el este de España.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué océano está entre Europa y América?",
+   "o": [
+    "El Índico",
+    "El Ártico",
+    "El Glaciar",
+    "El Atlántico"
+   ],
+   "a": 3,
+   "e": "El océano Atlántico separa Europa y América.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el continente donde está España?",
+   "o": [
+    "Europa",
+    "Asia",
+    "África",
+    "Oceanía"
+   ],
+   "a": 0,
+   "e": "España está en Europa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué te da sombra en un día de mucho sol en la playa?",
+   "o": [
+    "Una sombrilla",
+    "Una bufanda",
+    "Un abrigo",
+    "Un trineo"
+   ],
+   "a": 0,
+   "e": "La sombrilla protege del sol.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué bandera tiene un círculo rojo sobre fondo blanco?",
+   "o": [
+    "Suiza",
+    "Italia",
+    "Francia",
+    "Japón"
+   ],
+   "a": 3,
+   "e": "La bandera de Japón tiene un círculo rojo en el centro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué país tiene a Berlín como capital?",
+   "o": [
+    "Alemania",
+    "Francia",
+    "Austria",
+    "Polonia"
+   ],
+   "a": 0,
+   "e": "Berlín es la capital de Alemania.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué isla de España es famosa por el Teide?",
+   "o": [
+    "Mallorca",
+    "Ibiza",
+    "Menorca",
+    "Tenerife"
+   ],
+   "a": 3,
+   "e": "El Teide está en la isla de Tenerife.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde se encuentra la ciudad de Lisboa?",
+   "o": [
+    "En Italia",
+    "En Grecia",
+    "En Portugal",
+    "En Suiza"
+   ],
+   "a": 2,
+   "e": "Lisboa es la capital de Portugal.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué país es famoso por los canguros?",
+   "o": [
+    "Brasil",
+    "Egipto",
+    "México",
+    "Australia"
+   ],
+   "a": 3,
+   "e": "Los canguros viven en Australia.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un volcán cuando entra en erupción?",
+   "o": [
+    "Llueve chocolate",
+    "Crea nieve",
+    "Hace flores",
+    "Lanza lava y cenizas"
+   ],
+   "a": 3,
+   "e": "Un volcán en erupción expulsa lava y cenizas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vive en la selva y se cuelga de los árboles con una larga cola, como el mono?",
+   "o": [
+    "El pingüino",
+    "El pez",
+    "El mono",
+    "La foca"
+   ],
+   "a": 2,
+   "e": "Los monos viven en las selvas y se mueven entre los árboles.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se ve en el cielo por la noche y brilla?",
+   "o": [
+    "Las montañas",
+    "Los ríos",
+    "Las estrellas",
+    "Las playas"
+   ],
+   "a": 2,
+   "e": "Las estrellas brillan en el cielo nocturno.",
+   "l": 0
+  }
+ ]
+}

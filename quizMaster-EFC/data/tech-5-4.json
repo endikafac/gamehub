@@ -1,0 +1,341 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué inventó Guglielmo Marconi a finales del siglo XIX?",
+   "o": [
+    "La televisión",
+    "El teléfono",
+    "La telegrafía sin hilos, base de la radio",
+    "El fonógrafo"
+   ],
+   "a": 2,
+   "e": "Marconi transmitió señales por ondas de radio y recibió el Nobel de Física en 1909.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué inventó el escocés John Logie Baird en la década de 1920?",
+   "o": [
+    "La radio",
+    "El teléfono móvil",
+    "El ordenador",
+    "Un sistema de televisión"
+   ],
+   "a": 3,
+   "e": "Baird hizo en 1926 una demostración pública de televisión.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué inventó Thomas Edison en 1877?",
+   "o": [
+    "El fonógrafo",
+    "La radio",
+    "El avión",
+    "El teléfono"
+   ],
+   "a": 0,
+   "e": "El fonógrafo grababa y reproducía sonido.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué primer satélite artificial lanzó la Unión Soviética en 1957?",
+   "o": [
+    "Vostok 1",
+    "Explorer 1",
+    "Sputnik 1",
+    "Telstar"
+   ],
+   "a": 2,
+   "e": "El Sputnik 1 inició la carrera espacial.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué electrodoméstico apareció masivamente en los hogares españoles en los años 60 y 70 junto a la televisión?",
+   "o": [
+    "El microondas",
+    "El robot aspirador",
+    "El móvil",
+    "La lavadora"
+   ],
+   "a": 3,
+   "e": "La lavadora y el frigorífico transformaron la vida doméstica.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato popularizó la música portátil en los años 80 con cintas?",
+   "o": [
+    "El tocadiscos",
+    "El gramófono",
+    "El teletipo",
+    "El walkman"
+   ],
+   "a": 3,
+   "e": "Sony lanzó el Walkman en 1979.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué soporte de música sustituyó a los discos de vinilo en los años 80?",
+   "o": [
+    "El casete",
+    "El disquete",
+    "La cinta de vídeo",
+    "El disco compacto"
+   ],
+   "a": 3,
+   "e": "El CD se lanzó comercialmente en 1982.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato de comunicación escribe mensajes de texto breves a distancia y se popularizó en los 90?",
+   "o": [
+    "El telégrafo",
+    "El teléfono móvil",
+    "El fax",
+    "El télex"
+   ],
+   "a": 1,
+   "e": "Los SMS se hicieron muy populares en los 90.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué máquina enviaba copias de documentos por línea telefónica?",
+   "o": [
+    "El tocadiscos",
+    "El fax",
+    "La fotocopiadora de mesa",
+    "El telar"
+   ],
+   "a": 1,
+   "e": "El fax fue muy usado en oficinas durante el siglo XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué invento español de Isaac Peral fue probado en 1888?",
+   "o": [
+    "Un helicóptero",
+    "Un submarino",
+    "Un teléfono",
+    "Un automóvil"
+   ],
+   "a": 1,
+   "e": "Isaac Peral desarrolló un submarino eléctrico.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué invento español de Juan de la Cierva se probó con éxito en 1923?",
+   "o": [
+    "El submarino",
+    "El autogiro",
+    "La fregona",
+    "El chupa-chups"
+   ],
+   "a": 1,
+   "e": "El autogiro fue precursor del helicóptero.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué español inventó la fregona?",
+   "o": [
+    "Isaac Peral",
+    "Manuel Jalón",
+    "Leonardo Torres Quevedo",
+    "Juan de la Cierva"
+   ],
+   "a": 1,
+   "e": "Manuel Jalón la patentó en 1956.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ingeniero español ideó el Spanish Aerocar sobre las cataratas del Niágara?",
+   "o": [
+    "Isaac Peral",
+    "Narcís Monturiol",
+    "Juan de la Cierva",
+    "Leonardo Torres Quevedo"
+   ],
+   "a": 3,
+   "e": "Se inauguró en 1916 y sigue funcionando.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué invento permite ver el interior del cuerpo gracias a campos magnéticos y ondas de radio?",
+   "o": [
+    "La resonancia magnética",
+    "El ecógrafo",
+    "La radiografía simple",
+    "El electrocardiograma"
+   ],
+   "a": 0,
+   "e": "La resonancia produce imágenes detalladas de tejidos blandos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué descubrió Alexander Fleming en 1928 que revolucionó la medicina?",
+   "o": [
+    "Inventó el estetoscopio",
+    "Inventó el termómetro",
+    "Inventó el microscopio",
+    "Descubrió la penicilina"
+   ],
+   "a": 3,
+   "e": "La penicilina inauguró la era de los antibióticos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cosa se usaba antes de la calculadora electrónica para multiplicar rápido?",
+   "o": [
+    "La regla de cálculo",
+    "El ábaco solo",
+    "El teclado QWERTY",
+    "El mapa"
+   ],
+   "a": 0,
+   "e": "Ingenieros y estudiantes usaban la regla de cálculo hasta los años 70.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato de escritura se popularizó en las oficinas desde finales del siglo XIX?",
+   "o": [
+    "El ordenador portátil",
+    "La impresora láser",
+    "El escáner",
+    "La máquina de escribir"
+   ],
+   "a": 3,
+   "e": "La máquina de escribir fue sustituida por el procesador de texto.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué soporte usaba cintas magnéticas en los hogares para ver películas en los 80?",
+   "o": [
+    "El DVD",
+    "El Blu-ray",
+    "El vídeo VHS",
+    "El disquete"
+   ],
+   "a": 2,
+   "e": "El VHS se impuso a Betamax.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué invento de 1983 permitió el uso del móvil por primera vez en la calle de forma comercial?",
+   "o": [
+    "El iPhone",
+    "El Nokia 3310",
+    "El Motorola DynaTAC",
+    "La Blackberry"
+   ],
+   "a": 2,
+   "e": "El DynaTAC 8000X llegó al mercado en 1983.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué significan las siglas SMS?",
+   "o": [
+    "Sistema móvil seguro",
+    "Señal de mensajería sonora",
+    "Servicio multimedia satelital",
+    "Servicio de mensajes cortos"
+   ],
+   "a": 3,
+   "e": "Los primeros SMS se enviaron en 1992.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hay que hacer si recibes un correo desconocido que te pide la contraseña de tu banco?",
+   "o": [
+    "Responder con la clave",
+    "Reenviarlo a todos",
+    "No responder y avisar al banco",
+    "Abrir los enlaces"
+   ],
+   "a": 2,
+   "e": "Los bancos nunca piden la contraseña por correo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hace el cajero automático?",
+   "o": [
+    "Cambia el tiempo",
+    "Imprime libros",
+    "Vende sellos",
+    "Entrega dinero y permite operaciones con la tarjeta"
+   ],
+   "a": 3,
+   "e": "El primer cajero automático moderno apareció a finales de los años 60.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato mide la tensión arterial en casa?",
+   "o": [
+    "El termómetro de cocina",
+    "El barómetro",
+    "El altímetro",
+    "El tensiómetro"
+   ],
+   "a": 3,
+   "e": "El tensiómetro mide la presión de la sangre.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ventaja tiene una videollamada?",
+   "o": [
+    "Imprime documentos",
+    "Permite verse y hablar a distancia",
+    "Lava la ropa",
+    "Cocina la comida"
+   ],
+   "a": 1,
+   "e": "Es útil para hablar con familiares lejanos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué electrodoméstico sustituyó a la plancha de carbón en los hogares, calentándose con electricidad?",
+   "o": [
+    "La plancha eléctrica",
+    "El microondas",
+    "La lavadora",
+    "La nevera"
+   ],
+   "a": 0,
+   "e": "La plancha eléctrica se popularizó a principios del siglo XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato permitió escuchar música en casa con discos negros de vinilo?",
+   "o": [
+    "El tocadiscos",
+    "El walkman",
+    "El móvil",
+    "El ordenador"
+   ],
+   "a": 0,
+   "e": "El tocadiscos hace girar el disco y una aguja lee los surcos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato de los años 50 y 60 llevó la imagen y el sonido a los hogares españoles?",
+   "o": [
+    "La televisión",
+    "El ordenador personal",
+    "El teléfono móvil",
+    "La tableta"
+   ],
+   "a": 0,
+   "e": "La televisión llegó a España en 1956.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué máquina se usaba para guardar y reproducir películas caseras en cinta magnética en los 80?",
+   "o": [
+    "El vídeo VHS",
+    "La cámara digital",
+    "El móvil",
+    "El disquete"
+   ],
+   "a": 0,
+   "e": "El VHS permitió grabar y ver películas en casa.",
+   "l": 5
+  }
+ ]
+}

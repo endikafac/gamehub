@@ -1,0 +1,341 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Qué ciudad española es famosa por sus Fallas?",
+   "o": [
+    "Pamplona",
+    "Valencia",
+    "Sevilla",
+    "Zaragoza"
+   ],
+   "a": 1,
+   "e": "Las Fallas se celebran en marzo en Valencia.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué comunidad española tiene la Alhambra?",
+   "o": [
+    "Aragón",
+    "Murcia",
+    "Andalucía",
+    "Valencia"
+   ],
+   "a": 2,
+   "e": "La Alhambra está en Granada.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es la provincia más grande de España por superficie?",
+   "o": [
+    "Cáceres",
+    "Ciudad Real",
+    "Burgos",
+    "Badajoz"
+   ],
+   "a": 3,
+   "e": "Badajoz es la mayor, con unos 21.766 km².",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad española tiene una torre llamada La Giralda?",
+   "o": [
+    "Córdoba",
+    "Málaga",
+    "Granada",
+    "Sevilla"
+   ],
+   "a": 3,
+   "e": "La Giralda es el campanario de la catedral de Sevilla.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué acueducto romano es símbolo de Segovia?",
+   "o": [
+    "El puente de Alcántara",
+    "El teatro",
+    "El acueducto",
+    "El faro"
+   ],
+   "a": 2,
+   "e": "El acueducto de Segovia es del siglo I.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad española es conocida como «la ciudad condal»?",
+   "o": [
+    "Valencia",
+    "Barcelona",
+    "Gerona",
+    "Tarragona"
+   ],
+   "a": 1,
+   "e": "Barcelona recibe ese apelativo por los condes de Barcelona.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad es famosa por su catedral gótica y la Sagrada Familia?",
+   "o": [
+    "Barcelona",
+    "Madrid",
+    "Zaragoza",
+    "Palma"
+   ],
+   "a": 0,
+   "e": "La Sagrada Familia está en Barcelona.",
+   "l": 5
+  },
+  {
+   "q": "¿Dónde se encuentra el Camino de Santiago como meta?",
+   "o": [
+    "En Roma",
+    "En Lourdes",
+    "En Fátima",
+    "En Santiago de Compostela"
+   ],
+   "a": 3,
+   "e": "El Camino acaba ante la catedral de Santiago.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país europeo tiene como capital Viena?",
+   "o": [
+    "Hungría",
+    "Austria",
+    "Suiza",
+    "Alemania"
+   ],
+   "a": 1,
+   "e": "Viena es la capital austriaca.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país fue antes llamado Ceilán?",
+   "o": [
+    "Birmania",
+    "Sri Lanka",
+    "Siam",
+    "Persia"
+   ],
+   "a": 1,
+   "e": "Ceilán cambió de nombre a Sri Lanka en 1972.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país se llamaba antes Persia?",
+   "o": [
+    "Irak",
+    "Siria",
+    "Irán",
+    "Turquía"
+   ],
+   "a": 2,
+   "e": "Persia se renombró Irán en 1935.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país se llamó antiguamente Birmania?",
+   "o": [
+    "Tailandia",
+    "Laos",
+    "Camboya",
+    "Myanmar"
+   ],
+   "a": 3,
+   "e": "El gobierno la rebautizó Myanmar en 1989.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad era la capital de Rusia antes de Moscú?",
+   "o": [
+    "San Petersburgo",
+    "Kiev",
+    "Novgorod",
+    "Minsk"
+   ],
+   "a": 0,
+   "e": "San Petersburgo fue capital imperial hasta 1918.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país tiene el Kilimanjaro, la montaña más alta de África?",
+   "o": [
+    "Tanzania",
+    "Kenia",
+    "Etiopía",
+    "Uganda"
+   ],
+   "a": 0,
+   "e": "El Kilimanjaro está en Tanzania.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país tiene a Estambul como ciudad más poblada?",
+   "o": [
+    "Grecia",
+    "Turquía",
+    "Bulgaria",
+    "Egipto"
+   ],
+   "a": 1,
+   "e": "Estambul es la mayor ciudad turca.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mar es famoso por su salinidad que permite flotar?",
+   "o": [
+    "El Mediterráneo",
+    "El Cantábrico",
+    "El Báltico",
+    "El mar Muerto"
+   ],
+   "a": 3,
+   "e": "El mar Muerto es muy salado.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país se conoce como «el país del sol naciente»?",
+   "o": [
+    "China",
+    "Corea",
+    "Vietnam",
+    "Japón"
+   ],
+   "a": 3,
+   "e": "Japón significa «origen del sol».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país es famoso por los tulipanes y los molinos?",
+   "o": [
+    "Bélgica",
+    "Países Bajos",
+    "Dinamarca",
+    "Suecia"
+   ],
+   "a": 1,
+   "e": "Los tulipanes son símbolo de Países Bajos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país es famoso por las pirámides mayas de Chichén Itzá?",
+   "o": [
+    "Perú",
+    "Chile",
+    "México",
+    "Cuba"
+   ],
+   "a": 2,
+   "e": "Chichén Itzá está en Yucatán, México.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país europeo es famoso por los fiordos?",
+   "o": [
+    "Hungría",
+    "Polonia",
+    "Noruega",
+    "Austria"
+   ],
+   "a": 2,
+   "e": "Los fiordos noruegos son valles glaciares inundados.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cadena montañosa está al norte de España y tiene los Picos de Europa?",
+   "o": [
+    "Sierra Nevada",
+    "Sierra Morena",
+    "La Cordillera Cantábrica",
+    "El Sistema Ibérico"
+   ],
+   "a": 2,
+   "e": "Los Picos de Europa son parte de la Cordillera Cantábrica.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es la capital de Italia, que tiene el Vaticano dentro?",
+   "o": [
+    "Roma",
+    "Milán",
+    "Turín",
+    "Palermo"
+   ],
+   "a": 0,
+   "e": "El Vaticano está rodeado por Roma.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué río italiano atraviesa Florencia?",
+   "o": [
+    "El Po",
+    "El Tíber",
+    "El Arno",
+    "El Adigio"
+   ],
+   "a": 2,
+   "e": "El Arno cruza Florencia.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué país está la ciudad de Lourdes?",
+   "o": [
+    "Italia",
+    "España",
+    "Portugal",
+    "Francia"
+   ],
+   "a": 3,
+   "e": "Lourdes es un destino de peregrinación en Francia.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué país está la ciudad de Fátima?",
+   "o": [
+    "España",
+    "Italia",
+    "Francia",
+    "Portugal"
+   ],
+   "a": 3,
+   "e": "Fátima es un lugar de peregrinación portugués.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué país está la ciudad de Moscú?",
+   "o": [
+    "Rusia",
+    "Ucrania",
+    "Polonia",
+    "Bielorrusia"
+   ],
+   "a": 0,
+   "e": "Moscú es la capital rusa.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué país está la ciudad de El Cairo?",
+   "o": [
+    "Libia",
+    "Sudán",
+    "Egipto",
+    "Jordania"
+   ],
+   "a": 2,
+   "e": "El Cairo es la capital egipcia.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué país está la ciudad de Nápoles?",
+   "o": [
+    "Francia",
+    "Grecia",
+    "Italia",
+    "Portugal"
+   ],
+   "a": 2,
+   "e": "Nápoles está al pie del Vesubio.",
+   "l": 5
+  }
+ ]
+}

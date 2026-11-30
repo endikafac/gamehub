@@ -1,0 +1,341 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Cómo se llama el brazo de la Vía Láctea donde se encuentra el sistema solar?",
+   "o": [
+    "Brazo de Perseo",
+    "Brazo de Orión",
+    "Brazo de Escudo-Centauro",
+    "Brazo de Sagitario"
+   ],
+   "a": 1,
+   "e": "El Sol está en el Brazo de Orión, un espolón entre brazos mayores.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué objeto se cree que hay en el centro de la Vía Láctea?",
+   "o": [
+    "Un agujero negro supermasivo",
+    "Una estrella de neutrones",
+    "Una nebulosa planetaria",
+    "Un cúmulo de planetas"
+   ],
+   "a": 0,
+   "e": "Es Sagitario A*, con unos cuatro millones de masas solares.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué misión europea mide posiciones y movimientos de más de mil millones de estrellas?",
+   "o": [
+    "Planck",
+    "Herschel",
+    "Gaia",
+    "Giotto"
+   ],
+   "a": 2,
+   "e": "Gaia, lanzada en 2013, elabora un mapa tridimensional de la galaxia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico formuló la ley de gravitación universal?",
+   "o": [
+    "Galileo Galilei",
+    "Robert Hooke",
+    "Edmund Halley",
+    "Isaac Newton"
+   ],
+   "a": 3,
+   "e": "Newton la publicó en los «Principia» en 1687.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué sucedió en Tunguska, Siberia, en 1908?",
+   "o": [
+    "Hubo un eclipse solar total",
+    "Cayó una supernova visible",
+    "Apareció un cometa brillante",
+    "Explotó en el aire un cuerpo celeste"
+   ],
+   "a": 3,
+   "e": "La explosión arrasó unos 2.000 km² de bosque siberiano.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el fondo cósmico de microondas?",
+   "o": [
+    "La radiación residual del Big Bang",
+    "La luz de la Vía Láctea",
+    "La radiación de los púlsares",
+    "El calor del Sol"
+   ],
+   "a": 0,
+   "e": "Fue detectado por Penzias y Wilson en 1965.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué sonda de la ESA llevó el módulo Philae hasta un cometa en 2014?",
+   "o": [
+    "Giotto",
+    "Ulysses",
+    "Rosetta",
+    "Huygens"
+   ],
+   "a": 2,
+   "e": "Philae se posó en el cometa 67P/Churiumov-Guerasimenko.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estrella de Orión es una supergigante roja?",
+   "o": [
+    "Betelgeuse",
+    "Rigel",
+    "Sirio",
+    "Aldebarán"
+   ],
+   "a": 0,
+   "e": "Betelgeuse marca el hombro de Orión y es muy brillante.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico propuso la primera idea de un universo en expansión con un átomo primitivo, el sacerdote belga?",
+   "o": [
+    "Edwin Hubble",
+    "Georges Lemaître",
+    "Fred Hoyle",
+    "Arno Penzias"
+   ],
+   "a": 1,
+   "e": "Lemaître propuso el «átomo primigenio» y anticipó la expansión en 1927.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué instrumento mide el desplazamiento al rojo de las galaxias?",
+   "o": [
+    "Un espectrógrafo",
+    "Un sismógrafo",
+    "Un barómetro",
+    "Un higrómetro"
+   ],
+   "a": 0,
+   "e": "Analiza la luz descomponiéndola y detecta su desplazamiento hacia longitudes de onda mayores.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué observatorio español está en La Palma, en la isla canaria?",
+   "o": [
+    "Calar Alto",
+    "Teide",
+    "Roque de los Muchachos",
+    "Sierra Nevada"
+   ],
+   "a": 2,
+   "e": "El Observatorio del Roque de los Muchachos alberga el Gran Telescopio Canarias.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué telescopio espacial buscó planetas extrasolares con el método del tránsito y se lanzó en 2009?",
+   "o": [
+    "Hubble",
+    "Spitzer",
+    "Chandra",
+    "Kepler"
+   ],
+   "a": 3,
+   "e": "Kepler detectó miles de exoplanetas midiendo pequeñas bajadas de brillo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué misión tripuló Yuri Gagarin en 1961?",
+   "o": [
+    "Soyuz 1",
+    "Apolo 1",
+    "Gemini 3",
+    "Vostok 1"
+   ],
+   "a": 3,
+   "e": "Gagarin completó una órbita en 108 minutos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué elemento químico se descubrió en el Sol antes que en la Tierra?",
+   "o": [
+    "Hidrógeno",
+    "Helio",
+    "Oxígeno",
+    "Neón"
+   ],
+   "a": 1,
+   "e": "Se identificó en 1868 en el espectro solar y toma su nombre del dios griego Helios.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto dura aproximadamente un año en Marte?",
+   "o": [
+    "365 días terrestres",
+    "687 días terrestres",
+    "100 días terrestres",
+    "1.200 días terrestres"
+   ],
+   "a": 1,
+   "e": "Marte tarda unos 687 días en completar una órbita alrededor del Sol.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién diseñó el cohete Saturno V?",
+   "o": [
+    "Robert Goddard",
+    "Konstantín Tsiolkovski",
+    "Sergéi Koroliov",
+    "Wernher von Braun"
+   ],
+   "a": 3,
+   "e": "Von Braun dirigió el equipo del Marshall Space Flight Center que desarrolló el Saturno V.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué planeta tiene la luna Tritón, que orbita en sentido contrario a la rotación del planeta?",
+   "o": [
+    "Urano",
+    "Saturno",
+    "Júpiter",
+    "Neptuno"
+   ],
+   "a": 3,
+   "e": "Tritón tiene órbita retrógrada, lo que sugiere que es un objeto capturado.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el nombre de la primera imagen real de un agujero negro, publicada en 2019?",
+   "o": [
+    "M87*",
+    "Cygnus X-1",
+    "Sagitario A*",
+    "TON 618"
+   ],
+   "a": 0,
+   "e": "La Colaboración Event Horizon Telescope obtuvo la imagen del agujero negro de la galaxia M87.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científica descubrió la relación entre el periodo y la luminosidad de las cefeidas?",
+   "o": [
+    "Cecilia Payne",
+    "Annie Cannon",
+    "Henrietta Leavitt",
+    "Vera Rubin"
+   ],
+   "a": 2,
+   "e": "Su descubrimiento permitió medir distancias a otras galaxias.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué observó Vera Rubin en las galaxias espirales que sugería la existencia de materia oscura?",
+   "o": [
+    "Eclipses frecuentes",
+    "Manchas solares",
+    "Curvas de rotación planas",
+    "Cometas periódicos"
+   ],
+   "a": 2,
+   "e": "Las estrellas exteriores giraban más rápido de lo esperado por la materia visible.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país lanzó la sonda Chandrayaan-3, que alcanzó el polo sur lunar en 2023?",
+   "o": [
+    "China",
+    "India",
+    "Japón",
+    "Israel"
+   ],
+   "a": 1,
+   "e": "La India logró un alunizaje cerca del polo sur lunar en agosto de 2023.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de astro es Aldebarán, el ojo de Tauro?",
+   "o": [
+    "Una enana blanca",
+    "Una gigante naranja",
+    "Un púlsar",
+    "Un planeta gaseoso"
+   ],
+   "a": 1,
+   "e": "Aldebarán es una estrella gigante de color anaranjado.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto mide aproximadamente la distancia media Tierra-Sol, llamada unidad astronómica?",
+   "o": [
+    "15 millones de km",
+    "1.500 millones de km",
+    "384.000 km",
+    "150 millones de km"
+   ],
+   "a": 3,
+   "e": "Una unidad astronómica son unos 149,6 millones de kilómetros.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué elemento es el más abundante en el universo?",
+   "o": [
+    "Helio",
+    "Oxígeno",
+    "Carbono",
+    "Hidrógeno"
+   ],
+   "a": 3,
+   "e": "El hidrógeno supone cerca del 75 % de la materia ordinaria.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué instrumento inventó Hans Lippershey, según la tradición, en 1608?",
+   "o": [
+    "El microscopio",
+    "El sextante",
+    "El telescopio",
+    "El astrolabio"
+   ],
+   "a": 2,
+   "e": "Se le atribuye la primera solicitud de patente de un telescopio refractor.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la edad aproximada del universo?",
+   "o": [
+    "4.500 millones de años",
+    "13.800 millones de años",
+    "1.000 millones de años",
+    "100.000 millones de años"
+   ],
+   "a": 1,
+   "e": "Se estima mediante el fondo cósmico de microondas.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la edad aproximada del sistema solar?",
+   "o": [
+    "13.800 millones de años",
+    "4.600 millones de años",
+    "500 millones de años",
+    "100 millones de años"
+   ],
+   "a": 1,
+   "e": "Se determina fechando meteoritos primitivos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de estrella es el Sol según el diagrama de Hertzsprung-Russell?",
+   "o": [
+    "Gigante roja",
+    "De la secuencia principal",
+    "Enana blanca",
+    "Supergigante"
+   ],
+   "a": 1,
+   "e": "Funde hidrógeno en helio en su núcleo.",
+   "l": 4
+  }
+ ]
+}

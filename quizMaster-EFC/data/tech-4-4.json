@@ -1,0 +1,341 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué complejidad media tiene el algoritmo de ordenación quicksort?",
+   "o": [
+    "O(n²) siempre",
+    "O(n)",
+    "O(log n)",
+    "O(n log n)"
+   ],
+   "a": 3,
+   "e": "En el caso medio quicksort es O(n log n), aunque en el peor caso es O(n²).",
+   "l": 4
+  },
+  {
+   "q": "¿Qué siglas corresponden a las propiedades de las transacciones en bases de datos?",
+   "o": [
+    "SOLID",
+    "CRUD",
+    "ACID",
+    "REST"
+   ],
+   "a": 2,
+   "e": "Atomicidad, consistencia, aislamiento y durabilidad.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué siglas resumen cinco principios de diseño orientado a objetos?",
+   "o": [
+    "ACID",
+    "CRUD",
+    "SOLID",
+    "DRY"
+   ],
+   "a": 2,
+   "e": "Single responsibility, Open-closed, Liskov, Interface segregation y Dependency inversion.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significan las siglas CRUD?",
+   "o": [
+    "Create, Read, Update, Delete",
+    "Copy, Run, Upload, Debug",
+    "Connect, Reset, Unlock, Deploy",
+    "Compile, Release, Update, Distribute"
+   ],
+   "a": 0,
+   "e": "Son las cuatro operaciones básicas sobre datos persistentes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué cabecera HTTP se usa para enviar un token de autenticación en una API?",
+   "o": [
+    "Accept-Language",
+    "Content-Length",
+    "Host",
+    "Authorization"
+   ],
+   "a": 3,
+   "e": "Authorization suele llevar «Bearer» seguido del token.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de ataque inyecta código SQL malicioso en una consulta?",
+   "o": [
+    "Phishing",
+    "Ransomware",
+    "Inyección SQL",
+    "Spoofing"
+   ],
+   "a": 2,
+   "e": "Se evita con consultas parametrizadas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un ataque DDoS?",
+   "o": [
+    "Cifrar archivos",
+    "Saturar un servicio con tráfico desde muchas fuentes",
+    "Robar contraseñas por correo",
+    "Romper una antena"
+   ],
+   "a": 1,
+   "e": "Distributed Denial of Service busca dejar un servicio inaccesible.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué función cumple un hash criptográfico?",
+   "o": [
+    "Cifrar un mensaje de forma reversible",
+    "Generar una huella de longitud fija de unos datos",
+    "Comprimir imágenes",
+    "Enrutar paquetes"
+   ],
+   "a": 1,
+   "e": "El mismo dato produce siempre el mismo hash y no se puede revertir fácilmente.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué algoritmo de cifrado asimétrico se basa en la factorización de números primos grandes?",
+   "o": [
+    "RSA",
+    "AES",
+    "SHA-256",
+    "MD5"
+   ],
+   "a": 0,
+   "e": "RSA usa un par de claves pública y privada.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué algoritmo es un estándar de cifrado simétrico de bloques ampliamente usado?",
+   "o": [
+    "RSA",
+    "HTTP",
+    "AES",
+    "SMTP"
+   ],
+   "a": 2,
+   "e": "AES es el estándar adoptado por el gobierno de EE. UU. en 2001.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de memoria es más rápida?",
+   "o": [
+    "El disco duro",
+    "La memoria USB",
+    "El DVD",
+    "La caché de la CPU"
+   ],
+   "a": 3,
+   "e": "La caché está integrada cerca del procesador.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ley predice que el número de transistores de un chip se duplica aproximadamente cada dos años?",
+   "o": [
+    "Ley de Ohm",
+    "Ley de Ampère",
+    "Ley de Metcalfe",
+    "Ley de Moore"
+   ],
+   "a": 3,
+   "e": "Gordon Moore la formuló en 1965 y la ajustó en 1975.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico propuso la arquitectura de ordenador con programa almacenado en memoria, en 1945?",
+   "o": [
+    "Alan Turing",
+    "John von Neumann",
+    "Charles Babbage",
+    "Claude Shannon"
+   ],
+   "a": 1,
+   "e": "La arquitectura de von Neumann usa una memoria común para datos e instrucciones.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué matemático británico propuso la máquina universal de cómputo y rompió Enigma?",
+   "o": [
+    "Charles Babbage",
+    "George Boole",
+    "Tim Berners-Lee",
+    "Alan Turing"
+   ],
+   "a": 3,
+   "e": "Turing es considerado padre de la informática teórica.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué computadora electrónica de propósito general, presentada en 1946, pesaba unas 27 toneladas?",
+   "o": [
+    "UNIVAC I",
+    "Colossus Mark I",
+    "ENIAC",
+    "Apple II"
+   ],
+   "a": 2,
+   "e": "ENIAC pesaba unas 27 toneladas.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué año se lanzó el primer iPhone?",
+   "o": [
+    "2007",
+    "2003",
+    "2010",
+    "1999"
+   ],
+   "a": 0,
+   "e": "Steve Jobs lo presentó en enero de 2007.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tecnología de red móvil sucedió a 4G comercialmente a partir de 2019?",
+   "o": [
+    "3G",
+    "5G",
+    "2G",
+    "6G"
+   ],
+   "a": 1,
+   "e": "Las redes 5G ofrecen mayor velocidad y menor latencia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué protocolo se usa para enviar correos electrónicos entre servidores?",
+   "o": [
+    "FTP",
+    "HTTP",
+    "SMTP",
+    "SSH"
+   ],
+   "a": 2,
+   "e": "Simple Mail Transfer Protocol envía los mensajes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el código QR?",
+   "o": [
+    "Un tipo de virus",
+    "Un cable",
+    "Un código de barras bidimensional que se lee con la cámara",
+    "Un formato de vídeo"
+   ],
+   "a": 2,
+   "e": "QR significa Quick Response y fue creado por Denso Wave en 1994.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué contenedor de software empaqueta una aplicación con sus dependencias?",
+   "o": [
+    "Excel",
+    "Docker",
+    "Photoshop",
+    "Outlook"
+   ],
+   "a": 1,
+   "e": "Docker populariza los contenedores desde 2013.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué lenguaje de marcado ligero se usa mucho para documentación y ficheros README?",
+   "o": [
+    "Markdown",
+    "HTML 5 estricto",
+    "LaTeX",
+    "Fortran"
+   ],
+   "a": 0,
+   "e": "Markdown permite dar formato con símbolos sencillos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ingeniero creó la World Wide Web y ofreció su tecnología gratis?",
+   "o": [
+    "Vint Cerf",
+    "Linus Torvalds",
+    "Tim Berners-Lee",
+    "Larry Page"
+   ],
+   "a": 2,
+   "e": "Berners-Lee lo hizo en el CERN a finales de los 80.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué red fue la precursora de internet, financiada por el Departamento de Defensa de EE. UU.?",
+   "o": [
+    "ENIAC",
+    "ARPANET",
+    "Usenet",
+    "Ethernet"
+   ],
+   "a": 1,
+   "e": "ARPANET envió su primer mensaje en 1969.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mide la latencia en una red?",
+   "o": [
+    "La cantidad de datos",
+    "El tiempo que tarda un dato en viajar",
+    "La potencia de la señal",
+    "El precio de la conexión"
+   ],
+   "a": 1,
+   "e": "Se mide en milisegundos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hace el algoritmo PageRank de Google original?",
+   "o": [
+    "Ordenar páginas según los enlaces que reciben",
+    "Cifrar contraseñas",
+    "Comprimir imágenes",
+    "Reparar discos"
+   ],
+   "a": 0,
+   "e": "PageRank evaluaba la importancia de una página por sus enlaces entrantes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tecnología de almacenamiento óptico tiene mayor capacidad entre estas?",
+   "o": [
+    "CD",
+    "DVD",
+    "Blu-ray",
+    "Disquete"
+   ],
+   "a": 2,
+   "e": "Un Blu-ray de una capa almacena 25 GB.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué lenguaje de programación es conocido por sus punteros y por ser la base de Unix?",
+   "o": [
+    "Python",
+    "Ruby",
+    "Swift",
+    "C"
+   ],
+   "a": 3,
+   "e": "Dennis Ritchie creó C en los años 70 en Bell Labs.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué complejidad temporal tiene la búsqueda binaria en un array ordenado?",
+   "o": [
+    "Logarítmica",
+    "Lineal",
+    "Cuadrática",
+    "Constante"
+   ],
+   "a": 0,
+   "e": "En cada paso se descarta la mitad de los elementos.",
+   "l": 4
+  }
+ ]
+}

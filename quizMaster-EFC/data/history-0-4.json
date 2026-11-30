@@ -1,0 +1,341 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿Qué animal gigante vivió hace millones de años y ya no existe?",
+   "o": [
+    "El perro",
+    "El gato",
+    "El conejo",
+    "El dinosaurio"
+   ],
+   "a": 3,
+   "e": "Los dinosaurios se extinguieron hace unos 66 millones de años.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llaman las personas que vivían en cuevas hace mucho tiempo?",
+   "o": [
+    "Piratas",
+    "Astronautas",
+    "Hombres prehistóricos",
+    "Caballeros"
+   ],
+   "a": 2,
+   "e": "Los humanos prehistóricos vivían en cuevas y cazaban.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué construían los egipcios para enterrar a sus faraones?",
+   "o": [
+    "Rascacielos",
+    "Pirámides",
+    "Molinos",
+    "Faros de cristal"
+   ],
+   "a": 1,
+   "e": "Las pirámides eran tumbas de los faraones.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usaban los caballeros medievales para protegerse en la batalla?",
+   "o": [
+    "Pijama",
+    "Bañador",
+    "Gorro de lana",
+    "Armadura"
+   ],
+   "a": 3,
+   "e": "La armadura de metal protegía a los caballeros.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde vivían los reyes y reinas en la Edad Media?",
+   "o": [
+    "En cuevas",
+    "En barcos",
+    "En castillos",
+    "En tiendas de playa"
+   ],
+   "a": 2,
+   "e": "Los castillos eran fortalezas y palacios.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué viajaba por el mar buscando tesoros, con una bandera negra?",
+   "o": [
+    "Los bomberos",
+    "Los piratas",
+    "Los cocineros",
+    "Los astronautas"
+   ],
+   "a": 1,
+   "e": "Los piratas navegaban y asaltaban barcos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llamaba el barco con el que Colón llegó a América, la Santa...?",
+   "o": [
+    "Rosa",
+    "Luisa",
+    "María",
+    "Clara"
+   ],
+   "a": 2,
+   "e": "La nao Santa María fue el barco principal de Colón.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué descubrió Cristóbal Colón en 1492?",
+   "o": [
+    "La Luna",
+    "El fuego",
+    "La electricidad",
+    "América"
+   ],
+   "a": 3,
+   "e": "Colón llegó a América el 12 de octubre de 1492.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacían los romanos de antes con las carreteras?",
+   "o": [
+    "Las construían",
+    "Las rompían",
+    "Las pintaban de rojo",
+    "No las usaban"
+   ],
+   "a": 0,
+   "e": "Los romanos construyeron calzadas muy duraderas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el rey que en las leyendas tiene una espada llamada Excalibur?",
+   "o": [
+    "Arturo",
+    "Pedro",
+    "Juan",
+    "Luis"
+   ],
+   "a": 0,
+   "e": "El rey Arturo tenía la espada Excalibur en la leyenda.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué inventaron los antiguos para escribir hace miles de años, hecho de planta del Nilo?",
+   "o": [
+    "El teléfono",
+    "El ordenador",
+    "El papiro",
+    "La tableta"
+   ],
+   "a": 2,
+   "e": "Los egipcios escribían en papiro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usaban nuestros antepasados para hacer fuego?",
+   "o": [
+    "Cerillas eléctricas",
+    "Mecheros de gas",
+    "Piedras y ramas",
+    "Linternas"
+   ],
+   "a": 2,
+   "e": "Hacían fuego frotando maderas o golpeando piedras.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué personas viven en iglús en el Ártico, según la tradición?",
+   "o": [
+    "Los romanos",
+    "Los inuit",
+    "Los vikingos",
+    "Los egipcios"
+   ],
+   "a": 1,
+   "e": "Los inuit construían iglús como refugio temporal.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal domesticaron primero los humanos, según la tradición?",
+   "o": [
+    "El elefante",
+    "El león",
+    "El perro",
+    "El delfín"
+   ],
+   "a": 2,
+   "e": "El perro fue el primer animal domesticado.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién fue la reina de España conocida como «la Católica»?",
+   "o": [
+    "Sofía",
+    "Isabel",
+    "Letizia",
+    "Victoria"
+   ],
+   "a": 1,
+   "e": "Isabel I de Castilla fue llamada la Católica.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pintaban los humanos de las cuevas en las paredes?",
+   "o": [
+    "Coches",
+    "Aviones",
+    "Animales",
+    "Ordenadores"
+   ],
+   "a": 2,
+   "e": "Las pinturas de Altamira representan bisontes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué cueva española tiene famosas pinturas de bisontes?",
+   "o": [
+    "Covadonga",
+    "Nerja",
+    "Altamira",
+    "Valporquero"
+   ],
+   "a": 2,
+   "e": "La cueva de Altamira está en Cantabria.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llamaba el famoso caballo de madera de la guerra de Troya?",
+   "o": [
+    "El caballo de Santiago",
+    "El caballo de Atila",
+    "El caballo de Napoleón",
+    "El caballo de Troya"
+   ],
+   "a": 3,
+   "e": "Los griegos se escondieron dentro del caballo de madera.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llamaba la reina egipcia famosa por su belleza, Cleo...?",
+   "o": [
+    "Cleopatra",
+    "Cleodora",
+    "Cleomira",
+    "Cleotilde"
+   ],
+   "a": 0,
+   "e": "Cleopatra fue la última reina del Egipto ptolemaico.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué tipo de barco usaban los vikingos?",
+   "o": [
+    "Transatlántico",
+    "Drakkar",
+    "Submarino",
+    "Velero de carreras"
+   ],
+   "a": 1,
+   "e": "Los drakkars eran barcos largos de los vikingos.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién fue el niño faraón de la máscara de oro?",
+   "o": [
+    "Napoleón",
+    "Tutankamón",
+    "Julio César",
+    "Alejandro"
+   ],
+   "a": 1,
+   "e": "La máscara de oro de Tutankamón es muy famosa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usaban los antiguos romanos para ir al baño público y relajarse?",
+   "o": [
+    "Los museos",
+    "Los cines",
+    "Las termas",
+    "Los supermercados"
+   ],
+   "a": 2,
+   "e": "Las termas eran baños públicos romanos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal sagrado para los egipcios tenía cuerpo de gato?",
+   "o": [
+    "El tiburón",
+    "El pingüino",
+    "La vaca azul",
+    "El gato"
+   ],
+   "a": 3,
+   "e": "Los egipcios veneraban a los gatos.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién tiraba de los carros de los romanos en las carreras?",
+   "o": [
+    "Los elefantes",
+    "Los delfines",
+    "Los caballos",
+    "Los osos"
+   ],
+   "a": 2,
+   "e": "Las carreras de cuadrigas usaban caballos.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué se transportaba la gente antes de los coches?",
+   "o": [
+    "En avión",
+    "En cohete",
+    "En moto acuática",
+    "En carro de caballos"
+   ],
+   "a": 3,
+   "e": "Los carros y carruajes eran comunes antes del coche.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién fue la heroína francesa que luchó con armadura?",
+   "o": [
+    "Marie Curie",
+    "Santa Teresa",
+    "Isabel II",
+    "Juana de Arco"
+   ],
+   "a": 3,
+   "e": "Juana de Arco lideró tropas francesas en el siglo XV.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el castillo de Granada, un palacio árabe?",
+   "o": [
+    "La Alhambra",
+    "La Giralda",
+    "El Escorial",
+    "El Alcázar de Segovia"
+   ],
+   "a": 0,
+   "e": "La Alhambra es un palacio y fortaleza nazarí.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué festival antiguo dio origen a los Juegos Olímpicos?",
+   "o": [
+    "El Carnaval",
+    "El de Olimpia, en Grecia",
+    "La Navidad",
+    "La Tomatina"
+   ],
+   "a": 1,
+   "e": "Los Juegos nacieron en Olimpia, Grecia.",
+   "l": 0
+  }
+ ]
+}

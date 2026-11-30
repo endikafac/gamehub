@@ -1,0 +1,341 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué hacen los descomponedores?",
+   "o": [
+    "Cazan presas",
+    "Producen oxígeno",
+    "Degradan la materia muerta y reciclan nutrientes",
+    "Polinizan flores"
+   ],
+   "a": 2,
+   "e": "Los hongos y bacterias devuelven nutrientes al suelo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el único mamífero capaz de volar activamente?",
+   "o": [
+    "La ardilla voladora",
+    "El petauro",
+    "El lemur",
+    "El murciélago"
+   ],
+   "a": 3,
+   "e": "Las ardillas voladoras solo planean.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué bioma se caracteriza por tener árboles muy altos, mucha lluvia y calor todo el año?",
+   "o": [
+    "La tundra",
+    "El desierto",
+    "La estepa",
+    "La selva tropical"
+   ],
+   "a": 3,
+   "e": "Las selvas tropicales son los ecosistemas terrestres con más especies.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué bioma es muy frío, sin árboles y con el suelo helado casi todo el año?",
+   "o": [
+    "La selva",
+    "La tundra",
+    "La sabana",
+    "El bosque mediterráneo"
+   ],
+   "a": 1,
+   "e": "En la tundra el subsuelo permanece congelado, lo que se llama permafrost.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el proceso por el que los insectos transfieren polen entre flores?",
+   "o": [
+    "Fotosíntesis",
+    "Respiración",
+    "Polinización",
+    "Evaporación"
+   ],
+   "a": 2,
+   "e": "La polinización permite que muchas plantas produzcan frutos y semillas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué gas de la atmósfera protege del exceso de radiación ultravioleta?",
+   "o": [
+    "El nitrógeno",
+    "El argón",
+    "El metano",
+    "El ozono"
+   ],
+   "a": 3,
+   "e": "La capa de ozono absorbe gran parte de la radiación UV del Sol.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal es el ave más grande del mundo?",
+   "o": [
+    "El cóndor",
+    "El avestruz",
+    "El albatros",
+    "El águila real"
+   ],
+   "a": 1,
+   "e": "El avestruz puede superar los 2 metros y no vuela.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal es el más grande que existe actualmente en la Tierra?",
+   "o": [
+    "El elefante africano",
+    "El tiburón ballena",
+    "La jirafa",
+    "La ballena azul"
+   ],
+   "a": 3,
+   "e": "La ballena azul puede medir unos 30 metros.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de fruto es la naranja?",
+   "o": [
+    "Una vaina",
+    "Un fruto seco",
+    "Un hesperidio, tipo de baya",
+    "Un cereal"
+   ],
+   "a": 2,
+   "e": "Los cítricos tienen la pulpa dividida en gajos dentro de una piel gruesa.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el río más largo de Europa, que desemboca en el mar Caspio?",
+   "o": [
+    "El Danubio",
+    "El Rin",
+    "El Volga",
+    "El Sena"
+   ],
+   "a": 2,
+   "e": "El Volga mide unos 3.500 kilómetros.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué provoca el color rojizo de los flamencos?",
+   "o": [
+    "Su edad avanzada",
+    "El sol directo",
+    "Los pigmentos de su alimentación",
+    "La sal marina pura"
+   ],
+   "a": 2,
+   "e": "Los carotenoides de los crustáceos y algas que comen colorean sus plumas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es la hibernación?",
+   "o": [
+    "Un estado de reposo invernal con metabolismo reducido",
+    "La migración hacia el sur",
+    "La muda del pelaje",
+    "La puesta de huevos"
+   ],
+   "a": 0,
+   "e": "Animales como el oso pardo o los lirones reducen su actividad para ahorrar energía.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal es capaz de regenerar su cola si la pierde?",
+   "o": [
+    "El perro",
+    "El gato",
+    "El conejo",
+    "La lagartija"
+   ],
+   "a": 3,
+   "e": "Muchas lagartijas desprenden la cola ante un depredador y les vuelve a crecer.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal marino tiene tres corazones?",
+   "o": [
+    "El delfín",
+    "La foca",
+    "El pulpo",
+    "El atún"
+   ],
+   "a": 2,
+   "e": "Los pulpos tienen un corazón sistémico y dos branquiales.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué árbol produce bellotas?",
+   "o": [
+    "La encina",
+    "El pino",
+    "El abeto",
+    "El sauce"
+   ],
+   "a": 0,
+   "e": "Las bellotas son el fruto de encinas y robles.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal es símbolo de la península ibérica y está en peligro, con fama de gran cazador, el felino con mechones en las orejas?",
+   "o": [
+    "El lobo ibérico",
+    "El gato montés",
+    "El lince ibérico",
+    "El oso pardo"
+   ],
+   "a": 2,
+   "e": "El lince ibérico es uno de los felinos más amenazados del mundo, aunque se está recuperando.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de energía renovable aprovecha el movimiento del aire?",
+   "o": [
+    "La nuclear",
+    "La eólica",
+    "La del carbón",
+    "La del gas"
+   ],
+   "a": 1,
+   "e": "Los aerogeneradores transforman el viento en electricidad.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué recurso es combustible fósil?",
+   "o": [
+    "La madera",
+    "El sol",
+    "El viento",
+    "El petróleo"
+   ],
+   "a": 3,
+   "e": "El petróleo se formó a partir de restos orgánicos durante millones de años.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué contenedor se usa en España para el papel y cartón?",
+   "o": [
+    "El amarillo",
+    "El verde",
+    "El azul",
+    "El marrón"
+   ],
+   "a": 2,
+   "e": "El contenedor azul es para papel y cartón.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué contenedor recibe los envases de plástico y latas en España?",
+   "o": [
+    "El azul",
+    "El verde",
+    "El gris",
+    "El amarillo"
+   ],
+   "a": 3,
+   "e": "En el amarillo van envases ligeros como plásticos, latas y briks.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de nube suele producir tormentas con rayos?",
+   "o": [
+    "El cirro",
+    "El estrato",
+    "El cumulonimbo",
+    "El altocúmulo"
+   ],
+   "a": 2,
+   "e": "Los cumulonimbos son nubes de gran desarrollo vertical.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué provoca las mareas principalmente?",
+   "o": [
+    "El viento",
+    "Los peces",
+    "Las corrientes de lluvia",
+    "La atracción de la Luna"
+   ],
+   "a": 3,
+   "e": "La gravedad lunar, junto con la solar, eleva y baja el nivel del mar.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una presa?",
+   "o": [
+    "El animal que es cazado por un depredador",
+    "El que caza",
+    "Una planta",
+    "Una roca"
+   ],
+   "a": 0,
+   "e": "Las cebras son presas de los leones.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué se llama a los animales que se alimentan de restos de animales muertos?",
+   "o": [
+    "Carroñeros",
+    "Herbívoros",
+    "Insectívoros",
+    "Frugívoros"
+   ],
+   "a": 0,
+   "e": "Los buitres y las hienas son carroñeros.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de reproducción tienen las aves?",
+   "o": [
+    "Ovípara, ponen huevos",
+    "Vivípara",
+    "Por esporas",
+    "Por gemación"
+   ],
+   "a": 0,
+   "e": "Las aves ponen huevos con cáscara.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué grupo de animales incluye a las serpientes, los lagartos y las tortugas?",
+   "o": [
+    "Anfibios",
+    "Mamíferos",
+    "Peces",
+    "Reptiles"
+   ],
+   "a": 3,
+   "e": "Los reptiles tienen la piel con escamas y son de sangre fría.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el grupo de animales sin columna vertebral?",
+   "o": [
+    "Vertebrados",
+    "Mamíferos",
+    "Reptiles",
+    "Invertebrados"
+   ],
+   "a": 3,
+   "e": "Insectos, moluscos y arañas son invertebrados.",
+   "l": 2
+  },
+  {
+   "q": "¿A qué grupo pertenecen los calamares y los pulpos?",
+   "o": [
+    "Peces",
+    "Moluscos",
+    "Reptiles",
+    "Artrópodos"
+   ],
+   "a": 1,
+   "e": "Los cefalópodos son un tipo de molusco.",
+   "l": 2
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Qué hormona del sueño produce la glándula pineal?",
+   "o": [
+    "Cortisol",
+    "Melatonina",
+    "Oxitocina",
+    "Serotonina"
+   ],
+   "a": 1,
+   "e": "La melatonina regula el ciclo de sueño y vigilia.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió la película Ciudadano Kane (1941)?",
+   "o": [
+    "John Ford",
+    "Howard Hawks",
+    "Frank Capra",
+    "Orson Welles"
+   ],
+   "a": 3,
+   "e": "Welles dirigió, coescribió y protagonizó la película.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «IVA» en una factura española?",
+   "o": [
+    "Impuesto sobre el Valor Añadido",
+    "Impuesto de Valor Anual",
+    "Índice de Valor Agregado",
+    "Importe Variable Autonómico"
+   ],
+   "a": 0,
+   "e": "El IVA grava el consumo de bienes y servicios.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de grasa predomina en el aceite de oliva?",
+   "o": [
+    "Trans",
+    "Monoinsaturada",
+    "Saturada de origen industrial",
+    "Hidrogenada"
+   ],
+   "a": 1,
+   "e": "El aceite de oliva es rico en ácido oleico, monoinsaturado.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué nombre recibe el período de 40 días previos a la Semana Santa?",
+   "o": [
+    "Cuaresma",
+    "Adviento",
+    "Pentecostés",
+    "Epifanía"
+   ],
+   "a": 0,
+   "e": "La Cuaresma precede a la Pascua.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué inventor creó el fonógrafo en 1877?",
+   "o": [
+    "Guglielmo Marconi",
+    "Louis Daguerre",
+    "Rudolf Diesel",
+    "Thomas Edison"
+   ],
+   "a": 3,
+   "e": "Edison inventó el fonógrafo, capaz de grabar y reproducir sonido.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director español dirigió El espíritu de la colmena (1973)?",
+   "o": [
+    "Luis García Berlanga",
+    "Víctor Erice",
+    "Carlos Saura",
+    "Pedro Almodóvar"
+   ],
+   "a": 1,
+   "e": "Erice dirigió esta película, hito del cine español.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo continúa el refrán «No dejes para mañana...»?",
+   "o": [
+    "Lo que ya está hecho",
+    "Lo que no sabes",
+    "Lo que cuesta dinero",
+    "Lo que puedas hacer hoy"
+   ],
+   "a": 3,
+   "e": "El refrán invita a no procrastinar.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama la ciencia que estudia los hongos?",
+   "o": [
+    "Ornitología",
+    "Micología",
+    "Entomología",
+    "Geología"
+   ],
+   "a": 1,
+   "e": "La micología estudia los hongos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué actriz española ganó el Óscar a mejor actriz de reparto por Vicky Cristina Barcelona?",
+   "o": [
+    "Carmen Maura",
+    "Rossy de Palma",
+    "Victoria Abril",
+    "Penélope Cruz"
+   ],
+   "a": 3,
+   "e": "Penélope Cruz lo ganó en 2009.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué objeto suele llevar un director de orquesta para marcar el compás?",
+   "o": [
+    "El diapasón",
+    "La batuta",
+    "El metrónomo",
+    "El atril"
+   ],
+   "a": 1,
+   "e": "La batuta guía el ritmo y las entradas de los músicos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué nombre recibe el miedo a los espacios abiertos o con mucha gente?",
+   "o": [
+    "Claustrofobia",
+    "Xenofobia",
+    "Hipocondría",
+    "Agorafobia"
+   ],
+   "a": 3,
+   "e": "La agorafobia es el temor a lugares abiertos o con mucha gente.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pueblo de Mesopotamia desarrolló la escritura cuneiforme?",
+   "o": [
+    "Los sumerios",
+    "Los egipcios",
+    "Los griegos",
+    "Los fenicios"
+   ],
+   "a": 0,
+   "e": "Los sumerios de Mesopotamia desarrollaron la escritura cuneiforme.",
+   "l": 4
+  },
+  {
+   "q": "¿Contra qué microorganismos actúan los antibióticos?",
+   "o": [
+    "Virus",
+    "Hongos únicamente",
+    "Bacterias",
+    "Priones"
+   ],
+   "a": 2,
+   "e": "Los antibióticos actúan contra bacterias, no contra virus como el de la gripe.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué técnica cocina alimentos envasados al vacío en agua a temperatura controlada?",
+   "o": [
+    "Flambeado",
+    "Escalfado",
+    "Gratinado",
+    "Sous-vide"
+   ],
+   "a": 3,
+   "e": "El sous-vide cocina a baja temperatura durante largo tiempo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director rodó Mar adentro (2004)?",
+   "o": [
+    "Fernando Trueba",
+    "Iciar Bollaín",
+    "Alejandro Amenábar",
+    "Julio Medem"
+   ],
+   "a": 2,
+   "e": "Amenábar ganó con ella el Óscar a mejor película de habla no inglesa.",
+   "l": 4
+  },
+  {
+   "q": "¿Por qué la sal conserva los alimentos?",
+   "o": [
+    "Los congela",
+    "Absorbe agua y dificulta el desarrollo de microbios",
+    "Los hace radiactivos",
+    "Los vuelve más dulces"
+   ],
+   "a": 1,
+   "e": "La salazón deshidrata y dificulta la proliferación bacteriana.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa la locución latina «ad litteram»?",
+   "o": [
+    "Para esto",
+    "Al pie de la letra",
+    "En el lugar",
+    "Sin fecha"
+   ],
+   "a": 1,
+   "e": "Ad litteram significa literalmente, tal cual está escrito.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál de estos materiales es mejor aislante eléctrico?",
+   "o": [
+    "Cobre",
+    "Aluminio",
+    "Caucho",
+    "Plata"
+   ],
+   "a": 2,
+   "e": "El caucho no conduce bien la electricidad.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué órgano libera insulina y glucagón?",
+   "o": [
+    "El hígado",
+    "El páncreas",
+    "El bazo",
+    "El estómago"
+   ],
+   "a": 1,
+   "e": "Las células del páncreas regulan la glucosa.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llaman los premios anuales del cine español?",
+   "o": [
+    "Premios Goya",
+    "Premios Picasso",
+    "Premios Velázquez",
+    "Premios Dalí"
+   ],
+   "a": 0,
+   "e": "Los Goya los entrega la Academia de Cine desde 1987.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué documento acredita notarialmente la compra de una vivienda en España?",
+   "o": [
+    "El pasaporte",
+    "El carné de conducir",
+    "La cartilla sanitaria",
+    "La escritura pública"
+   ],
+   "a": 3,
+   "e": "La escritura notarial acredita la titularidad de una vivienda.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué sales depende la dureza del agua?",
+   "o": [
+    "Sodio y potasio",
+    "Calcio y magnesio",
+    "Hierro y cobre",
+    "Cloro y flúor"
+   ],
+   "a": 1,
+   "e": "La dureza depende del contenido en sales de calcio y magnesio.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué músculo separa el tórax del abdomen y interviene en la respiración?",
+   "o": [
+    "El bíceps",
+    "El diafragma",
+    "El trapecio",
+    "El glúteo"
+   ],
+   "a": 1,
+   "e": "El diafragma se contrae al inspirar.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué enfermedad se previene con la vacuna triple vírica?",
+   "o": [
+    "Gripe, tos ferina y tétanos",
+    "Sarampión, rubéola y paperas",
+    "Hepatitis A, B y C",
+    "Varicela, polio y rabia"
+   ],
+   "a": 1,
+   "e": "La triple vírica protege contra sarampión, rubéola y paperas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pintor catalán es autor de La persistencia de la memoria?",
+   "o": [
+    "Joan Miró",
+    "Antoni Tàpies",
+    "Pablo Picasso",
+    "Salvador Dalí"
+   ],
+   "a": 3,
+   "e": "Dalí pintó los famosos relojes blandos en 1931.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántas calorías aporta aproximadamente un gramo de grasa?",
+   "o": [
+    "4",
+    "9",
+    "2",
+    "7"
+   ],
+   "a": 1,
+   "e": "Un gramo de grasa aporta unas 9 kcal, más del doble que carbohidratos o proteínas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué inventor ruso-estadounidense desarrolló el primer helicóptero práctico en 1939?",
+   "o": [
+    "Wilbur Wright",
+    "Alberto Santos-Dumont",
+    "Igor Sikorsky",
+    "Louis Blériot"
+   ],
+   "a": 2,
+   "e": "Sikorsky voló el VS-300 en 1939.",
+   "l": 4
+  }
+ ]
+}

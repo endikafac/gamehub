@@ -1,0 +1,341 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Qué pintor dio nombre al cubismo junto a Georges Braque?",
+   "o": [
+    "Henri Matisse",
+    "Paul Cézanne",
+    "Pablo Picasso",
+    "Salvador Dalí"
+   ],
+   "a": 2,
+   "e": "Picasso y Braque desarrollaron el cubismo hacia 1907-1914.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director rodó «El padrino»?",
+   "o": [
+    "Francis Ford Coppola",
+    "Martin Scorsese",
+    "Steven Spielberg",
+    "Stanley Kubrick"
+   ],
+   "a": 0,
+   "e": "Se estrenó en 1972.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor escribió «El clave bien temperado»?",
+   "o": [
+    "Johann Sebastian Bach",
+    "Georg F. Händel",
+    "Antonio Vivaldi",
+    "Domenico Scarlatti"
+   ],
+   "a": 0,
+   "e": "Es una colección de preludios y fugas en todas las tonalidades.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué arquitecto diseñó la cúpula de la catedral de Florencia?",
+   "o": [
+    "Leon Battista Alberti",
+    "Donato Bramante",
+    "Filippo Brunelleschi",
+    "Andrea Palladio"
+   ],
+   "a": 2,
+   "e": "Brunelleschi terminó la cúpula en 1436.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué corriente artística representa «La persistencia de la memoria»?",
+   "o": [
+    "Impresionismo",
+    "Cubismo",
+    "Surrealismo",
+    "Realismo"
+   ],
+   "a": 2,
+   "e": "Dalí es el máximo representante del surrealismo español.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra de Picasso retrata el bombardeo de una ciudad vasca?",
+   "o": [
+    "Las señoritas de Aviñón",
+    "Guernica",
+    "La vida",
+    "Los tres músicos"
+   ],
+   "a": 1,
+   "e": "Guernica se pintó en 1937 para el Pabellón de la República.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director rodó «Psicosis»?",
+   "o": [
+    "Orson Welles",
+    "Billy Wilder",
+    "John Ford",
+    "Alfred Hitchcock"
+   ],
+   "a": 3,
+   "e": "«Psicosis» se estrenó en 1960.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor ruso fue pionero del arte abstracto?",
+   "o": [
+    "Marc Chagall",
+    "Wassily Kandinsky",
+    "Kazimir Malévich",
+    "Iliá Repin"
+   ],
+   "a": 1,
+   "e": "Kandinsky pintó sus primeras obras abstractas hacia 1910.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor escribió «La consagración de la primavera»?",
+   "o": [
+    "Serguéi Prokófiev",
+    "Claude Debussy",
+    "Ígor Stravinski",
+    "Maurice Ravel"
+   ],
+   "a": 2,
+   "e": "Se estrenó en 1913 y causó escándalo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «crescendo»?",
+   "o": [
+    "Disminuir la velocidad",
+    "Repetir el pasaje",
+    "Tocar en staccato",
+    "Aumentar gradualmente el volumen"
+   ],
+   "a": 3,
+   "e": "Crescendo se indica con «cresc.» o con un símbolo en forma de ángulo abierto.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Hamlet»?",
+   "o": [
+    "Christopher Marlowe",
+    "William Shakespeare",
+    "Molière",
+    "Sófocles"
+   ],
+   "a": 1,
+   "e": "Shakespeare lo escribió hacia 1600.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «1984»?",
+   "o": [
+    "George Orwell",
+    "Aldous Huxley",
+    "Ray Bradbury",
+    "Franz Kafka"
+   ],
+   "a": 0,
+   "e": "La novela distópica apareció en 1949.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «La metamorfosis»?",
+   "o": [
+    "Thomas Mann",
+    "Hermann Hesse",
+    "Franz Kafka",
+    "Stefan Zweig"
+   ],
+   "a": 2,
+   "e": "Gregor Samsa despierta convertido en un insecto.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué artista pintó «El beso» con un fondo dorado?",
+   "o": [
+    "Egon Schiele",
+    "Edvard Munch",
+    "Gustav Klimt",
+    "Marc Chagall"
+   ],
+   "a": 2,
+   "e": "Es de 1907-1908.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estilo arquitectónico destaca por arcos de medio punto y muros gruesos en la Edad Media?",
+   "o": [
+    "Románico",
+    "Gótico",
+    "Barroco",
+    "Neoclásico"
+   ],
+   "a": 0,
+   "e": "El románico predominó en Europa entre los siglos XI y XII.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién esculpió el «David» de mármol de Florencia?",
+   "o": [
+    "Miguel Ángel",
+    "Donatello",
+    "Bernini",
+    "Rodin"
+   ],
+   "a": 0,
+   "e": "Lo terminó en 1504.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor escribió «Réquiem» sin acabarlo en 1791?",
+   "o": [
+    "Haydn",
+    "Mozart",
+    "Beethoven",
+    "Brahms"
+   ],
+   "a": 1,
+   "e": "Mozart murió antes de terminar su Réquiem.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso «Bolero» en 1928?",
+   "o": [
+    "Claude Debussy",
+    "Erik Satie",
+    "Maurice Ravel",
+    "Gabriel Fauré"
+   ],
+   "a": 2,
+   "e": "Es una pieza orquestal con un ritmo repetido y creciente.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director de cine japonés dirigió «Los siete samuráis»?",
+   "o": [
+    "Hayao Miyazaki",
+    "Akira Kurosawa",
+    "Yasujirō Ozu",
+    "Takeshi Kitano"
+   ],
+   "a": 1,
+   "e": "Se estrenó en 1954.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor español fue el autor de «Los fusilamientos del 3 de mayo»?",
+   "o": [
+    "Diego Velázquez",
+    "Francisco de Goya",
+    "El Greco",
+    "Murillo"
+   ],
+   "a": 1,
+   "e": "Goya lo pintó en 1814.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué cantante dio nombre al álbum «Thriller»?",
+   "o": [
+    "Prince",
+    "Madonna",
+    "Elvis Presley",
+    "Michael Jackson"
+   ],
+   "a": 3,
+   "e": "Es uno de los álbumes más vendidos de la historia.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió «Taxi Driver»?",
+   "o": [
+    "Francis Ford Coppola",
+    "Brian De Palma",
+    "Sidney Lumet",
+    "Martin Scorsese"
+   ],
+   "a": 3,
+   "e": "Se estrenó en 1976.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió «Alien, el octavo pasajero» (1979)?",
+   "o": [
+    "James Cameron",
+    "Ridley Scott",
+    "David Fincher",
+    "John Carpenter"
+   ],
+   "a": 1,
+   "e": "Ridley Scott dirigió la primera película de la saga.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién pintó «Impresión, sol naciente»?",
+   "o": [
+    "Edgar Degas",
+    "Édouard Manet",
+    "Claude Monet",
+    "Camille Pissarro"
+   ],
+   "a": 2,
+   "e": "Dio nombre al impresionismo.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién pintó «La gran ola de Kanagawa»?",
+   "o": [
+    "Utagawa Hiroshige",
+    "Kitagawa Utamaro",
+    "Yayoi Kusama",
+    "Katsushika Hokusai"
+   ],
+   "a": 3,
+   "e": "Es un grabado ukiyo-e de 1831.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra pintó Edward Hopper en 1942?",
+   "o": [
+    "Guernica",
+    "Nighthawks",
+    "La noche estrellada",
+    "Gótico americano"
+   ],
+   "a": 1,
+   "e": "Retrata una cafetería en la noche.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién pintó «Gótico americano»?",
+   "o": [
+    "Edward Hopper",
+    "Grant Wood",
+    "Andrew Wyeth",
+    "Norman Rockwell"
+   ],
+   "a": 1,
+   "e": "Se pintó en 1930.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién esculpió «El beso» de mármol?",
+   "o": [
+    "Auguste Rodin",
+    "Miguel Ángel",
+    "Camille Claudel",
+    "Donatello"
+   ],
+   "a": 0,
+   "e": "Rodin esculpió «El beso» hacia 1882.",
+   "l": 3
+  }
+ ]
+}

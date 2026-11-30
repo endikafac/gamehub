@@ -1,0 +1,341 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Cuál es el símbolo químico del sodio?",
+   "o": [
+    "So",
+    "Na",
+    "S",
+    "Sd"
+   ],
+   "a": 1,
+   "e": "El símbolo Na viene del latín natrium.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el símbolo químico del potasio?",
+   "o": [
+    "P",
+    "K",
+    "Po",
+    "Pt"
+   ],
+   "a": 1,
+   "e": "K proviene del latín kalium.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el símbolo químico del hierro?",
+   "o": [
+    "Fe",
+    "Hi",
+    "Ir",
+    "H"
+   ],
+   "a": 0,
+   "e": "Fe viene del latín ferrum.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué elemento tiene número atómico 1?",
+   "o": [
+    "Hidrógeno",
+    "Helio",
+    "Oxígeno",
+    "Litio"
+   ],
+   "a": 0,
+   "e": "El hidrógeno es el elemento más ligero, con un protón.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué partícula del átomo tiene carga negativa?",
+   "o": [
+    "El protón",
+    "El neutrón",
+    "El núcleo",
+    "El electrón"
+   ],
+   "a": 3,
+   "e": "Los electrones orbitan el núcleo y tienen carga negativa.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la unidad de fuerza en el Sistema Internacional?",
+   "o": [
+    "Newton",
+    "Julio",
+    "Vatio",
+    "Pascal"
+   ],
+   "a": 0,
+   "e": "El newton equivale a kg por m/s al cuadrado.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué orgánulo celular produce la mayor parte de la energía?",
+   "o": [
+    "El núcleo",
+    "El ribosoma",
+    "La mitocondria",
+    "La vacuola"
+   ],
+   "a": 2,
+   "e": "Las mitocondrias obtienen energía de los nutrientes en forma de ATP.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pigmento da color verde a las plantas?",
+   "o": [
+    "Hemoglobina",
+    "Melanina",
+    "Caroteno rojo",
+    "Clorofila"
+   ],
+   "a": 3,
+   "e": "La clorofila capta la luz en la fotosíntesis.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el pH de una sustancia neutra como el agua pura?",
+   "o": [
+    "0",
+    "14",
+    "1",
+    "7"
+   ],
+   "a": 3,
+   "e": "El pH 7 es neutro, menos de 7 es ácido y más de 7 es básico.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el paso directo de sólido a gas?",
+   "o": [
+    "Sublimación",
+    "Fusión",
+    "Condensación",
+    "Solidificación"
+   ],
+   "a": 0,
+   "e": "El hielo seco se sublima sin pasar por estado líquido.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la unidad de resistencia eléctrica?",
+   "o": [
+    "Ohmio",
+    "Voltio",
+    "Amperio",
+    "Vatio"
+   ],
+   "a": 0,
+   "e": "El ohmio se simboliza con la letra griega omega.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué ley relaciona voltaje, intensidad y resistencia?",
+   "o": [
+    "La ley de Ohm",
+    "La ley de Hooke",
+    "La ley de Boyle",
+    "La ley de Newton"
+   ],
+   "a": 0,
+   "e": "La ley de Ohm establece que V es igual a I por R.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué sangre transportan las arterias en general?",
+   "o": [
+    "Sangre sin oxígeno",
+    "Solo linfa",
+    "Solo plasma sin células",
+    "Sangre rica en oxígeno"
+   ],
+   "a": 3,
+   "e": "Las arterias llevan sangre oxigenada desde el corazón, salvo la arteria pulmonar.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué células de la sangre transportan oxígeno?",
+   "o": [
+    "Los glóbulos blancos",
+    "Las plaquetas",
+    "Las neuronas",
+    "Los glóbulos rojos"
+   ],
+   "a": 3,
+   "e": "Los glóbulos rojos contienen hemoglobina, que se une al oxígeno.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el primer paso del método científico?",
+   "o": [
+    "Conclusión",
+    "Observación",
+    "Publicación",
+    "Premio"
+   ],
+   "a": 1,
+   "e": "La ciencia comienza observando un fenómeno y planteando preguntas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una hipótesis?",
+   "o": [
+    "Una ley demostrada",
+    "Una opinión sin fundamento",
+    "Un resultado final",
+    "Una explicación provisional que se puede comprobar"
+   ],
+   "a": 3,
+   "e": "Una hipótesis se pone a prueba mediante experimentos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué partícula sin carga hay en el núcleo del átomo?",
+   "o": [
+    "El electrón",
+    "El neutrón",
+    "El fotón",
+    "El positrón"
+   ],
+   "a": 1,
+   "e": "Los neutrones no tienen carga y junto a los protones forman el núcleo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué elemento es el principal componente de los diamantes?",
+   "o": [
+    "Carbono",
+    "Silicio",
+    "Calcio",
+    "Azufre"
+   ],
+   "a": 0,
+   "e": "El diamante es carbono con los átomos dispuestos en una red cristalina.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el símbolo químico del carbono?",
+   "o": [
+    "Ca",
+    "C",
+    "Cb",
+    "Co"
+   ],
+   "a": 1,
+   "e": "El carbono se simboliza con la letra C.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el símbolo químico del cloro?",
+   "o": [
+    "C",
+    "Cr",
+    "Cl",
+    "Co"
+   ],
+   "a": 2,
+   "e": "El cloro es un halógeno.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué elemento tiene símbolo O?",
+   "o": [
+    "Oro",
+    "Oxígeno",
+    "Osmio",
+    "Ozono"
+   ],
+   "a": 1,
+   "e": "O es el símbolo del oxígeno.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué elemento tiene símbolo N?",
+   "o": [
+    "Níquel",
+    "Nitrógeno",
+    "Neón",
+    "Sodio"
+   ],
+   "a": 1,
+   "e": "N es el símbolo del nitrógeno.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos electrones tiene un átomo neutro de helio?",
+   "o": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "a": 1,
+   "e": "El helio tiene número atómico 2.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué gas llena los globos para que floten en el aire?",
+   "o": [
+    "Oxígeno",
+    "Dióxido de carbono",
+    "Helio",
+    "Nitrógeno"
+   ],
+   "a": 2,
+   "e": "El helio es menos denso que el aire.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la fórmula química del dióxido de carbono?",
+   "o": [
+    "CO",
+    "C2O",
+    "CO2",
+    "O2C2"
+   ],
+   "a": 2,
+   "e": "Una molécula de CO2 tiene un carbono y dos oxígenos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la fórmula química de la sal de mesa?",
+   "o": [
+    "NaCl",
+    "KCl",
+    "HCl",
+    "NaOH"
+   ],
+   "a": 0,
+   "e": "La sal común es cloruro de sodio.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico propuso un modelo atómico con electrones en órbitas, en 1913?",
+   "o": [
+    "Dmitri Mendeléyev",
+    "Max Planck",
+    "Niels Bohr",
+    "Michael Faraday"
+   ],
+   "a": 2,
+   "e": "El modelo de Bohr explicó las líneas del espectro del hidrógeno.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico organizó la tabla periódica en 1869?",
+   "o": [
+    "Antoine Lavoisier",
+    "John Dalton",
+    "Ernest Rutherford",
+    "Dmitri Mendeléyev"
+   ],
+   "a": 3,
+   "e": "Mendeléyev ordenó los elementos por masa atómica y predijo otros aún desconocidos.",
+   "l": 2
+  }
+ ]
+}

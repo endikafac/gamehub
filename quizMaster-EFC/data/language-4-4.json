@@ -1,0 +1,341 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Qué diferencia hay entre «a ver» y «haber»?",
+   "o": [
+    "Son iguales",
+    "«A ver» es preposición más verbo; «haber» es verbo",
+    "«A ver» es un sustantivo",
+    "«Haber» es una interjección"
+   ],
+   "a": 1,
+   "e": "«A ver qué pasa» frente a «Debe haber algo».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué figura es «el sol se asoma tímido»?",
+   "o": [
+    "Elipsis",
+    "Paradoja",
+    "Personificación",
+    "Zeugma"
+   ],
+   "a": 2,
+   "e": "Se atribuyen características humanas a un astro.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué figura retórica es «Vivo sin vivir en mí»?",
+   "o": [
+    "Hipérbole",
+    "Paradoja",
+    "Onomatopeya",
+    "Sinestesia"
+   ],
+   "a": 1,
+   "e": "Es un verso de Santa Teresa con ideas aparentemente contradictorias.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué autor escribió «La Regenta»?",
+   "o": [
+    "Benito Pérez Galdós",
+    "Emilia Pardo Bazán",
+    "Leopoldo Alas «Clarín»",
+    "Juan Valera"
+   ],
+   "a": 2,
+   "e": "Se publicó en 1884-1885.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué autora escribió «Los pazos de Ulloa»?",
+   "o": [
+    "Rosalía de Castro",
+    "Emilia Pardo Bazán",
+    "Carmen Laforet",
+    "Concha Espina"
+   ],
+   "a": 1,
+   "e": "Es una novela naturalista de 1886.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra de Cervantes cuenta las aventuras de un hidalgo que enloquece por leer libros de caballerías?",
+   "o": [
+    "La Galatea",
+    "Persiles y Sigismunda",
+    "Novelas ejemplares",
+    "Don Quijote de la Mancha"
+   ],
+   "a": 3,
+   "e": "El libro parodia las novelas de caballerías.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra de Camilo José Cela de 1942 inaugura el tremendismo?",
+   "o": [
+    "La colmena",
+    "La familia de Pascual Duarte",
+    "Nada",
+    "Tiempo de silencio"
+   ],
+   "a": 1,
+   "e": "Es una novela con personaje violento y narración cruda.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué quiere decir «ubicuo»?",
+   "o": [
+    "Que está escondido",
+    "Que está en todas partes a la vez",
+    "Que es muy antiguo",
+    "Que nunca se mueve"
+   ],
+   "a": 1,
+   "e": "Ubicuo procede del latín ubique, «en todas partes».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «proclive»?",
+   "o": [
+    "Dispuesto a huir",
+    "Inclinado a algo",
+    "Opuesto a todo",
+    "Cansado"
+   ],
+   "a": 1,
+   "e": "Se aplica a quien tiende hacia algo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué diferencia hay entre «porque», «por que», «porqué» y «por qué»?",
+   "o": [
+    "Tienen usos y escritura distintos según causa o interrogación",
+    "Son sinónimos totales",
+    "Solo cambia la entonación",
+    "No hay diferencia ortográfica"
+   ],
+   "a": 0,
+   "e": "«Porque» es causal, «por qué» interrogativo, «porqué» sustantivo y «por que» preposición más relativo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el latinismo «ad hoc»?",
+   "o": [
+    "Sin límite",
+    "Para esto, para un fin determinado",
+    "Por error",
+    "Antes de hora"
+   ],
+   "a": 1,
+   "e": "Una solución ad hoc se hace especialmente para un caso.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el origen de la palabra «alcalde»?",
+   "o": [
+    "Latín",
+    "Árabe",
+    "Griego",
+    "Francés"
+   ],
+   "a": 1,
+   "e": "Procede del árabe al-qāḍī, «el juez».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué lengua nos dio la palabra «tomate»?",
+   "o": [
+    "Quechua",
+    "Náhuatl",
+    "Árabe",
+    "Guaraní"
+   ],
+   "a": 1,
+   "e": "Viene del náhuatl tomatl.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué lengua originó «patata»?",
+   "o": [
+    "Taíno y quechua (cruce)",
+    "Árabe",
+    "Griego",
+    "Alemán"
+   ],
+   "a": 0,
+   "e": "Es una mezcla entre el taíno «batata» y el quechua «papa».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra escribió Jorge Luis Borges en 1944?",
+   "o": [
+    "Rayuela",
+    "El Aleph (1949)",
+    "Pedro Páramo",
+    "Ficciones"
+   ],
+   "a": 3,
+   "e": "«Ficciones» es una colección de cuentos fantásticos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué autor escribió «Pedro Páramo»?",
+   "o": [
+    "Octavio Paz",
+    "Alejo Carpentier",
+    "Jorge Amado",
+    "Juan Rulfo"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1955.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué poeta escribió «Veinte poemas de amor y una canción desesperada»?",
+   "o": [
+    "Pablo Neruda",
+    "César Vallejo",
+    "Rubén Darío",
+    "Nicanor Parra"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1924.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué autora escribió «La casa de los espíritus»?",
+   "o": [
+    "Laura Esquivel",
+    "Isabel Allende",
+    "Elena Poniatowska",
+    "Rosario Castellanos"
+   ],
+   "a": 1,
+   "e": "Fue su primera novela, publicada en 1982.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama la asociación que fija las normas de la lengua española?",
+   "o": [
+    "Instituto Cervantes",
+    "Real Academia Española",
+    "Fundéu",
+    "Casa de América"
+   ],
+   "a": 1,
+   "e": "La RAE, con las demás academias, establece la norma.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una anáfora?",
+   "o": [
+    "Omisión de la conjunción",
+    "Uso de un nombre por otro",
+    "Repetición de palabras al inicio de versos",
+    "Un tipo de rima"
+   ],
+   "a": 2,
+   "e": "«Verde que te quiero verde. Verde viento. Verdes ramas.» repite al principio.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una anástrofe?",
+   "o": [
+    "Inversión del orden de dos palabras",
+    "Repetición de vocales",
+    "Un tipo de rima",
+    "Comparación"
+   ],
+   "a": 0,
+   "e": "Es una forma de hipérbaton.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué figura es «La lluvia de sus ojos»?",
+   "o": [
+    "Hipérbaton",
+    "Zeugma",
+    "Pleonasmo",
+    "Metáfora"
+   ],
+   "a": 3,
+   "e": "Se identifica el llanto con la lluvia.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el término para un adjetivo que enfatiza una cualidad propia del nombre, como «verde hierba»?",
+   "o": [
+    "Hipérbaton",
+    "Perífrasis",
+    "Antítesis",
+    "Epíteto"
+   ],
+   "a": 3,
+   "e": "El epíteto destaca una cualidad inherente.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué diferencia hay entre «tilde» y «acento»?",
+   "o": [
+    "La tilde es el signo gráfico; el acento es la mayor fuerza de pronunciación",
+    "Son sinónimos",
+    "Solo existe uno de ellos",
+    "La tilde se pronuncia"
+   ],
+   "a": 0,
+   "e": "Todas las palabras tienen acento, pero no todas llevan tilde.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra de Cervantes se compone de doce relatos breves?",
+   "o": [
+    "El Quijote",
+    "La Galatea",
+    "Los trabajos de Persiles",
+    "Novelas ejemplares"
+   ],
+   "a": 3,
+   "e": "Se publicaron en 1613.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué poeta escribió «Soledades, galerías y otros poemas»?",
+   "o": [
+    "Antonio Machado",
+    "Miguel Hernández",
+    "Gerardo Diego",
+    "Dámaso Alonso"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1907.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra escribió Miguel Hernández sobre su amigo Ramón Sijé?",
+   "o": [
+    "Nanas de la cebolla",
+    "Elegía",
+    "El rayo que no cesa",
+    "Viento del pueblo"
+   ],
+   "a": 1,
+   "e": "La «Elegía» es un poema de 1936.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué autor español ganó el Nobel de Literatura en 1989?",
+   "o": [
+    "Vicente Aleixandre",
+    "Jacinto Benavente",
+    "Camilo José Cela",
+    "Juan Ramón Jiménez"
+   ],
+   "a": 2,
+   "e": "Cela recibió el Nobel en 1989.",
+   "l": 4
+  }
+ ]
+}

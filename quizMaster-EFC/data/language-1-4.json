@@ -1,0 +1,341 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Qué palabra es un verbo?",
+   "o": [
+    "Correr",
+    "Árbol",
+    "Rojo",
+    "Mesa"
+   ],
+   "a": 0,
+   "e": "Los verbos expresan acciones como correr.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el signo que pone fin a una oración?",
+   "o": [
+    "Coma",
+    "Guion",
+    "Punto",
+    "Paréntesis"
+   ],
+   "a": 2,
+   "e": "El punto cierra la oración o el párrafo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un adjetivo?",
+   "o": [
+    "Una palabra que indica acción",
+    "Una palabra que une oraciones",
+    "Una letra mayúscula",
+    "Una palabra que describe a un sustantivo"
+   ],
+   "a": 3,
+   "e": "En «casa grande», grande es un adjetivo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es un sustantivo?",
+   "o": [
+    "Ventana",
+    "Rápidamente",
+    "Saltar",
+    "Azul claro"
+   ],
+   "a": 0,
+   "e": "Los sustantivos nombran personas, animales, cosas o ideas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué refrán completa «Más vale pájaro en mano que ...»?",
+   "o": [
+    "Ciento volando",
+    "Dos en el árbol",
+    "Mil en el nido",
+    "Uno en la jaula"
+   ],
+   "a": 0,
+   "e": "Es mejor lo seguro que lo incierto.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es antónimo de «subir»?",
+   "o": [
+    "Saltar",
+    "Bajar",
+    "Andar",
+    "Mirar"
+   ],
+   "a": 1,
+   "e": "Subir y bajar son opuestos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra lleva h?",
+   "o": [
+    "Ueso",
+    "Uevo",
+    "Ielo",
+    "Hueso"
+   ],
+   "a": 3,
+   "e": "Hueso se escribe con h inicial.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tiempo verbal indica algo que ocurrió ya?",
+   "o": [
+    "Presente",
+    "Futuro",
+    "Condicional",
+    "Pasado"
+   ],
+   "a": 3,
+   "e": "El pretérito expresa acciones ocurridas antes.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra rima con «corazón»?",
+   "o": [
+    "Camino",
+    "Canción",
+    "Cosa",
+    "Casa"
+   ],
+   "a": 1,
+   "e": "Corazón y canción terminan en -ón.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una oración?",
+   "o": [
+    "Una sola letra",
+    "Un signo de puntuación",
+    "Un conjunto de palabras con sentido completo",
+    "Un dibujo"
+   ],
+   "a": 2,
+   "e": "Una oración expresa una idea completa.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué quiere decir «veloz»?",
+   "o": [
+    "Lento",
+    "Rápido",
+    "Pesado",
+    "Frío"
+   ],
+   "a": 1,
+   "e": "Veloz es sinónimo de rápido.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué quiere decir la palabra «hermoso»?",
+   "o": [
+    "Bonito",
+    "Enfadado",
+    "Cansado",
+    "Antiguo"
+   ],
+   "a": 0,
+   "e": "Hermoso y bonito son sinónimos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de las sílabas en que se divide «elefante»?",
+   "o": [
+    "e-le-fan-te",
+    "ele-fan-te",
+    "el-e-fan-te",
+    "e-lef-an-te"
+   ],
+   "a": 0,
+   "e": "La separación correcta es e-le-fan-te, cuatro sílabas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra tiene diptongo?",
+   "o": [
+    "Casa",
+    "Pelo",
+    "Cielo",
+    "Mesa"
+   ],
+   "a": 2,
+   "e": "En cie-lo hay un diptongo: ie.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué letra tienen en común «ñu» y «niño»?",
+   "o": [
+    "La h",
+    "La v",
+    "La ñ",
+    "La x"
+   ],
+   "a": 2,
+   "e": "La ñ es una letra propia del español.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se escribe correctamente el número 7 con letras?",
+   "o": [
+    "Ciete",
+    "Siette",
+    "Sete",
+    "Siete"
+   ],
+   "a": 3,
+   "e": "Siete se escribe con s y dos e.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el género de la palabra «mano»?",
+   "o": [
+    "Masculino",
+    "Femenino",
+    "Neutro",
+    "Plural"
+   ],
+   "a": 1,
+   "e": "Se dice «la mano», aunque termine en -o.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se dice «yo» en plural?",
+   "o": [
+    "Ellos",
+    "Nosotros",
+    "Vosotros",
+    "Usted"
+   ],
+   "a": 1,
+   "e": "La primera persona del plural es nosotros.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el signo que usamos al escribir una lista de elementos: manzanas, peras, uvas?",
+   "o": [
+    "Punto y coma",
+    "Coma",
+    "Dos puntos",
+    "Guion bajo"
+   ],
+   "a": 1,
+   "e": "La coma separa los elementos de una enumeración.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un sustantivo?",
+   "o": [
+    "Una palabra que indica acción",
+    "Una palabra que describe",
+    "Un signo de puntuación",
+    "Una palabra que nombra personas, animales o cosas"
+   ],
+   "a": 3,
+   "e": "Niño, perro y mesa son sustantivos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es un sinónimo de «pequeño»?",
+   "o": [
+    "Diminuto",
+    "Inmenso",
+    "Pesado",
+    "Alto"
+   ],
+   "a": 0,
+   "e": "Pequeño y diminuto significan casi lo mismo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es el antónimo de «valiente»?",
+   "o": [
+    "Fuerte",
+    "Rápido",
+    "Cobarde",
+    "Listo"
+   ],
+   "a": 2,
+   "e": "Valiente y cobarde son opuestos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el plural de «el pez»?",
+   "o": [
+    "Los pezes",
+    "Los pezs",
+    "Los pezos",
+    "Los peces"
+   ],
+   "a": 3,
+   "e": "La z cambia por c delante de e.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra tiene tilde en «el árbol»?",
+   "o": [
+    "El",
+    "Pero",
+    "Árbol",
+    "Solo"
+   ],
+   "a": 2,
+   "e": "En árbol la tilde cae en la á.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de las letras de un idioma?",
+   "o": [
+    "Diccionario",
+    "Abecedario",
+    "Cuento",
+    "Poema"
+   ],
+   "a": 1,
+   "e": "El abecedario o alfabeto lista las letras.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es un antónimo de «temprano»?",
+   "o": [
+    "Mañana",
+    "Tarde",
+    "Pronto",
+    "Ahora"
+   ],
+   "a": 1,
+   "e": "Temprano y tarde son contrarios.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es el aumentativo de «libro»?",
+   "o": [
+    "Librito",
+    "Libreta",
+    "Librote",
+    "Libreria"
+   ],
+   "a": 2,
+   "e": "El sufijo -ote forma aumentativos como librote.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pronombre usamos para hablar de varias personas, incluyéndonos?",
+   "o": [
+    "Ellos",
+    "Nosotros",
+    "Vosotros",
+    "Tú"
+   ],
+   "a": 1,
+   "e": "Nosotros es la primera persona del plural.",
+   "l": 1
+  }
+ ]
+}

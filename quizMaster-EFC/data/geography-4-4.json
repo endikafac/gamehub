@@ -1,0 +1,341 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Cuál es el punto más profundo de los océanos?",
+   "o": [
+    "La fosa de Puerto Rico",
+    "La fosa de Java",
+    "La fosa de Tonga",
+    "La fosa de las Marianas"
+   ],
+   "a": 3,
+   "e": "La fosa de las Marianas alcanza unos 11.000 m.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el mayor desierto cálido del mundo?",
+   "o": [
+    "El Sáhara",
+    "El Gobi",
+    "El Kalahari",
+    "El Sonora"
+   ],
+   "a": 0,
+   "e": "El Sáhara cubre unos 9 millones de km².",
+   "l": 4
+  },
+  {
+   "q": "¿Qué desierto ocupa gran parte de Mongolia y el norte de China?",
+   "o": [
+    "El Sáhara",
+    "El Namib",
+    "El Mojave",
+    "El Gobi"
+   ],
+   "a": 3,
+   "e": "El Gobi es un desierto frío de Asia central.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la capital de Bolivia constitucional?",
+   "o": [
+    "Sucre",
+    "La Paz",
+    "Santa Cruz",
+    "Cochabamba"
+   ],
+   "a": 0,
+   "e": "Sucre es la capital constitucional y La Paz la sede del gobierno.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la capital de Tanzania, sede oficial?",
+   "o": [
+    "Dar es Salaam",
+    "Dodoma",
+    "Arusha",
+    "Zanzíbar"
+   ],
+   "a": 1,
+   "e": "Dodoma es la capital oficial.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país tiene más fronteras terrestres con otros países?",
+   "o": [
+    "Brasil",
+    "Francia",
+    "India",
+    "China y Rusia (14)"
+   ],
+   "a": 3,
+   "e": "China y Rusia limitan con 14 países.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país tiene como forma una estrecha franja entre el Atlántico y los Andes, y capital Santiago?",
+   "o": [
+    "Perú",
+    "Argentina",
+    "Ecuador",
+    "Chile"
+   ],
+   "a": 3,
+   "e": "Chile es un país largo y estrecho.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país de Asia tiene más de 17.000 islas?",
+   "o": [
+    "Japón",
+    "Filipinas",
+    "Malasia",
+    "Indonesia"
+   ],
+   "a": 3,
+   "e": "Indonesia es el mayor archipiélago del mundo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué río pasa por Valladolid y Zamora?",
+   "o": [
+    "El Tajo",
+    "El Guadiana",
+    "El Segura",
+    "El Duero"
+   ],
+   "a": 3,
+   "e": "El Duero cruza Castilla y León.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué río pasa por Toledo?",
+   "o": [
+    "El Duero",
+    "El Guadalquivir",
+    "El Ebro",
+    "El Tajo"
+   ],
+   "a": 3,
+   "e": "El Tajo rodea Toledo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué río desemboca en Lisboa?",
+   "o": [
+    "El Tajo",
+    "El Duero",
+    "El Miño",
+    "El Guadiana"
+   ],
+   "a": 0,
+   "e": "El Tajo desemboca en el estuario de Lisboa.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué río marca parte de la frontera entre España y Portugal y desemboca en el Atlántico?",
+   "o": [
+    "El Ebro",
+    "El Júcar",
+    "El Guadiana",
+    "El Turia"
+   ],
+   "a": 2,
+   "e": "El Guadiana forma frontera con Portugal en su tramo final.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué isla de Canarias es la más grande?",
+   "o": [
+    "Gran Canaria",
+    "Tenerife",
+    "Fuerteventura",
+    "Lanzarote"
+   ],
+   "a": 1,
+   "e": "Tenerife tiene unos 2.034 km².",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mar está en el interior de Asia y es el mayor lago del mundo?",
+   "o": [
+    "El mar Negro",
+    "El mar de Aral",
+    "El mar Caspio",
+    "El mar Muerto"
+   ],
+   "a": 2,
+   "e": "El Caspio es el mayor cuerpo de agua interior.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país tiene a Nairobi como capital?",
+   "o": [
+    "Kenia",
+    "Tanzania",
+    "Uganda",
+    "Etiopía"
+   ],
+   "a": 0,
+   "e": "Nairobi es la capital de Kenia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país del mundo tiene más usos horarios, contando territorios de ultramar?",
+   "o": [
+    "Rusia",
+    "Estados Unidos",
+    "Francia",
+    "Reino Unido"
+   ],
+   "a": 2,
+   "e": "Francia tiene 12 husos contando sus territorios de ultramar.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ciudad es la más poblada de Sudamérica?",
+   "o": [
+    "São Paulo",
+    "Buenos Aires",
+    "Lima",
+    "Bogotá"
+   ],
+   "a": 0,
+   "e": "São Paulo es la mayor aglomeración de Sudamérica.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué cordillera cruza Marruecos, Argelia y Túnez?",
+   "o": [
+    "El Cáucaso",
+    "El Atlas",
+    "Los Cárpatos",
+    "Los Apeninos"
+   ],
+   "a": 1,
+   "e": "El Atlas atraviesa el norte de África.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mar baña las costas de Turquía al norte?",
+   "o": [
+    "El mar Negro",
+    "El mar Rojo",
+    "El mar Báltico",
+    "El mar Caspio"
+   ],
+   "a": 0,
+   "e": "El mar Negro baña Turquía, Ucrania y Rusia, entre otros.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué clima tiene la selva amazónica?",
+   "o": [
+    "Ecuatorial",
+    "Polar",
+    "Mediterráneo",
+    "Desértico"
+   ],
+   "a": 0,
+   "e": "Calor y humedad todo el año.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué país es capital Ulán Bator?",
+   "o": [
+    "Kazajistán",
+    "China",
+    "Kirguistán",
+    "Mongolia"
+   ],
+   "a": 3,
+   "e": "Ulán Bator es la capital mongola.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué país es capital Ereván?",
+   "o": [
+    "Armenia",
+    "Georgia",
+    "Azerbaiyán",
+    "Turquía"
+   ],
+   "a": 0,
+   "e": "Ereván es la capital armenia.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué país es capital Tiflis?",
+   "o": [
+    "Armenia",
+    "Georgia",
+    "Azerbaiyán",
+    "Rusia"
+   ],
+   "a": 1,
+   "e": "Tiflis es la capital georgiana.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué país es capital Bakú?",
+   "o": [
+    "Armenia",
+    "Azerbaiyán",
+    "Turkmenistán",
+    "Irán"
+   ],
+   "a": 1,
+   "e": "Bakú se encuentra junto al mar Caspio.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué país es capital Lusaka?",
+   "o": [
+    "Zimbabue",
+    "Malaui",
+    "Mozambique",
+    "Zambia"
+   ],
+   "a": 3,
+   "e": "Lusaka es la capital zambiana.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué país es capital Harare?",
+   "o": [
+    "Zimbabue",
+    "Zambia",
+    "Botsuana",
+    "Namibia"
+   ],
+   "a": 0,
+   "e": "Harare es la capital de Zimbabue.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué país es capital Windhoek?",
+   "o": [
+    "Botsuana",
+    "Angola",
+    "Namibia",
+    "Sudáfrica"
+   ],
+   "a": 2,
+   "e": "Windhoek es la capital namibia.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué país es capital Kampala?",
+   "o": [
+    "Uganda",
+    "Kenia",
+    "Ruanda",
+    "Tanzania"
+   ],
+   "a": 0,
+   "e": "Kampala es la capital ugandesa.",
+   "l": 4
+  }
+ ]
+}

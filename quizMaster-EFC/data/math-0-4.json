@@ -1,0 +1,341 @@
+{
+ "cat": "math",
+ "items": [
+  {
+   "q": "¿Cuánto es 8 - 3?",
+   "o": [
+    "4",
+    "6",
+    "5",
+    "3"
+   ],
+   "a": 2,
+   "e": "Contando hacia atrás desde 8: 7, 6, 5.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número viene después del 9?",
+   "o": [
+    "8",
+    "10",
+    "11",
+    "19"
+   ],
+   "a": 1,
+   "e": "Después del nueve viene el diez.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número viene después del 14?",
+   "o": [
+    "13",
+    "16",
+    "15",
+    "41"
+   ],
+   "a": 2,
+   "e": "Contando: 13, 14, 15.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el número más pequeño?",
+   "o": [
+    "8",
+    "6",
+    "11",
+    "3"
+   ],
+   "a": 3,
+   "e": "El 3 es el menor de esos números.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué figura es redonda?",
+   "o": [
+    "El cuadrado",
+    "El triángulo",
+    "El círculo",
+    "El rectángulo"
+   ],
+   "a": 2,
+   "e": "El círculo no tiene esquinas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos dedos hay en dos manos?",
+   "o": [
+    "5",
+    "20",
+    "10",
+    "8"
+   ],
+   "a": 2,
+   "e": "Cada mano tiene 5 dedos y 5 + 5 = 10.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es el doble de 2?",
+   "o": [
+    "4",
+    "2",
+    "6",
+    "3"
+   ],
+   "a": 0,
+   "e": "El doble de 2 es 2 + 2 = 4.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es la mitad de 10?",
+   "o": [
+    "2",
+    "4",
+    "6",
+    "5"
+   ],
+   "a": 3,
+   "e": "Repartir 10 en dos partes iguales da 5 y 5.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 1 + 1 + 1?",
+   "o": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "a": 2,
+   "e": "Uno más uno más uno son tres.",
+   "l": 0
+  },
+  {
+   "q": "Si tienes 3 manzanas y te dan 2 más, ¿cuántas tienes?",
+   "o": [
+    "6",
+    "4",
+    "1",
+    "5"
+   ],
+   "a": 3,
+   "e": "Tres más dos son cinco manzanas.",
+   "l": 0
+  },
+  {
+   "q": "Hay 6 pájaros en un árbol y se van 2. ¿Cuántos quedan?",
+   "o": [
+    "8",
+    "3",
+    "4",
+    "2"
+   ],
+   "a": 2,
+   "e": "Seis menos dos son cuatro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número es el 0?",
+   "o": [
+    "Uno",
+    "Cero, que significa nada",
+    "Diez",
+    "Cien"
+   ],
+   "a": 1,
+   "e": "El cero indica que no hay ninguna cantidad.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 3 + 5?",
+   "o": [
+    "7",
+    "9",
+    "6",
+    "8"
+   ],
+   "a": 3,
+   "e": "Tres y cinco juntos son ocho.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 6 + 4?",
+   "o": [
+    "10",
+    "9",
+    "11",
+    "8"
+   ],
+   "a": 0,
+   "e": "Seis más cuatro llega justo a diez.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 9 + 1?",
+   "o": [
+    "8",
+    "11",
+    "10",
+    "9"
+   ],
+   "a": 2,
+   "e": "Nueve más uno es diez.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número viene antes del 20?",
+   "o": [
+    "19",
+    "21",
+    "18",
+    "10"
+   ],
+   "a": 0,
+   "e": "Antes del veinte está el diecinueve.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número viene entre el 6 y el 8?",
+   "o": [
+    "7",
+    "5",
+    "9",
+    "10"
+   ],
+   "a": 0,
+   "e": "El siete está entre el seis y el ocho.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es mayor, 12 o 17?",
+   "o": [
+    "12",
+    "Son iguales",
+    "Ninguno",
+    "17"
+   ],
+   "a": 3,
+   "e": "El diecisiete es mayor que el doce.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es menor, 4 o 14?",
+   "o": [
+    "14",
+    "Son iguales",
+    "Ninguno",
+    "4"
+   ],
+   "a": 3,
+   "e": "El cuatro es menor que el catorce.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué forma tiene un dado?",
+   "o": [
+    "Esfera",
+    "Cilindro",
+    "Círculo",
+    "Cubo"
+   ],
+   "a": 3,
+   "e": "Un dado es un cubo con seis caras.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas caras tiene un dado?",
+   "o": [
+    "6",
+    "4",
+    "8",
+    "10"
+   ],
+   "a": 0,
+   "e": "Un dado normal tiene seis caras.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas orejas tienen tres conejos?",
+   "o": [
+    "3",
+    "6",
+    "5",
+    "9"
+   ],
+   "a": 1,
+   "e": "Cada conejo tiene dos orejas: 2 + 2 + 2 = 6.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos ojos tienen dos niños?",
+   "o": [
+    "2",
+    "6",
+    "4",
+    "8"
+   ],
+   "a": 2,
+   "e": "Cada niño tiene dos ojos: 2 + 2 = 4.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos zapatos hay en 3 pares?",
+   "o": [
+    "3",
+    "6",
+    "5",
+    "9"
+   ],
+   "a": 1,
+   "e": "Cada par tiene dos zapatos: 2 + 2 + 2 = 6.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el primer día de la semana en España?",
+   "o": [
+    "Domingo",
+    "Lunes",
+    "Miércoles",
+    "Viernes"
+   ],
+   "a": 1,
+   "e": "En España la semana empieza el lunes.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos días hay entre el lunes y el miércoles contando solo los de en medio?",
+   "o": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "a": 1,
+   "e": "Solo el martes está entre el lunes y el miércoles.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es la mitad de 8?",
+   "o": [
+    "2",
+    "6",
+    "3",
+    "4"
+   ],
+   "a": 3,
+   "e": "Repartir 8 en dos partes iguales da 4 y 4.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es el doble de 5?",
+   "o": [
+    "7",
+    "12",
+    "25",
+    "10"
+   ],
+   "a": 3,
+   "e": "El doble de 5 es 5 + 5 = 10.",
+   "l": 0
+  }
+ ]
+}

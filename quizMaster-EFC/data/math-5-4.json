@@ -1,0 +1,341 @@
+{
+ "cat": "math",
+ "items": [
+  {
+   "q": "Cálculo mental: ¿cuánto es 25 x 4?",
+   "o": [
+    "75",
+    "100",
+    "125",
+    "90"
+   ],
+   "a": 1,
+   "e": "Cuatro cuartos de 100 hacen 100.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es 15 x 6?",
+   "o": [
+    "80",
+    "90",
+    "100",
+    "75"
+   ],
+   "a": 1,
+   "e": "10 x 6 = 60 y 5 x 6 = 30; 60 + 30 = 90.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es 99 + 99?",
+   "o": [
+    "198",
+    "188",
+    "199",
+    "189"
+   ],
+   "a": 0,
+   "e": "100 + 100 = 200, menos 2 son 198.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es 1.000 - 357?",
+   "o": [
+    "653",
+    "643",
+    "743",
+    "633"
+   ],
+   "a": 1,
+   "e": "Se completa hasta 1.000: 357 + 643 = 1.000.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es la mitad de 250?",
+   "o": [
+    "125",
+    "115",
+    "150",
+    "135"
+   ],
+   "a": 0,
+   "e": "250 : 2 = 125.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es el doble de 175?",
+   "o": [
+    "325",
+    "375",
+    "350",
+    "340"
+   ],
+   "a": 2,
+   "e": "175 + 175 = 350.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es 7 x 7?",
+   "o": [
+    "42",
+    "56",
+    "47",
+    "49"
+   ],
+   "a": 3,
+   "e": "Siete por siete son 49.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es 12 x 12?",
+   "o": [
+    "122",
+    "124",
+    "144",
+    "132"
+   ],
+   "a": 2,
+   "e": "Doce por doce son 144.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es 36 + 48?",
+   "o": [
+    "74",
+    "82",
+    "84",
+    "94"
+   ],
+   "a": 2,
+   "e": "36 + 40 = 76 y 76 + 8 = 84.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es 200 - 78?",
+   "o": [
+    "132",
+    "128",
+    "112",
+    "122"
+   ],
+   "a": 3,
+   "e": "200 - 80 = 120 y se suman 2: 122.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es el 20 % de 90?",
+   "o": [
+    "9",
+    "20",
+    "19",
+    "18"
+   ],
+   "a": 3,
+   "e": "El 10 % de 90 es 9 y el doble es 18.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es el 50 % de 76?",
+   "o": [
+    "36",
+    "38",
+    "34",
+    "40"
+   ],
+   "a": 1,
+   "e": "La mitad de 76 es 38.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es el 10 % de 480?",
+   "o": [
+    "4,8",
+    "48",
+    "58",
+    "40"
+   ],
+   "a": 1,
+   "e": "Se divide entre 10: 48.",
+   "l": 5
+  },
+  {
+   "q": "Cálculo mental: ¿cuánto es el 75 % de 60?",
+   "o": [
+    "40",
+    "45",
+    "50",
+    "15"
+   ],
+   "a": 1,
+   "e": "Tres cuartos de 60: 15 x 3 = 45.",
+   "l": 5
+  },
+  {
+   "q": "Si un café cuesta 1,40 euros y pagas con 2 euros, ¿cuánto te devuelven?",
+   "o": [
+    "0,60 euros",
+    "0,40 euros",
+    "0,70 euros",
+    "1,60 euros"
+   ],
+   "a": 0,
+   "e": "2,00 - 1,40 = 0,60.",
+   "l": 5
+  },
+  {
+   "q": "Si compras 3 barras de pan a 0,90 euros cada una, ¿cuánto pagas?",
+   "o": [
+    "2,40 euros",
+    "3,00 euros",
+    "2,90 euros",
+    "2,70 euros"
+   ],
+   "a": 3,
+   "e": "3 x 0,90 = 2,70.",
+   "l": 5
+  },
+  {
+   "q": "Si tienes 20 euros y gastas 13,50 euros, ¿cuánto te queda?",
+   "o": [
+    "7,50 euros",
+    "6,50 euros",
+    "6,00 euros",
+    "5,50 euros"
+   ],
+   "a": 1,
+   "e": "20 - 13,50 = 6,50.",
+   "l": 5
+  },
+  {
+   "q": "Un reloj marca las 4:15. ¿Cuántos minutos faltan para las 5:00?",
+   "o": [
+    "45",
+    "15",
+    "30",
+    "60"
+   ],
+   "a": 0,
+   "e": "De 4:15 a 5:00 pasan 45 minutos.",
+   "l": 5
+  },
+  {
+   "q": "Si una película empieza a las 17:30 y dura 2 horas y 15 minutos, ¿cuándo acaba?",
+   "o": [
+    "19:15",
+    "20:00",
+    "19:45",
+    "19:30"
+   ],
+   "a": 2,
+   "e": "17:30 + 2 h = 19:30; + 15 min = 19:45.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos meses tienen exactamente 30 días?",
+   "o": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "a": 1,
+   "e": "Abril, junio, septiembre y noviembre.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos gramos son medio kilo?",
+   "o": [
+    "500",
+    "50",
+    "250",
+    "5.000"
+   ],
+   "a": 0,
+   "e": "Medio kilo es 500 gramos.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos metros son 2,5 kilómetros?",
+   "o": [
+    "2.500",
+    "250",
+    "25.000",
+    "25"
+   ],
+   "a": 0,
+   "e": "1 km = 1.000 m; 2,5 x 1.000 = 2.500.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos litros caben en 4 botellas de 1,5 litros?",
+   "o": [
+    "6",
+    "5",
+    "7",
+    "4,5"
+   ],
+   "a": 0,
+   "e": "4 x 1,5 = 6.",
+   "l": 5
+  },
+  {
+   "q": "Si un tren sale a las 9:50 y tarda 1 hora y 20 minutos, ¿a qué hora llega?",
+   "o": [
+    "11:10",
+    "10:70",
+    "11:00",
+    "11:20"
+   ],
+   "a": 0,
+   "e": "9:50 + 1 h = 10:50; + 20 min = 11:10.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué día de la semana es 100 días después de un lunes?",
+   "o": [
+    "Lunes",
+    "Martes",
+    "Jueves",
+    "Miércoles"
+   ],
+   "a": 3,
+   "e": "100 = 14 x 7 + 2, así que se avanzan 2 días desde el lunes.",
+   "l": 5
+  },
+  {
+   "q": "Una receta lleva 200 gramos de harina para 4 personas. ¿Cuántos gramos para 6 personas?",
+   "o": [
+    "250",
+    "400",
+    "300",
+    "350"
+   ],
+   "a": 2,
+   "e": "50 g por persona x 6 = 300.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el sistema de numeración que usa letras como I, V, X y L?",
+   "o": [
+    "Árabe",
+    "Maya",
+    "Romano",
+    "Binario"
+   ],
+   "a": 2,
+   "e": "Los romanos usaban I, V, X, L, C, D y M.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué número representa MCMXL en números romanos?",
+   "o": [
+    "1840",
+    "1940",
+    "1960",
+    "1490"
+   ],
+   "a": 1,
+   "e": "M = 1000, CM = 900 y XL = 40.",
+   "l": 5
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Qué necesitas para ver los colores del arcoíris?",
+   "o": [
+    "Luz y gotas de agua",
+    "Solo oscuridad",
+    "Solo viento",
+    "Solo arena"
+   ],
+   "a": 0,
+   "e": "El arcoíris aparece cuando la luz del sol atraviesa gotitas de agua y se separa en colores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sentido usas para oler una flor?",
+   "o": [
+    "La nariz",
+    "Las orejas",
+    "Los codos",
+    "Los pies"
+   ],
+   "a": 0,
+   "e": "Con la nariz detectamos los olores del aire.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué parte del cuerpo escuchamos los sonidos?",
+   "o": [
+    "Con los ojos",
+    "Con las manos",
+    "Con la nariz",
+    "Con las orejas"
+   ],
+   "a": 3,
+   "e": "Las orejas recogen los sonidos y nos permiten oír.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el agua cuando está congelada?",
+   "o": [
+    "Vapor",
+    "Hielo",
+    "Nube",
+    "Humo"
+   ],
+   "a": 1,
+   "e": "El agua se convierte en hielo cuando hace mucho frío.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué le pasa al hielo cuando hace calor?",
+   "o": [
+    "Se hace más duro",
+    "Se derrite",
+    "Se vuelve arena",
+    "Se vuelve piedra"
+   ],
+   "a": 1,
+   "e": "El calor derrite el hielo y lo convierte en agua líquida.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué nos da la luz y el calor durante el día?",
+   "o": [
+    "El Sol",
+    "La Luna",
+    "Una nube",
+    "El viento"
+   ],
+   "a": 0,
+   "e": "El Sol es una estrella que nos da luz y calor.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos sentidos tenemos normalmente?",
+   "o": [
+    "Dos",
+    "Ocho",
+    "Doce",
+    "Cinco"
+   ],
+   "a": 3,
+   "e": "Tenemos vista, oído, olfato, gusto y tacto.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué sentido saboreamos una fruta?",
+   "o": [
+    "Con el oído",
+    "Con el gusto",
+    "Con la vista",
+    "Con el equilibrio"
+   ],
+   "a": 1,
+   "e": "La lengua nos permite notar si algo es dulce, salado, ácido o amargo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pasa si sueltas una pelota desde arriba?",
+   "o": [
+    "Sube al cielo",
+    "Se queda flotando",
+    "Cae al suelo",
+    "Se vuelve invisible"
+   ],
+   "a": 2,
+   "e": "La gravedad atrae los objetos hacia el suelo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué objeto se pega a un imán?",
+   "o": [
+    "Una hoja de papel",
+    "Un vaso de plástico",
+    "Una goma de borrar",
+    "Un clip de metal"
+   ],
+   "a": 3,
+   "e": "Los imanes atraen objetos de hierro, como los clips de acero.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué necesitan las plantas para crecer?",
+   "o": [
+    "Solo caramelos",
+    "Solo ruido",
+    "Solo plástico",
+    "Agua y luz"
+   ],
+   "a": 3,
+   "e": "Las plantas usan agua, luz del sol y aire para crecer.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué parte del cuerpo late dentro del pecho?",
+   "o": [
+    "El estómago",
+    "El pie",
+    "El pelo",
+    "El corazón"
+   ],
+   "a": 3,
+   "e": "El corazón bombea la sangre por todo el cuerpo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos dedos tenemos en una mano?",
+   "o": [
+    "Tres",
+    "Cinco",
+    "Siete",
+    "Diez"
+   ],
+   "a": 1,
+   "e": "Una mano tiene cinco dedos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es lo contrario de caliente?",
+   "o": [
+    "Frío",
+    "Grande",
+    "Rápido",
+    "Alto"
+   ],
+   "a": 0,
+   "e": "Frío y caliente son temperaturas opuestas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos con los dientes?",
+   "o": [
+    "Escuchar",
+    "Oler",
+    "Masticar la comida",
+    "Ver"
+   ],
+   "a": 2,
+   "e": "Los dientes cortan y trituran los alimentos.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es la luz del Sol que vemos sin arcoíris?",
+   "o": [
+    "Blanca amarillenta",
+    "Morada oscura",
+    "Negra",
+    "Verde fuerte"
+   ],
+   "a": 0,
+   "e": "La luz del Sol parece blanca o amarillenta, pero contiene todos los colores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal hace un sonido llamado «ladrido»?",
+   "o": [
+    "El perro",
+    "El gato",
+    "La vaca",
+    "El pez"
+   ],
+   "a": 0,
+   "e": "Los perros ladran para comunicarse.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pasa con un globo si lo pinchas?",
+   "o": [
+    "Se llena más",
+    "Se vuelve de piedra",
+    "Empieza a volar solo",
+    "Sale el aire y se desinfla"
+   ],
+   "a": 3,
+   "e": "El aire de dentro escapa por el agujero.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué flota en el agua?",
+   "o": [
+    "Una piedra grande",
+    "Un patito de goma",
+    "Una llave de metal",
+    "Una moneda"
+   ],
+   "a": 1,
+   "e": "Algunos objetos ligeros, como el patito de goma, flotan.",
+   "l": 0
+  },
+  {
+   "q": "¿Para qué sirve el esqueleto?",
+   "o": [
+    "Para hacer ruido",
+    "Para dar sed",
+    "Para dar sueño",
+    "Para sostener el cuerpo"
+   ],
+   "a": 3,
+   "e": "Los huesos dan forma al cuerpo y lo protegen.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es el vapor de agua?",
+   "o": [
+    "Un tipo de hielo",
+    "Un tipo de arena",
+    "Agua en forma de gas",
+    "Una nube de polvo"
+   ],
+   "a": 2,
+   "e": "Cuando el agua hierve, se convierte en vapor, un gas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sentido nos permite notar si algo está suave o áspero?",
+   "o": [
+    "El oído",
+    "El tacto",
+    "El olfato",
+    "La vista"
+   ],
+   "a": 1,
+   "e": "La piel nos permite sentir texturas, calor y frío.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace que un barco de papel flote?",
+   "o": [
+    "El agua lo sostiene",
+    "Que tenga ruedas",
+    "Que sea de colores",
+    "Que tenga música"
+   ],
+   "a": 0,
+   "e": "El agua empuja hacia arriba los objetos ligeros.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sentido usamos para saber si algo huele bien?",
+   "o": [
+    "El olfato",
+    "La vista",
+    "El oído",
+    "El tacto"
+   ],
+   "a": 0,
+   "e": "La nariz detecta los olores.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué parte del cuerpo saboreamos?",
+   "o": [
+    "La mano",
+    "El pie",
+    "La lengua",
+    "El codo"
+   ],
+   "a": 2,
+   "e": "La lengua tiene papilas que detectan los sabores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué le pasa al agua cuando la calentamos mucho?",
+   "o": [
+    "Se vuelve hielo",
+    "Se vuelve piedra",
+    "Hierve y sale vapor",
+    "Se hace aceite"
+   ],
+   "a": 2,
+   "e": "El calor transforma el agua en vapor.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pasa con un cubito de hielo al sol?",
+   "o": [
+    "Crece",
+    "Se vuelve negro",
+    "Se derrite",
+    "Se vuelve duro"
+   ],
+   "a": 2,
+   "e": "El calor del sol lo derrite.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace el imán con el hierro?",
+   "o": [
+    "Lo atrae",
+    "Lo rompe",
+    "Lo pinta",
+    "Lo moja"
+   ],
+   "a": 0,
+   "e": "Los imanes atraen el hierro.",
+   "l": 0
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "Completa el refrán: «Más vale tarde ...»",
+   "o": [
+    "Que nunca",
+    "Que pronto",
+    "Que mal",
+    "Que luego"
+   ],
+   "a": 0,
+   "e": "Indica que es mejor hacer algo tarde que no hacerlo.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «A quien madruga, ...»",
+   "o": [
+    "Le sale el sol",
+    "Le sobra tiempo",
+    "Dios le ayuda",
+    "Le llueve"
+   ],
+   "a": 2,
+   "e": "Se refiere a que ser diligente trae buena suerte.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Dime con quién andas y ...»",
+   "o": [
+    "Te diré a dónde vas",
+    "Te diré quién eres",
+    "Te diré qué piensas",
+    "Te diré qué comes"
+   ],
+   "a": 1,
+   "e": "Quiere decir que las compañías reflejan el carácter.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «En casa del herrero, ...»",
+   "o": [
+    "Plato de hierro",
+    "Fuego eterno",
+    "Martillo de oro",
+    "Cuchillo de palo"
+   ],
+   "a": 3,
+   "e": "Los que dominan un oficio a veces no lo aplican en su casa.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «El que a buen árbol se arrima, ...»",
+   "o": [
+    "Mejor fruto recoge",
+    "Buena sombra le cobija",
+    "Nunca se cae",
+    "Se queda sin ramas"
+   ],
+   "a": 1,
+   "e": "Es bueno buscar la protección de gente de valor.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Quien mucho abarca, ...»",
+   "o": [
+    "Todo lo guarda",
+    "Nada pierde",
+    "Poco aprieta",
+    "Lejos llega"
+   ],
+   "a": 2,
+   "e": "Quien hace demasiadas cosas no las hace bien.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Cada oveja ...»",
+   "o": [
+    "En su rebaño",
+    "Con su pastor",
+    "A su aprisco",
+    "Con su pareja"
+   ],
+   "a": 3,
+   "e": "Cada persona busca a quien se le parece.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Campos de Castilla»?",
+   "o": [
+    "Miguel de Unamuno",
+    "Juan Ramón Jiménez",
+    "Antonio Machado",
+    "Gerardo Diego"
+   ],
+   "a": 2,
+   "e": "Se publicó en 1912.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué obra escribió José Zorrilla sobre un famoso burlador?",
+   "o": [
+    "La Celestina",
+    "El burlador de Sevilla",
+    "Fuenteovejuna",
+    "Don Juan Tenorio"
+   ],
+   "a": 3,
+   "e": "Se representa tradicionalmente en torno al 1 de noviembre.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «El Cantar de Mio Cid»?",
+   "o": [
+    "Autor anónimo",
+    "Gonzalo de Berceo",
+    "Fernando de Rojas",
+    "Juan Ruiz"
+   ],
+   "a": 0,
+   "e": "Es el primer gran poema épico castellano, de autor desconocido.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué libro de Gabriel García Márquez de 1985 cuenta una historia de amor que dura décadas?",
+   "o": [
+    "Cien años de soledad",
+    "El amor en los tiempos del cólera",
+    "Crónica de una muerte anunciada",
+    "El coronel no tiene quien le escriba"
+   ],
+   "a": 1,
+   "e": "Se publicó en 1985.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Niebla» y «San Manuel Bueno, mártir»?",
+   "o": [
+    "Miguel de Unamuno",
+    "Pío Baroja",
+    "Azorín",
+    "Ramón del Valle-Inclán"
+   ],
+   "a": 0,
+   "e": "Unamuno fue uno de los autores de la generación del 98.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Dios aprieta, ...»",
+   "o": [
+    "Y ahoga siempre",
+    "Y ayuda mañana",
+    "Pero no ahoga",
+    "Y calla"
+   ],
+   "a": 2,
+   "e": "Quiere decir que no da más sufrimiento del que podemos soportar.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Lo cortés ...»",
+   "o": [
+    "Quita lo valiente",
+    "Es lo único útil",
+    "Nunca estorba",
+    "No quita lo valiente"
+   ],
+   "a": 3,
+   "e": "Se puede ser educado sin dejar de ser valiente.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Más vale maña ...»",
+   "o": [
+    "Que dinero",
+    "Que fuerza",
+    "Que prisa",
+    "Que suerte"
+   ],
+   "a": 1,
+   "e": "La habilidad es más útil que la fuerza bruta.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Una golondrina no ...»",
+   "o": [
+    "Trae primavera",
+    "Come en invierno",
+    "Vuela sola",
+    "Hace verano"
+   ],
+   "a": 3,
+   "e": "Un hecho aislado no prueba una regla general.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Donde hubo fuego, ...»",
+   "o": [
+    "Todo se arregla",
+    "Cenizas quedan",
+    "Nace una flor",
+    "Llueve a cántaros"
+   ],
+   "a": 1,
+   "e": "Aunque pase el tiempo, quedan rastros de lo sucedido.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Cuenta y razón, ...»",
+   "o": [
+    "Conservan amistad",
+    "Hacen buen trato",
+    "Nunca sobran",
+    "Son dos virtudes"
+   ],
+   "a": 0,
+   "e": "Las cuentas claras mantienen la amistad.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Gato escaldado, ...»",
+   "o": [
+    "De la lumbre huye",
+    "Del agua fría huye",
+    "No vuelve a casa",
+    "Come ratones"
+   ],
+   "a": 1,
+   "e": "Quien ha sufrido un daño desconfía incluso de lo inofensivo.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Quien tiene boca, ...»",
+   "o": [
+    "Pregunta",
+    "Come",
+    "Se equivoca",
+    "Calla"
+   ],
+   "a": 2,
+   "e": "Todos podemos cometer errores.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Ver para creer, ...»",
+   "o": [
+    "Dijo San Pedro",
+    "Dijo Santo Tomás",
+    "Dijo San Juan",
+    "Dijo San Pablo"
+   ],
+   "a": 1,
+   "e": "Alude al apóstol que quiso tocar las llagas de Jesús.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Por la boca muere ...»",
+   "o": [
+    "La rana",
+    "El gato",
+    "El lobo",
+    "El pez"
+   ],
+   "a": 3,
+   "e": "Quien habla de más se mete en problemas.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «La colmena»?",
+   "o": [
+    "Camilo José Cela",
+    "Miguel Delibes",
+    "Carmen Laforet",
+    "Ana María Matute"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1951.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Nada», ganadora del primer Premio Nadal en 1944?",
+   "o": [
+    "Ana María Matute",
+    "Carmen Martín Gaite",
+    "Carmen Laforet",
+    "Elena Fortún"
+   ],
+   "a": 2,
+   "e": "Laforet ganó con 23 años.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «El Lazarillo de Tormes»?",
+   "o": [
+    "Francisco de Quevedo",
+    "Mateo Alemán",
+    "Cervantes",
+    "Autor anónimo"
+   ],
+   "a": 3,
+   "e": "Es la primera novela picaresca, publicada en 1554.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Don Álvaro o la fuerza del sino»?",
+   "o": [
+    "José Zorrilla",
+    "José de Espronceda",
+    "Larra",
+    "Duque de Rivas"
+   ],
+   "a": 3,
+   "e": "Se estrenó en 1835.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Canción del pirata»?",
+   "o": [
+    "Bécquer",
+    "Zorrilla",
+    "Campoamor",
+    "José de Espronceda"
+   ],
+   "a": 3,
+   "e": "Empieza con «Con diez cañones por banda».",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Al que madruga, ...»",
+   "o": [
+    "Le sobra el sueño",
+    "Se le enfría el café",
+    "Dios le ayuda",
+    "Le cierran la puerta"
+   ],
+   "a": 2,
+   "e": "Variante del refrán que premia la diligencia.",
+   "l": 5
+  }
+ ]
+}

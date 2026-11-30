@@ -1,0 +1,341 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿Qué civilización construyó Machu Picchu?",
+   "o": [
+    "Los aztecas",
+    "Los mayas",
+    "Los romanos",
+    "Los incas"
+   ],
+   "a": 3,
+   "e": "Machu Picchu fue construida por los incas en el siglo XV.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pueblo construyó el Partenón en Atenas?",
+   "o": [
+    "Los griegos",
+    "Los egipcios",
+    "Los persas",
+    "Los vikingos"
+   ],
+   "a": 0,
+   "e": "El Partenón se construyó en el siglo V a. C. en honor a Atenea.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué siglo vivió Leonardo da Vinci?",
+   "o": [
+    "Siglo X",
+    "Siglos XV y XVI",
+    "Siglo XVIII",
+    "Siglo XX"
+   ],
+   "a": 1,
+   "e": "Leonardo nació en 1452 y murió en 1519.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién fue el último faraón de Egipto?",
+   "o": [
+    "Ramsés II",
+    "Tutankamón",
+    "Keops",
+    "Cleopatra VII"
+   ],
+   "a": 3,
+   "e": "Cleopatra VII fue la última gobernante ptolemaica.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué río fue clave en la civilización egipcia?",
+   "o": [
+    "El Nilo",
+    "El Danubio",
+    "El Ebro",
+    "El Amazonas"
+   ],
+   "a": 0,
+   "e": "El Nilo con sus crecidas fertilizaba las tierras.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamaba la reina que reinó con Fernando de Aragón?",
+   "o": [
+    "Isabel de Castilla",
+    "Juana la Loca",
+    "Catalina de Aragón",
+    "Mariana de Austria"
+   ],
+   "a": 0,
+   "e": "Los Reyes Católicos fueron Isabel y Fernando.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamaba el sistema de escritura egipcio con dibujos?",
+   "o": [
+    "Cuneiforme",
+    "Runas",
+    "Braille",
+    "Jeroglíficos"
+   ],
+   "a": 3,
+   "e": "Los jeroglíficos usaban símbolos e imágenes.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué gran muralla protegía el norte de China?",
+   "o": [
+    "El Muro de Berlín",
+    "La Muralla de Ávila",
+    "La Gran Muralla",
+    "El Muro de Adriano"
+   ],
+   "a": 2,
+   "e": "La Gran Muralla china se construyó durante siglos.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país nació Napoleón Bonaparte?",
+   "o": [
+    "En Italia continental",
+    "En España",
+    "En Alemania",
+    "En Córcega, Francia"
+   ],
+   "a": 3,
+   "e": "Napoleón nació en Ajaccio, Córcega, en 1769.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué famoso explorador portugués dio la primera vuelta al mundo con una expedición?",
+   "o": [
+    "Vasco da Gama",
+    "Fernando de Magallanes",
+    "Américo Vespucio",
+    "Marco Polo"
+   ],
+   "a": 1,
+   "e": "La expedición iniciada por Magallanes completó la vuelta al mundo en 1522 con Elcano.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién completó la primera vuelta al mundo tras la muerte de Magallanes?",
+   "o": [
+    "Hernán Cortés",
+    "Francisco Pizarro",
+    "Pedro de Valdivia",
+    "Juan Sebastián Elcano"
+   ],
+   "a": 3,
+   "e": "Elcano regresó a Sanlúcar en 1522.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué conquistador español derrotó al Imperio azteca?",
+   "o": [
+    "Hernán Cortés",
+    "Francisco Pizarro",
+    "Pedro Alvarado",
+    "Diego de Almagro"
+   ],
+   "a": 0,
+   "e": "Cortés conquistó Tenochtitlan en 1521.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué monumento romano de Roma servía para peleas de gladiadores?",
+   "o": [
+    "El Coliseo",
+    "El Partenón",
+    "La Alhambra",
+    "El Museo del Prado"
+   ],
+   "a": 0,
+   "e": "El Coliseo albergaba combates de gladiadores.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué famosa pirámide de Egipto es la más grande de Guiza?",
+   "o": [
+    "La de Tutankamón",
+    "La de Keops",
+    "La de Ramsés",
+    "La de Cleopatra"
+   ],
+   "a": 1,
+   "e": "La Gran Pirámide de Guiza se atribuye a Keops.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamaba el pueblo de navegantes del norte de Europa en la Edad Media?",
+   "o": [
+    "Los vikingos",
+    "Los romanos",
+    "Los iberos",
+    "Los celtas del sur"
+   ],
+   "a": 0,
+   "e": "Los vikingos exploraron los mares del norte.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué inventó Johannes Gutenberg, que ayudó a difundir los libros?",
+   "o": [
+    "La imprenta",
+    "La rueda",
+    "El telescopio",
+    "La electricidad"
+   ],
+   "a": 0,
+   "e": "La imprenta de tipos móviles permitió producir libros más baratos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué científico italiano usó el telescopio para observar las lunas de Júpiter?",
+   "o": [
+    "Isaac Newton",
+    "Galileo Galilei",
+    "Marconi",
+    "Copérnico"
+   ],
+   "a": 1,
+   "e": "Galileo observó las lunas de Júpiter en 1610.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué reina de Inglaterra dio nombre a una época del siglo XIX?",
+   "o": [
+    "Isabel I",
+    "María Estuardo",
+    "Ana",
+    "Victoria"
+   ],
+   "a": 3,
+   "e": "La era victoriana corresponde al reinado de Victoria (1837-1901).",
+   "l": 1
+  },
+  {
+   "q": "¿Qué rey francés fue llamado «el Rey Sol»?",
+   "o": [
+    "Luis XIV",
+    "Luis XVI",
+    "Carlos V",
+    "Napoleón III"
+   ],
+   "a": 0,
+   "e": "Luis XIV reinó 72 años y construyó Versalles.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pirata inglés famoso atacó barcos españoles y fue nombrado caballero?",
+   "o": [
+    "Barbanegra",
+    "Henry Morgan",
+    "Jack Sparrow",
+    "Francis Drake"
+   ],
+   "a": 3,
+   "e": "Drake fue armado caballero por Isabel I en 1581.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué ciudad española se firmó la Constitución de 1812, «La Pepa»?",
+   "o": [
+    "Madrid",
+    "Barcelona",
+    "Cádiz",
+    "Sevilla"
+   ],
+   "a": 2,
+   "e": "La Constitución de 1812 se proclamó en Cádiz.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamó la guerra que enfrentó a españoles y franceses entre 1808 y 1814?",
+   "o": [
+    "Guerra de los Cien Años",
+    "Guerra de la Independencia",
+    "Guerra de Sucesión",
+    "Guerra Civil"
+   ],
+   "a": 1,
+   "e": "Fue la lucha contra la ocupación napoleónica.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué imperio tuvo su capital en Tenochtitlan?",
+   "o": [
+    "El inca",
+    "El azteca",
+    "El romano",
+    "El persa"
+   ],
+   "a": 1,
+   "e": "Tenochtitlan, hoy ciudad de México, fue la capital azteca.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién fue la primera mujer que viajó al espacio?",
+   "o": [
+    "Sally Ride",
+    "Amelia Earhart",
+    "Valentina Tereshkova",
+    "Marie Curie"
+   ],
+   "a": 2,
+   "e": "Tereshkova viajó en 1963.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué primer hombre pisó la Luna?",
+   "o": [
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "Buzz Aldrin",
+    "John Glenn"
+   ],
+   "a": 0,
+   "e": "Armstrong pisó la Luna el 20 de julio de 1969.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamaba el rey de España que ordenó construir El Escorial?",
+   "o": [
+    "Carlos III",
+    "Felipe II",
+    "Alfonso X",
+    "Fernando VII"
+   ],
+   "a": 1,
+   "e": "Felipe II mandó construir el monasterio en el siglo XVI.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué equipo de exploradores llegó al Polo Sur en 1911?",
+   "o": [
+    "Los de Cristóbal Colón",
+    "Los de Marco Polo",
+    "Los de Roald Amundsen",
+    "Los de Hernán Cortés"
+   ],
+   "a": 2,
+   "e": "Amundsen llegó al Polo Sur en diciembre de 1911.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué nombre recibe la época en que vivieron los dinosaurios, antes de la Edad de Hielo?",
+   "o": [
+    "Paleolítico",
+    "Mesozoico",
+    "Neolítico",
+    "Renacimiento"
+   ],
+   "a": 1,
+   "e": "La era de los dinosaurios se llama Mesozoico.",
+   "l": 1
+  }
+ ]
+}

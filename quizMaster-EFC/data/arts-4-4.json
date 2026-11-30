@@ -1,0 +1,341 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Qué escultor italiano barroco hizo «Éxtasis de santa Teresa»?",
+   "o": [
+    "Miguel Ángel",
+    "Canova",
+    "Gian Lorenzo Bernini",
+    "Donatello"
+   ],
+   "a": 2,
+   "e": "Está en la iglesia de Santa Maria della Vittoria, en Roma.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso «El Mesías» con el coro «Aleluya»?",
+   "o": [
+    "Johann S. Bach",
+    "Antonio Vivaldi",
+    "Henry Purcell",
+    "Georg Friedrich Händel"
+   ],
+   "a": 3,
+   "e": "Se estrenó en Dublín en 1742.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso el «Concierto de Aranjuez»?",
+   "o": [
+    "Manuel de Falla",
+    "Pablo Sarasate",
+    "Isaac Albéniz",
+    "Joaquín Rodrigo"
+   ],
+   "a": 3,
+   "e": "Se estrenó en 1940.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra literaria inicia con «En un lugar de la Mancha...»?",
+   "o": [
+    "La Celestina",
+    "El Cid",
+    "La Regenta",
+    "Don Quijote de la Mancha"
+   ],
+   "a": 3,
+   "e": "Es la primera línea de la novela de Cervantes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué novela de Tolstói narra la vida de Anna y su trágico destino?",
+   "o": [
+    "Guerra y paz",
+    "Resurrección",
+    "Anna Karénina",
+    "La muerte de Iván Ilich"
+   ],
+   "a": 2,
+   "e": "Se publicó entre 1873 y 1877.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto español diseñó el Museo Nacional de Arte Romano de Mérida?",
+   "o": [
+    "Santiago Calatrava",
+    "Ricardo Bofill",
+    "Rafael Moneo",
+    "Antoni Gaudí"
+   ],
+   "a": 2,
+   "e": "Moneo lo proyectó entre 1980 y 1986.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué corriente se asocia a Claude Debussy en la música?",
+   "o": [
+    "Dodecafonismo",
+    "Clasicismo vienés",
+    "Impresionismo musical",
+    "Barroco"
+   ],
+   "a": 2,
+   "e": "«Claro de luna» y «El mar» son piezas muy conocidas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué escuela musical usa doce tonos sin tonalidad, creada por Arnold Schönberg?",
+   "o": [
+    "Minimalismo",
+    "Impresionismo",
+    "Dodecafonismo",
+    "Neoclasicismo"
+   ],
+   "a": 2,
+   "e": "Schönberg desarrolló el sistema en la década de 1920.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director de cine rodó «Ciudadano Kane» en 1941?",
+   "o": [
+    "John Huston",
+    "Orson Welles",
+    "Alfred Hitchcock",
+    "Fritz Lang"
+   ],
+   "a": 1,
+   "e": "Se considera una obra maestra del cine.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director rodó «Metrópolis» en 1927?",
+   "o": [
+    "F. W. Murnau",
+    "Fritz Lang",
+    "Robert Wiene",
+    "Sergéi Eisenstein"
+   ],
+   "a": 1,
+   "e": "Es un clásico del cine mudo expresionista.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director español rodó «Viridiana» (1961)?",
+   "o": [
+    "Pedro Almodóvar",
+    "Carlos Saura",
+    "Luis Buñuel",
+    "Luis García Berlanga"
+   ],
+   "a": 2,
+   "e": "Obtuvo la Palma de Oro de Cannes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director español rodó «Mujeres al borde de un ataque de nervios»?",
+   "o": [
+    "Alejandro Amenábar",
+    "Fernando Trueba",
+    "Pedro Almodóvar",
+    "Julio Medem"
+   ],
+   "a": 2,
+   "e": "Se estrenó en 1988.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director rodó «El espíritu de la colmena» (1973)?",
+   "o": [
+    "Víctor Erice",
+    "Carlos Saura",
+    "Basilio Martín Patino",
+    "Bigas Luna"
+   ],
+   "a": 0,
+   "e": "Es una obra emblemática del cine español.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pintora mexicana es conocida por sus autorretratos y por «Las dos Fridas»?",
+   "o": [
+    "Frida Kahlo",
+    "María Izquierdo",
+    "Remedios Varo",
+    "Tamara de Lempicka"
+   ],
+   "a": 0,
+   "e": "Kahlo pintó «Las dos Fridas» en 1939.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué muralista mexicano pintó «El hombre en el cruce de caminos»?",
+   "o": [
+    "José Clemente Orozco",
+    "David Alfaro Siqueiros",
+    "Rufino Tamayo",
+    "Diego Rivera"
+   ],
+   "a": 3,
+   "e": "Es una obra de Rivera de 1934.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estilo caracteriza a Caravaggio?",
+   "o": [
+    "Claroscuro dramático",
+    "Colores pastel",
+    "Puntillismo",
+    "Arte abstracto"
+   ],
+   "a": 0,
+   "e": "Caravaggio utilizó fuertes contrastes de luz y sombra.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra de Wagner forma parte de «El anillo del nibelungo»?",
+   "o": [
+    "Tosca",
+    "Rigoletto",
+    "La valquiria",
+    "Carmen"
+   ],
+   "a": 2,
+   "e": "La tetralogía incluye «El oro del Rin», «La valquiria», «Sigfrido» y «El ocaso de los dioses».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor escribió la ópera «La traviata»?",
+   "o": [
+    "Giacomo Puccini",
+    "Giuseppe Verdi",
+    "Gioachino Rossini",
+    "Gaetano Donizetti"
+   ],
+   "a": 1,
+   "e": "Se estrenó en Venecia en 1853.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor escribió «La bohème»?",
+   "o": [
+    "Giacomo Puccini",
+    "Verdi",
+    "Rossini",
+    "Bellini"
+   ],
+   "a": 0,
+   "e": "Se estrenó en Turín en 1896.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué instrumento de viento madera tiene lengüeta doble y un timbre nasal?",
+   "o": [
+    "Flauta travesera",
+    "Trompeta",
+    "Oboe",
+    "Trombón"
+   ],
+   "a": 2,
+   "e": "El oboe se afina al principio del concierto para toda la orquesta.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién esculpió «Las Tres Gracias» en mármol, en el estilo neoclásico?",
+   "o": [
+    "Bernini",
+    "Rodin",
+    "Antonio Canova",
+    "Miguel Ángel"
+   ],
+   "a": 2,
+   "e": "Canova esculpió varias versiones entre 1814 y 1817.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «El juramento de los Horacios»?",
+   "o": [
+    "Eugène Delacroix",
+    "Ingres",
+    "Gérard",
+    "Jacques-Louis David"
+   ],
+   "a": 3,
+   "e": "Es de 1784 y es un hito del neoclasicismo.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Almuerzo sobre la hierba»?",
+   "o": [
+    "Claude Monet",
+    "Pierre-Auguste Renoir",
+    "Gustave Caillebotte",
+    "Édouard Manet"
+   ],
+   "a": 3,
+   "e": "Se expuso en 1863 y causó escándalo.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Los girasoles» en 1888 en Arlés?",
+   "o": [
+    "Paul Gauguin",
+    "Paul Cézanne",
+    "Henri Rousseau",
+    "Vincent van Gogh"
+   ],
+   "a": 3,
+   "e": "Van Gogh realizó varias versiones en 1888.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Domingo por la tarde en la isla de la Grande Jatte»?",
+   "o": [
+    "Paul Signac",
+    "Camille Pissarro",
+    "Georges Seurat",
+    "Henri Matisse"
+   ],
+   "a": 2,
+   "e": "Es una obra del puntillismo, de 1884-1886.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «La rendición de Breda»?",
+   "o": [
+    "Diego Velázquez",
+    "El Greco",
+    "Zurbarán",
+    "Ribera"
+   ],
+   "a": 0,
+   "e": "También se conoce como «Las lanzas» y es de 1635.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor escribió la «Sinfonía fantástica»?",
+   "o": [
+    "Hector Berlioz",
+    "Franz Liszt",
+    "Richard Wagner",
+    "Felix Mendelssohn"
+   ],
+   "a": 0,
+   "e": "Berlioz la estrenó en 1830.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor escribió la ópera «Rigoletto»?",
+   "o": [
+    "Giuseppe Verdi",
+    "Puccini",
+    "Rossini",
+    "Donizetti"
+   ],
+   "a": 0,
+   "e": "Se estrenó en Venecia en 1851.",
+   "l": 4
+  }
+ ]
+}

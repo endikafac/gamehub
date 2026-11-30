@@ -1,0 +1,341 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué significa CPU?",
+   "o": [
+    "Unidad central de procesamiento",
+    "Unidad de copia portátil",
+    "Control de puertos USB",
+    "Centro de programación universal"
+   ],
+   "a": 0,
+   "e": "La CPU ejecuta las instrucciones de los programas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa RAM?",
+   "o": [
+    "Registro de archivos mínimos",
+    "Memoria de acceso aleatorio",
+    "Red de acceso móvil",
+    "Rutina de almacenamiento masivo"
+   ],
+   "a": 1,
+   "e": "La RAM guarda datos temporales mientras el equipo está encendido.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué sistema numérico usan internamente los ordenadores?",
+   "o": [
+    "Decimal",
+    "Romano",
+    "Duodecimal",
+    "Binario"
+   ],
+   "a": 3,
+   "e": "Los equipos trabajan con ceros y unos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se escribe el número 5 en binario?",
+   "o": [
+    "110",
+    "101",
+    "011",
+    "111"
+   ],
+   "a": 1,
+   "e": "5 = 4 + 1, es decir, 101.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuánto es 1 kilobyte aproximadamente?",
+   "o": [
+    "10 bytes",
+    "1 millón de bytes",
+    "1.000 bytes",
+    "100 bytes"
+   ],
+   "a": 2,
+   "e": "Se suele usar 1 KB como unos 1.000 o 1.024 bytes.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué protocolo se usa para cargar páginas web de forma segura?",
+   "o": [
+    "HTTPS",
+    "FTP",
+    "SMTP",
+    "SSH"
+   ],
+   "a": 0,
+   "e": "HTTPS cifra la conexión entre el navegador y el servidor.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué lenguaje se usa en las páginas web para dar estilo y colores?",
+   "o": [
+    "SQL",
+    "CSS",
+    "C++",
+    "Python"
+   ],
+   "a": 1,
+   "e": "CSS significa hojas de estilo en cascada.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué lenguaje se utiliza para consultar bases de datos?",
+   "o": [
+    "HTML",
+    "CSS",
+    "SQL",
+    "PHP"
+   ],
+   "a": 2,
+   "e": "SQL permite consultar y modificar datos en bases relacionales.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa «bug» en informática?",
+   "o": [
+    "Un tipo de virus de hardware",
+    "Un cable roto",
+    "Un error en un programa",
+    "Una pantalla"
+   ],
+   "a": 2,
+   "e": "Un bug es un fallo en el código que hace que el programa se comporte de forma inesperada.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién fundó Microsoft junto a Paul Allen?",
+   "o": [
+    "Steve Jobs",
+    "Bill Gates",
+    "Mark Zuckerberg",
+    "Jeff Bezos"
+   ],
+   "a": 1,
+   "e": "Gates y Allen fundaron Microsoft en 1975.",
+   "l": 2
+  },
+  {
+   "q": "¿Quiénes fundaron Apple en 1976?",
+   "o": [
+    "Bill Gates y Paul Allen",
+    "Steve Jobs y Steve Wozniak",
+    "Larry Page y Sergey Brin",
+    "Jack Dorsey y Evan Williams"
+   ],
+   "a": 1,
+   "e": "Jobs y Wozniak lanzaron el Apple I en 1976.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué creó Tim Berners-Lee en 1989?",
+   "o": [
+    "El teléfono móvil",
+    "La World Wide Web",
+    "El primer ordenador personal",
+    "El sistema Windows"
+   ],
+   "a": 1,
+   "e": "Berners-Lee propuso la web en el CERN.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué extensión tiene normalmente una imagen comprimida muy común en internet?",
+   "o": [
+    ".exe",
+    ".jpg",
+    ".mp3",
+    ".docx"
+   ],
+   "a": 1,
+   "e": "JPG o JPEG es un formato de imagen con compresión.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué formato de archivo es típico para música comprimida?",
+   "o": [
+    "PDF",
+    "MP3",
+    "XLSX",
+    "DOCX"
+   ],
+   "a": 1,
+   "e": "MP3 reduce el tamaño del audio.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué dispositivo almacena datos sin partes móviles?",
+   "o": [
+    "Un disquete",
+    "Un disco duro HDD",
+    "Una cinta magnética",
+    "Una unidad SSD"
+   ],
+   "a": 3,
+   "e": "Los SSD usan memoria flash y son más rápidos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué sistema operativo es de código abierto y se basa en el kernel de Torvalds?",
+   "o": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "iOS"
+   ],
+   "a": 2,
+   "e": "Linus Torvalds creó el kernel Linux en 1991.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa «IA» en tecnología?",
+   "o": [
+    "Internet avanzado",
+    "Inteligencia artificial",
+    "Imagen analógica",
+    "Ingeniería aplicada"
+   ],
+   "a": 1,
+   "e": "La IA permite que las máquinas realicen tareas que requieren inteligencia humana.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tecnología permite pagar acercando la tarjeta o el móvil?",
+   "o": [
+    "NFC",
+    "VGA",
+    "HDMI",
+    "SCSI"
+   ],
+   "a": 0,
+   "e": "NFC es comunicación de campo cercano.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el «streaming»?",
+   "o": [
+    "Guardar vídeos en un DVD",
+    "Imprimir fotos",
+    "Reproducir contenido en línea sin descargarlo por completo",
+    "Cargar un móvil"
+   ],
+   "a": 2,
+   "e": "Se reproduce mientras se va recibiendo por la red.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mide la velocidad de internet comúnmente?",
+   "o": [
+    "Voltios",
+    "Grados",
+    "Kilogramos",
+    "Megabits por segundo"
+   ],
+   "a": 3,
+   "e": "Mbps indica cuántos millones de bits se transmiten por segundo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa GPS?",
+   "o": [
+    "Gestor de programas seguros",
+    "Sistema de posicionamiento global",
+    "Gran puerto serie",
+    "Grupo de pantallas solares"
+   ],
+   "a": 1,
+   "e": "El GPS usa satélites para calcular tu posición.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué extensión tiene un documento de texto de Word?",
+   "o": [
+    ".mp3",
+    ".jpg",
+    ".docx",
+    ".exe"
+   ],
+   "a": 2,
+   "e": "Los documentos modernos de Word terminan en .docx.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué extensión tiene un archivo de música muy común?",
+   "o": [
+    ".mp3",
+    ".pdf",
+    ".xlsx",
+    ".html"
+   ],
+   "a": 0,
+   "e": "El formato MP3 comprime el sonido.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué extensión tiene un archivo ejecutable de Windows?",
+   "o": [
+    ".jpg",
+    ".exe",
+    ".mp4",
+    ".txt"
+   ],
+   "a": 1,
+   "e": "Los archivos .exe son programas que se ejecutan.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué extensión tiene un archivo de una hoja de cálculo de Excel?",
+   "o": [
+    ".docx",
+    ".xlsx",
+    ".pdf",
+    ".png"
+   ],
+   "a": 1,
+   "e": "Los libros modernos de Excel terminan en .xlsx.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué sistema operativo usa la mayoría de los móviles Samsung?",
+   "o": [
+    "iOS",
+    "Windows 95",
+    "MS-DOS",
+    "Android"
+   ],
+   "a": 3,
+   "e": "Android es el sistema de Google para móviles.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué sistema operativo usa el iPhone?",
+   "o": [
+    "Android",
+    "Linux Mint",
+    "Windows XP",
+    "iOS"
+   ],
+   "a": 3,
+   "e": "iOS es el sistema operativo de Apple para sus móviles.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un hacker «de sombrero blanco»?",
+   "o": [
+    "Un ladrón",
+    "Un virus",
+    "Un cable",
+    "Un experto que busca fallos de seguridad con permiso"
+   ],
+   "a": 3,
+   "e": "Los hackers éticos ayudan a proteger sistemas.",
+   "l": 2
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué descubrió Edwin Hubble en la década de 1920?",
+   "o": [
+    "Que el Sol es una estrella",
+    "La existencia de Neptuno",
+    "Que el universo se expande",
+    "Que la Luna se aleja de la Tierra"
+   ],
+   "a": 2,
+   "e": "Hubble observó que las galaxias se alejan con mayor velocidad cuanto más lejos están.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué planeta se descubrió en 1846 gracias a cálculos matemáticos?",
+   "o": [
+    "Urano",
+    "Plutón",
+    "Saturno",
+    "Neptuno"
+   ],
+   "a": 3,
+   "e": "Le Verrier y Adams calcularon su posición y Galle lo observó.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién descubrió Urano en 1781?",
+   "o": [
+    "Galileo Galilei",
+    "William Herschel",
+    "Edmund Halley",
+    "Percival Lowell"
+   ],
+   "a": 1,
+   "e": "Herschel lo descubrió con un telescopio construido por él mismo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo espectral tiene el Sol?",
+   "o": [
+    "M",
+    "O",
+    "B",
+    "G"
+   ],
+   "a": 3,
+   "e": "El Sol es una estrella amarilla de tipo espectral G2.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué mide la magnitud aparente en astronomía?",
+   "o": [
+    "La masa de una estrella",
+    "La temperatura de un planeta",
+    "El tamaño de una galaxia",
+    "El brillo de un astro visto desde la Tierra"
+   ],
+   "a": 3,
+   "e": "A menor número de magnitud, más brillante se ve el objeto.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué teoría explica el origen del universo a partir de una expansión inicial?",
+   "o": [
+    "El Big Bang",
+    "La panspermia",
+    "El estado estacionario",
+    "La deriva continental"
+   ],
+   "a": 0,
+   "e": "La teoría del Big Bang sitúa el origen del universo hace unos 13.800 millones de años.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué misión de la NASA sobrevoló Plutón en 2015?",
+   "o": [
+    "Cassini",
+    "Galileo",
+    "New Horizons",
+    "Juno"
+   ],
+   "a": 2,
+   "e": "New Horizons pasó junto a Plutón el 14 de julio de 2015.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el límite de Chandrasekhar?",
+   "o": [
+    "El tamaño de un agujero negro",
+    "La distancia entre dos galaxias",
+    "La masa máxima de una enana blanca",
+    "La velocidad de escape de la Tierra"
+   ],
+   "a": 2,
+   "e": "Son unas 1,4 masas solares; por encima la estrella colapsa.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué telescopio espacial infrarrojo se lanzó a finales de 2021?",
+   "o": [
+    "James Webb",
+    "Hubble",
+    "Spitzer",
+    "Kepler"
+   ],
+   "a": 0,
+   "e": "El James Webb observa en infrarrojo desde el punto de Lagrange L2.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué astrónomo danés midió con precisión las posiciones de planetas antes del telescopio y fue maestro de Kepler?",
+   "o": [
+    "Copérnico",
+    "Ptolomeo",
+    "Tycho Brahe",
+    "Hiparco"
+   ],
+   "a": 2,
+   "e": "Los datos de Tycho Brahe permitieron a Kepler formular sus leyes.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué fenómeno provoca principalmente las mareas en la Tierra?",
+   "o": [
+    "El viento solar",
+    "El campo magnético",
+    "Las manchas solares",
+    "La gravedad de la Luna y del Sol"
+   ],
+   "a": 3,
+   "e": "La atracción lunar es la principal causa de las mareas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué sabio griego calculó la circunferencia de la Tierra en el siglo III a. C.?",
+   "o": [
+    "Eratóstenes",
+    "Arquímedes",
+    "Pitágoras",
+    "Euclides"
+   ],
+   "a": 0,
+   "e": "Eratóstenes comparó las sombras en Siena y Alejandría para calcularla.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la estrella más cercana al sistema solar tras el Sol?",
+   "o": [
+    "Sirio",
+    "Próxima Centauri",
+    "Betelgeuse",
+    "Vega"
+   ],
+   "a": 1,
+   "e": "Está a unos 4,24 años luz.",
+   "l": 3
+  },
+  {
+   "q": "¿De qué están formados sobre todo los anillos de Saturno?",
+   "o": [
+    "Gas metano",
+    "Lava solidificada",
+    "Polvo de hierro",
+    "Hielo de agua y fragmentos de roca"
+   ],
+   "a": 3,
+   "e": "Son miles de millones de partículas que orbitan el planeta.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué constelación zodiacal contiene la estrella Antares?",
+   "o": [
+    "Leo",
+    "Tauro",
+    "Escorpio",
+    "Capricornio"
+   ],
+   "a": 2,
+   "e": "Antares es una supergigante roja que marca el corazón de Escorpio.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué astrónoma descubrió los primeros púlsares en 1967?",
+   "o": [
+    "Henrietta Leavitt",
+    "Jocelyn Bell",
+    "Vera Rubin",
+    "Caroline Herschel"
+   ],
+   "a": 1,
+   "e": "Bell Burnell detectó señales de radio regulares siendo estudiante de doctorado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué planeta tiene la atmósfera más densa entre los planetas rocosos?",
+   "o": [
+    "Venus",
+    "Marte",
+    "Mercurio",
+    "La Tierra"
+   ],
+   "a": 0,
+   "e": "La presión en la superficie de Venus es unas 90 veces la terrestre.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de reacción alimenta al Sol?",
+   "o": [
+    "Combustión química",
+    "Fusión nuclear",
+    "Fisión nuclear",
+    "Reacción eléctrica"
+   ],
+   "a": 1,
+   "e": "En su núcleo el hidrógeno se fusiona en helio liberando energía.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué astrónomo calculó que los cometas como el de 1682 regresaban periódicamente?",
+   "o": [
+    "Isaac Newton",
+    "Giovanni Cassini",
+    "William Herschel",
+    "Edmund Halley"
+   ],
+   "a": 3,
+   "e": "Halley predijo el regreso del cometa que hoy lleva su nombre.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico descubrió la división de los anillos de Saturno que lleva su nombre?",
+   "o": [
+    "Galileo Galilei",
+    "Giovanni Cassini",
+    "Christiaan Huygens",
+    "Johannes Kepler"
+   ],
+   "a": 1,
+   "e": "La división de Cassini separa los anillos A y B de Saturno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué sonda llegó a Saturno en 2004 y estudió el planeta durante 13 años?",
+   "o": [
+    "Voyager 2",
+    "Galileo",
+    "Juno",
+    "Cassini"
+   ],
+   "a": 3,
+   "e": "Cassini-Huygens orbitó Saturno hasta 2017.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué planeta tiene la mayor gravedad superficial del sistema solar?",
+   "o": [
+    "Saturno",
+    "Neptuno",
+    "Júpiter",
+    "La Tierra"
+   ],
+   "a": 2,
+   "e": "La gravedad en las capas altas de Júpiter es unas 2,5 veces la terrestre.",
+   "l": 3
+  },
+  {
+   "q": "¿A qué se llama equinoccio?",
+   "o": [
+    "Cuando el día y la noche duran casi lo mismo",
+    "Cuando hay eclipse",
+    "El día más largo del año",
+    "Cuando la Luna está llena"
+   ],
+   "a": 0,
+   "e": "Ocurre dos veces al año, en marzo y septiembre.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un exoplaneta?",
+   "o": [
+    "Un planeta con anillos",
+    "Un asteroide grande",
+    "Un planeta que orbita otra estrella",
+    "Un satélite de Marte"
+   ],
+   "a": 2,
+   "e": "Se han confirmado miles de exoplanetas.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién descubrió el primer exoplaneta alrededor de una estrella como el Sol en 1995?",
+   "o": [
+    "Edwin Hubble",
+    "Carl Sagan",
+    "Stephen Hawking",
+    "Michel Mayor y Didier Queloz"
+   ],
+   "a": 3,
+   "e": "Descubrieron 51 Pegasi b y recibieron el Nobel de Física en 2019.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el efecto Doppler aplicado a la luz de una galaxia?",
+   "o": [
+    "Cambio de su forma",
+    "Su desaparición",
+    "Cambio de su longitud de onda por movimiento",
+    "Su color verde permanente"
+   ],
+   "a": 2,
+   "e": "Si la galaxia se aleja, su luz se desplaza al rojo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué indica el desplazamiento al rojo de una galaxia?",
+   "o": [
+    "Que se aleja de nosotros",
+    "Que se acerca",
+    "Que es más joven",
+    "Que tiene más planetas"
+   ],
+   "a": 0,
+   "e": "El corrimiento al rojo se asocia a la expansión del universo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la masa de Chandrasekhar?",
+   "o": [
+    "La masa del Sol",
+    "La masa de Júpiter",
+    "La masa de la Luna",
+    "El límite de masa de una enana blanca"
+   ],
+   "a": 3,
+   "e": "Se sitúa en unas 1,4 masas solares.",
+   "l": 3
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Con qué letra empieza la palabra «gato»?",
+   "o": [
+    "G",
+    "T",
+    "A",
+    "O"
+   ],
+   "a": 0,
+   "e": "«Gato» empieza por la letra G.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas palabras es un animal?",
+   "o": [
+    "Mesa",
+    "Perro",
+    "Lápiz",
+    "Silla"
+   ],
+   "a": 1,
+   "e": "El perro es un animal; las demás son objetos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «casa»?",
+   "o": [
+    "Perro",
+    "Luna",
+    "Masa",
+    "Mano"
+   ],
+   "a": 2,
+   "e": "«Casa» y «masa» terminan con el mismo sonido: -asa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra nombra una fruta?",
+   "o": [
+    "Manzana",
+    "Camisa",
+    "Zapato",
+    "Tenedor"
+   ],
+   "a": 0,
+   "e": "La manzana es una fruta.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué letra empieza «sol»?",
+   "o": [
+    "S",
+    "L",
+    "O",
+    "Z"
+   ],
+   "a": 0,
+   "e": "Sol empieza por S.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se dice en plural «un libro»?",
+   "o": [
+    "Unos libros",
+    "Un libros",
+    "Una libro",
+    "Unos libro"
+   ],
+   "a": 0,
+   "e": "El plural de libro es libros y el artículo es unos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra está bien escrita?",
+   "o": [
+    "Pelotta",
+    "Peluta",
+    "Belota",
+    "Pelota"
+   ],
+   "a": 3,
+   "e": "La palabra correcta es pelota.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «abrir»?",
+   "o": [
+    "Cerrar",
+    "Romper",
+    "Pintar",
+    "Saltar"
+   ],
+   "a": 0,
+   "e": "Abrir y cerrar son acciones contrarias.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la letra que no suena en la palabra «huevo»?",
+   "o": [
+    "La hache",
+    "La eme",
+    "La uve",
+    "La o"
+   ],
+   "a": 0,
+   "e": "La H es muda en español, no suena.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué decimos al saludar por la mañana?",
+   "o": [
+    "Buenas noches",
+    "Buenos días",
+    "Hasta luego",
+    "Feliz cumpleaños"
+   ],
+   "a": 1,
+   "e": "Por la mañana se dice «buenos días».",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra es el nombre de una persona?",
+   "o": [
+    "Árbol",
+    "Rápido",
+    "Lucía",
+    "Mesa"
+   ],
+   "a": 2,
+   "e": "Lucía es un nombre propio y se escribe con mayúscula.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas palabras nombra a un color?",
+   "o": [
+    "Cama",
+    "Rojo",
+    "Correr",
+    "Nube"
+   ],
+   "a": 1,
+   "e": "El rojo es un color.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe el nombre de la ciudad de Madrid?",
+   "o": [
+    "Todo en minúscula",
+    "Con números",
+    "Con mayúscula inicial",
+    "Con puntos"
+   ],
+   "a": 2,
+   "e": "Los nombres propios empiezan siempre con mayúscula.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra significa lo mismo que «bonito»?",
+   "o": [
+    "Feo",
+    "Pequeño",
+    "Hermoso",
+    "Frío"
+   ],
+   "a": 2,
+   "e": "Bonito y hermoso son sinónimos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué signo ponemos al final de una pregunta?",
+   "o": [
+    "Cierre de interrogación",
+    "Dos puntos",
+    "Guion",
+    "Coma"
+   ],
+   "a": 0,
+   "e": "Las preguntas se encierran entre ¿ y ?.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra es el plural de «pez»?",
+   "o": [
+    "Peces",
+    "Pezes",
+    "Pezs",
+    "Pezos"
+   ],
+   "a": 0,
+   "e": "El plural de pez es peces: la z cambia a c.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué letra va después de la B en el abecedario?",
+   "o": [
+    "A",
+    "D",
+    "C",
+    "V"
+   ],
+   "a": 2,
+   "e": "El orden es A, B, C, D.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra nombra un medio de transporte?",
+   "o": [
+    "Autobús",
+    "Almohada",
+    "Cuchara",
+    "Manzana"
+   ],
+   "a": 0,
+   "e": "El autobús sirve para viajar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra empieza con la sílaba «pa»?",
+   "o": [
+    "Luna",
+    "Pato",
+    "Mesa",
+    "Sol"
+   ],
+   "a": 1,
+   "e": "Pato empieza por pa-.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra empieza por la letra «u»?",
+   "o": [
+    "Uva",
+    "Mano",
+    "Casa",
+    "Pelo"
+   ],
+   "a": 0,
+   "e": "La palabra uva empieza por u.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra nombra una prenda de vestir?",
+   "o": [
+    "Plato",
+    "Camiseta",
+    "Árbol",
+    "Silla"
+   ],
+   "a": 1,
+   "e": "La camiseta es una prenda de ropa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra nombra un animal que vuela?",
+   "o": [
+    "Pez",
+    "Caracol",
+    "Tortuga",
+    "Pájaro"
+   ],
+   "a": 3,
+   "e": "Los pájaros vuelan con sus alas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene «banana»?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Una"
+   ],
+   "a": 1,
+   "e": "Se separa ba-na-na.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra empieza con la sílaba «ca»?",
+   "o": [
+    "Sapo",
+    "Luna",
+    "Casa",
+    "Pelo"
+   ],
+   "a": 2,
+   "e": "Casa empieza por ca-.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «dormir»?",
+   "o": [
+    "Comer",
+    "Despertar",
+    "Correr",
+    "Saltar"
+   ],
+   "a": 1,
+   "e": "Dormir y despertar son contrarios.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra nombra una parte del cuerpo?",
+   "o": [
+    "Pared",
+    "Rodilla",
+    "Cuaderno",
+    "Cuchillo"
+   ],
+   "a": 1,
+   "e": "La rodilla une la pierna.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas letras tiene la palabra «pato»?",
+   "o": [
+    "Tres",
+    "Cinco",
+    "Cuatro",
+    "Seis"
+   ],
+   "a": 2,
+   "e": "P-a-t-o son cuatro letras.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo suena el perro?",
+   "o": [
+    "Miau",
+    "Muuu",
+    "Guau",
+    "Pío"
+   ],
+   "a": 2,
+   "e": "El ladrido se escribe «guau».",
+   "l": 0
+  }
+ ]
+}

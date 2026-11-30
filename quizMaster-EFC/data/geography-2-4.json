@@ -1,0 +1,341 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Cuál es la capital de Sudáfrica ejecutiva?",
+   "o": [
+    "Johannesburgo",
+    "Pretoria",
+    "Ciudad del Cabo",
+    "Durban"
+   ],
+   "a": 1,
+   "e": "Pretoria es la capital administrativa.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué río pasa por Roma?",
+   "o": [
+    "El Po",
+    "El Tíber",
+    "El Arno",
+    "El Danubio"
+   ],
+   "a": 1,
+   "e": "El Tíber atraviesa Roma.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué río africano es muy largo y desemboca en el Mediterráneo?",
+   "o": [
+    "El Congo",
+    "El Zambeze",
+    "El Níger",
+    "El Nilo"
+   ],
+   "a": 3,
+   "e": "El Nilo desemboca en el Mediterráneo en Egipto.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué canal une el océano Atlántico con el Pacífico?",
+   "o": [
+    "El canal de Panamá",
+    "El canal de Suez",
+    "El canal de Corinto",
+    "El canal de la Mancha"
+   ],
+   "a": 0,
+   "e": "Se inauguró en 1914.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué cordillera es la más larga de América del Sur?",
+   "o": [
+    "Las Rocosas",
+    "Los Andes",
+    "Los Apalaches",
+    "Los Alpes"
+   ],
+   "a": 1,
+   "e": "Los Andes recorren Sudamérica de norte a sur.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué cordillera se encuentra el Mont Blanc?",
+   "o": [
+    "Los Pirineos",
+    "Los Cárpatos",
+    "Los Urales",
+    "Los Alpes"
+   ],
+   "a": 3,
+   "e": "El Mont Blanc es el más alto de los Alpes.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué desierto está en Chile y es muy árido?",
+   "o": [
+    "El de Gobi",
+    "El de Sáhara",
+    "El de Atacama",
+    "El de Namib"
+   ],
+   "a": 2,
+   "e": "El Atacama es uno de los lugares más secos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país tiene más islas, aproximadamente, de todos?",
+   "o": [
+    "Suecia",
+    "España",
+    "Italia",
+    "Egipto"
+   ],
+   "a": 0,
+   "e": "Suecia posee cerca de 267.000 islas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país europeo es conocido como la «tierra de los mil lagos»?",
+   "o": [
+    "Noruega",
+    "Finlandia",
+    "Irlanda",
+    "Suiza"
+   ],
+   "a": 1,
+   "e": "Finlandia tiene unos 188.000 lagos.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país está la ciudad de Marrakech?",
+   "o": [
+    "Túnez",
+    "Egipto",
+    "Marruecos",
+    "Libia"
+   ],
+   "a": 2,
+   "e": "Marrakech es una ciudad histórica de Marruecos.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país se encuentra la ciudad de Estambul?",
+   "o": [
+    "Grecia",
+    "Bulgaria",
+    "Turquía",
+    "Siria"
+   ],
+   "a": 2,
+   "e": "Estambul es la mayor ciudad turca y está entre Europa y Asia.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país está la ciudad de Kioto?",
+   "o": [
+    "Japón",
+    "China",
+    "Corea del Sur",
+    "Taiwán"
+   ],
+   "a": 0,
+   "e": "Kioto fue capital imperial de Japón.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país está la ciudad de Mumbai?",
+   "o": [
+    "Pakistán",
+    "India",
+    "Bangladés",
+    "Sri Lanka"
+   ],
+   "a": 1,
+   "e": "Mumbai (Bombay) es la mayor ciudad india.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país está la ciudad de Barcelona (Cataluña)?",
+   "o": [
+    "España",
+    "Francia",
+    "Italia",
+    "Portugal"
+   ],
+   "a": 0,
+   "e": "Barcelona es la capital de Cataluña.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país se encuentra la ciudad de Oporto?",
+   "o": [
+    "Portugal",
+    "España",
+    "Brasil",
+    "Italia"
+   ],
+   "a": 0,
+   "e": "Oporto está en el norte de Portugal.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país está la ciudad de Hamburgo?",
+   "o": [
+    "Alemania",
+    "Austria",
+    "Países Bajos",
+    "Suiza"
+   ],
+   "a": 0,
+   "e": "Hamburgo es un gran puerto alemán.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país está la ciudad de Cracovia?",
+   "o": [
+    "República Checa",
+    "Hungría",
+    "Polonia",
+    "Eslovaquia"
+   ],
+   "a": 2,
+   "e": "Cracovia es una ciudad histórica polaca.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país está la ciudad de Valparaíso?",
+   "o": [
+    "Argentina",
+    "Perú",
+    "Chile",
+    "Uruguay"
+   ],
+   "a": 2,
+   "e": "Valparaíso es un puerto chileno.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país está la ciudad de Medellín?",
+   "o": [
+    "Colombia",
+    "Venezuela",
+    "Ecuador",
+    "Panamá"
+   ],
+   "a": 0,
+   "e": "Medellín es la segunda ciudad colombiana.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país está Machu Picchu?",
+   "o": [
+    "Bolivia",
+    "Ecuador",
+    "Perú",
+    "Colombia"
+   ],
+   "a": 2,
+   "e": "Machu Picchu se halla en los Andes peruanos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país tiene la capital Dublín?",
+   "o": [
+    "Escocia",
+    "Gales",
+    "Reino Unido",
+    "Irlanda"
+   ],
+   "a": 3,
+   "e": "Dublín es la capital de Irlanda.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país es capital Ankara?",
+   "o": [
+    "Irak",
+    "Turquía",
+    "Siria",
+    "Irán"
+   ],
+   "a": 1,
+   "e": "Ankara es la capital de Turquía.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país es capital Lima?",
+   "o": [
+    "Bolivia",
+    "Perú",
+    "Chile",
+    "Ecuador"
+   ],
+   "a": 1,
+   "e": "Lima es la capital de Perú.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país es capital Bruselas?",
+   "o": [
+    "Países Bajos",
+    "Luxemburgo",
+    "Suiza",
+    "Bélgica"
+   ],
+   "a": 3,
+   "e": "Bruselas es la capital de Bélgica y sede de la UE.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país es capital Lisboa?",
+   "o": [
+    "España",
+    "Portugal",
+    "Italia",
+    "Francia"
+   ],
+   "a": 1,
+   "e": "Lisboa es la capital de Portugal.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país es capital Nairobi?",
+   "o": [
+    "Tanzania",
+    "Uganda",
+    "Ruanda",
+    "Kenia"
+   ],
+   "a": 3,
+   "e": "Nairobi es la capital keniana.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país es capital Hanói?",
+   "o": [
+    "Tailandia",
+    "Vietnam",
+    "Camboya",
+    "Laos"
+   ],
+   "a": 1,
+   "e": "Hanói es la capital de Vietnam.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país es capital Seúl?",
+   "o": [
+    "Corea del Sur",
+    "Japón",
+    "China",
+    "Mongolia"
+   ],
+   "a": 0,
+   "e": "Seúl es la capital surcoreana.",
+   "l": 2
+  }
+ ]
+}

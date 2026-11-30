@@ -1,0 +1,341 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué puerto usa por defecto el protocolo SSH?",
+   "o": [
+    "22",
+    "23",
+    "80",
+    "110"
+   ],
+   "a": 0,
+   "e": "SSH usa el puerto 22 para acceso remoto seguro.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué protocolo traduce nombres de dominio a direcciones IP?",
+   "o": [
+    "DHCP",
+    "FTP",
+    "DNS",
+    "SMTP"
+   ],
+   "a": 2,
+   "e": "El sistema de nombres de dominio convierte nombres como ejemplo.com en IPs.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué protocolo asigna direcciones IP automáticamente en una red?",
+   "o": [
+    "DNS",
+    "DHCP",
+    "SSH",
+    "IMAP"
+   ],
+   "a": 1,
+   "e": "DHCP configura la red de cada dispositivo al conectarse.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el cifrado de extremo a extremo?",
+   "o": [
+    "El servidor lee todo",
+    "Solo emisor y receptor pueden leer el mensaje",
+    "El mensaje se envía sin cifrar",
+    "El mensaje se borra siempre"
+   ],
+   "a": 1,
+   "e": "Ni siquiera el servicio intermedio puede descifrar el contenido.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la autenticación de dos factores?",
+   "o": [
+    "Tener dos contraseñas iguales",
+    "Cambiar la contraseña dos veces",
+    "Usar dos navegadores",
+    "Usar dos pruebas distintas para verificar la identidad"
+   ],
+   "a": 3,
+   "e": "Combina algo que sabes con algo que tienes o eres.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un ataque de fuerza bruta?",
+   "o": [
+    "Romper físicamente un servidor",
+    "Enviar spam",
+    "Instalar un cable",
+    "Probar muchas combinaciones hasta acertar una contraseña"
+   ],
+   "a": 3,
+   "e": "Las contraseñas largas lo hacen mucho más difícil.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el ransomware?",
+   "o": [
+    "Un antivirus",
+    "Un navegador",
+    "Un sistema operativo",
+    "Un malware que cifra datos y exige un rescate"
+   ],
+   "a": 3,
+   "e": "Los atacantes piden dinero para devolver el acceso a los archivos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un firewall?",
+   "o": [
+    "Un sistema que filtra el tráfico de red",
+    "Un tipo de procesador",
+    "Un editor de texto",
+    "Un monitor"
+   ],
+   "a": 0,
+   "e": "Permite o bloquea conexiones según reglas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa la sigla API?",
+   "o": [
+    "Aplicación personal integrada",
+    "Acceso a procesos internos",
+    "Automatización de programas",
+    "Interfaz de programación de aplicaciones"
+   ],
+   "a": 3,
+   "e": "Una API define cómo se comunican dos programas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué método HTTP se usa normalmente para obtener un recurso sin modificarlo?",
+   "o": [
+    "GET",
+    "POST",
+    "DELETE",
+    "PUT"
+   ],
+   "a": 0,
+   "e": "GET solicita datos; POST suele enviarlos para crear algo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué código de estado HTTP indica que la página no se ha encontrado?",
+   "o": [
+    "200",
+    "500",
+    "404",
+    "301"
+   ],
+   "a": 2,
+   "e": "Un 404 significa que el recurso no existe.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué código de estado HTTP indica éxito?",
+   "o": [
+    "404",
+    "500",
+    "403",
+    "200"
+   ],
+   "a": 3,
+   "e": "200 OK indica que la solicitud se ha procesado correctamente.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué lenguaje fue creado por Guido van Rossum?",
+   "o": [
+    "Java",
+    "C#",
+    "Ruby",
+    "Python"
+   ],
+   "a": 3,
+   "e": "Python se publicó por primera vez en 1991.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un commit en Git?",
+   "o": [
+    "Un borrado del repositorio",
+    "Una contraseña",
+    "Una instantánea de cambios guardada en el historial",
+    "Un error"
+   ],
+   "a": 2,
+   "e": "Cada commit registra los cambios con un mensaje.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué empresa desarrolló el sistema operativo Android originalmente, antes de ser adquirida por Google?",
+   "o": [
+    "Samsung",
+    "Android Inc.",
+    "Nokia",
+    "Motorola"
+   ],
+   "a": 1,
+   "e": "Google adquirió Android Inc. en 2005.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tecnología permite ejecutar varias máquinas virtuales en un único servidor físico?",
+   "o": [
+    "Compresión",
+    "Virtualización",
+    "Impresión 3D",
+    "Cifrado"
+   ],
+   "a": 1,
+   "e": "Un hipervisor reparte los recursos físicos entre máquinas virtuales.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el «cloud computing»?",
+   "o": [
+    "Un tipo de clima",
+    "Un software de dibujo",
+    "Un cable submarino",
+    "Usar recursos informáticos a través de internet"
+   ],
+   "a": 3,
+   "e": "Permite alquilar servidores, almacenamiento y servicios por internet.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué formato de datos usa llaves, pares clave-valor y es muy común en las API?",
+   "o": [
+    "BMP",
+    "WAV",
+    "JSON",
+    "MP4"
+   ],
+   "a": 2,
+   "e": "JSON es ligero y fácil de leer por personas y máquinas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un pixel de resolución en una pantalla Full HD?",
+   "o": [
+    "1280 por 720",
+    "3840 por 2160",
+    "1920 por 1080 píxeles",
+    "640 por 480"
+   ],
+   "a": 2,
+   "e": "Full HD tiene 1.920 columnas por 1.080 filas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué magnitud se mide en hercios?",
+   "o": [
+    "La carga eléctrica",
+    "La potencia",
+    "La frecuencia",
+    "La resistencia"
+   ],
+   "a": 2,
+   "e": "Un hercio es un ciclo por segundo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué puerto usa por defecto HTTP sin cifrar?",
+   "o": [
+    "80",
+    "443",
+    "22",
+    "3306"
+   ],
+   "a": 0,
+   "e": "HTTP usa el puerto 80.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué puerto usa por defecto MySQL?",
+   "o": [
+    "5432",
+    "3306",
+    "1521",
+    "27017"
+   ],
+   "a": 1,
+   "e": "MySQL escucha en el puerto 3306.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué puerto usa por defecto PostgreSQL?",
+   "o": [
+    "3306",
+    "1433",
+    "5432",
+    "6379"
+   ],
+   "a": 2,
+   "e": "PostgreSQL usa 5432 por defecto.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué puerto usa por defecto Redis?",
+   "o": [
+    "5432",
+    "8080",
+    "3306",
+    "6379"
+   ],
+   "a": 3,
+   "e": "Redis escucha en el 6379.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué método HTTP se suele usar para eliminar un recurso?",
+   "o": [
+    "GET",
+    "HEAD",
+    "DELETE",
+    "OPTIONS"
+   ],
+   "a": 2,
+   "e": "DELETE solicita borrar el recurso indicado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué código HTTP indica error interno del servidor?",
+   "o": [
+    "404",
+    "500",
+    "200",
+    "301"
+   ],
+   "a": 1,
+   "e": "Un 500 indica un fallo del servidor.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué código HTTP indica acceso prohibido?",
+   "o": [
+    "200",
+    "403",
+    "301",
+    "404"
+   ],
+   "a": 1,
+   "e": "403 Forbidden indica que no tienes permiso.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué código HTTP indica redirección permanente?",
+   "o": [
+    "200",
+    "404",
+    "500",
+    "301"
+   ],
+   "a": 3,
+   "e": "301 Moved Permanently redirige a otra URL.",
+   "l": 3
+  }
+ ]
+}

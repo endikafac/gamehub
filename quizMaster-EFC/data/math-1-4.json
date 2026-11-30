@@ -1,0 +1,341 @@
+{
+ "cat": "math",
+ "items": [
+  {
+   "q": "¿Cuánto es 6 x 9?",
+   "o": [
+    "56",
+    "54",
+    "45",
+    "63"
+   ],
+   "a": 1,
+   "e": "Seis por nueve son 54.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 72 : 9?",
+   "o": [
+    "9",
+    "8",
+    "7",
+    "6"
+   ],
+   "a": 1,
+   "e": "Nueve por ocho son 72.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 45 : 5?",
+   "o": [
+    "8",
+    "10",
+    "7",
+    "9"
+   ],
+   "a": 3,
+   "e": "Cinco por nueve son 45.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 3 x 4 + 2?",
+   "o": [
+    "14",
+    "18",
+    "24",
+    "10"
+   ],
+   "a": 0,
+   "e": "Primero se multiplica: 12, y luego se suma 2.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos gramos hay en un kilo?",
+   "o": [
+    "1.000",
+    "100",
+    "10",
+    "10.000"
+   ],
+   "a": 0,
+   "e": "1 kg equivale a 1.000 g.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el perímetro de un cuadrado de lado 5 cm?",
+   "o": [
+    "10 cm",
+    "20 cm",
+    "25 cm",
+    "15 cm"
+   ],
+   "a": 1,
+   "e": "El perímetro es 4 x 5 = 20 cm.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el área de un rectángulo de 4 cm por 3 cm?",
+   "o": [
+    "7 cm²",
+    "12 cm²",
+    "14 cm²",
+    "10 cm²"
+   ],
+   "a": 1,
+   "e": "Área = base por altura = 4 x 3 = 12.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué número romano representa el 5?",
+   "o": [
+    "X",
+    "I",
+    "V",
+    "C"
+   ],
+   "a": 2,
+   "e": "La V vale cinco.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué número par es mayor que 7 y menor que 10?",
+   "o": [
+    "9",
+    "7",
+    "11",
+    "8"
+   ],
+   "a": 3,
+   "e": "8 es par; 9 es impar.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el siguiente número en 2, 4, 6, 8, ...?",
+   "o": [
+    "9",
+    "10",
+    "12",
+    "11"
+   ],
+   "a": 1,
+   "e": "Cada número aumenta de 2 en 2.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué número falta: 5, 10, 15, __, 25?",
+   "o": [
+    "18",
+    "22",
+    "30",
+    "20"
+   ],
+   "a": 3,
+   "e": "Se cuenta de 5 en 5.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 1.000 + 1.000?",
+   "o": [
+    "2.000",
+    "1.100",
+    "10.000",
+    "200"
+   ],
+   "a": 0,
+   "e": "Mil más mil son dos mil.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 8 x 9?",
+   "o": [
+    "64",
+    "72",
+    "81",
+    "63"
+   ],
+   "a": 1,
+   "e": "Ocho por nueve son setenta y dos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 7 x 7?",
+   "o": [
+    "42",
+    "56",
+    "47",
+    "49"
+   ],
+   "a": 3,
+   "e": "Siete por siete son cuarenta y nueve.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 11 x 6?",
+   "o": [
+    "56",
+    "61",
+    "76",
+    "66"
+   ],
+   "a": 3,
+   "e": "Once por seis son sesenta y seis.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 9 x 4?",
+   "o": [
+    "32",
+    "36",
+    "45",
+    "27"
+   ],
+   "a": 1,
+   "e": "Nueve por cuatro son treinta y seis.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 63 : 7?",
+   "o": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "a": 2,
+   "e": "Siete por nueve son sesenta y tres.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 56 : 8?",
+   "o": [
+    "6",
+    "8",
+    "9",
+    "7"
+   ],
+   "a": 3,
+   "e": "Ocho por siete son cincuenta y seis.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 81 : 9?",
+   "o": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "a": 2,
+   "e": "Nueve por nueve son ochenta y uno.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 300 + 450?",
+   "o": [
+    "750",
+    "650",
+    "850",
+    "700"
+   ],
+   "a": 0,
+   "e": "Trescientos más cuatrocientos cincuenta son setecientos cincuenta.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 500 - 125?",
+   "o": [
+    "475",
+    "325",
+    "375",
+    "385"
+   ],
+   "a": 2,
+   "e": "A 500 se le quitan 100 y quedan 400; luego 25 menos son 375.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 64 + 38?",
+   "o": [
+    "102",
+    "92",
+    "112",
+    "101"
+   ],
+   "a": 0,
+   "e": "64 + 30 = 94 y 94 + 8 = 102.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es 91 - 46?",
+   "o": [
+    "55",
+    "35",
+    "45",
+    "47"
+   ],
+   "a": 2,
+   "e": "91 - 40 = 51 y 51 - 6 = 45.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto es el doble de 45?",
+   "o": [
+    "80",
+    "90",
+    "95",
+    "85"
+   ],
+   "a": 1,
+   "e": "45 + 45 = 90.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos milímetros hay en un centímetro?",
+   "o": [
+    "100",
+    "1.000",
+    "10",
+    "1"
+   ],
+   "a": 2,
+   "e": "Un centímetro se divide en diez milímetros.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el perímetro de un rectángulo de 6 cm por 4 cm?",
+   "o": [
+    "10 cm",
+    "20 cm",
+    "24 cm",
+    "14 cm"
+   ],
+   "a": 1,
+   "e": "Perímetro = 6 + 4 + 6 + 4 = 20.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el área de un cuadrado de lado 6 cm?",
+   "o": [
+    "24 cm cuadrados",
+    "36 cm cuadrados",
+    "12 cm cuadrados",
+    "18 cm cuadrados"
+   ],
+   "a": 1,
+   "e": "Área = lado por lado = 6 x 6 = 36.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué número romano representa el 50?",
+   "o": [
+    "C",
+    "L",
+    "D",
+    "M"
+   ],
+   "a": 1,
+   "e": "La L vale cincuenta.",
+   "l": 1
+  }
+ ]
+}

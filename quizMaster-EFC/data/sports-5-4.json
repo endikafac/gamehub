@@ -1,0 +1,341 @@
+{
+ "cat": "sports",
+ "items": [
+  {
+   "q": "¿Qué ciclista español ganó el Tour en 1973?",
+   "o": [
+    "Pedro Delgado",
+    "Federico Bahamontes",
+    "Luis Ocaña",
+    "José Manuel Fuente"
+   ],
+   "a": 2,
+   "e": "Ocaña ganó en 1973.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué futbolista fue el gran jugador del Real Madrid de las cinco Copas de Europa seguidas?",
+   "o": [
+    "Alfredo Di Stéfano",
+    "Raymond Kopa",
+    "Pelé",
+    "Johan Cruyff"
+   ],
+   "a": 0,
+   "e": "Di Stéfano lideró al Madrid entre 1956 y 1960.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué jugador ganó el Balón de Oro en 1960, jugando en el Barcelona?",
+   "o": [
+    "Alfredo Di Stéfano",
+    "Luis Suárez Miramontes",
+    "Ladislao Kubala",
+    "Justo Tejada"
+   ],
+   "a": 1,
+   "e": "Luis Suárez lo ganó en 1960, el único español con el Balón de Oro del siglo XX en el Barça.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué selección ganó el Mundial de fútbol de 1950 en el Maracanazo?",
+   "o": [
+    "Brasil",
+    "España",
+    "Uruguay",
+    "Suecia"
+   ],
+   "a": 2,
+   "e": "Uruguay venció a Brasil en el Maracaná.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país ganó el Mundial de 1954, «el milagro de Berna»?",
+   "o": [
+    "Alemania Occidental",
+    "Hungría",
+    "Austria",
+    "Brasil"
+   ],
+   "a": 0,
+   "e": "Alemania derrotó a Hungría 3-2.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el portero soviético apodado «la Araña Negra»?",
+   "o": [
+    "Gordon Banks",
+    "Iker Casillas",
+    "Lev Yashin",
+    "Dino Zoff"
+   ],
+   "a": 2,
+   "e": "Yashin es el único portero con Balón de Oro (1963).",
+   "l": 5
+  },
+  {
+   "q": "¿Qué atleta checo ganó tres oros en Helsinki 1952 en 5000, 10000 y maratón?",
+   "o": [
+    "Paavo Nurmi",
+    "Abebe Bikila",
+    "Haile Gebrselassie",
+    "Emil Zátopek"
+   ],
+   "a": 3,
+   "e": "Zátopek logró esa triple corona.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué atleta etíope ganó la maratón de Roma 1960 descalzo?",
+   "o": [
+    "Haile Gebrselassie",
+    "Abebe Bikila",
+    "Kenenisa Bekele",
+    "Eliud Kipchoge"
+   ],
+   "a": 1,
+   "e": "Bikila corrió descalzo por las calles de Roma.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué atleta estadounidense ganó cuatro oros en los Juegos de Berlín 1936?",
+   "o": [
+    "Jesse Owens",
+    "Carl Lewis",
+    "Bob Beamon",
+    "Ralph Metcalfe"
+   ],
+   "a": 0,
+   "e": "Owens ganó 100, 200, longitud y 4x100.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué boxeador estadounidense fue apodado «The Greatest»?",
+   "o": [
+    "Joe Frazier",
+    "George Foreman",
+    "Mike Tyson",
+    "Muhammad Ali"
+   ],
+   "a": 3,
+   "e": "Ali se proclamó «el más grande».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué boxeador español fue campeón de Europa de los pesos pesados en los años 60?",
+   "o": [
+    "Paulino Uzcudun",
+    "Poli Díaz",
+    "Perico Fernández",
+    "José Manuel Ibar «Urtain»"
+   ],
+   "a": 3,
+   "e": "Urtain fue campeón de Europa de los pesados en 1970.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué piloto austriaco sufrió un grave accidente en Nürburgring en 1976 y regresó a las pistas?",
+   "o": [
+    "Jackie Stewart",
+    "Emerson Fittipaldi",
+    "Juan Manuel Fangio",
+    "Niki Lauda"
+   ],
+   "a": 3,
+   "e": "Lauda volvió seis semanas después.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué piloto argentino ganó cinco campeonatos del mundo de Fórmula 1?",
+   "o": [
+    "Juan Manuel Fangio",
+    "Carlos Reutemann",
+    "José Froilán González",
+    "Gastón Mazzacane"
+   ],
+   "a": 0,
+   "e": "Fangio fue campeón en 1951, 54, 55, 56 y 57.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué tenista español ganó Roland Garros en 1961 y 1964?",
+   "o": [
+    "Manolo Santana",
+    "Andrés Gimeno",
+    "Manuel Orantes",
+    "Sergi Bruguera"
+   ],
+   "a": 0,
+   "e": "Santana ganó en París en 1961 y 1964.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué futbolista español ganó la Eurocopa de 1964 con gol de Marcelino?",
+   "o": [
+    "Marcelino",
+    "Raúl",
+    "Fernando Torres",
+    "Butragueño"
+   ],
+   "a": 0,
+   "e": "Marcelino marcó el 2-1 a la URSS en la final.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué selección ganó el Mundial de baloncesto de 2006 en Japón?",
+   "o": [
+    "España",
+    "Argentina",
+    "Grecia",
+    "Estados Unidos"
+   ],
+   "a": 0,
+   "e": "España venció a Grecia en la final.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso jugador de baloncesto ganó el oro con España en el Mundial de 2006 como MVP del torneo, Pau Gasol?",
+   "o": [
+    "Juan Carlos Navarro",
+    "Pau Gasol",
+    "Ricky Rubio",
+    "José Calderón"
+   ],
+   "a": 1,
+   "e": "Gasol fue MVP del Mundial 2006.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué deporte popular entre los mayores es el petanca o bochas?",
+   "o": [
+    "El polo",
+    "La petanca",
+    "El rugby",
+    "La halterofilia"
+   ],
+   "a": 1,
+   "e": "La petanca se juega lanzando bolas hacia un boliche.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actividad sencilla y saludable recomiendan los médicos a mayores de 65?",
+   "o": [
+    "Levantar pesas muy pesadas sin supervisión",
+    "Caminar a diario",
+    "No moverse",
+    "Dormir 15 horas"
+   ],
+   "a": 1,
+   "e": "Caminar mejora el corazón y la movilidad.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué deporte tradicional canario consiste en una lucha cuerpo a cuerpo?",
+   "o": [
+    "El sumo",
+    "La lucha grecorromana",
+    "La lucha canaria",
+    "El judo"
+   ],
+   "a": 2,
+   "e": "La lucha canaria es un deporte tradicional de las islas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué deporte tradicional vasco consiste en cortar troncos con hacha?",
+   "o": [
+    "La petanca",
+    "El aizkolaritza",
+    "El curling",
+    "El hockey"
+   ],
+   "a": 1,
+   "e": "Es el corte de troncos con hacha, tradición vasca.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué deporte practicaba Severiano Ballesteros, ídolo del deporte español?",
+   "o": [
+    "Tenis",
+    "Ciclismo",
+    "Golf",
+    "Baloncesto"
+   ],
+   "a": 2,
+   "e": "Seve Ballesteros ganó cinco torneos majors de golf.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué futbolista español fue conocido como «el Pichichi» y da nombre al trofeo de máximo goleador?",
+   "o": [
+    "Raúl González",
+    "Emilio Butragueño",
+    "Rafael Moreno Pichichi",
+    "Telmo Zarra"
+   ],
+   "a": 2,
+   "e": "El trofeo Pichichi recuerda al delantero del Athletic de los años 20.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué delantero del Athletic de Bilbao fue máximo goleador histórico de la Liga durante décadas?",
+   "o": [
+    "Hugo Sánchez",
+    "Quini",
+    "Di Stéfano",
+    "Telmo Zarra"
+   ],
+   "a": 3,
+   "e": "Zarra fue máximo goleador histórico durante muchos años y da nombre a un trofeo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué selección ganó el Mundial de fútbol de 1978 en Argentina?",
+   "o": [
+    "Países Bajos",
+    "Argentina",
+    "Brasil",
+    "Italia"
+   ],
+   "a": 1,
+   "e": "Argentina ganó a Países Bajos 3-1 en la final.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país organizó el Mundial de fútbol de 1970?",
+   "o": [
+    "Argentina",
+    "España",
+    "México",
+    "Alemania"
+   ],
+   "a": 2,
+   "e": "México fue sede en 1970 y 1986.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso mediofondista británico batió la barrera de la milla en 4 minutos en 1954?",
+   "o": [
+    "Sebastian Coe",
+    "Steve Ovett",
+    "Paavo Nurmi",
+    "Roger Bannister"
+   ],
+   "a": 3,
+   "e": "Bannister corrió la milla en 3:59,4.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué deporte fue Fernando Martín el primer español en jugar en la NBA?",
+   "o": [
+    "Balonmano",
+    "Baloncesto",
+    "Voleibol",
+    "Rugby"
+   ],
+   "a": 1,
+   "e": "Fernando Martín jugó en los Portland Trail Blazers en 1986.",
+   "l": 5
+  }
+ ]
+}
