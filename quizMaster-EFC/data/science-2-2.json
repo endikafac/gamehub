@@ -1,0 +1,485 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿A qué elemento corresponde el símbolo químico O?",
+   "o": [
+    "Oro",
+    "Osmio",
+    "Oganesón",
+    "Oxígeno"
+   ],
+   "a": 3,
+   "e": "El símbolo O corresponde al oxígeno; el oro es Au.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué elemento químico tiene el símbolo Au?",
+   "o": [
+    "Plata",
+    "Oro",
+    "Aluminio",
+    "Argón"
+   ],
+   "a": 1,
+   "e": "Au viene del latín aurum, que significa oro.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué elemento químico tiene el símbolo Na?",
+   "o": [
+    "Níquel",
+    "Nitrógeno",
+    "Sodio",
+    "Neón"
+   ],
+   "a": 2,
+   "e": "Na viene del latín natrium y es el sodio, presente en la sal común.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué elemento químico tiene el símbolo K?",
+   "o": [
+    "Potasio",
+    "Criptón",
+    "Calcio",
+    "Carbono"
+   ],
+   "a": 0,
+   "e": "K procede del latín kalium; el potasio abunda en los plátanos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el símbolo químico de la plata?",
+   "o": [
+    "Pt",
+    "Pb",
+    "Ag",
+    "Si"
+   ],
+   "a": 2,
+   "e": "Ag viene del latín argentum, de donde también sale el nombre de Argentina.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el símbolo químico del plomo?",
+   "o": [
+    "Pb",
+    "P",
+    "Pl",
+    "Po"
+   ],
+   "a": 0,
+   "e": "Pb viene del latín plumbum.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el número atómico del hidrógeno?",
+   "o": [
+    "2",
+    "1",
+    "8",
+    "0"
+   ],
+   "a": 1,
+   "e": "El hidrógeno tiene un solo protón, por eso su número atómico es 1.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llaman las partículas con carga positiva en el núcleo del átomo?",
+   "o": [
+    "Electrones",
+    "Neutrones",
+    "Fotones",
+    "Protones"
+   ],
+   "a": 3,
+   "e": "Los protones tienen carga positiva y los electrones, negativa.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué partícula del átomo no tiene carga eléctrica?",
+   "o": [
+    "El protón",
+    "El electrón",
+    "El ion",
+    "El neutrón"
+   ],
+   "a": 3,
+   "e": "Los neutrones están en el núcleo y son eléctricamente neutros.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la fórmula química del oxígeno que respiramos?",
+   "o": [
+    "O2",
+    "O3",
+    "CO2",
+    "H2O"
+   ],
+   "a": 0,
+   "e": "El oxígeno del aire forma moléculas de dos átomos, O2.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la fórmula del ozono?",
+   "o": [
+    "O2",
+    "O3",
+    "CO",
+    "H2O2"
+   ],
+   "a": 1,
+   "e": "El ozono está formado por tres átomos de oxígeno unidos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué gas liberan las plantas cuando hacen la fotosíntesis?",
+   "o": [
+    "Metano",
+    "Nitrógeno",
+    "Oxígeno",
+    "Helio"
+   ],
+   "a": 2,
+   "e": "Las plantas liberan oxígeno al transformar CO2, agua y luz en glucosa.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué nombre recibe la energía almacenada en los alimentos y combustibles?",
+   "o": [
+    "Energía sonora",
+    "Energía química",
+    "Energía eólica",
+    "Energía cinética"
+   ],
+   "a": 1,
+   "e": "Los enlaces químicos guardan energía que se libera en las reacciones.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas fuentes de energía es renovable?",
+   "o": [
+    "El carbón",
+    "El petróleo",
+    "El gas natural",
+    "La geotérmica"
+   ],
+   "a": 3,
+   "e": "La energía geotérmica aprovecha el calor del interior de la Tierra.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué enunciado resume la ley de conservación de la masa?",
+   "o": [
+    "La masa desaparece al quemar",
+    "La masa se duplica al calentar",
+    "La masa total no cambia en una reacción química",
+    "La masa depende del color"
+   ],
+   "a": 2,
+   "e": "Lavoisier mostró que lo que se pierde de un lado aparece en otro.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico francés enunció la ley de conservación de la masa?",
+   "o": [
+    "Lavoisier",
+    "Pasteur",
+    "Curie",
+    "Ampère"
+   ],
+   "a": 0,
+   "e": "Antoine Lavoisier afirmó que en la naturaleza nada se pierde, nada se crea, todo se transforma.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la unidad de la corriente eléctrica?",
+   "o": [
+    "Voltio",
+    "Ohmio",
+    "Vatio",
+    "Amperio"
+   ],
+   "a": 3,
+   "e": "El amperio mide la cantidad de carga que circula por segundo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la unidad de la tensión eléctrica?",
+   "o": [
+    "Amperio",
+    "Voltio",
+    "Julio",
+    "Newton"
+   ],
+   "a": 1,
+   "e": "El voltio mide la diferencia de potencial entre dos puntos de un circuito.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué unidad se mide la potencia eléctrica?",
+   "o": [
+    "Vatio",
+    "Pascal",
+    "Hercio",
+    "Newton"
+   ],
+   "a": 0,
+   "e": "Un vatio equivale a un julio por segundo.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué unidad se mide la frecuencia de una onda?",
+   "o": [
+    "Decibelio",
+    "Metro",
+    "Hercio",
+    "Kilogramo"
+   ],
+   "a": 2,
+   "e": "Un hercio es una oscilación por segundo.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué unidad se mide la presión en el Sistema Internacional?",
+   "o": [
+    "Pascal",
+    "Julio",
+    "Kelvin",
+    "Metro"
+   ],
+   "a": 0,
+   "e": "El pascal equivale a una fuerza de un newton por metro cuadrado.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mide el decibelio?",
+   "o": [
+    "La temperatura",
+    "La intensidad del sonido",
+    "La velocidad",
+    "La masa"
+   ],
+   "a": 1,
+   "e": "El decibelio es una escala logarítmica de intensidad sonora.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de espejo se usa en los retrovisores para ampliar el campo de visión?",
+   "o": [
+    "Cóncavo",
+    "Plano",
+    "Convexo",
+    "Esférico hueco"
+   ],
+   "a": 2,
+   "e": "Los espejos convexos reflejan una imagen más pequeña pero abarcan más campo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué fenómeno hace que un lápiz parezca doblado dentro de un vaso de agua?",
+   "o": [
+    "La fusión",
+    "La conducción",
+    "La inercia",
+    "La refracción"
+   ],
+   "a": 3,
+   "e": "La luz cambia de dirección al pasar del agua al aire.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué parte del sistema nervioso incluye el cerebro y la médula espinal?",
+   "o": [
+    "El sistema periférico",
+    "El sistema endocrino",
+    "El sistema nervioso central",
+    "El sistema linfático"
+   ],
+   "a": 2,
+   "e": "El sistema nervioso central procesa la información y da las órdenes.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llaman las células del sistema nervioso?",
+   "o": [
+    "Neuronas",
+    "Eritrocitos",
+    "Osteocitos",
+    "Miocitos"
+   ],
+   "a": 0,
+   "e": "Las neuronas transmiten impulsos eléctricos y químicos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estructura une los músculos a los huesos?",
+   "o": [
+    "Las venas",
+    "Los tendones",
+    "Los bronquios",
+    "Los nervios"
+   ],
+   "a": 1,
+   "e": "Los tendones son cordones resistentes que transmiten la fuerza al hueso.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántas cavidades tiene el corazón humano?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Seis",
+    "Cuatro"
+   ],
+   "a": 3,
+   "e": "Tiene dos aurículas y dos ventrículos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué vasos llevan la sangre desde el corazón al resto del cuerpo?",
+   "o": [
+    "Las arterias",
+    "Las venas",
+    "Los bronquios",
+    "Los nervios"
+   ],
+   "a": 0,
+   "e": "Las arterias salen del corazón; las venas devuelven la sangre a él.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué enzima de la saliva empieza a digerir el almidón?",
+   "o": [
+    "La pepsina",
+    "La amilasa",
+    "La insulina",
+    "La lipasa"
+   ],
+   "a": 1,
+   "e": "La amilasa rompe el almidón en azúcares sencillos ya en la boca.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué órgano produce la bilis que ayuda a digerir las grasas?",
+   "o": [
+    "El estómago",
+    "El bazo",
+    "El hígado",
+    "El riñón"
+   ],
+   "a": 2,
+   "e": "El hígado fabrica la bilis, que se almacena en la vesícula.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico se asocia con la ley de la gravitación universal?",
+   "o": [
+    "Albert Einstein",
+    "Galileo Galilei",
+    "Niels Bohr",
+    "Isaac Newton"
+   ],
+   "a": 3,
+   "e": "Newton explicó que la fuerza que hace caer una manzana mantiene a la Luna en órbita.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué hace un catalizador en una reacción química?",
+   "o": [
+    "Detiene la reacción",
+    "Cambia los átomos en oro",
+    "Añade masa a los productos",
+    "Acelera la reacción sin gastarse"
+   ],
+   "a": 3,
+   "e": "Los catalizadores disminuyen la energía necesaria y se recuperan al final.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la mezcla de dos o más metales?",
+   "o": [
+    "Disolución",
+    "Suspensión",
+    "Aleación",
+    "Emulsión"
+   ],
+   "a": 2,
+   "e": "El bronce es una aleación de cobre y estaño.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué metales forman el bronce?",
+   "o": [
+    "Hierro y carbono",
+    "Cobre y estaño",
+    "Oro y plata",
+    "Zinc y plomo"
+   ],
+   "a": 1,
+   "e": "El bronce, que dio nombre a una edad de la prehistoria, es cobre con estaño.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento mide el volumen de un líquido en el laboratorio?",
+   "o": [
+    "La probeta",
+    "El dinamómetro",
+    "El amperímetro",
+    "El higrómetro"
+   ],
+   "a": 0,
+   "e": "La probeta graduada permite leer volúmenes de líquido.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento mide fuerzas?",
+   "o": [
+    "El dinamómetro",
+    "El barómetro",
+    "El cronómetro",
+    "El sismógrafo"
+   ],
+   "a": 0,
+   "e": "El dinamómetro usa un muelle que se estira según la fuerza aplicada.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento mide la humedad del aire?",
+   "o": [
+    "El barómetro",
+    "El anemómetro",
+    "El higrómetro",
+    "El pluviómetro"
+   ],
+   "a": 2,
+   "e": "El higrómetro indica la humedad relativa del ambiente.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de energía se asocia a la temperatura de un cuerpo?",
+   "o": [
+    "Energía sonora",
+    "Energía térmica",
+    "Energía potencial elástica",
+    "Energía luminosa"
+   ],
+   "a": 1,
+   "e": "La energía térmica proviene de la agitación de las partículas del cuerpo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el paso de gas a líquido?",
+   "o": [
+    "Fusión",
+    "Sublimación",
+    "Ebullición",
+    "Condensación"
+   ],
+   "a": 3,
+   "e": "Un vaso frío se empaña porque el vapor del aire se condensa en su superficie.",
+   "l": 2
+  }
+ ]
+}

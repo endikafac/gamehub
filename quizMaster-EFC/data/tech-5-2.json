@@ -1,0 +1,485 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué aparato permitía ver películas grabadas en casetes en el televisor, muy popular en los años ochenta?",
+   "o": [
+    "El DVD",
+    "La tablet",
+    "El ordenador portátil",
+    "El vídeo VHS"
+   ],
+   "a": 3,
+   "e": "Las cintas VHS dominaron el mercado doméstico hasta la llegada del DVD.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué formato de disco sustituyó al VHS a finales de los noventa?",
+   "o": [
+    "El disquete",
+    "El DVD",
+    "El casete",
+    "El vinilo"
+   ],
+   "a": 1,
+   "e": "El DVD ofrecía mejor calidad y no se desgastaba con el uso.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué pequeño reproductor de casetes con auriculares lanzó Sony en 1979?",
+   "o": [
+    "El iPod",
+    "El Discman",
+    "El Walkman",
+    "El transistor"
+   ],
+   "a": 2,
+   "e": "El Walkman permitió escuchar música en movimiento por primera vez.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué disco óptico de música lanzaron Philips y Sony en 1982?",
+   "o": [
+    "El disco compacto o CD",
+    "El vinilo",
+    "El casete",
+    "El MiniDisc"
+   ],
+   "a": 0,
+   "e": "El CD guarda música en formato digital y se lee con un láser.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato permitía hablar por teléfono desde la calle introduciendo monedas o una tarjeta?",
+   "o": [
+    "El móvil",
+    "La cabina telefónica",
+    "El fax",
+    "El busca"
+   ],
+   "a": 1,
+   "e": "Las cabinas han ido desapareciendo con la llegada de los móviles.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué tipo de teléfono se marcaba girando un disco con los dedos?",
+   "o": [
+    "El teléfono de disco",
+    "El teléfono móvil",
+    "El teléfono de teclas",
+    "El videoteléfono"
+   ],
+   "a": 0,
+   "e": "Cada número se marcaba girando el disco hasta el tope.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato pequeño avisaba de que alguien nos buscaba con un pitido, antes de los móviles?",
+   "o": [
+    "El walkman",
+    "El fax",
+    "El busca o buscapersonas",
+    "La radio"
+   ],
+   "a": 2,
+   "e": "El busca mostraba un número o un mensaje corto de texto.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué sustituyó en gran medida a la máquina de escribir en las oficinas?",
+   "o": [
+    "El fax",
+    "El telégrafo",
+    "El teletipo de película",
+    "El ordenador con procesador de textos"
+   ],
+   "a": 3,
+   "e": "Escribir en pantalla permitió corregir sin repetir la hoja entera.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué marca británica creó el ZX Spectrum, muy popular en España en los años ochenta?",
+   "o": [
+    "Apple",
+    "IBM",
+    "Sinclair",
+    "Dell"
+   ],
+   "a": 2,
+   "e": "Su teclado de goma y sus juegos en casete marcaron a toda una generación.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué juego de puzle creado en 1984 por el ruso Alexéi Pázhitnov se hizo famoso con la Game Boy?",
+   "o": [
+    "Pac-Man",
+    "Tetris",
+    "Space Invaders",
+    "Pong"
+   ],
+   "a": 1,
+   "e": "Tetris lleva piezas geométricas que encajan y se popularizó en 1989.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué primer videojuego comercial simulaba un partido de tenis de mesa, en 1972?",
+   "o": [
+    "Tetris",
+    "Zelda",
+    "Mario",
+    "Pong"
+   ],
+   "a": 3,
+   "e": "Pong, de Atari, empezó la industria del videojuego.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué satélite de 1962 permitió retransmitir televisión entre Estados Unidos y Europa?",
+   "o": [
+    "Telstar",
+    "Sputnik",
+    "Explorer",
+    "Hubble"
+   ],
+   "a": 0,
+   "e": "Telstar fue el primer satélite de comunicaciones activo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué avión supersónico de pasajeros, franco-británico, voló entre 1976 y 2003?",
+   "o": [
+    "El Concorde",
+    "El Jumbo 747",
+    "El Airbus A320",
+    "El Boeing 737"
+   ],
+   "a": 0,
+   "e": "El Concorde cruzaba el Atlántico en unas tres horas y media.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato eléctrico de cocina se popularizó en los años cincuenta y mantiene fríos los alimentos?",
+   "o": [
+    "La freidora de aire",
+    "El horno de leña",
+    "La plancha de carbón",
+    "El frigorífico"
+   ],
+   "a": 3,
+   "e": "La nevera doméstica eléctrica cambió la forma de conservar y comprar los alimentos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato sustituyó a la tabla de lavar y facilitó el trabajo doméstico?",
+   "o": [
+    "El microondas",
+    "La freidora",
+    "La lavadora automática",
+    "El aire acondicionado"
+   ],
+   "a": 2,
+   "e": "Muchas familias españolas adquirieron su primera lavadora en los años sesenta.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué avance de la televisión añadió color a la imagen en blanco y negro?",
+   "o": [
+    "La radio",
+    "La televisión en color",
+    "El teléfono",
+    "El gramófono"
+   ],
+   "a": 1,
+   "e": "En España la televisión en color llegó de forma generalizada en la década de 1970.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué función tiene el teletexto de la televisión?",
+   "o": [
+    "Grabar programas",
+    "Subir el volumen",
+    "Mostrar páginas de texto con noticias y programación",
+    "Conectar con el teléfono"
+   ],
+   "a": 2,
+   "e": "Se consultaba con el mando pulsando números de página.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué servicio permite hoy resolver trámites oficiales por internet con un certificado o clave personal?",
+   "o": [
+    "La administración electrónica",
+    "El telégrafo",
+    "La cabina",
+    "El busca"
+   ],
+   "a": 0,
+   "e": "Con un certificado digital o Cl@ve se pueden realizar gestiones sin desplazarse.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué es una videollamada?",
+   "o": [
+    "Un mensaje de texto",
+    "Un correo de voz",
+    "Un aviso por radio",
+    "Una llamada en la que se ven las personas por la pantalla"
+   ],
+   "a": 3,
+   "e": "Permite hablar y ver a familiares aunque estén lejos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué debes hacer si recibes un SMS de tu banco con un enlace pidiéndote datos?",
+   "o": [
+    "Pulsar el enlace y dar los datos",
+    "No pulsar el enlace y llamar al banco por un número oficial",
+    "Reenviar el SMS a amigos",
+    "Responder con tu clave"
+   ],
+   "a": 1,
+   "e": "Es una estafa conocida como smishing: los bancos no piden claves por mensaje.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hay que hacer con los códigos que llegan por SMS para confirmar una operación?",
+   "o": [
+    "Dárselos a quien llame preguntando",
+    "Publicarlos en redes",
+    "Escribirlos en un papel pegado al móvil",
+    "No compartirlos con nadie"
+   ],
+   "a": 3,
+   "e": "Quien tenga ese código puede autorizar pagos o entrar en tus cuentas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué suele hacer un estafador al llamar diciendo ser de «soporte técnico»?",
+   "o": [
+    "Ofrecerte un regalo gratis siempre real",
+    "Enviarte dinero",
+    "Pedir acceso remoto a tu ordenador o tus claves",
+    "Arreglarte la lavadora"
+   ],
+   "a": 2,
+   "e": "Las empresas serias no llaman sin que lo hayas pedido para pedir tus datos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué conviene comprobar antes de compartir una noticia sorprendente en redes?",
+   "o": [
+    "Si procede de una fuente fiable",
+    "Si tiene muchos «me gusta»",
+    "Si tiene fotos coloridas",
+    "Si llega por un chat de familiares"
+   ],
+   "a": 0,
+   "e": "Verificar en medios y servicios de comprobación evita difundir bulos.",
+   "l": 5
+  },
+  {
+   "q": "¿Por qué conviene actualizar el teléfono y los programas?",
+   "o": [
+    "Porque gastan más batería a propósito",
+    "Porque corrigen fallos de seguridad",
+    "Porque cambian el idioma",
+    "Porque borran las fotos"
+   ],
+   "a": 1,
+   "e": "Las actualizaciones solucionan vulnerabilidades que usan los atacantes.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué riesgo tiene conectarse a un wifi público para hacer operaciones bancarias?",
+   "o": [
+    "Que se gaste el saldo",
+    "Que se estropee el móvil",
+    "Que se borre el wifi",
+    "Que otros puedan interceptar tus datos"
+   ],
+   "a": 3,
+   "e": "En redes abiertas es más fácil que alguien espíe el tráfico no cifrado.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué es un PIN de una tarjeta bancaria?",
+   "o": [
+    "Un número secreto de cuatro cifras para confirmar pagos",
+    "El número de la cuenta",
+    "El nombre del banco",
+    "La fecha de caducidad"
+   ],
+   "a": 0,
+   "e": "El PIN debe memorizarse y no escribirse junto a la tarjeta.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué inventó Whitcomb Judson en 1893 y mejoró Gideon Sundback en 1913, y se usa para cerrar prendas?",
+   "o": [
+    "El velcro",
+    "El botón",
+    "La cremallera",
+    "La hebilla"
+   ],
+   "a": 2,
+   "e": "La cremallera tardó décadas en popularizarse en la ropa.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué material sintético inventado en 1935 por Wallace Carothers se usó para medias y cuerdas?",
+   "o": [
+    "El algodón",
+    "El nailon",
+    "El cuero",
+    "La seda natural"
+   ],
+   "a": 1,
+   "e": "El nailon fue el primer gran plástico sintético textil.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato inventó el húngaro László Bíró, usado todos los días para escribir?",
+   "o": [
+    "La estilográfica",
+    "El lápiz",
+    "El rotulador",
+    "El bolígrafo"
+   ],
+   "a": 3,
+   "e": "Bíró patentó en 1938 un bolígrafo de punta con bola y tinta de secado rápido.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué producto de pegar, inventado por casualidad en 1968 por la compañía 3M, sirve para pegar notas en papel?",
+   "o": [
+    "La cinta aislante",
+    "El pegamento de contacto",
+    "La nota adhesiva Post-it",
+    "La cinta de embalar"
+   ],
+   "a": 2,
+   "e": "Spencer Silver creó el adhesivo débil que daría lugar al Post-it.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué tipo de energía usan los relojes de cuarzo?",
+   "o": [
+    "La del viento",
+    "La de una pila",
+    "La de la lluvia",
+    "La de un muelle de cuerda"
+   ],
+   "a": 1,
+   "e": "Un cristal de cuarzo vibra con la corriente de la pila y marca el tiempo con precisión.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato mide el ritmo del corazón con un pequeño dispositivo en la muñeca?",
+   "o": [
+    "El pulsómetro",
+    "El altímetro",
+    "El anemómetro",
+    "El cuentakilómetros"
+   ],
+   "a": 0,
+   "e": "Muchos relojes actuales miden el pulso con un sensor óptico.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hace una tarjeta de crédito cuando se paga en una tienda?",
+   "o": [
+    "Entrega dinero físico",
+    "Compra solo en internet",
+    "Autoriza un pago que se carga luego en la cuenta",
+    "Se convierte en moneda"
+   ],
+   "a": 2,
+   "e": "El comerciante comunica la operación al banco, que la autoriza.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el aviso que se recibe en el móvil cuando entra un correo o un mensaje?",
+   "o": [
+    "Notificación",
+    "Contraseña",
+    "Cookie",
+    "Antena"
+   ],
+   "a": 0,
+   "e": "Las notificaciones se pueden activar o desactivar en los ajustes.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aplicación de mensajería permite enviar mensajes y fotos por internet sin pagar por SMS?",
+   "o": [
+    "Teletexto",
+    "Fax",
+    "Correos postales",
+    "WhatsApp"
+   ],
+   "a": 3,
+   "e": "Funciona con la conexión a internet del móvil.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué sistema ayuda a no perder el camino con indicaciones habladas en el coche o el móvil?",
+   "o": [
+    "El cuentarrevoluciones",
+    "El navegador por satélite",
+    "El claxon",
+    "El limpiaparabrisas"
+   ],
+   "a": 1,
+   "e": "Utiliza satélites para calcular la posición y proponer la ruta.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué avance de la medicina del siglo XX usa rayos para ver el interior del cuerpo sin cirugía?",
+   "o": [
+    "Las radiografías",
+    "Los termómetros de mercurio",
+    "Las sanguijuelas",
+    "Los sueros"
+   ],
+   "a": 0,
+   "e": "Los rayos X permiten ver los huesos sin abrir el cuerpo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hace el cargador de un móvil?",
+   "o": [
+    "Aumenta la memoria",
+    "Rellena de energía la batería",
+    "Mejora la señal",
+    "Limpia la pantalla"
+   ],
+   "a": 1,
+   "e": "Convierte la corriente de la red en la que necesita la batería.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué recomendación de seguridad conviene seguir con las contraseñas?",
+   "o": [
+    "Usar la misma siempre",
+    "Usar el nombre del nieto",
+    "Usar una distinta para cada servicio",
+    "Compartirla con los vecinos"
+   ],
+   "a": 2,
+   "e": "Si se filtra una, las demás cuentas siguen protegidas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato se utilizaba para marcar el tiempo en la cocina con un sonido cuando acababa la cuenta atrás?",
+   "o": [
+    "El altímetro",
+    "El metrónomo de música",
+    "El higrómetro",
+    "El temporizador"
+   ],
+   "a": 3,
+   "e": "El temporizador avisa para no pasarse con el horno o los fogones.",
+   "l": 5
+  }
+ ]
+}

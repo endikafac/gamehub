@@ -1,0 +1,485 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué animal ladra cuando alguien llama a la puerta?",
+   "o": [
+    "El perro",
+    "El gato",
+    "La vaca",
+    "El pato"
+   ],
+   "a": 0,
+   "e": "Los perros ladran y son grandes compañeros de las personas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal maúlla y se lava con la lengua?",
+   "o": [
+    "El perro",
+    "El gato",
+    "El caballo",
+    "El cerdo"
+   ],
+   "a": 1,
+   "e": "Los gatos maúllan y también ronronean cuando están a gusto.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal dice «cuac»?",
+   "o": [
+    "La oveja",
+    "El burro",
+    "El león",
+    "El pato"
+   ],
+   "a": 3,
+   "e": "Los patos tienen pico plano y les encanta nadar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene una joroba y vive en el desierto?",
+   "o": [
+    "El pingüino",
+    "El delfín",
+    "El camello",
+    "El conejo"
+   ],
+   "a": 2,
+   "e": "El camello guarda grasa en la joroba y aguanta mucho sin beber.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal blanco y grande vive en el polo norte?",
+   "o": [
+    "El oso polar",
+    "El elefante",
+    "El mono",
+    "El caballo"
+   ],
+   "a": 0,
+   "e": "El oso polar tiene un pelaje espeso que lo protege del frío.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es naranja con rayas negras?",
+   "o": [
+    "La cebra",
+    "El pingüino",
+    "El conejo",
+    "El tigre"
+   ],
+   "a": 3,
+   "e": "El tigre es el felino más grande y cada uno tiene rayas únicas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué le gusta comer al conejo?",
+   "o": [
+    "Pizza",
+    "Zanahorias",
+    "Helado",
+    "Chocolate"
+   ],
+   "a": 1,
+   "e": "Los conejos comen verduras, hierbas y heno.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal salta y lleva a su bebé en una bolsa de la barriga?",
+   "o": [
+    "La rana",
+    "El loro",
+    "El canguro",
+    "El pato"
+   ],
+   "a": 2,
+   "e": "Los canguros llevan a sus crías en una bolsa hasta que crecen.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal teje una telaraña?",
+   "o": [
+    "La araña",
+    "La mariposa",
+    "La hormiga",
+    "La mosca"
+   ],
+   "a": 0,
+   "e": "La araña fabrica hilos de seda para atrapar insectos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal ronronea cuando está contento?",
+   "o": [
+    "El perro",
+    "El loro",
+    "El caballo",
+    "El gato"
+   ],
+   "a": 3,
+   "e": "El ronroneo es un sonido suave que hacen los gatos al sentirse bien.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal puede repetir palabras que oye?",
+   "o": [
+    "El pez",
+    "La tortuga",
+    "El loro",
+    "El caracol"
+   ],
+   "a": 2,
+   "e": "Los loros imitan sonidos y palabras de las personas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vive en el agua y tiene aletas?",
+   "o": [
+    "El perro",
+    "El pez",
+    "La gallina",
+    "El conejo"
+   ],
+   "a": 1,
+   "e": "Los peces usan las aletas para nadar y las branquias para respirar.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde pone un pájaro sus huevos?",
+   "o": [
+    "En un zapato",
+    "En un coche",
+    "En una nube",
+    "En un nido"
+   ],
+   "a": 3,
+   "e": "Los pájaros construyen nidos con ramitas y plumas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal brilla en la oscuridad del campo en verano?",
+   "o": [
+    "La luciérnaga",
+    "La hormiga",
+    "La abeja",
+    "La oruga"
+   ],
+   "a": 0,
+   "e": "La luciérnaga produce una lucecita en su cola para comunicarse.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el animal más grande del mar?",
+   "o": [
+    "El pulpo",
+    "La ballena azul",
+    "El cangrejo",
+    "El delfín"
+   ],
+   "a": 1,
+   "e": "La ballena azul es el animal más grande que ha existido.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es una manzana madura de tipo roja?",
+   "o": [
+    "Azul",
+    "Negra",
+    "Roja",
+    "Morada"
+   ],
+   "a": 2,
+   "e": "Hay manzanas rojas, verdes y amarillas, todas muy ricas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene muchas patitas y vive bajo las piedras?",
+   "o": [
+    "El pájaro",
+    "El pez",
+    "El ciempiés",
+    "El perro"
+   ],
+   "a": 2,
+   "e": "El ciempiés tiene muchísimas patas y es un pequeño animal del suelo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene cuernos y nos da leche?",
+   "o": [
+    "El pez",
+    "El pato",
+    "El gato",
+    "La cabra"
+   ],
+   "a": 3,
+   "e": "Con la leche de cabra también se hace queso.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal dice «beee»?",
+   "o": [
+    "La oveja",
+    "El caballo",
+    "La rana",
+    "El pato"
+   ],
+   "a": 0,
+   "e": "La oveja es un animal de granja que da lana.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal dice «oink»?",
+   "o": [
+    "La vaca",
+    "El cerdo",
+    "El pato",
+    "El gato"
+   ],
+   "a": 1,
+   "e": "El cerdo vive en la granja y le gusta revolcarse en el barro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal relincha?",
+   "o": [
+    "El gato",
+    "El pez",
+    "El caballo",
+    "La gallina"
+   ],
+   "a": 2,
+   "e": "El relincho es el sonido que hacen los caballos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vive en el árbol y come bananas?",
+   "o": [
+    "La vaca",
+    "El pez",
+    "La tortuga",
+    "El mono"
+   ],
+   "a": 3,
+   "e": "Los monos trepan a los árboles con sus manos y sus pies.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal pequeño trabaja en fila llevando comida a su hormiguero?",
+   "o": [
+    "El elefante",
+    "La hormiga",
+    "El delfín",
+    "La jirafa"
+   ],
+   "a": 1,
+   "e": "Las hormigas viven en colonias y se ayudan unas a otras.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal sale de un huevo y ya sabe nadar?",
+   "o": [
+    "El patito",
+    "El gatito",
+    "El cachorro",
+    "El ternero"
+   ],
+   "a": 0,
+   "e": "Los patitos nacen de huevos y siguen a su mamá hasta el agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas patas tiene un caballo?",
+   "o": [
+    "Cuatro",
+    "Dos",
+    "Seis",
+    "Ocho"
+   ],
+   "a": 0,
+   "e": "Los caballos son animales de cuatro patas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas patas tiene una gallina?",
+   "o": [
+    "Cuatro",
+    "Seis",
+    "Una",
+    "Dos"
+   ],
+   "a": 3,
+   "e": "Las aves caminan sobre dos patas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué mono de pelo naranja vive en Asia y su nombre significa «hombre del bosque»?",
+   "o": [
+    "El elefante",
+    "El orangután",
+    "El león",
+    "La cebra"
+   ],
+   "a": 1,
+   "e": "Orangután significa hombre del bosque en lengua malaya.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal del mar camina de lado y tiene pinzas?",
+   "o": [
+    "La jirafa",
+    "El conejo",
+    "El cangrejo",
+    "El gato"
+   ],
+   "a": 2,
+   "e": "El cangrejo camina de lado y tiene dos pinzas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es muy rápido y tiene manchas, y vive en la sabana?",
+   "o": [
+    "La vaca",
+    "El guepardo",
+    "El pato",
+    "El erizo"
+   ],
+   "a": 1,
+   "e": "El guepardo es el animal terrestre más veloz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene púas y se hace una bola?",
+   "o": [
+    "La jirafa",
+    "El pez",
+    "El erizo",
+    "El pato"
+   ],
+   "a": 2,
+   "e": "El erizo se enrolla para protegerse con sus púas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene plumas de colores y una gran cola con «ojos» que abre como un abanico?",
+   "o": [
+    "El pavo real",
+    "El pingüino",
+    "El cerdo",
+    "El perro"
+   ],
+   "a": 0,
+   "e": "El macho del pavo real despliega su cola para presumir.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un pájaro con las alas?",
+   "o": [
+    "Nadar bajo el agua",
+    "Cavar un hoyo",
+    "Dormir de pie en el barro",
+    "Volar"
+   ],
+   "a": 3,
+   "e": "Las alas y las plumas ayudan a las aves a volar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vive en una madriguera bajo tierra y le gusta la zanahoria?",
+   "o": [
+    "El delfín",
+    "El conejo",
+    "La ballena",
+    "El águila"
+   ],
+   "a": 1,
+   "e": "Las madrigueras son los refugios subterráneos de los conejos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacen las hojas verdes de las plantas con la luz del sol?",
+   "o": [
+    "Cantan",
+    "Bailan",
+    "Se vuelven de hielo",
+    "Fabrican alimento"
+   ],
+   "a": 3,
+   "e": "Con la luz, las hojas hacen el alimento de la planta.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal salta de hoja en hoja y canta «croac»?",
+   "o": [
+    "El león",
+    "El elefante",
+    "La rana",
+    "La vaca"
+   ],
+   "a": 2,
+   "e": "Las ranas croan, sobre todo de noche y cerca del agua.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué sale una gallina pequeña?",
+   "o": [
+    "De un huevo",
+    "De una flor",
+    "De una piedra",
+    "De una hoja"
+   ],
+   "a": 0,
+   "e": "Los pollitos nacen de huevos que la gallina calienta.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal guarda nueces para el invierno y tiene una cola muy esponjosa?",
+   "o": [
+    "La ardilla",
+    "El delfín",
+    "El pez",
+    "La ballena"
+   ],
+   "a": 0,
+   "e": "La ardilla guarda nueces y piñones para el invierno.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace una abeja cuando va de flor en flor?",
+   "o": [
+    "Duerme",
+    "Recoge polen y néctar",
+    "Hace una cueva",
+    "Pesca peces"
+   ],
+   "a": 1,
+   "e": "Las abejas recogen néctar para hacer miel y polen para alimentarse.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal verde vive en los ríos cálidos y tiene muchos dientes afilados?",
+   "o": [
+    "El conejo",
+    "La vaca",
+    "El loro",
+    "El cocodrilo"
+   ],
+   "a": 3,
+   "e": "Los cocodrilos son reptiles que pasan mucho tiempo en el agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene una trompa larga y se echa agua por encima para refrescarse?",
+   "o": [
+    "El pingüino",
+    "El gato",
+    "El elefante",
+    "La rana"
+   ],
+   "a": 2,
+   "e": "El elefante usa la trompa para beber, oler y lanzarse agua.",
+   "l": 0
+  }
+ ]
+}

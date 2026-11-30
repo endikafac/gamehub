@@ -1,0 +1,485 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Quién escribió las novelas de Harry Potter?",
+   "o": [
+    "Roald Dahl",
+    "C. S. Lewis",
+    "Astrid Lindgren",
+    "J. K. Rowling"
+   ],
+   "a": 3,
+   "e": "La primera novela, publicada en 1997, narra la llegada de Harry a Hogwarts.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién creó el ratón Mickey Mouse?",
+   "o": [
+    "Walt Disney",
+    "Charles Schulz",
+    "Hergé",
+    "Walt Whitman"
+   ],
+   "a": 0,
+   "e": "Disney creó a Mickey en 1928 junto con Ub Iwerks.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país nació el flamenco?",
+   "o": [
+    "México",
+    "España",
+    "Argentina",
+    "Portugal"
+   ],
+   "a": 1,
+   "e": "El flamenco nació en Andalucía y es Patrimonio Inmaterial de la Humanidad.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el instrumento de cuerda grande que se toca sentado, sujetándolo entre las piernas?",
+   "o": [
+    "Violín",
+    "Arpa",
+    "Violonchelo",
+    "Guitarra"
+   ],
+   "a": 2,
+   "e": "El violonchelo se toca con arco y tiene un sonido grave y cálido.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos colores primarios se usan en pintura tradicional?",
+   "o": [
+    "Dos",
+    "Cinco",
+    "Tres",
+    "Siete"
+   ],
+   "a": 2,
+   "e": "Con rojo, amarillo y azul se pueden mezclar muchos otros colores.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país está la famosa torre inclinada de Pisa?",
+   "o": [
+    "España",
+    "Italia",
+    "Francia",
+    "Grecia"
+   ],
+   "a": 1,
+   "e": "La torre de Pisa se inclinó porque el terreno cedió mientras la construían.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué ciudad está el museo del Louvre, donde se guarda la Mona Lisa?",
+   "o": [
+    "Londres",
+    "Madrid",
+    "Roma",
+    "París"
+   ],
+   "a": 3,
+   "e": "El Louvre es uno de los museos más visitados del mundo.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «El patito feo» y «La sirenita»?",
+   "o": [
+    "Hans Christian Andersen",
+    "Los hermanos Grimm",
+    "Charles Perrault",
+    "Gianni Rodari"
+   ],
+   "a": 0,
+   "e": "Andersen fue un escritor danés del siglo XIX.",
+   "l": 1
+  },
+  {
+   "q": "¿Quiénes recogieron cuentos como «Hansel y Gretel» y «Rapunzel»?",
+   "o": [
+    "Los hermanos Marx",
+    "Los hermanos Wright",
+    "Los hermanos Lumière",
+    "Los hermanos Grimm"
+   ],
+   "a": 3,
+   "e": "Jacob y Wilhelm Grimm recopilaron cuentos populares alemanes.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «Charlie y la fábrica de chocolate»?",
+   "o": [
+    "Roald Dahl",
+    "Michael Ende",
+    "Julio Verne",
+    "Mark Twain"
+   ],
+   "a": 0,
+   "e": "Dahl también escribió «Matilda» y «Las Brujas».",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «La historia interminable»?",
+   "o": [
+    "Roald Dahl",
+    "Michael Ende",
+    "Lewis Carroll",
+    "Rudyard Kipling"
+   ],
+   "a": 1,
+   "e": "Michael Ende fue un autor alemán, también creador de «Momo».",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento enorme con tubos y teclado se suele tocar en las iglesias?",
+   "o": [
+    "El acordeón",
+    "La flauta",
+    "El órgano",
+    "El saxofón"
+   ],
+   "a": 2,
+   "e": "Los tubos del órgano producen sonido al pasar aire por ellos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas cuerdas tiene un violín?",
+   "o": [
+    "Seis",
+    "Dos",
+    "Ocho",
+    "Cuatro"
+   ],
+   "a": 3,
+   "e": "Las cuerdas del violín se afinan en sol, re, la y mi.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué ciudad española nació Pablo Picasso?",
+   "o": [
+    "Málaga",
+    "Madrid",
+    "Barcelona",
+    "Sevilla"
+   ],
+   "a": 0,
+   "e": "Picasso nació en Málaga en 1881 y allí hay un museo con su nombre.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un autorretrato?",
+   "o": [
+    "Un cuadro de un paisaje",
+    "Un retrato que el artista hace de sí mismo",
+    "Un cuadro de frutas",
+    "Un dibujo de un animal"
+   ],
+   "a": 1,
+   "e": "Muchos pintores, como Van Gogh o Frida Kahlo, pintaron autorretratos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un paisaje en pintura?",
+   "o": [
+    "Un retrato de una persona",
+    "Un dibujo de objetos",
+    "Un cuadro que representa campo, mar o ciudad",
+    "Un cuadro solo de animales"
+   ],
+   "a": 2,
+   "e": "Los paisajes retratan la naturaleza o el entorno.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un retrato en pintura?",
+   "o": [
+    "Un dibujo de la naturaleza",
+    "Una imagen de una persona",
+    "Un cuadro abstracto",
+    "Un dibujo de objetos"
+   ],
+   "a": 1,
+   "e": "La Mona Lisa es un famoso retrato.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un mural?",
+   "o": [
+    "Una pintura grande hecha sobre una pared",
+    "Un tipo de escultura",
+    "Un instrumento",
+    "Una canción"
+   ],
+   "a": 0,
+   "e": "Los murales decoran muros de edificios o calles.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién compuso la famosa pieza para piano «Para Elisa»?",
+   "o": [
+    "Mozart",
+    "Chopin",
+    "Bach",
+    "Beethoven"
+   ],
+   "a": 3,
+   "e": "«Para Elisa» es una de las melodías más conocidas de Beethoven.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estos instrumentos es de viento?",
+   "o": [
+    "Violín",
+    "Tambor",
+    "Clarinete",
+    "Arpa"
+   ],
+   "a": 2,
+   "e": "El clarinete es un instrumento de viento madera con una lengüeta.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos músicos forman un dúo?",
+   "o": [
+    "Tres",
+    "Cuatro",
+    "Dos",
+    "Cinco"
+   ],
+   "a": 2,
+   "e": "Dúo viene del latín duo, dos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos músicos forman un trío?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Seis"
+   ],
+   "a": 1,
+   "e": "Trío viene de tres, como tres notas de un acorde básico.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué robot limpiaba la Tierra abandonada en una película de Pixar?",
+   "o": [
+    "R2-D2",
+    "Baymax",
+    "Optimus Prime",
+    "WALL-E"
+   ],
+   "a": 3,
+   "e": "WALL-E es un pequeño robot compactador de basura que se enamora de EVA.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ogro verde protagoniza una película de animación con un burro hablador?",
+   "o": [
+    "Shrek",
+    "Hulk",
+    "Gru",
+    "Fiona"
+   ],
+   "a": 0,
+   "e": "Shrek y Asno son los protagonistas de la película de 2001.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué ciudad brasileña es famoso el carnaval con desfiles de samba?",
+   "o": [
+    "Lima",
+    "Santiago",
+    "Río de Janeiro",
+    "Bogotá"
+   ],
+   "a": 2,
+   "e": "El carnaval de Río reúne a escuelas de samba con carrozas y trajes espectaculares.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento de percusión suena al chocar dos piezas de madera con forma de concha?",
+   "o": [
+    "Castañuelas",
+    "Maracas",
+    "Triángulo",
+    "Pandero"
+   ],
+   "a": 0,
+   "e": "Las castañuelas acompañan bailes como el flamenco, la jota o las sevillanas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ballet de Navidad tiene como protagonista a un soldadito de madera?",
+   "o": [
+    "El lago de los cisnes",
+    "Coppelia",
+    "Giselle",
+    "El cascanueces"
+   ],
+   "a": 3,
+   "e": "La música de El cascanueces es de Chaikovski.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una orquesta?",
+   "o": [
+    "Un solo cantante",
+    "Un grupo grande de músicos que tocan juntos",
+    "Un tipo de teatro",
+    "Un instrumento de cuerda"
+   ],
+   "a": 1,
+   "e": "Una orquesta sinfónica puede reunir a unos cien músicos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una ópera?",
+   "o": [
+    "Una obra de teatro cantada con orquesta",
+    "Una película muda",
+    "Un tipo de baile",
+    "Un cuadro grande"
+   ],
+   "a": 0,
+   "e": "En la ópera los personajes cantan toda la historia.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «El gato con botas» y «La Bella Durmiente»?",
+   "o": [
+    "Julio Verne",
+    "Mark Twain",
+    "Charles Perrault",
+    "Andersen"
+   ],
+   "a": 2,
+   "e": "Perrault fue un escritor francés del siglo XVII que recogió cuentos populares.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué se escribe la música para que los músicos puedan leerla?",
+   "o": [
+    "En una pizarra",
+    "En un cuaderno de dibujo",
+    "En un mapa",
+    "En una partitura"
+   ],
+   "a": 3,
+   "e": "La partitura reúne las notas, el ritmo y las indicaciones de la pieza.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué famosa estatua de color verde recibe a los barcos en el puerto de Nueva York?",
+   "o": [
+    "El Cristo Redentor",
+    "La Estatua de la Libertad",
+    "La Sirenita",
+    "El Pensador"
+   ],
+   "a": 1,
+   "e": "Fue un regalo de Francia a Estados Unidos en 1886.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «Don Quijote de la Mancha»?",
+   "o": [
+    "Miguel de Cervantes",
+    "Lope de Vega",
+    "Quevedo",
+    "Calderón de la Barca"
+   ],
+   "a": 0,
+   "e": "Cervantes publicó la primera parte en 1605.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué ciudad española está el museo Guggenheim?",
+   "o": [
+    "Sevilla",
+    "Bilbao",
+    "Valencia",
+    "Zaragoza"
+   ],
+   "a": 1,
+   "e": "El edificio de titanio, obra de Frank Gehry, se inauguró en 1997.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país nació Leonardo da Vinci?",
+   "o": [
+    "Francia",
+    "España",
+    "Grecia",
+    "Italia"
+   ],
+   "a": 3,
+   "e": "Leonardo nació en Vinci, cerca de Florencia, en 1452.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué país era el pintor Vincent van Gogh?",
+   "o": [
+    "Francia",
+    "Bélgica",
+    "Países Bajos",
+    "Alemania"
+   ],
+   "a": 2,
+   "e": "Van Gogh nació en un pueblo neerlandés aunque pintó gran parte de su obra en Francia.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué detective londinense famoso lleva lupa, pipa y gorra de cazador?",
+   "o": [
+    "Hércules Poirot",
+    "Sherlock Holmes",
+    "Miss Marple",
+    "Inspector Gadget"
+   ],
+   "a": 1,
+   "e": "Sherlock Holmes vive en el 221B de Baker Street, junto al doctor Watson.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué famosa escultura de bronce se sienta junto al puerto de Copenhague?",
+   "o": [
+    "El Pensador",
+    "El David",
+    "La Sirenita",
+    "La Venus de Milo"
+   ],
+   "a": 2,
+   "e": "Rinde homenaje al cuento de Hans Christian Andersen.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace un arquitecto?",
+   "o": [
+    "Diseña edificios",
+    "Cura enfermos",
+    "Cultiva campos",
+    "Pinta retratos"
+   ],
+   "a": 0,
+   "e": "Un arquitecto planifica cómo serán y cómo se construirán los edificios.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un cómic?",
+   "o": [
+    "Una canción larga",
+    "Un cuadro muy grande",
+    "Una obra de teatro sin texto",
+    "Una historia contada con viñetas y bocadillos"
+   ],
+   "a": 3,
+   "e": "Los cómics combinan dibujo y texto para narrar historias.",
+   "l": 1
+  }
+ ]
+}

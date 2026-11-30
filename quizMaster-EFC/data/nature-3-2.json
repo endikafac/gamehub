@@ -1,0 +1,485 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué es el cambio climático?",
+   "o": [
+    "Una variación duradera del clima global",
+    "Un cambio de estación",
+    "Una tormenta fuerte",
+    "Un cambio de tiempo de un día para otro"
+   ],
+   "a": 0,
+   "e": "El clima se mide en promedios de décadas, no en días sueltos.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama la variedad de especies, genes y ecosistemas de un lugar?",
+   "o": [
+    "Biomasa",
+    "Hábitat",
+    "Nicho",
+    "Biodiversidad"
+   ],
+   "a": 3,
+   "e": "La biodiversidad es esencial para que los ecosistemas se mantengan estables.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un hábitat?",
+   "o": [
+    "La comida de una especie",
+    "El lugar donde vive una especie",
+    "El ruido de un animal",
+    "La edad de un ser vivo"
+   ],
+   "a": 1,
+   "e": "El hábitat reúne las condiciones de agua, temperatura y alimento que necesita una especie.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un nicho ecológico?",
+   "o": [
+    "Un tipo de roca",
+    "Un tipo de nube",
+    "El papel de una especie en su ecosistema",
+    "Un lugar en el mar"
+   ],
+   "a": 2,
+   "e": "El nicho incluye qué come, cómo se reproduce y cómo se relaciona con otros seres vivos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico sueco creó el sistema moderno de nombrar a las especies con dos palabras?",
+   "o": [
+    "Carlos Linneo",
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Gregor Mendel"
+   ],
+   "a": 0,
+   "e": "La nomenclatura binomial, como Homo sapiens, se la debemos a Linneo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué indica el nombre científico «Canis lupus»?",
+   "o": [
+    "El peso del lobo",
+    "La edad de un perro",
+    "El género y la especie del lobo",
+    "El hábitat de un perro"
+   ],
+   "a": 2,
+   "e": "El primer término indica el género y el segundo, la especie.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una especie invasora?",
+   "o": [
+    "Una especie en peligro",
+    "Una especie muy pequeña",
+    "Una especie que solo vive en el mar",
+    "Una especie introducida que daña los ecosistemas locales"
+   ],
+   "a": 3,
+   "e": "El mejillón cebra o el cangrejo rojo americano desplazan a especies autóctonas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una especie en peligro de extinción?",
+   "o": [
+    "Una especie sin depredadores",
+    "Una especie con riesgo de desaparecer",
+    "Una especie muy abundante",
+    "Una especie que migra"
+   ],
+   "a": 1,
+   "e": "Se clasifican según la UICN: vulnerable, en peligro y en peligro crítico.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué función cumplen los árboles respecto al CO2?",
+   "o": [
+    "Lo producen en grandes cantidades",
+    "Lo absorben en la fotosíntesis",
+    "Lo convierten en plástico",
+    "Lo hacen desaparecer del todo"
+   ],
+   "a": 1,
+   "e": "Los bosques actúan como sumideros que almacenan carbono en su madera y suelo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué son las energías renovables?",
+   "o": [
+    "Fuentes que se regeneran de forma natural",
+    "Fuentes que se agotan en un año",
+    "Combustibles fósiles",
+    "Solo la energía nuclear"
+   ],
+   "a": 0,
+   "e": "El sol, el viento, el agua y la biomasa son renovables.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de energía se obtiene del movimiento del agua en una presa?",
+   "o": [
+    "Eólica",
+    "Geotérmica",
+    "Hidráulica",
+    "Mareomotriz de viento"
+   ],
+   "a": 2,
+   "e": "El agua embalsada cae por una tubería y mueve una turbina.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué consecuencia tiene la deforestación masiva?",
+   "o": [
+    "Mayor humedad del desierto",
+    "Más fotosíntesis a nivel global",
+    "Menos emisiones de CO2",
+    "Pérdida de biodiversidad y erosión del suelo"
+   ],
+   "a": 3,
+   "e": "Sin árboles, el suelo se erosiona y se pierden hábitats.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la erosión del suelo?",
+   "o": [
+    "El crecimiento del suelo",
+    "La formación de rocas nuevas",
+    "La compactación voluntaria de la tierra",
+    "El desgaste y arrastre del suelo por agua o viento"
+   ],
+   "a": 3,
+   "e": "La erosión se agrava sin vegetación que sujete el suelo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la desertificación?",
+   "o": [
+    "La construcción de desiertos artificiales",
+    "La degradación de tierras fértiles que se vuelven áridas",
+    "La creación de lagos",
+    "El aumento de lluvia en las dunas"
+   ],
+   "a": 1,
+   "e": "Ocurre por sequías, malas prácticas agrícolas y deforestación.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un microplástico?",
+   "o": [
+    "Un plástico biodegradable",
+    "Un tipo de metal",
+    "Un fragmento de plástico de menos de 5 mm",
+    "Un hongo"
+   ],
+   "a": 2,
+   "e": "Los microplásticos llegan al mar y entran en la cadena alimentaria.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ocurre con la mayor parte del dióxido de carbono que absorben los océanos?",
+   "o": [
+    "Acidifica el agua",
+    "Se convierte en oxígeno directamente",
+    "Se vuelve sal",
+    "Se congela"
+   ],
+   "a": 0,
+   "e": "Al disolverse el CO2 en el mar se forma ácido carbónico y baja el pH.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué le sucede al coral cuando el agua se calienta demasiado?",
+   "o": [
+    "Crece más rápido",
+    "Se vuelve verde brillante",
+    "Se convierte en roca de forma inmediata",
+    "Se blanquea"
+   ],
+   "a": 3,
+   "e": "Expulsa las algas simbióticas que le dan color y alimento.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el fenómeno de deshielo permanente del suelo en el Ártico?",
+   "o": [
+    "Marea roja",
+    "Efecto Doppler",
+    "Deshielo del permafrost",
+    "Sequía artificial"
+   ],
+   "a": 2,
+   "e": "Al descongelarse, el permafrost libera metano y CO2 almacenados.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué parte de un árbol se puede contar para estimar su edad?",
+   "o": [
+    "Los anillos del tronco",
+    "Las hojas",
+    "Las raíces superficiales",
+    "Las ramas pequeñas"
+   ],
+   "a": 0,
+   "e": "Cada anillo suele corresponder a un año de crecimiento.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la dendrocronología?",
+   "o": [
+    "El estudio de las piedras",
+    "El estudio de los anillos de los árboles",
+    "El estudio de las nubes",
+    "El estudio de los insectos"
+   ],
+   "a": 1,
+   "e": "Permite datar madera antigua y reconstruir climas pasados.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un factor abiótico?",
+   "o": [
+    "Un animal",
+    "Una planta",
+    "Un elemento sin vida del ecosistema, como la luz",
+    "Un hongo"
+   ],
+   "a": 2,
+   "e": "La temperatura, el agua y el suelo son factores abióticos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué gas es responsable de la formación de la lluvia ácida, junto con los óxidos de nitrógeno?",
+   "o": [
+    "El helio",
+    "El argón",
+    "El oxígeno",
+    "El dióxido de azufre"
+   ],
+   "a": 3,
+   "e": "Al combinarse con el agua de lluvia, el dióxido de azufre forma ácidos que dañan bosques y monumentos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué técnica permite cultivar sin tierra, con las raíces en agua con nutrientes?",
+   "o": [
+    "La irrigación",
+    "La hidroponía",
+    "La reforestación",
+    "La rotación"
+   ],
+   "a": 1,
+   "e": "En hidroponía las plantas reciben los nutrientes disueltos en agua.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué relación hay entre las lombrices y un huerto sano?",
+   "o": [
+    "Airean y fertilizan el suelo",
+    "Destruyen todas las raíces",
+    "Contaminan el agua",
+    "Reducen la fertilidad"
+   ],
+   "a": 0,
+   "e": "Sus galerías ventilan la tierra y sus excrementos aportan nutrientes.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un parque nacional?",
+   "o": [
+    "Una zona industrial",
+    "Un área protegida para conservar la naturaleza",
+    "Un jardín privado",
+    "Una ciudad"
+   ],
+   "a": 1,
+   "e": "En un parque nacional se protegen los ecosistemas y se regulan las actividades humanas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la fotosíntesis?",
+   "o": [
+    "La respiración del suelo",
+    "La digestión de un animal",
+    "El proceso por el que las plantas fabrican su alimento con luz",
+    "La reproducción de los hongos"
+   ],
+   "a": 2,
+   "e": "Con luz, agua y CO2 las plantas producen glucosa y liberan oxígeno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué molécula da color verde a las plantas?",
+   "o": [
+    "La clorofila",
+    "La hemoglobina",
+    "La queratina",
+    "La melanina"
+   ],
+   "a": 0,
+   "e": "La clorofila absorbe luz roja y azul y refleja la verde.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ciclo explica cómo el carbono circula entre atmósfera, seres vivos y suelo?",
+   "o": [
+    "El ciclo del agua",
+    "El ciclo de la roca",
+    "El ciclo lunar",
+    "El ciclo del carbono"
+   ],
+   "a": 3,
+   "e": "El carbono pasa de la atmósfera a las plantas, a los animales y de vuelta por la respiración y la descomposición.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué organismo es la base de la cadena alimentaria en los océanos?",
+   "o": [
+    "El fitoplancton",
+    "Las ballenas",
+    "Los tiburones",
+    "Los cangrejos"
+   ],
+   "a": 0,
+   "e": "El fitoplancton fotosintetiza y alimenta al zooplancton y a muchos peces.",
+   "l": 3
+  },
+  {
+   "q": "¿A qué familia de cetáceos pertenece la orca?",
+   "o": [
+    "A las ballenas barbadas",
+    "A los cachalotes",
+    "A los delfines",
+    "A los narvales"
+   ],
+   "a": 2,
+   "e": "La orca es el mayor miembro de la familia de los delfines y caza en grupo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué animal de arrecife puede cambiar de sexo a lo largo de su vida?",
+   "o": [
+    "El delfín",
+    "El pez payaso",
+    "El tiburón blanco",
+    "La tortuga marina"
+   ],
+   "a": 1,
+   "e": "En el pez payaso, si muere la hembra dominante, el macho principal pasa a ser hembra.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué insecto, además de las abejas, es un importante polinizador de las flores?",
+   "o": [
+    "El mosquito tigre solo",
+    "La termita",
+    "El ciempiés",
+    "La mariposa"
+   ],
+   "a": 3,
+   "e": "Las mariposas, las polillas y los abejorros transportan polen mientras se alimentan de néctar.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo cambia la temperatura del aire al subir una montaña?",
+   "o": [
+    "Aumenta siempre",
+    "Se queda igual",
+    "Pasa a ser constante",
+    "Disminuye"
+   ],
+   "a": 3,
+   "e": "De media baja unos 6 °C por cada 1.000 metros de altura.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el rasgo común de las plantas que llamamos gramíneas?",
+   "o": [
+    "Flores enormes de colores",
+    "Frutos con hueso",
+    "Hojas largas y estrechas y flores poco vistosas",
+    "Hojas con forma de aguja"
+   ],
+   "a": 2,
+   "e": "El trigo, el maíz y el arroz son gramíneas, base de la alimentación humana.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de reproducción tiene una estrella de mar que se parte en trozos y cada uno forma un nuevo individuo?",
+   "o": [
+    "Sexual con intercambio de genes",
+    "Asexual por fragmentación",
+    "Por semillas",
+    "Por esporas aéreas"
+   ],
+   "a": 1,
+   "e": "Algunas estrellas de mar pueden regenerar un individuo completo a partir de un brazo con parte del disco.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de animales son los invertebrados con concha que incluyen a caracoles y mejillones?",
+   "o": [
+    "Moluscos",
+    "Artrópodos",
+    "Equinodermos",
+    "Anélidos"
+   ],
+   "a": 0,
+   "e": "Los moluscos tienen un cuerpo blando, muchas veces protegido por una concha.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué grupo de artrópodos incluye a los cangrejos y las langostas?",
+   "o": [
+    "Arácnidos",
+    "Crustáceos",
+    "Insectos",
+    "Miriápodos"
+   ],
+   "a": 1,
+   "e": "Los crustáceos suelen tener un exoesqueleto duro y dos pares de antenas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas patas tiene un insecto adulto?",
+   "o": [
+    "Cuatro",
+    "Ocho",
+    "Seis",
+    "Diez"
+   ],
+   "a": 2,
+   "e": "Los insectos tienen tres pares de patas y el cuerpo dividido en cabeza, tórax y abdomen.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué planta recibe su nombre por seguir al sol con sus flores?",
+   "o": [
+    "La rosa",
+    "El lirio",
+    "La amapola",
+    "El girasol"
+   ],
+   "a": 3,
+   "e": "El girasol joven orienta su capítulo hacia el Sol durante el día.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elementos necesitan principalmente las plantas del suelo como fertilizante: nitrógeno, fósforo y...?",
+   "o": [
+    "Potasio",
+    "Plomo",
+    "Mercurio",
+    "Uranio"
+   ],
+   "a": 0,
+   "e": "Los fertilizantes NPK aportan nitrógeno, fósforo y potasio.",
+   "l": 3
+  }
+ ]
+}

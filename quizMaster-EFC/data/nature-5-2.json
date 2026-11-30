@@ -1,0 +1,485 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué árbol da las castañas que se asan en otoño?",
+   "o": [
+    "El pino",
+    "El álamo",
+    "El castaño",
+    "El sauce"
+   ],
+   "a": 2,
+   "e": "Las castañas asadas son una tradición otoñal en muchas zonas de España.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué árbol produce las almendras?",
+   "o": [
+    "El almendro",
+    "El nogal",
+    "El avellano",
+    "El cerezo"
+   ],
+   "a": 0,
+   "e": "El almendro florece muy temprano, a finales del invierno, con flores blancas o rosadas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué árbol da las nueces?",
+   "o": [
+    "El pino",
+    "El nogal",
+    "El abeto",
+    "El olmo"
+   ],
+   "a": 1,
+   "e": "Las nueces tienen una cáscara dura y una semilla rica en grasas saludables.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué fruto seco se obtiene de las piñas del pino piñonero?",
+   "o": [
+    "La avellana",
+    "El cacahuete",
+    "La almendra",
+    "El piñón"
+   ],
+   "a": 3,
+   "e": "Los piñones se extraen de las piñas maduras y se usan en repostería.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué verdura se cultiva bajo tierra y es un tubérculo muy usado en tortillas?",
+   "o": [
+    "El tomate",
+    "El pimiento",
+    "La patata",
+    "El calabacín"
+   ],
+   "a": 2,
+   "e": "La patata llegó de América a Europa en el siglo XVI.",
+   "l": 5
+  },
+  {
+   "q": "¿De qué planta americana procede el tomate, hoy tan usado en la cocina mediterránea?",
+   "o": [
+    "De Asia",
+    "De América",
+    "De Australia",
+    "De África"
+   ],
+   "a": 1,
+   "e": "El tomate llegó de América tras el descubrimiento y tardó en popularizarse en Europa.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hortaliza llora quien la corta, por su vapor irritante?",
+   "o": [
+    "La cebolla",
+    "El pepino",
+    "La lechuga",
+    "La zanahoria"
+   ],
+   "a": 0,
+   "e": "La cebolla libera compuestos de azufre que irritan los ojos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué insecto canta en verano frotando sus alas, sobre todo en el campo?",
+   "o": [
+    "La mariquita",
+    "La mariposa",
+    "La hormiga",
+    "La cigarra"
+   ],
+   "a": 3,
+   "e": "La cigarra es muy conocida por su canto estridente en los días calurosos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué insecto de color rojo con puntitos negros es muy amigo de los jardineros?",
+   "o": [
+    "La mariquita",
+    "La avispa",
+    "La cucaracha",
+    "La polilla"
+   ],
+   "a": 0,
+   "e": "La mariquita se come los pulgones que atacan las plantas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ave de campo canta al amanecer y se asocia con el despertar del día?",
+   "o": [
+    "El búho",
+    "El gallo",
+    "La lechuza",
+    "El murciélago"
+   ],
+   "a": 1,
+   "e": "El gallo canta al amanecer y por eso tradicionalmente anunciaba el día.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ave nocturna es símbolo de la sabiduría?",
+   "o": [
+    "La paloma",
+    "La golondrina",
+    "El búho",
+    "El gorrión"
+   ],
+   "a": 2,
+   "e": "El búho se asoció a la diosa Atenea, patrona de la sabiduría.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ave es símbolo de la llegada de la primavera, porque vuelve de África en esa época?",
+   "o": [
+    "El pingüino",
+    "El pato",
+    "La gallina",
+    "La golondrina"
+   ],
+   "a": 3,
+   "e": "Una golondrina no hace verano, dice el refrán, pero sí anuncia la primavera.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal de granja da huevos y también carne y se cría en gallineros?",
+   "o": [
+    "La gallina",
+    "La vaca",
+    "La oveja",
+    "El burro"
+   ],
+   "a": 0,
+   "e": "Las gallinas ponen un huevo casi cada día durante sus mejores meses.",
+   "l": 5
+  },
+  {
+   "q": "¿De qué animal procede la mantequilla?",
+   "o": [
+    "De la gallina",
+    "Del cerdo",
+    "De la vaca",
+    "De la cabra montesa"
+   ],
+   "a": 2,
+   "e": "La mantequilla se obtiene batiendo la nata de la leche.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal produce el queso manchego?",
+   "o": [
+    "La cabra murciana",
+    "La vaca frisona",
+    "La burra",
+    "La oveja manchega"
+   ],
+   "a": 3,
+   "e": "El queso manchego se elabora con leche de oveja de raza manchega.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué se hace con la uva para obtener vino?",
+   "o": [
+    "Se hierve con sal",
+    "Se fermenta su zumo",
+    "Se congela",
+    "Se tuesta"
+   ],
+   "a": 1,
+   "e": "Las levaduras transforman el azúcar de la uva en alcohol.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mes se suele vendimiar en España?",
+   "o": [
+    "Enero",
+    "Marzo",
+    "Septiembre",
+    "Junio"
+   ],
+   "a": 2,
+   "e": "La vendimia suele ser a finales de verano y principios de otoño.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué se recolecta en la siega?",
+   "o": [
+    "Los cereales",
+    "Las castañas",
+    "Las aceitunas",
+    "Las naranjas"
+   ],
+   "a": 0,
+   "e": "La siega del trigo se hace en verano cuando las espigas están doradas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planta se utiliza para tintar la lana de azul, desde la antigüedad?",
+   "o": [
+    "La rosa",
+    "El romero",
+    "El trébol",
+    "El añil"
+   ],
+   "a": 3,
+   "e": "El añil se extrae de plantas del género Indigofera.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planta aromática se usa para condimentar y crece silvestre en el monte mediterráneo?",
+   "o": [
+    "El tulipán",
+    "El romero",
+    "El nenúfar",
+    "El girasol"
+   ],
+   "a": 1,
+   "e": "El romero florece en invierno y es muy apreciado por las abejas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hierba aromática da su típico sabor al pesto italiano?",
+   "o": [
+    "El perejil",
+    "El eneldo",
+    "La albahaca",
+    "La menta"
+   ],
+   "a": 2,
+   "e": "La albahaca es la base del pesto junto con piñones, aceite y queso.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué infusión relaja y se hace con una flor blanca de centro amarillo?",
+   "o": [
+    "La manzanilla",
+    "El té negro",
+    "El café",
+    "El mate"
+   ],
+   "a": 0,
+   "e": "Las flores de manzanilla se usan desde hace siglos para calmar el estómago.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planta cuyas hojas se infusionan ayuda a la digestión y huele a menta fresca?",
+   "o": [
+    "El cardo",
+    "El helecho",
+    "El nenúfar",
+    "La menta poleo"
+   ],
+   "a": 3,
+   "e": "La menta y el poleo se usan en infusiones digestivas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hay que tener presente antes de comer setas silvestres?",
+   "o": [
+    "Que sean de colores vivos",
+    "Reconocerlas con seguridad, porque algunas son mortales",
+    "Que tengan buen olor",
+    "Que estén mojadas"
+   ],
+   "a": 1,
+   "e": "Algunas setas mortales, como la Amanita phalloides, se parecen a setas comestibles.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal de las dehesas se alimenta de bellotas y da el famoso jamón ibérico?",
+   "o": [
+    "La oveja merina",
+    "La vaca retinta",
+    "El cerdo ibérico",
+    "El caballo andaluz"
+   ],
+   "a": 2,
+   "e": "El cerdo ibérico engorda en la dehesa con bellotas durante la montanera.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal es famoso por su lentitud y sus «cuernos» con ojos en las puntas?",
+   "o": [
+    "La tortuga",
+    "El erizo",
+    "El topo",
+    "El caracol"
+   ],
+   "a": 3,
+   "e": "Los caracoles asoman los ojos al extremo de los tentáculos superiores.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ave de pico largo vive en los humedales, tiene patas largas y se ve a menudo posada en una sola pata?",
+   "o": [
+    "El gorrión",
+    "El flamenco",
+    "La gallina",
+    "El loro"
+   ],
+   "a": 1,
+   "e": "Los flamencos filtran el agua en busca de pequeños crustáceos, que les dan su color rosado.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué da el color rosa a los flamencos?",
+   "o": [
+    "Los pigmentos de los crustáceos y algas que comen",
+    "Un tinte natural de la piel",
+    "El sol",
+    "El agua salada"
+   ],
+   "a": 0,
+   "e": "Los carotenoides de su dieta tiñen sus plumas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mamífero doméstico fue criado durante siglos para guardar el ganado y pastorear?",
+   "o": [
+    "El gato siamés",
+    "El hámster",
+    "El conejo",
+    "El perro pastor"
+   ],
+   "a": 3,
+   "e": "Los perros pastores como el mastín, el border collie o el pastor alemán trabajan con rebaños.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué pez de aguas frías y limpias es típico de los ríos de montaña y se pesca con caña?",
+   "o": [
+    "El pez payaso",
+    "La sardina",
+    "La trucha",
+    "El atún"
+   ],
+   "a": 2,
+   "e": "La trucha común vive en aguas frías y bien oxigenadas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué pescado azul pequeño se asa en espetos en las playas del sur de España?",
+   "o": [
+    "La sardina",
+    "El rape",
+    "El bacalao",
+    "El lenguado"
+   ],
+   "a": 0,
+   "e": "La sardina es un pescado azul rico en omega 3.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal de montaña es ágil, tiene grandes cuernos y vive en las rocas de sierras como Gredos?",
+   "o": [
+    "El burro",
+    "La cabra montés",
+    "El cerdo",
+    "La ternera"
+   ],
+   "a": 1,
+   "e": "La cabra montés habita en sierras y se mueve con gran agilidad.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué le pasa a las flores de un jardín durante las primeras heladas fuertes?",
+   "o": [
+    "Crecen más",
+    "Se vuelven más grandes",
+    "Muchas se marchitan",
+    "Cambian a un perfume dulce"
+   ],
+   "a": 2,
+   "e": "Las heladas dañan los tejidos vegetales y paran el crecimiento.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuándo se celebra el solsticio de verano, el día más largo del año, en el hemisferio norte?",
+   "o": [
+    "Hacia el 21 de diciembre",
+    "Hacia el 21 de junio",
+    "Hacia el 1 de enero",
+    "Hacia el 1 de mayo"
+   ],
+   "a": 1,
+   "e": "En esa fecha el Sol alcanza su punto más alto en el cielo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mamífero invernante duerme durante meses en una cueva y se despierta en primavera?",
+   "o": [
+    "El caballo",
+    "El delfín",
+    "La vaca",
+    "El oso"
+   ],
+   "a": 3,
+   "e": "Los osos pardos pasan buena parte del invierno en letargo en su guarida.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ave canta de noche en primavera y es famosa por su melodioso trino?",
+   "o": [
+    "El ruiseñor",
+    "El gorrión",
+    "La paloma",
+    "El cuervo"
+   ],
+   "a": 0,
+   "e": "El ruiseñor ha inspirado poetas y músicos de todas las épocas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hace una gallina clueca sobre sus huevos?",
+   "o": [
+    "Los entierra",
+    "Los lanza al aire",
+    "Los empolla para darles calor",
+    "Los rompe"
+   ],
+   "a": 2,
+   "e": "Mantener los huevos a unos 37,5 °C permite que el embrión se desarrolle.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planta trepadora produce los racimos de los que sale la pasa?",
+   "o": [
+    "El olivo",
+    "El naranjo",
+    "El pino",
+    "La vid"
+   ],
+   "a": 3,
+   "e": "La pasa es una uva secada al sol o en secaderos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué fruta es rica en vitamina C y se recoge en invierno en Valencia?",
+   "o": [
+    "El melón",
+    "La naranja",
+    "La sandía",
+    "La cereza"
+   ],
+   "a": 1,
+   "e": "Las naranjas maduran de noviembre a abril y son ricas en vitamina C.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es la estación en que los campos de trigo se ven dorados y se hace la cosecha?",
+   "o": [
+    "El verano",
+    "El invierno",
+    "La primavera temprana",
+    "El otoño"
+   ],
+   "a": 0,
+   "e": "El trigo madura en verano y se cosecha cuando las espigas están secas.",
+   "l": 5
+  }
+ ]
+}

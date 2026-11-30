@@ -1,0 +1,485 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Cuántas patas tiene un arácnido adulto como la araña o el escorpión?",
+   "o": [
+    "Ocho",
+    "Seis",
+    "Cuatro",
+    "Diez"
+   ],
+   "a": 0,
+   "e": "Las arañas no son insectos: son arácnidos y tienen ocho patas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el animal terrestre más rápido?",
+   "o": [
+    "El león",
+    "El guepardo",
+    "El caballo",
+    "El elefante"
+   ],
+   "a": 1,
+   "e": "El guepardo puede alcanzar unos 100 km/h en carreras cortas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ave caza de noche y gira la cabeza casi por completo?",
+   "o": [
+    "La paloma",
+    "El loro",
+    "El pato",
+    "El búho"
+   ],
+   "a": 3,
+   "e": "Los búhos tienen ojos grandes que ven bien con poca luz.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llaman los animales que tienen columna vertebral?",
+   "o": [
+    "Invertebrados",
+    "Arácnidos",
+    "Vertebrados",
+    "Moluscos"
+   ],
+   "a": 2,
+   "e": "Peces, anfibios, reptiles, aves y mamíferos son vertebrados.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llaman los animales sin columna vertebral?",
+   "o": [
+    "Invertebrados",
+    "Vertebrados",
+    "Mamíferos",
+    "Reptiles"
+   ],
+   "a": 0,
+   "e": "Insectos, gusanos, medusas y caracoles son invertebrados.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué característica tienen todos los mamíferos?",
+   "o": [
+    "Todos ponen huevos",
+    "Las hembras producen leche para sus crías",
+    "Todos tienen escamas",
+    "Todos viven en el agua"
+   ],
+   "a": 1,
+   "e": "El nombre mamífero viene de las mamas que dan leche.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estos animales es un reptil?",
+   "o": [
+    "La rana",
+    "La ballena",
+    "El murciélago",
+    "La serpiente"
+   ],
+   "a": 3,
+   "e": "Los reptiles tienen la piel con escamas y son de sangre fría.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estos animales es un anfibio?",
+   "o": [
+    "El lagarto",
+    "El delfín",
+    "La salamandra",
+    "El águila"
+   ],
+   "a": 2,
+   "e": "Los anfibios viven parte de su vida en el agua y parte en tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la cría de la rana?",
+   "o": [
+    "Larva de seda",
+    "Renacuajo",
+    "Oruga",
+    "Alevín de pez"
+   ],
+   "a": 1,
+   "e": "Los renacuajos viven en el agua y luego se transforman en ranas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la cría del pez?",
+   "o": [
+    "Alevín",
+    "Cachorro",
+    "Polluelo",
+    "Ternero"
+   ],
+   "a": 0,
+   "e": "Los alevines son los peces recién nacidos, mucho más pequeños que los adultos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la casa de las abejas?",
+   "o": [
+    "Madriguera",
+    "Nido",
+    "Colmena",
+    "Cueva"
+   ],
+   "a": 2,
+   "e": "En la colmena viven la reina, las obreras y los zánganos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hacen los insectos polinizadores como las abejas?",
+   "o": [
+    "Cortan las raíces",
+    "Comen las rocas",
+    "Hacen llover",
+    "Llevan polen de una flor a otra"
+   ],
+   "a": 3,
+   "e": "Gracias a la polinización las flores producen frutos y semillas.",
+   "l": 1
+  },
+  {
+   "q": "¿Para qué sirven las raíces de una planta?",
+   "o": [
+    "Para hacer volar las semillas",
+    "Para sujetarla y absorber agua",
+    "Para producir flores",
+    "Para dar sombra"
+   ],
+   "a": 1,
+   "e": "Las raíces anclan la planta al suelo y absorben agua y sales.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué parte de la planta hace principalmente la fotosíntesis?",
+   "o": [
+    "Las raíces",
+    "Las semillas",
+    "Las espinas",
+    "Las hojas"
+   ],
+   "a": 3,
+   "e": "Las hojas verdes tienen clorofila, que capta la luz del Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el proceso en el que una semilla empieza a crecer?",
+   "o": [
+    "Hibernación",
+    "Migración",
+    "Germinación",
+    "Condensación"
+   ],
+   "a": 2,
+   "e": "La semilla germina cuando recibe agua, calor y oxígeno.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué seres vivos descomponen restos de plantas y animales en el suelo?",
+   "o": [
+    "Hongos y bacterias",
+    "Mariposas",
+    "Aves rapaces",
+    "Peces de río"
+   ],
+   "a": 0,
+   "e": "Los descomponedores devuelven nutrientes al suelo para que otras plantas crezcan.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué tipo de bosque llueve casi todos los días y hay mucha biodiversidad?",
+   "o": [
+    "El desierto",
+    "La tundra",
+    "La estepa",
+    "La selva tropical"
+   ],
+   "a": 3,
+   "e": "Las selvas tropicales concentran más de la mitad de las especies terrestres.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal es una presa típica de un león?",
+   "o": [
+    "La cebra",
+    "El hipopótamo adulto",
+    "El elefante adulto",
+    "El rinoceronte adulto"
+   ],
+   "a": 0,
+   "e": "Los leones cazan en grupo presas medianas, como cebras y ñus.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un depredador?",
+   "o": [
+    "Una planta que come insectos",
+    "Un animal que solo bebe agua",
+    "Un animal que caza a otros para alimentarse",
+    "Un hongo"
+   ],
+   "a": 2,
+   "e": "El lince, el águila y el tiburón son depredadores.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la capacidad de un animal de parecerse a su entorno para no ser visto?",
+   "o": [
+    "Hibernación",
+    "Camuflaje",
+    "Simbiosis",
+    "Migración"
+   ],
+   "a": 1,
+   "e": "El palo o el insecto hoja se parecen a su entorno para esconderse.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ave migra desde Europa a África cada otoño y es famosa por anidar en campanarios?",
+   "o": [
+    "El pingüino",
+    "El avestruz",
+    "La cigüeña",
+    "El loro"
+   ],
+   "a": 2,
+   "e": "La cigüeña blanca recorre miles de kilómetros en sus viajes.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué color es el contenedor de reciclaje para el papel y el cartón en España?",
+   "o": [
+    "Amarillo",
+    "Verde",
+    "Gris",
+    "Azul"
+   ],
+   "a": 3,
+   "e": "El azul es para papel y cartón; el amarillo, para envases; el verde, para vidrio.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué color es el contenedor de reciclaje para envases de plástico y latas en España?",
+   "o": [
+    "Azul",
+    "Amarillo",
+    "Verde",
+    "Marrón"
+   ],
+   "a": 1,
+   "e": "En el amarillo se depositan plásticos, latas y briks.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el río más caudaloso del mundo?",
+   "o": [
+    "El Amazonas",
+    "El Ebro",
+    "El Danubio",
+    "El Sena"
+   ],
+   "a": 0,
+   "e": "El Amazonas lleva más agua que ningún otro río del planeta.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal marino tiene tres corazones y tinta?",
+   "o": [
+    "La tortuga",
+    "El pulpo",
+    "El delfín",
+    "La foca"
+   ],
+   "a": 1,
+   "e": "Los pulpos tienen tres corazones y sangre azul.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el mamífero volador de la noche que se orienta con sonidos?",
+   "o": [
+    "El murciélago",
+    "La mariposa",
+    "El búho",
+    "La libélula"
+   ],
+   "a": 0,
+   "e": "Los murciélagos emiten chillidos y escuchan sus ecos para orientarse.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el ave más grande del mundo?",
+   "o": [
+    "El águila",
+    "La cigüeña",
+    "El pavo",
+    "El avestruz"
+   ],
+   "a": 3,
+   "e": "El avestruz puede medir más de dos metros y no vuela.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal marino es un pez con esqueleto de cartílago y no un mamífero?",
+   "o": [
+    "El delfín",
+    "La ballena",
+    "El tiburón",
+    "La foca"
+   ],
+   "a": 2,
+   "e": "El tiburón es un pez cartilaginoso, mientras que delfines y ballenas son mamíferos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué le pasa al agua del mar cuando se evapora al sol?",
+   "o": [
+    "Se convierte en vapor y deja la sal",
+    "Se convierte en aceite",
+    "Se convierte en hielo seco",
+    "Se transforma en arena"
+   ],
+   "a": 0,
+   "e": "Al evaporarse solo sube el agua; la sal queda atrás.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la planta de la que se obtiene el algodón?",
+   "o": [
+    "El olivo",
+    "La vid",
+    "El maíz",
+    "El algodonero"
+   ],
+   "a": 3,
+   "e": "Las cápsulas del algodonero guardan fibras blancas con las que se hacen telas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué felino de manchas vive en África y Asia y trepa a los árboles?",
+   "o": [
+    "El pingüino",
+    "El zorro",
+    "El leopardo",
+    "La nutria"
+   ],
+   "a": 2,
+   "e": "El leopardo vive en África y Asia y es un excelente trepador.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué le sucede a un camaleón cuando se asusta?",
+   "o": [
+    "Se encoge hasta desaparecer",
+    "Cambia su color",
+    "Se hace transparente",
+    "Empieza a volar"
+   ],
+   "a": 1,
+   "e": "Los camaleones cambian de color por emociones, luz y temperatura.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de animales de un lugar?",
+   "o": [
+    "Fauna",
+    "Flora",
+    "Biomasa",
+    "Clima"
+   ],
+   "a": 0,
+   "e": "La fauna son los animales y la flora, las plantas de una región.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estos animales se alimenta de plantas y carne a la vez?",
+   "o": [
+    "La vaca",
+    "El caballo",
+    "El oso",
+    "La oveja"
+   ],
+   "a": 2,
+   "e": "Los osos son omnívoros: comen bayas, raíces, peces y carne.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hacen las hormigas cuando encuentran comida?",
+   "o": [
+    "Se la comen entre ellas a oscuras",
+    "La esconden en el mar",
+    "Cantan para llamarlas",
+    "Dejan un rastro de olor para avisar a las demás"
+   ],
+   "a": 3,
+   "e": "Las hormigas dejan feromonas para que sus compañeras sigan el camino.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el nombre del lugar donde viven los pingüinos emperador?",
+   "o": [
+    "El Sahara",
+    "La Antártida",
+    "La selva amazónica",
+    "La sabana"
+   ],
+   "a": 1,
+   "e": "El pingüino emperador cría en el hielo en pleno invierno antártico.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué le sucede al agua de un lago cuando se hiela en invierno?",
+   "o": [
+    "Todo el lago se congela hasta el fondo siempre",
+    "El agua desaparece",
+    "El agua se vuelve verde",
+    "La superficie se congela primero y los peces viven debajo"
+   ],
+   "a": 3,
+   "e": "El hielo flota sobre el agua y la protege del frío, así que los peces sobreviven.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mamífero marino tiene colmillos largos y vive en el Ártico?",
+   "o": [
+    "El delfín mular",
+    "El narval",
+    "La orca",
+    "El manatí"
+   ],
+   "a": 1,
+   "e": "El narval macho tiene un colmillo espiral muy largo, de hasta tres metros.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mamífero tiene un cuello muy largo y manchas, y vive en África?",
+   "o": [
+    "El hipopótamo",
+    "El rinoceronte",
+    "La jirafa",
+    "La cebra"
+   ],
+   "a": 2,
+   "e": "Las jirafas llegan a medir casi seis metros y se alimentan de hojas altas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el animal que se alimenta de otros animales cazados?",
+   "o": [
+    "Carnívoro",
+    "Herbívoro",
+    "Insectívoro de hojas",
+    "Frugívoro"
+   ],
+   "a": 0,
+   "e": "Los carnívoros, como el lobo, comen sobre todo carne.",
+   "l": 1
+  }
+ ]
+}

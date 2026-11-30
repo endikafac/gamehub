@@ -1,0 +1,485 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Con qué parte del cuerpo vemos los colores?",
+   "o": [
+    "Con las orejas",
+    "Con los ojos",
+    "Con las manos",
+    "Con la nariz"
+   ],
+   "a": 1,
+   "e": "Los ojos captan la luz y nos dejan ver formas y colores.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué parte del cuerpo pensamos y aprendemos cosas nuevas?",
+   "o": [
+    "El pie",
+    "El codo",
+    "El cerebro",
+    "La rodilla"
+   ],
+   "a": 2,
+   "e": "El cerebro está dentro de la cabeza y manda órdenes a todo el cuerpo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué órganos se llenan de aire cuando respiramos?",
+   "o": [
+    "Los pulmones",
+    "Los dedos",
+    "Las orejas",
+    "Las uñas"
+   ],
+   "a": 0,
+   "e": "Los pulmones toman el oxígeno del aire que respiramos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace el esqueleto en nuestro cuerpo?",
+   "o": [
+    "Lo pinta de colores",
+    "Lo hace brillar",
+    "Lo hace más ligero que una pluma",
+    "Lo sostiene y le da forma"
+   ],
+   "a": 3,
+   "e": "Los huesos sostienen el cuerpo y protegen órganos como el corazón.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué suena más fuerte?",
+   "o": [
+    "Un susurro",
+    "Un grito",
+    "Un suspiro",
+    "Una pluma al caer"
+   ],
+   "a": 1,
+   "e": "El sonido fuerte llega con más energía a nuestros oídos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué le pasa a una pelota si la sueltas desde arriba?",
+   "o": [
+    "Sube al cielo",
+    "Se queda quieta en el aire",
+    "Se vuelve invisible",
+    "Cae al suelo"
+   ],
+   "a": 3,
+   "e": "La gravedad de la Tierra tira de todas las cosas hacia el suelo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en el cielo cuando está nublado?",
+   "o": [
+    "Piedras",
+    "Peces",
+    "Nubes",
+    "Árboles"
+   ],
+   "a": 2,
+   "e": "Las nubes están hechas de gotitas de agua muy pequeñas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas cosas es un ser vivo?",
+   "o": [
+    "Un árbol",
+    "Una piedra",
+    "Una mesa",
+    "Un lápiz"
+   ],
+   "a": 0,
+   "e": "Los seres vivos nacen, crecen, se alimentan y pueden tener hijos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas cosas NO es un ser vivo?",
+   "o": [
+    "Un perro",
+    "Una flor",
+    "Una piedra",
+    "Una mariposa"
+   ],
+   "a": 2,
+   "e": "Una piedra no crece ni come ni respira.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sentimos al tocar un cubito de hielo?",
+   "o": [
+    "Frío",
+    "Calor",
+    "Cosquillas",
+    "Música"
+   ],
+   "a": 0,
+   "e": "El hielo está a una temperatura muy baja y nuestra piel lo nota frío.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vemos primero en una tormenta?",
+   "o": [
+    "El trueno",
+    "El rayo",
+    "La lluvia de caramelos",
+    "El arcoíris"
+   ],
+   "a": 1,
+   "e": "La luz viaja mucho más rápido que el sonido, por eso el trueno llega después.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es la sangre?",
+   "o": [
+    "Azul",
+    "Verde",
+    "Amarilla",
+    "Roja"
+   ],
+   "a": 3,
+   "e": "La sangre es roja porque lleva una sustancia con hierro llamada hemoglobina.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sabor tiene el azúcar?",
+   "o": [
+    "Salado",
+    "Amargo",
+    "Dulce",
+    "Picante"
+   ],
+   "a": 2,
+   "e": "La lengua tiene sensores que distinguen lo dulce, lo salado, lo ácido y lo amargo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sabor tiene el limón?",
+   "o": [
+    "Dulce",
+    "Ácido",
+    "Salado",
+    "Sin sabor"
+   ],
+   "a": 1,
+   "e": "El limón tiene mucho ácido cítrico y por eso nos hace arrugar la cara.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pasa si mezclas pintura azul con pintura amarilla?",
+   "o": [
+    "Sale rojo",
+    "Sale negro",
+    "Sale rosa",
+    "Sale verde"
+   ],
+   "a": 3,
+   "e": "Al mezclar azul y amarillo se obtiene verde, como en las hojas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pasa si mezclas pintura roja con pintura blanca?",
+   "o": [
+    "Sale rosa",
+    "Sale azul",
+    "Sale verde",
+    "Sale marrón"
+   ],
+   "a": 0,
+   "e": "El blanco aclara los colores: rojo más blanco da rosa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué ocurre si mezclas agua y aceite?",
+   "o": [
+    "No se mezclan",
+    "Se vuelven sólidos",
+    "Se convierten en hielo",
+    "Desaparecen"
+   ],
+   "a": 0,
+   "e": "El aceite es más ligero que el agua y se queda flotando encima.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace subir a una cometa?",
+   "o": [
+    "Las pilas",
+    "El viento",
+    "El hielo",
+    "La sombra"
+   ],
+   "a": 1,
+   "e": "El viento empuja la cometa y la mantiene en el aire.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es el viento?",
+   "o": [
+    "Agua que cae",
+    "Luz del sol",
+    "Fuego muy frío",
+    "Aire en movimiento"
+   ],
+   "a": 3,
+   "e": "El aire se mueve de un lugar a otro y lo sentimos en la cara.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se ve en el cielo de noche, además de la Luna?",
+   "o": [
+    "Los arcoíris",
+    "Las nubes de colores",
+    "Las estrellas",
+    "Los volcanes"
+   ],
+   "a": 2,
+   "e": "Las estrellas están muy lejos y solo las vemos bien cuando es de noche.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué cosa podemos ver más grandes los objetos pequeños?",
+   "o": [
+    "Con una cuchara",
+    "Con una lupa",
+    "Con un peine",
+    "Con un vaso"
+   ],
+   "a": 1,
+   "e": "La lupa es una lente que agranda lo que miramos.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué aparato nos miran la fiebre?",
+   "o": [
+    "Con un termómetro",
+    "Con una regla",
+    "Con una balanza",
+    "Con un reloj"
+   ],
+   "a": 0,
+   "e": "El termómetro mide la temperatura del cuerpo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas cosas atrae un imán?",
+   "o": [
+    "Un lápiz de madera",
+    "Un vaso de plástico",
+    "Una hoja de papel",
+    "Un clavo de hierro"
+   ],
+   "a": 3,
+   "e": "Los imanes atraen objetos de hierro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué debemos beber para estar sanos y no tener sed?",
+   "o": [
+    "Pegamento",
+    "Aceite",
+    "Agua",
+    "Pintura"
+   ],
+   "a": 2,
+   "e": "El cuerpo necesita mucha agua para funcionar bien.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué alimento nos ayuda a tener huesos fuertes?",
+   "o": [
+    "El chicle",
+    "La leche",
+    "Los caramelos",
+    "El refresco"
+   ],
+   "a": 1,
+   "e": "La leche tiene calcio, que fortalece huesos y dientes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué llena un globo cuando soplamos dentro?",
+   "o": [
+    "Agua",
+    "Arena",
+    "Luz",
+    "Aire"
+   ],
+   "a": 3,
+   "e": "Con el soplido metemos aire en el globo y se hincha.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sentimos cuando la arena de la playa está muy caliente?",
+   "o": [
+    "Que el sol la ha calentado",
+    "Que la Luna la ha congelado",
+    "Que es de papel",
+    "Que está mojada de hielo"
+   ],
+   "a": 0,
+   "e": "El sol envía calor que calienta la arena y el suelo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué necesitamos para que haya una sombra?",
+   "o": [
+    "Solo agua",
+    "Solo viento",
+    "Luz y un objeto",
+    "Solo ruido"
+   ],
+   "a": 2,
+   "e": "La sombra aparece cuando un objeto tapa la luz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos al estornudar para no contagiar gérmenes?",
+   "o": [
+    "Gritar más fuerte",
+    "Cerrar los ojos y correr",
+    "Taparnos con el codo",
+    "Soplar a los demás"
+   ],
+   "a": 2,
+   "e": "Cubrir la boca y la nariz con el codo evita que los gérmenes vuelen.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un paraguas abierto cuando llueve?",
+   "o": [
+    "Hace que llueva más",
+    "Calienta la lluvia",
+    "Convierte la lluvia en nieve",
+    "Nos protege del agua"
+   ],
+   "a": 3,
+   "e": "El paraguas impide que las gotas caigan sobre nosotros.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué parte del cuerpo usamos para oler?",
+   "o": [
+    "La nariz",
+    "El codo",
+    "El tobillo",
+    "La rodilla"
+   ],
+   "a": 0,
+   "e": "La nariz detecta los olores del aire.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pasa con el chocolate si lo dejas mucho rato al sol?",
+   "o": [
+    "Se congela",
+    "Se derrite",
+    "Se hace de piedra",
+    "Se vuelve de agua"
+   ],
+   "a": 1,
+   "e": "El calor derrite el chocolate y lo vuelve blando y líquido.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas cosas da luz?",
+   "o": [
+    "Una linterna",
+    "Una piedra",
+    "Un cojín",
+    "Un zapato"
+   ],
+   "a": 0,
+   "e": "La linterna convierte la energía de las pilas en luz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué color tiene el cielo al atardecer, a veces?",
+   "o": [
+    "Siempre negro",
+    "Verde fosforito",
+    "Naranja y rosa",
+    "Transparente"
+   ],
+   "a": 2,
+   "e": "Al ponerse el sol, el cielo puede teñirse de naranja y rosa.",
+   "l": 0
+  },
+  {
+   "q": "¿Por qué tenemos dos orejas?",
+   "o": [
+    "Para sujetar las gafas solamente",
+    "Para respirar",
+    "Para oler",
+    "Para oír mejor y saber de dónde viene el sonido"
+   ],
+   "a": 3,
+   "e": "Con dos orejas notamos de qué lado llega un sonido.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace el corazón?",
+   "o": [
+    "Digiere la comida",
+    "Mueve la sangre por el cuerpo",
+    "Nos ayuda a ver",
+    "Mueve los pies"
+   ],
+   "a": 1,
+   "e": "El corazón es una bomba que empuja la sangre a todo el cuerpo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué le pasa a la ropa mojada si la pones al sol?",
+   "o": [
+    "Se encoge hasta desaparecer",
+    "Se hace de hielo",
+    "Se seca",
+    "Se vuelve más pesada"
+   ],
+   "a": 2,
+   "e": "El calor del sol hace que el agua se evapore y la ropa se seque.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué tipo de cosa es la lluvia?",
+   "o": [
+    "Arena fina",
+    "Agua en gotas",
+    "Aire caliente",
+    "Luz"
+   ],
+   "a": 1,
+   "e": "La lluvia son gotas de agua que caen de las nubes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué órgano nos permite saborear y también hablar?",
+   "o": [
+    "La lengua",
+    "La nariz",
+    "El ombligo",
+    "La oreja"
+   ],
+   "a": 0,
+   "e": "La lengua nos ayuda a notar sabores, a tragar y a pronunciar palabras.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué tres estados de la materia vemos más en la vida diaria?",
+   "o": [
+    "Frío, tibio y caliente",
+    "Duro, blando y rugoso",
+    "Rojo, verde y azul",
+    "Sólido, líquido y gaseoso"
+   ],
+   "a": 3,
+   "e": "La materia suele presentarse como sólido, líquido o gas, según cómo se muevan sus partículas.",
+   "l": 0
+  }
+ ]
+}

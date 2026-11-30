@@ -1,0 +1,485 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Quién pintó «La maja desnuda» y «La maja vestida»?",
+   "o": [
+    "Diego Velázquez",
+    "Francisco de Goya",
+    "El Greco",
+    "Joaquín Sorolla"
+   ],
+   "a": 1,
+   "e": "Los dos cuadros se conservan en el Museo del Prado.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué escritor británico creó al detective Sherlock Holmes?",
+   "o": [
+    "Arthur Conan Doyle",
+    "Agatha Christie",
+    "Charles Dickens",
+    "H. G. Wells"
+   ],
+   "a": 0,
+   "e": "Holmes y su amigo Watson aparecieron por primera vez en 1887.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Moby Dick»?",
+   "o": [
+    "Mark Twain",
+    "Edgar Allan Poe",
+    "Herman Melville",
+    "Jack London"
+   ],
+   "a": 2,
+   "e": "La novela cuenta la obsesión del capitán Ahab con una ballena blanca.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «La isla del tesoro»?",
+   "o": [
+    "Daniel Defoe",
+    "Jonathan Swift",
+    "Rudyard Kipling",
+    "Robert Louis Stevenson"
+   ],
+   "a": 3,
+   "e": "Stevenson creó al pirata Long John Silver.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Los viajes de Gulliver»?",
+   "o": [
+    "Jonathan Swift",
+    "Daniel Defoe",
+    "Lewis Carroll",
+    "Charles Dickens"
+   ],
+   "a": 0,
+   "e": "Es una sátira del siglo XVIII con enanos y gigantes.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Frankenstein»?",
+   "o": [
+    "Jane Austen",
+    "Emily Brontë",
+    "Agatha Christie",
+    "Mary Shelley"
+   ],
+   "a": 3,
+   "e": "Mary Shelley la escribió con apenas 18 años.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Drácula»?",
+   "o": [
+    "Edgar Allan Poe",
+    "Mary Shelley",
+    "Bram Stoker",
+    "Oscar Wilde"
+   ],
+   "a": 2,
+   "e": "La novela se publicó en 1897.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Orgullo y prejuicio»?",
+   "o": [
+    "Charlotte Brontë",
+    "Jane Austen",
+    "Mary Shelley",
+    "George Eliot"
+   ],
+   "a": 1,
+   "e": "La novela narra la relación entre Elizabeth Bennet y el señor Darcy.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Veinte mil leguas de viaje submarino»?",
+   "o": [
+    "H. G. Wells",
+    "Isaac Asimov",
+    "Robert Louis Stevenson",
+    "Julio Verne"
+   ],
+   "a": 3,
+   "e": "En ella aparece el capitán Nemo y su submarino Nautilus.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pintó «El nacimiento de Venus»?",
+   "o": [
+    "Leonardo da Vinci",
+    "Sandro Botticelli",
+    "Rafael",
+    "Tiziano"
+   ],
+   "a": 1,
+   "e": "La obra está en la Galería de los Uffizi, en Florencia.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pintó «La última cena»?",
+   "o": [
+    "Leonardo da Vinci",
+    "Miguel Ángel",
+    "Rafael",
+    "Caravaggio"
+   ],
+   "a": 0,
+   "e": "Está pintada en el convento de Santa Maria delle Grazie, en Milán.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el claroscuro en pintura?",
+   "o": [
+    "Un tipo de marco",
+    "Una mezcla de colores fríos",
+    "El contraste fuerte entre zonas de luz y de sombra",
+    "Un pincel especial"
+   ],
+   "a": 2,
+   "e": "Caravaggio y Rembrandt fueron maestros del claroscuro.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién compuso el ballet «El cascanueces»?",
+   "o": [
+    "Ludwig van Beethoven",
+    "Johann Strauss",
+    "Maurice Ravel",
+    "Piotr Chaikovski"
+   ],
+   "a": 3,
+   "e": "Se estrenó en San Petersburgo en 1892.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país era el compositor y pianista Frédéric Chopin?",
+   "o": [
+    "Francia",
+    "Alemania",
+    "Polonia",
+    "Hungría"
+   ],
+   "a": 2,
+   "e": "Chopin nació cerca de Varsovia y vivió gran parte de su vida en París.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país nació Antonio Vivaldi?",
+   "o": [
+    "Italia",
+    "Austria",
+    "Francia",
+    "España"
+   ],
+   "a": 0,
+   "e": "Vivaldi nació en Venecia y fue conocido como el Cura Pelirrojo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento de cuerda frotada tiene el sonido más agudo?",
+   "o": [
+    "La viola",
+    "El violín",
+    "El violonchelo",
+    "El contrabajo"
+   ],
+   "a": 1,
+   "e": "El violín es el más pequeño y agudo de la familia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué grupo de Liverpool cantó «Yesterday» y «Hey Jude»?",
+   "o": [
+    "Queen",
+    "ABBA",
+    "Los Rolling Stones",
+    "Los Beatles"
+   ],
+   "a": 3,
+   "e": "Los Beatles se formaron en 1960 y es el grupo más vendedor de la historia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una acuarela?",
+   "o": [
+    "Una pintura con pigmentos diluidos en agua",
+    "Una pintura con aceite",
+    "Una escultura",
+    "Una técnica de grabado"
+   ],
+   "a": 0,
+   "e": "Las acuarelas son transparentes y se pintan sobre papel.",
+   "l": 2
+  },
+  {
+   "q": "¿Con qué se hace una pintura al óleo?",
+   "o": [
+    "Con agua y sal",
+    "Con pigmentos mezclados con aceite",
+    "Con tiza",
+    "Con carbón"
+   ],
+   "a": 1,
+   "e": "El óleo se seca lentamente y permite mezclar y corregir colores.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué arquitecto catalán diseñó la Sagrada Familia?",
+   "o": [
+    "Santiago Calatrava",
+    "Josep Puig i Cadafalch",
+    "Antoni Gaudí",
+    "Ricardo Bofill"
+   ],
+   "a": 2,
+   "e": "Gaudí trabajó en la obra durante más de 40 años y murió en 1926.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estilo arquitectónico se caracteriza por arcos de medio punto y muros gruesos?",
+   "o": [
+    "Gótico",
+    "Barroco",
+    "Neoclásico",
+    "Románico"
+   ],
+   "a": 3,
+   "e": "El románico predominó en Europa entre los siglos XI y XII.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estilo artístico se caracteriza por la ornamentación abundante y el movimiento, típico del siglo XVII?",
+   "o": [
+    "Románico",
+    "Neoclásico",
+    "Barroco",
+    "Cubismo"
+   ],
+   "a": 2,
+   "e": "El barroco busca impresionar y emocionar con contrastes y teatralidad.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un haiku?",
+   "o": [
+    "Una canción alemana",
+    "Un poema breve japonés de tres versos",
+    "Un cuadro chino",
+    "Un baile hindú"
+   ],
+   "a": 1,
+   "e": "El haiku suele tener versos de cinco, siete y cinco sílabas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué director dirigió «Tiburón» y «E. T., el extraterrestre»?",
+   "o": [
+    "Steven Spielberg",
+    "George Lucas",
+    "James Cameron",
+    "Ridley Scott"
+   ],
+   "a": 0,
+   "e": "Spielberg es uno de los directores más taquilleros de la historia.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién creó la saga «La guerra de las galaxias»?",
+   "o": [
+    "Steven Spielberg",
+    "George Lucas",
+    "Francis Ford Coppola",
+    "Stanley Kubrick"
+   ],
+   "a": 1,
+   "e": "La primera película se estrenó en 1977.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué director dirigió la trilogía cinematográfica de «El señor de los anillos»?",
+   "o": [
+    "Tim Burton",
+    "Christopher Nolan",
+    "Guillermo del Toro",
+    "Peter Jackson"
+   ],
+   "a": 3,
+   "e": "Las tres películas se rodaron en Nueva Zelanda.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país procede el anime?",
+   "o": [
+    "Corea del Sur",
+    "China",
+    "Japón",
+    "Estados Unidos"
+   ],
+   "a": 2,
+   "e": "El anime es la animación japonesa, con estilos muy reconocibles.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué baile típico se baila con falda de hojas en Hawái?",
+   "o": [
+    "Hula",
+    "Samba",
+    "Tango",
+    "Vals"
+   ],
+   "a": 0,
+   "e": "La hula cuenta historias mediante gestos de manos y caderas.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién creó al reportero Tintín?",
+   "o": [
+    "René Goscinny",
+    "Francisco Ibáñez",
+    "Hergé",
+    "Albert Uderzo"
+   ],
+   "a": 2,
+   "e": "Hergé, belga, publicó Tintín por primera vez en 1929.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el hobbit protagonista de «El señor de los anillos»?",
+   "o": [
+    "Bilbo Baggins",
+    "Frodo Bolsón",
+    "Gandalf",
+    "Aragorn"
+   ],
+   "a": 1,
+   "e": "Frodo hereda el anillo único de su tío Bilbo.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Las crónicas de Narnia»?",
+   "o": [
+    "J. R. R. Tolkien",
+    "Roald Dahl",
+    "Philip Pullman",
+    "C. S. Lewis"
+   ],
+   "a": 3,
+   "e": "El primer libro, «El león, la bruja y el armario», es de 1950.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «El hobbit»?",
+   "o": [
+    "J. R. R. Tolkien",
+    "C. S. Lewis",
+    "J. K. Rowling",
+    "Michael Ende"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1937 y es la precuela de «El señor de los anillos».",
+   "l": 2
+  },
+  {
+   "q": "¿Quién esculpió «La Piedad» del Vaticano?",
+   "o": [
+    "Donatello",
+    "Miguel Ángel",
+    "Bernini",
+    "Rodin"
+   ],
+   "a": 1,
+   "e": "La esculpió siendo muy joven, hacia los 23 años.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es la perspectiva en pintura?",
+   "o": [
+    "Un tipo de marco",
+    "Un color de fondo",
+    "Una mezcla de pinturas",
+    "Una técnica para dar sensación de profundidad"
+   ],
+   "a": 3,
+   "e": "El Renacimiento perfeccionó la perspectiva lineal.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una naturaleza muerta o bodegón?",
+   "o": [
+    "Un cuadro de un paisaje",
+    "Un retrato de una familia",
+    "Un cuadro de objetos, frutas o flores",
+    "Una escultura de bronce"
+   ],
+   "a": 2,
+   "e": "En un bodegón se pintan objetos cotidianos colocados sobre una mesa.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué compositor italiano escribió la ópera «Aida»?",
+   "o": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gioachino Rossini",
+    "Gaetano Donizetti"
+   ],
+   "a": 0,
+   "e": "Se estrenó en El Cairo en 1871.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Peter Pan»?",
+   "o": [
+    "Lewis Carroll",
+    "Roald Dahl",
+    "J. M. Barrie",
+    "A. A. Milne"
+   ],
+   "a": 2,
+   "e": "Barrie presentó a Peter Pan primero en una obra de teatro en 1904.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Robinson Crusoe»?",
+   "o": [
+    "Daniel Defoe",
+    "Jonathan Swift",
+    "Robert Louis Stevenson",
+    "Jules Verne"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1719 y narra la vida de un náufrago en una isla.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué famosa escultura griega sin brazos se conserva en el Louvre?",
+   "o": [
+    "La Victoria de Samotracia",
+    "La Venus de Milo",
+    "El Discóbolo",
+    "El Laocoonte"
+   ],
+   "a": 1,
+   "e": "Se encontró en la isla de Milo en 1820.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántas teclas tiene un piano estándar?",
+   "o": [
+    "66",
+    "100",
+    "52",
+    "88"
+   ],
+   "a": 3,
+   "e": "Las teclas se dividen en 52 blancas y 36 negras.",
+   "l": 2
+  }
+ ]
+}

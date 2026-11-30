@@ -1,0 +1,485 @@
+{
+ "cat": "math",
+ "items": [
+  {
+   "q": "¿Cuál es la derivada de 3x² respecto de x?",
+   "o": [
+    "3x",
+    "6x",
+    "6",
+    "x³"
+   ],
+   "a": 1,
+   "e": "Se baja el exponente y se multiplica: 3 × 2 × x = 6x.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la derivada de una función constante?",
+   "o": [
+    "1",
+    "La constante",
+    "0",
+    "x"
+   ],
+   "a": 2,
+   "e": "Una constante no cambia, por lo que su ritmo de cambio es cero.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la integral de x respecto de x?",
+   "o": [
+    "x²/2 + C",
+    "x + C",
+    "2x + C",
+    "1 + C"
+   ],
+   "a": 0,
+   "e": "Se aumenta el exponente en uno y se divide por él, sumando una constante C.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto vale sen(90°)?",
+   "o": [
+    "0",
+    "1/2",
+    "Menos 1",
+    "1"
+   ],
+   "a": 3,
+   "e": "El seno alcanza su máximo, 1, en 90 grados.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto vale cos(60°)?",
+   "o": [
+    "√3/2",
+    "0",
+    "1/2",
+    "1"
+   ],
+   "a": 2,
+   "e": "Es uno de los valores notables: cos 60° = 1/2.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto vale sen²(x) + cos²(x)?",
+   "o": [
+    "1",
+    "0",
+    "2",
+    "Depende de x"
+   ],
+   "a": 0,
+   "e": "Es la identidad fundamental de la trigonometría.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es log₂(8)?",
+   "o": [
+    "4",
+    "3",
+    "2",
+    "16"
+   ],
+   "a": 1,
+   "e": "2 elevado a 3 es 8.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto vale el logaritmo neperiano de e?",
+   "o": [
+    "0",
+    "e",
+    "2",
+    "1"
+   ],
+   "a": 3,
+   "e": "ln(e) = 1 porque e elevado a 1 es e.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el valor aproximado del número e?",
+   "o": [
+    "3,141",
+    "1,618",
+    "1,414",
+    "2,718"
+   ],
+   "a": 3,
+   "e": "El número e es la base de los logaritmos naturales.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se expresa √50 de forma simplificada?",
+   "o": [
+    "2√5",
+    "5√2",
+    "10√5",
+    "25√2"
+   ],
+   "a": 1,
+   "e": "√50 = √(25 × 2) = 5√2.",
+   "l": 3
+  },
+  {
+   "q": "¿A qué es igual (a + b) al cuadrado?",
+   "o": [
+    "a² más b²",
+    "a² menos 2ab más b²",
+    "a² más 2ab más b²",
+    "2a más 2b"
+   ],
+   "a": 2,
+   "e": "Es la fórmula del cuadrado de una suma.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el resultado de multiplicar (x + 3) por (x - 3)?",
+   "o": [
+    "x² menos 9",
+    "x² más 9",
+    "x² menos 6x más 9",
+    "x² más 6x menos 9"
+   ],
+   "a": 0,
+   "e": "Es una suma por diferencia: da diferencia de cuadrados.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué valores de x cumplen que su valor absoluto es 4?",
+   "o": [
+    "4 y menos 4",
+    "Solo 4",
+    "Solo menos 4",
+    "0 y 4"
+   ],
+   "a": 0,
+   "e": "El valor absoluto de 4 y el de menos 4 es 4.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué forma tiene la gráfica de y = x²?",
+   "o": [
+    "Una recta",
+    "Una parábola",
+    "Una circunferencia",
+    "Una hipérbola"
+   ],
+   "a": 1,
+   "e": "La función cuadrática se representa con una parábola.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuáles son las soluciones de x² - 16 = 0?",
+   "o": [
+    "Solo 4",
+    "8 y -8",
+    "4 y -4",
+    "16 y -16"
+   ],
+   "a": 2,
+   "e": "x² = 16 tiene dos soluciones reales: 4 y -4.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la pendiente de la recta que pasa por (1, 2) y (3, 6)?",
+   "o": [
+    "4",
+    "1/2",
+    "3",
+    "2"
+   ],
+   "a": 3,
+   "e": "La pendiente es la variación de y entre la de x: (6 - 2) / (3 - 1) = 2.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la ecuación de la recta que pasa por el origen con pendiente 2?",
+   "o": [
+    "y = 2x",
+    "y = x + 2",
+    "y = 2x + 1",
+    "y = 2 - x"
+   ],
+   "a": 0,
+   "e": "Sin término independiente, la recta pasa por (0, 0).",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas combinaciones de 2 elementos se pueden formar con 5 elementos distintos, sin importar el orden?",
+   "o": [
+    "20",
+    "25",
+    "5",
+    "10"
+   ],
+   "a": 3,
+   "e": "C(5,2) = 5 × 4 / 2 = 10.",
+   "l": 3
+  },
+  {
+   "q": "Si lanzas un dado dos veces, ¿qué probabilidad hay de sacar un 6 las dos veces?",
+   "o": [
+    "1/12",
+    "1/36",
+    "1/6",
+    "2/6"
+   ],
+   "a": 1,
+   "e": "Se multiplican las probabilidades de eventos independientes: 1/6 × 1/6.",
+   "l": 3
+  },
+  {
+   "q": "Al sacar una carta de una baraja francesa de 52 cartas, ¿qué probabilidad hay de obtener un corazón?",
+   "o": [
+    "1/13",
+    "1/2",
+    "1/4",
+    "1/52"
+   ],
+   "a": 2,
+   "e": "Los 13 corazones son una cuarta parte de la baraja.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el área de un trapecio con bases 6 y 10 y altura 4?",
+   "o": [
+    "40",
+    "32",
+    "24",
+    "64"
+   ],
+   "a": 1,
+   "e": "Área = (6 + 10) / 2 × 4 = 32.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la fórmula del volumen de un cilindro?",
+   "o": [
+    "2πrh",
+    "πr²",
+    "πr²h",
+    "4πr²"
+   ],
+   "a": 2,
+   "e": "Es el área de la base por la altura.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto mide la hipotenusa de un triángulo rectángulo con catetos 5 y 12?",
+   "o": [
+    "13",
+    "17",
+    "11",
+    "15"
+   ],
+   "a": 0,
+   "e": "5² + 12² = 25 + 144 = 169, y la raíz de 169 es 13.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto mide la diagonal de un cuadrado de lado 1?",
+   "o": [
+    "2",
+    "1,5",
+    "Raíz de 3",
+    "Raíz de 2"
+   ],
+   "a": 3,
+   "e": "Por Pitágoras, la diagonal es la raíz de 1² + 1², es decir, raíz de 2.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto mide el ángulo inscrito en una semicircunferencia, según el teorema de Tales?",
+   "o": [
+    "60 grados",
+    "180 grados",
+    "90 grados",
+    "45 grados"
+   ],
+   "a": 2,
+   "e": "Todo ángulo que abarca el diámetro es recto.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la razón de la progresión geométrica 2, 6, 18, 54?",
+   "o": [
+    "4",
+    "2",
+    "6",
+    "3"
+   ],
+   "a": 3,
+   "e": "Cada término es el anterior multiplicado por 3.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto vale la suma de los números del 1 al 100?",
+   "o": [
+    "5.000",
+    "5.050",
+    "10.100",
+    "4.950"
+   ],
+   "a": 1,
+   "e": "Según la anécdota, el joven Gauss la resolvió sumando parejas: 50 × 101.",
+   "l": 3
+  },
+  {
+   "q": "¿A cuánto tiende (x² - 1)/(x - 1) cuando x se acerca a 1?",
+   "o": [
+    "2",
+    "0",
+    "1",
+    "No existe"
+   ],
+   "a": 0,
+   "e": "Se simplifica como x + 1, que vale 2 en x = 1.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es 5! / 3!?",
+   "o": [
+    "2",
+    "20",
+    "40",
+    "10"
+   ],
+   "a": 1,
+   "e": "5! / 3! = 5 × 4 = 20.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto vale 0! (cero factorial)?",
+   "o": [
+    "0",
+    "Indefinido",
+    "Menos 1",
+    "1"
+   ],
+   "a": 3,
+   "e": "Por convenio, 0! = 1, necesario para que funcionen las fórmulas de combinatoria.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la mediana de los datos 2, 4, 6 y 8?",
+   "o": [
+    "5",
+    "4",
+    "6",
+    "20"
+   ],
+   "a": 0,
+   "e": "Con cantidad par de datos, la mediana es la media de los dos centrales: (4 + 6) / 2.",
+   "l": 3
+  },
+  {
+   "q": "Si inviertes 1.000 euros al 5 % de interés simple anual durante 2 años, ¿cuánto interés obtienes?",
+   "o": [
+    "50 euros",
+    "102,5 euros",
+    "100 euros",
+    "200 euros"
+   ],
+   "a": 2,
+   "e": "1.000 × 0,05 × 2 = 100.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es 1 dividido entre 0,25?",
+   "o": [
+    "0,25",
+    "2",
+    "0,4",
+    "4"
+   ],
+   "a": 3,
+   "e": "0,25 cabe cuatro veces en 1.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es 3 × 10⁴?",
+   "o": [
+    "30.000",
+    "3.000",
+    "300.000",
+    "34"
+   ],
+   "a": 0,
+   "e": "10⁴ = 10.000, y multiplicado por 3 da 30.000.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas diagonales tiene un octógono?",
+   "o": [
+    "16",
+    "20",
+    "8",
+    "24"
+   ],
+   "a": 1,
+   "e": "n(n - 3) / 2 con n = 8 da 8 × 5 / 2 = 20.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué matemático griego escribió «Los Elementos», un tratado de geometría?",
+   "o": [
+    "Pitágoras",
+    "Arquímedes",
+    "Euclides",
+    "Tales"
+   ],
+   "a": 2,
+   "e": "Los Elementos de Euclides fueron el manual básico de geometría durante más de dos mil años.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué filósofo y matemático francés da nombre a los ejes cartesianos?",
+   "o": [
+    "Blaise Pascal",
+    "Pierre de Fermat",
+    "Évariste Galois",
+    "René Descartes"
+   ],
+   "a": 3,
+   "e": "Descartes unió álgebra y geometría con el sistema de coordenadas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto es 10 elevado a -2?",
+   "o": [
+    "0,01",
+    "-100",
+    "0,1",
+    "-20"
+   ],
+   "a": 0,
+   "e": "Un exponente negativo equivale a dividir: 1/100.",
+   "l": 3
+  },
+  {
+   "q": "Resuelve 3x - 5 = 2x + 4. ¿Cuánto vale x?",
+   "o": [
+    "Menos 1",
+    "1",
+    "9",
+    "3"
+   ],
+   "a": 2,
+   "e": "Pasando términos, x = 4 + 5 = 9.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el valor de la raíz cúbica de 27?",
+   "o": [
+    "9",
+    "3",
+    "6",
+    "13,5"
+   ],
+   "a": 1,
+   "e": "3 × 3 × 3 = 27.",
+   "l": 3
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "cat": "math",
+ "items": [
+  {
+   "q": "Un producto cuesta 100 euros sin impuestos. Con un IVA del 21 %, ¿cuánto cuesta al comprarlo?",
+   "o": [
+    "120 euros",
+    "121 euros",
+    "110 euros",
+    "79 euros"
+   ],
+   "a": 1,
+   "e": "El 21 % de 100 son 21 euros, que se suman al precio base.",
+   "l": 4
+  },
+  {
+   "q": "Un precio de 100 euros sube un 10 % y después baja un 10 %. ¿Cuánto vale al final?",
+   "o": [
+    "100 euros",
+    "101 euros",
+    "99 euros",
+    "90 euros"
+   ],
+   "a": 2,
+   "e": "Sube a 110 y luego baja un 10 % de 110, es decir 11: queda en 99.",
+   "l": 4
+  },
+  {
+   "q": "Un coche hace un trayecto de ida a 60 km/h y vuelve por el mismo camino a 40 km/h. ¿Cuál es su velocidad media total?",
+   "o": [
+    "48 km/h",
+    "50 km/h",
+    "52 km/h",
+    "45 km/h"
+   ],
+   "a": 0,
+   "e": "Con distancias iguales se usa la media armónica: 2 × 60 × 40 / 100 = 48.",
+   "l": 4
+  },
+  {
+   "q": "Si 3 obreros tardan 12 días en una obra, ¿cuánto tardarían 6 obreros al mismo ritmo?",
+   "o": [
+    "24 días",
+    "9 días",
+    "3 días",
+    "6 días"
+   ],
+   "a": 3,
+   "e": "A doble número de obreros, la mitad de tiempo: es una proporción inversa.",
+   "l": 4
+  },
+  {
+   "q": "Hay un 30 % de probabilidad de lluvia mañana. ¿Cuál es la probabilidad de que no llueva?",
+   "o": [
+    "70 %",
+    "30 %",
+    "60 %",
+    "50 %"
+   ],
+   "a": 0,
+   "e": "La probabilidad de un suceso y la de su contrario suman 100 %.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la media de las notas 80, 90 y 100?",
+   "o": [
+    "85",
+    "90",
+    "95",
+    "270"
+   ],
+   "a": 1,
+   "e": "La suma es 270 y, dividida entre tres, da 90.",
+   "l": 4
+  },
+  {
+   "q": "Al lanzar tres monedas, ¿cuántos resultados distintos son posibles?",
+   "o": [
+    "6",
+    "9",
+    "8",
+    "3"
+   ],
+   "a": 2,
+   "e": "Cada moneda tiene dos resultados: 2 × 2 × 2 = 8.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos números de dos cifras existen?",
+   "o": [
+    "99",
+    "89",
+    "100",
+    "90"
+   ],
+   "a": 3,
+   "e": "Van del 10 al 99, es decir, 99 - 10 + 1 = 90.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos grados suman los ángulos interiores de un pentágono?",
+   "o": [
+    "540",
+    "360",
+    "720",
+    "450"
+   ],
+   "a": 0,
+   "e": "Se calcula (n - 2) × 180 con n = 5: 3 × 180 = 540.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el área de un círculo de radio 7, expresada en función de π?",
+   "o": [
+    "14π",
+    "49π",
+    "7π",
+    "98π"
+   ],
+   "a": 1,
+   "e": "El área es π por el radio al cuadrado.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto es 17 × 19?",
+   "o": [
+    "313",
+    "333",
+    "327",
+    "323"
+   ],
+   "a": 3,
+   "e": "17 × 19 = 18² - 1 = 324 - 1 = 323.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto es 98 × 12?",
+   "o": [
+    "1.196",
+    "1.076",
+    "1.176",
+    "1.116"
+   ],
+   "a": 2,
+   "e": "98 × 12 = 100 × 12 - 2 × 12 = 1.200 - 24.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto es el 15 % de 80?",
+   "o": [
+    "10",
+    "15",
+    "8",
+    "12"
+   ],
+   "a": 3,
+   "e": "El 10 % son 8 y el 5 % son 4: 12.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto mide la hipotenusa de un triángulo rectángulo con catetos 8 y 15?",
+   "o": [
+    "23",
+    "16",
+    "17",
+    "19"
+   ],
+   "a": 2,
+   "e": "64 + 225 = 289, y la raíz cuadrada es 17.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué sistema de numeración usaban los babilonios?",
+   "o": [
+    "Sexagesimal, de base 60",
+    "Decimal, de base 10",
+    "Binario",
+    "Duodecimal"
+   ],
+   "a": 0,
+   "e": "De ellos heredamos los 60 minutos de la hora y los 360 grados del círculo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué matemático austríaco demostró en 1931 los teoremas de incompletitud?",
+   "o": [
+    "Alan Turing",
+    "Kurt Gödel",
+    "John von Neumann",
+    "David Hilbert"
+   ],
+   "a": 1,
+   "e": "Gödel mostró que, en todo sistema formal suficientemente potente, existen enunciados indemostrables.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué matemático alemán desarrolló el cálculo infinitesimal de forma independiente a Newton?",
+   "o": [
+    "Carl Friedrich Gauss",
+    "Bernhard Riemann",
+    "Leonhard Euler",
+    "Gottfried Leibniz"
+   ],
+   "a": 3,
+   "e": "De Leibniz proceden la notación dx e ∫ que usamos hoy.",
+   "l": 4
+  },
+  {
+   "q": "En el problema de Monty Hall, ¿qué te conviene hacer tras abrir el presentador una puerta con cabra?",
+   "o": [
+    "Mantener la primera elección",
+    "Cambiar de puerta",
+    "Da igual",
+    "Elegir la puerta abierta"
+   ],
+   "a": 1,
+   "e": "Cambiar duplica la probabilidad de ganar: pasa de 1/3 a 2/3.",
+   "l": 4
+  },
+  {
+   "q": "¿A cuántos grados equivalen π radianes?",
+   "o": [
+    "180",
+    "90",
+    "360",
+    "57"
+   ],
+   "a": 0,
+   "e": "Una vuelta completa son 2π radianes, 360 grados.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué fracción del volumen de un cilindro ocupa un cono con la misma base y altura?",
+   "o": [
+    "La mitad",
+    "Un cuarto",
+    "Un tercio",
+    "Dos tercios"
+   ],
+   "a": 2,
+   "e": "El volumen del cono es un tercio del πr²h del cilindro.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto es 2 elevado a 0?",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "No existe"
+   ],
+   "a": 1,
+   "e": "Cualquier número distinto de cero elevado a cero vale 1.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto es log₁₀(0,01)?",
+   "o": [
+    "2",
+    "Menos 1",
+    "Menos 2",
+    "0,01"
+   ],
+   "a": 2,
+   "e": "10 elevado a menos 2 es 0,01.",
+   "l": 4
+  },
+  {
+   "q": "Una colonia de bacterias se duplica cada hora y empieza con 1. ¿Cuántas habrá tras 5 horas?",
+   "o": [
+    "10",
+    "25",
+    "16",
+    "32"
+   ],
+   "a": 3,
+   "e": "Se duplica cinco veces: 2 × 2 × 2 × 2 × 2 = 32.",
+   "l": 4
+  },
+  {
+   "q": "Un artículo de 200 euros se rebaja un 30 % y luego un 10 % adicional sobre el nuevo precio. ¿Cuánto cuesta?",
+   "o": [
+    "126 euros",
+    "120 euros",
+    "130 euros",
+    "140 euros"
+   ],
+   "a": 0,
+   "e": "200 × 0,7 = 140, y después 140 × 0,9 = 126.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos minutos tiene una semana?",
+   "o": [
+    "10.080",
+    "1.440",
+    "7.200",
+    "8.640"
+   ],
+   "a": 0,
+   "e": "7 días × 24 horas × 60 minutos = 10.080.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos segundos tiene una hora?",
+   "o": [
+    "360",
+    "6.000",
+    "3.600",
+    "60"
+   ],
+   "a": 2,
+   "e": "60 minutos × 60 segundos = 3.600.",
+   "l": 4
+  },
+  {
+   "q": "Dos lápices y un cuaderno cuestan 5 euros; un lápiz y un cuaderno cuestan 3 euros. ¿Cuánto cuesta un lápiz?",
+   "o": [
+    "1 euro",
+    "1,5 euros",
+    "2,5 euros",
+    "2 euros"
+   ],
+   "a": 3,
+   "e": "Restando ambas compras queda un lápiz: 5 - 3 = 2.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué número sigue en la serie 2, 3, 5, 7, 11, 13?",
+   "o": [
+    "15",
+    "17",
+    "19",
+    "14"
+   ],
+   "a": 1,
+   "e": "Son los números primos consecutivos, y después del 13 viene el 17.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el valor aproximado del número áureo?",
+   "o": [
+    "1,618",
+    "3,141",
+    "2,718",
+    "1,414"
+   ],
+   "a": 0,
+   "e": "La proporción áurea aparece en el arte, la arquitectura y la naturaleza.",
+   "l": 4
+  },
+  {
+   "q": "Si ahorras 150 euros al mes durante un año, sin intereses, ¿cuánto reúnes?",
+   "o": [
+    "1.500 euros",
+    "1.650 euros",
+    "2.100 euros",
+    "1.800 euros"
+   ],
+   "a": 3,
+   "e": "150 × 12 = 1.800.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos metros cuadrados tiene una hectárea?",
+   "o": [
+    "1.000",
+    "100",
+    "10.000",
+    "100.000"
+   ],
+   "a": 2,
+   "e": "Una hectárea es un cuadrado de 100 m por 100 m.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos metros cuadrados tiene un kilómetro cuadrado?",
+   "o": [
+    "1.000",
+    "1.000.000",
+    "100.000",
+    "10.000"
+   ],
+   "a": 1,
+   "e": "Un km² es un cuadrado de 1.000 m por 1.000 m.",
+   "l": 4
+  },
+  {
+   "q": "En la escala de Richter, ¿cuántas veces aumenta la amplitud de la onda por cada grado más?",
+   "o": [
+    "2 veces",
+    "100 veces",
+    "1,5 veces",
+    "10 veces"
+   ],
+   "a": 3,
+   "e": "Es una escala logarítmica de base 10.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el valor decimal de 3/8?",
+   "o": [
+    "0,38",
+    "0,25",
+    "0,375",
+    "0,833"
+   ],
+   "a": 2,
+   "e": "3 dividido entre 8 es 0,375.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto es la raíz cuadrada de 0,25?",
+   "o": [
+    "0,05",
+    "0,5",
+    "0,125",
+    "0,25"
+   ],
+   "a": 1,
+   "e": "0,5 × 0,5 = 0,25.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el sexto término de la progresión aritmética 5, 9, 13...?",
+   "o": [
+    "25",
+    "29",
+    "21",
+    "24"
+   ],
+   "a": 0,
+   "e": "La diferencia es 4, así que los términos son 5, 9, 13, 17, 21, 25.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos días hay en tres años consecutivos no bisiestos?",
+   "o": [
+    "1.096",
+    "1.095",
+    "1.080",
+    "1.100"
+   ],
+   "a": 1,
+   "e": "365 × 3 = 1.095.",
+   "l": 4
+  },
+  {
+   "q": "Si un grifo llena una bañera en 10 minutos, ¿cuánta fracción llena en 2 minutos?",
+   "o": [
+    "1/5",
+    "1/10",
+    "2/5",
+    "1/2"
+   ],
+   "a": 0,
+   "e": "En 2 minutos llena 2/10, que simplificado es 1/5.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué probabilidad hay de acertar al azar una pregunta de test con 4 opciones, con una sola correcta?",
+   "o": [
+    "50 %",
+    "20 %",
+    "25 %",
+    "33 %"
+   ],
+   "a": 2,
+   "e": "Una de cuatro opciones equivale a un 25 %.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto es menos uno elevado a 101?",
+   "o": [
+    "1",
+    "0",
+    "101",
+    "Menos 1"
+   ],
+   "a": 3,
+   "e": "Un exponente impar de menos uno da menos uno.",
+   "l": 4
+  }
+ ]
+}

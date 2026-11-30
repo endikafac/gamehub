@@ -1,0 +1,485 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué planeta es el más pequeño del sistema solar?",
+   "o": [
+    "Marte",
+    "Venus",
+    "Mercurio",
+    "Neptuno"
+   ],
+   "a": 2,
+   "e": "Mercurio es el planeta más pequeño y mide poco más que un tercio de la Tierra de ancho.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta se parece más a la Tierra en tamaño?",
+   "o": [
+    "Venus",
+    "Marte",
+    "Júpiter",
+    "Mercurio"
+   ],
+   "a": 0,
+   "e": "Venus y la Tierra tienen casi el mismo tamaño, por eso se les llama planetas gemelos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el camino que sigue la Luna al girar alrededor de la Tierra?",
+   "o": [
+    "Eclipse",
+    "Marea",
+    "Cometa",
+    "Órbita"
+   ],
+   "a": 3,
+   "e": "La órbita es la trayectoria que sigue un astro al girar alrededor de otro.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamó la nave reutilizable que usó la NASA hasta 2011?",
+   "o": [
+    "Sputnik",
+    "Transbordador espacial",
+    "Apolo",
+    "Mir"
+   ],
+   "a": 1,
+   "e": "Los transbordadores espaciales despegaban como cohetes y aterrizaban como aviones.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos planetas rocosos hay en el sistema solar?",
+   "o": [
+    "Cuatro",
+    "Dos",
+    "Seis",
+    "Ocho"
+   ],
+   "a": 0,
+   "e": "Mercurio, Venus, la Tierra y Marte son los cuatro planetas rocosos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estos planetas es un gigante gaseoso?",
+   "o": [
+    "Marte",
+    "Júpiter",
+    "Venus",
+    "Mercurio"
+   ],
+   "a": 1,
+   "e": "Júpiter está formado sobre todo por hidrógeno y helio, no tiene superficie sólida.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué constelación del zodiaco tiene nombre de felino?",
+   "o": [
+    "Cáncer",
+    "Libra",
+    "Leo",
+    "Piscis"
+   ],
+   "a": 2,
+   "e": "Leo significa león en latín y es una de las constelaciones del zodiaco.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta lleva el nombre del dios romano de la guerra?",
+   "o": [
+    "Venus",
+    "Júpiter",
+    "Mercurio",
+    "Marte"
+   ],
+   "a": 3,
+   "e": "Marte debe su nombre al dios de la guerra, quizá por su color rojizo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta lleva el nombre de la diosa romana del amor?",
+   "o": [
+    "Venus",
+    "Marte",
+    "Saturno",
+    "Neptuno"
+   ],
+   "a": 0,
+   "e": "Venus es el astro más brillante del cielo tras el Sol y la Luna.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta lleva el nombre del rey de los dioses romanos?",
+   "o": [
+    "Mercurio",
+    "Urano",
+    "Júpiter",
+    "Marte"
+   ],
+   "a": 2,
+   "e": "Júpiter, el mayor planeta, recibe el nombre del dios supremo romano.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta es el cuarto contando desde el Sol?",
+   "o": [
+    "Venus",
+    "Júpiter",
+    "Saturno",
+    "Marte"
+   ],
+   "a": 3,
+   "e": "El orden es Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta es el sexto contando desde el Sol?",
+   "o": [
+    "Júpiter",
+    "Saturno",
+    "Urano",
+    "Marte"
+   ],
+   "a": 1,
+   "e": "Después de Júpiter viene Saturno, el de los anillos más vistosos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un asteroide?",
+   "o": [
+    "Una estrella pequeña",
+    "Una nube de gas",
+    "Un tipo de luna",
+    "Una roca espacial que gira alrededor del Sol"
+   ],
+   "a": 3,
+   "e": "Los asteroides son restos rocosos de la formación del sistema solar.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tiene la superficie de la Luna llena de huecos redondos?",
+   "o": [
+    "Volcanes activos",
+    "Lagos",
+    "Cráteres",
+    "Selvas"
+   ],
+   "a": 2,
+   "e": "Los cráteres lunares se formaron por impactos de asteroides y meteoritos.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué están hechos principalmente los anillos de Saturno?",
+   "o": [
+    "Gas caliente",
+    "Hielo y roca",
+    "Metal",
+    "Polvo de oro"
+   ],
+   "a": 1,
+   "e": "Los anillos son millones de trozos de hielo y roca que orbitan Saturno.",
+   "l": 1
+  },
+  {
+   "q": "¿Por qué brilla la Luna?",
+   "o": [
+    "Refleja la luz del Sol",
+    "Tiene luz propia",
+    "Está hecha de fuego",
+    "Refleja la luz de la Tierra"
+   ],
+   "a": 0,
+   "e": "La Luna no produce luz: lo que vemos es luz solar reflejada.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un satélite artificial?",
+   "o": [
+    "Una estrella pequeña",
+    "Una máquina que gira alrededor de la Tierra",
+    "Un planeta enano",
+    "Un cometa"
+   ],
+   "a": 1,
+   "e": "Los satélites artificiales sirven para comunicaciones, meteorología o GPS.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué científico italiano apuntó un telescopio al cielo en 1609?",
+   "o": [
+    "Leonardo da Vinci",
+    "Miguel Ángel",
+    "Galileo Galilei",
+    "Cristóbal Colón"
+   ],
+   "a": 2,
+   "e": "Galileo descubrió montañas en la Luna y cuatro lunas de Júpiter.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué agencia espacial estadounidense envió astronautas a la Luna?",
+   "o": [
+    "NASA",
+    "ESA",
+    "Roscosmos",
+    "JAXA"
+   ],
+   "a": 0,
+   "e": "La NASA dirigió el programa Apolo, que llevó a doce personas a la Luna.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la agencia espacial de Europa?",
+   "o": [
+    "NASA",
+    "CNES",
+    "FIFA",
+    "ESA"
+   ],
+   "a": 3,
+   "e": "ESA son las siglas de Agencia Espacial Europea, creada en 1975.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos días tiene un año bisiesto?",
+   "o": [
+    "365",
+    "364",
+    "360",
+    "366"
+   ],
+   "a": 3,
+   "e": "Cada cuatro años se añade un día extra en febrero para ajustar el calendario.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas fases principales tiene la Luna?",
+   "o": [
+    "Dos",
+    "Seis",
+    "Cuatro",
+    "Ocho"
+   ],
+   "a": 2,
+   "e": "Son luna nueva, cuarto creciente, luna llena y cuarto menguante.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es la atmósfera de la Tierra?",
+   "o": [
+    "La capa de gases que rodea el planeta",
+    "El océano",
+    "Una capa de roca",
+    "El centro de la Tierra"
+   ],
+   "a": 0,
+   "e": "La atmósfera nos da aire para respirar y nos protege de parte de la radiación del Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un observatorio astronómico?",
+   "o": [
+    "Un museo de plantas",
+    "Un lugar con telescopios para estudiar el cielo",
+    "Un tipo de cohete",
+    "Una estación de tren"
+   ],
+   "a": 1,
+   "e": "Los observatorios suelen estar en montañas altas, lejos de las luces de las ciudades.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué estación son más cortos los días en el hemisferio norte?",
+   "o": [
+    "Verano",
+    "Primavera",
+    "Otoño",
+    "Invierno"
+   ],
+   "a": 3,
+   "e": "En invierno el Sol permanece menos horas sobre el horizonte.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un satélite natural?",
+   "o": [
+    "Una estrella fugaz",
+    "Un cohete viejo",
+    "Un astro que gira alrededor de un planeta",
+    "Un planeta enano"
+   ],
+   "a": 2,
+   "e": "La Luna es el satélite natural de la Tierra; otros planetas tienen muchos más.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué forma el Sol junto con los planetas y demás astros que giran a su alrededor?",
+   "o": [
+    "El sistema solar",
+    "Una constelación",
+    "Un cometa",
+    "Una galaxia elíptica"
+   ],
+   "a": 0,
+   "e": "El sistema solar incluye el Sol, los planetas, sus lunas, asteroides y cometas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el único planeta donde sabemos que existe vida?",
+   "o": [
+    "Marte",
+    "La Tierra",
+    "Venus",
+    "Júpiter"
+   ],
+   "a": 1,
+   "e": "La Tierra reúne agua líquida, aire y temperatura adecuada para la vida.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué frase dijo Neil Armstrong al pisar la Luna?",
+   "o": [
+    "Houston, tenemos un problema",
+    "Un pequeño paso para el hombre, un gran salto para la humanidad",
+    "El águila ha aterrizado en la Tierra",
+    "Yo vine, vi y vencí"
+   ],
+   "a": 1,
+   "e": "Armstrong pronunció su famosa frase el 20 de julio de 1969.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién fue el segundo hombre en pisar la Luna?",
+   "o": [
+    "Yuri Gagarin",
+    "Michael Collins",
+    "Buzz Aldrin",
+    "John Glenn"
+   ],
+   "a": 2,
+   "e": "Aldrin bajó del módulo lunar poco después de Armstrong, en la misión Apolo 11.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué país era Yuri Gagarin?",
+   "o": [
+    "Estados Unidos",
+    "China",
+    "Alemania",
+    "La Unión Soviética"
+   ],
+   "a": 3,
+   "e": "Gagarin fue el primer ser humano en el espacio, en 1961, como ciudadano soviético.",
+   "l": 1
+  },
+  {
+   "q": "¿Alrededor de qué planeta giran las lunas Ío, Europa, Ganímedes y Calisto?",
+   "o": [
+    "Júpiter",
+    "Saturno",
+    "Marte",
+    "Urano"
+   ],
+   "a": 0,
+   "e": "Son las cuatro lunas galileanas, descubiertas por Galileo en 1610.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un cráter?",
+   "o": [
+    "Un hueco redondo producido por un impacto o un volcán",
+    "Una montaña muy alta",
+    "Un lago de agua",
+    "Una isla"
+   ],
+   "a": 0,
+   "e": "En la Luna casi todos los cráteres son el resultado de impactos de meteoritos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la ciencia que estudia los astros?",
+   "o": [
+    "Astrología",
+    "Geología",
+    "Biología",
+    "Astronomía"
+   ],
+   "a": 3,
+   "e": "No hay que confundir astronomía, que es ciencia, con astrología, que es una creencia.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la persona que estudia las estrellas y los planetas?",
+   "o": [
+    "Geólogo",
+    "Astrónomo",
+    "Botánico",
+    "Arqueólogo"
+   ],
+   "a": 1,
+   "e": "Los astrónomos usan telescopios y ordenadores para estudiar el universo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta está entre la Tierra y Júpiter?",
+   "o": [
+    "Venus",
+    "Saturno",
+    "Marte",
+    "Mercurio"
+   ],
+   "a": 2,
+   "e": "Marte es el planeta rocoso más alejado del Sol y el vecino exterior de la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta está entre Mercurio y la Tierra?",
+   "o": [
+    "Marte",
+    "Neptuno",
+    "Venus",
+    "Saturno"
+   ],
+   "a": 2,
+   "e": "Venus es el segundo planeta desde el Sol y el más cercano a la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamó el enorme cohete que llevó a los astronautas del Apolo hacia la Luna?",
+   "o": [
+    "Júpiter I",
+    "Mercurio X",
+    "Neptuno 3",
+    "Saturno V"
+   ],
+   "a": 3,
+   "e": "El Saturno V sigue siendo el cohete más potente que ha llevado astronautas al espacio.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué vio Galileo en la Luna con su telescopio?",
+   "o": [
+    "Montañas y cráteres",
+    "Ciudades",
+    "Mares de agua",
+    "Bosques"
+   ],
+   "a": 0,
+   "e": "Galileo vio que la Luna no era lisa, sino con relieve como la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta es famoso por su color rojizo y se llama el planeta rojo de los cuentos de ciencia ficción?",
+   "o": [
+    "Neptuno",
+    "Marte",
+    "Saturno",
+    "Mercurio"
+   ],
+   "a": 1,
+   "e": "Marte debe su color al óxido de hierro que cubre su superficie.",
+   "l": 1
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Qué es un antónimo?",
+   "o": [
+    "Una palabra que suena igual",
+    "Una palabra con significado contrario a otra",
+    "Una palabra con el mismo significado",
+    "Una palabra inventada"
+   ],
+   "a": 1,
+   "e": "Alto y bajo son antónimos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el plural de «nariz»?",
+   "o": [
+    "Narizes",
+    "Nariz",
+    "Narices",
+    "Narizs"
+   ],
+   "a": 2,
+   "e": "Las palabras acabadas en z cambian la z por c en el plural.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el femenino de «actor»?",
+   "o": [
+    "Actriz",
+    "Actora",
+    "Actorita",
+    "Actera"
+   ],
+   "a": 0,
+   "e": "Algunas palabras tienen un femenino irregular, como actor y actriz.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el femenino de «caballo»?",
+   "o": [
+    "Caballa",
+    "Potra",
+    "Vaca",
+    "Yegua"
+   ],
+   "a": 3,
+   "e": "Yegua es el nombre de la hembra del caballo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el femenino de «rey»?",
+   "o": [
+    "Reya",
+    "Reina",
+    "Reyesa",
+    "Reinesa"
+   ],
+   "a": 1,
+   "e": "Rey y reina forman una pareja de palabras masculina y femenina.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el masculino de «gallina»?",
+   "o": [
+    "Gallo",
+    "Gallino",
+    "Pollo",
+    "Pavo"
+   ],
+   "a": 0,
+   "e": "El gallo es el macho de la gallina.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué clase de palabra es «correr»?",
+   "o": [
+    "Un adjetivo",
+    "Un nombre",
+    "Un artículo",
+    "Un verbo"
+   ],
+   "a": 3,
+   "e": "Los verbos expresan acciones, como correr, saltar o comer.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué clase de palabra es «rojo» en «un coche rojo»?",
+   "o": [
+    "Un verbo",
+    "Un nombre",
+    "Un adjetivo",
+    "Un artículo"
+   ],
+   "a": 2,
+   "e": "Los adjetivos dicen cómo es algo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «contento»?",
+   "o": [
+    "Alegre",
+    "Triste",
+    "Cansado",
+    "Enfadado"
+   ],
+   "a": 0,
+   "e": "Contento y alegre significan casi lo mismo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «pequeño»?",
+   "o": [
+    "Largo",
+    "Chico",
+    "Enorme",
+    "Alto"
+   ],
+   "a": 1,
+   "e": "Pequeño y chico tienen significados muy parecidos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el contrario de «ganar»?",
+   "o": [
+    "Jugar",
+    "Correr",
+    "Perder",
+    "Saltar"
+   ],
+   "a": 2,
+   "e": "Ganar y perder son verbos opuestos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el contrario de «verdad»?",
+   "o": [
+    "Historia",
+    "Cuento",
+    "Duda",
+    "Mentira"
+   ],
+   "a": 3,
+   "e": "Verdad y mentira son opuestos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el contrario de «amigo»?",
+   "o": [
+    "Vecino",
+    "Compañero",
+    "Enemigo",
+    "Primo"
+   ],
+   "a": 2,
+   "e": "Amigo y enemigo son antónimos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el contrario de «despacio»?",
+   "o": [
+    "Deprisa",
+    "Mucho",
+    "Poco",
+    "Tarde"
+   ],
+   "a": 0,
+   "e": "Despacio y deprisa expresan velocidades opuestas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «biblioteca»?",
+   "o": [
+    "Tres",
+    "Cuatro",
+    "Cinco",
+    "Seis"
+   ],
+   "a": 1,
+   "e": "Se divide así: bi-blio-te-ca.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «hospital»?",
+   "o": [
+    "Dos",
+    "Cuatro",
+    "Cinco",
+    "Tres"
+   ],
+   "a": 3,
+   "e": "Se divide así: hos-pi-tal.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se escribe correctamente lo que ponen las gallinas?",
+   "o": [
+    "Huevo",
+    "Uevo",
+    "Güevo",
+    "Juevo"
+   ],
+   "a": 0,
+   "e": "Huevo empieza con h, que no suena.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se escribe correctamente el animal de cuello largo de la sabana?",
+   "o": [
+    "Girafa",
+    "Jirrafa",
+    "Girraffa",
+    "Jirafa"
+   ],
+   "a": 3,
+   "e": "Jirafa se escribe con j.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se escribe correctamente el viaje de un día para visitar un lugar?",
+   "o": [
+    "Escursión",
+    "Excursión",
+    "Exkursión",
+    "Ecscursión"
+   ],
+   "a": 1,
+   "e": "Excursión se escribe con x.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se escribe correctamente el vehículo de dos ruedas con pedales?",
+   "o": [
+    "Visicleta",
+    "Bizicleta",
+    "Bicicleta",
+    "Bicicletta"
+   ],
+   "a": 2,
+   "e": "Bicicleta se escribe con b y c.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el signo de puntuación con forma de pequeña gota que separa partes de una frase?",
+   "o": [
+    "Coma",
+    "Punto",
+    "Tilde",
+    "Guion"
+   ],
+   "a": 0,
+   "e": "La coma sirve para separar partes dentro de una frase.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el signo formado por un punto sobre una coma?",
+   "o": [
+    "Dos puntos",
+    "Coma doble",
+    "Paréntesis",
+    "Punto y coma"
+   ],
+   "a": 3,
+   "e": "El punto y coma marca una pausa mayor que la coma.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el signo formado por dos puntos, uno sobre otro?",
+   "o": [
+    "Punto y coma",
+    "Dos puntos",
+    "Comillas",
+    "Guion"
+   ],
+   "a": 1,
+   "e": "Los dos puntos se usan antes de una lista o de una cita.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una sílaba?",
+   "o": [
+    "Una letra del abecedario",
+    "Un tipo de frase",
+    "Cada golpe de voz con que pronunciamos una palabra",
+    "Un signo de puntuación"
+   ],
+   "a": 2,
+   "e": "Por ejemplo, ma-ri-po-sa tiene cuatro sílabas.",
+   "l": 1
+  },
+  {
+   "q": "Completa el refrán: «Más vale tarde que ...»",
+   "o": [
+    "Mañana",
+    "Nunca",
+    "Pronto",
+    "Siempre"
+   ],
+   "a": 1,
+   "e": "Significa que es mejor hacer algo tarde que no hacerlo.",
+   "l": 1
+  },
+  {
+   "q": "Completa el refrán: «Quien ríe el último, ...»",
+   "o": [
+    "Ríe mejor",
+    "Se va primero",
+    "Se queda solo",
+    "Gana siempre"
+   ],
+   "a": 0,
+   "e": "Enseña que no hay que cantar victoria antes de tiempo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el diminutivo de «casa»?",
+   "o": [
+    "Casota",
+    "Casón",
+    "Casita",
+    "Casaza"
+   ],
+   "a": 2,
+   "e": "El diminutivo sirve para decir que algo es pequeño o para dar cariño.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el diminutivo de «perro»?",
+   "o": [
+    "Perrote",
+    "Perrazo",
+    "Perruno",
+    "Perrito"
+   ],
+   "a": 3,
+   "e": "Perrito es un diminutivo con el sufijo -ito.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de abejas?",
+   "o": [
+    "Rebaño",
+    "Manada",
+    "Enjambre",
+    "Bandada"
+   ],
+   "a": 2,
+   "e": "Un enjambre es un grupo de abejas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de lobos?",
+   "o": [
+    "Enjambre",
+    "Rebaño",
+    "Bandada",
+    "Manada"
+   ],
+   "a": 3,
+   "e": "Una manada es un grupo de lobos o de otros animales.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de árboles?",
+   "o": [
+    "Rebaño",
+    "Bosque",
+    "Jardín de plantas",
+    "Isla"
+   ],
+   "a": 1,
+   "e": "Un bosque es un terreno con muchos árboles.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de uvas que cuelga de la vid?",
+   "o": [
+    "Racimo",
+    "Ramo",
+    "Manada",
+    "Banco"
+   ],
+   "a": 0,
+   "e": "El racimo de uvas se vendimia en otoño.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la coincidencia de sonidos al final de dos versos?",
+   "o": [
+    "Ritmo",
+    "Tilde",
+    "Rima",
+    "Sílaba"
+   ],
+   "a": 2,
+   "e": "Cuando dos versos acaban con sonidos parecidos, decimos que riman.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el escudero de don Quijote?",
+   "o": [
+    "Pedro Pérez",
+    "Sancho Panza",
+    "Sancho Quijana",
+    "Rucio"
+   ],
+   "a": 1,
+   "e": "Sancho Panza acompaña a don Quijote en sus aventuras.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el plural de «canción»?",
+   "o": [
+    "Canciones",
+    "Cancións",
+    "Canciondes",
+    "Cancioness"
+   ],
+   "a": 0,
+   "e": "Las palabras acabadas en -ción forman el plural con -ciones, y pierden la tilde.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el femenino de «profesor»?",
+   "o": [
+    "Profesoría",
+    "Profesorina",
+    "Profesera",
+    "Profesora"
+   ],
+   "a": 3,
+   "e": "Para formar el femenino de muchas palabras añadimos una a al final.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el contrario de «lleno»?",
+   "o": [
+    "Pesado",
+    "Vacío",
+    "Grande",
+    "Rápido"
+   ],
+   "a": 1,
+   "e": "Lleno y vacío indican lo contrario.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «listo»?",
+   "o": [
+    "Inteligente",
+    "Tonto",
+    "Lento",
+    "Tímido"
+   ],
+   "a": 0,
+   "e": "Listo e inteligente se usan con significado muy parecido.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estas palabras es un adjetivo?",
+   "o": [
+    "Correr",
+    "Mesa",
+    "Ayer",
+    "Alto"
+   ],
+   "a": 3,
+   "e": "Los adjetivos acompañan a un nombre y dicen cómo es: un árbol alto.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estas palabras es un nombre?",
+   "o": [
+    "Rápido",
+    "Saltar",
+    "Mesa",
+    "Muy"
+   ],
+   "a": 2,
+   "e": "Los nombres designan personas, animales, cosas o ideas.",
+   "l": 1
+  }
+ ]
+}

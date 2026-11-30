@@ -1,0 +1,485 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Quién desarrolló la primera vacuna eficaz contra la polio, en los años cincuenta?",
+   "o": [
+    "Edward Jenner",
+    "Alexander Fleming",
+    "Santiago Ramón y Cajal",
+    "Jonas Salk"
+   ],
+   "a": 3,
+   "e": "La vacuna de Salk se introdujo en 1955 y redujo mucho los casos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico español recibió el Nobel de Medicina en 1906 por su estudio de las neuronas?",
+   "o": [
+    "Severo Ochoa",
+    "Jesús Ferrer",
+    "Santiago Ramón y Cajal",
+    "Gregorio Marañón"
+   ],
+   "a": 2,
+   "e": "Cajal demostró que el cerebro está formado por neuronas individuales.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico español ganó el Nobel de Medicina en 1959 por sus trabajos sobre el ARN?",
+   "o": [
+    "Santiago Ramón y Cajal",
+    "Severo Ochoa",
+    "Carlos Jiménez Díaz",
+    "Francisco Grande"
+   ],
+   "a": 1,
+   "e": "Ochoa descubrió una enzima que permite sintetizar ARN.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mineral ayuda a prevenir la anemia y se encuentra en las lentejas?",
+   "o": [
+    "Hierro",
+    "Sodio",
+    "Yodo",
+    "Flúor"
+   ],
+   "a": 0,
+   "e": "El hierro forma parte de la hemoglobina que transporta el oxígeno.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué vitamina ayuda a fijar el calcio en los huesos?",
+   "o": [
+    "Vitamina D",
+    "Vitamina C",
+    "Vitamina E",
+    "Vitamina B6"
+   ],
+   "a": 0,
+   "e": "La vitamina D se sintetiza con el sol y favorece la absorción del calcio.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué enfermedad de los huesos, que los hace frágiles, es frecuente tras la menopausia?",
+   "o": [
+    "La artritis aguda",
+    "La anemia",
+    "La osteoporosis",
+    "El asma"
+   ],
+   "a": 2,
+   "e": "La osteoporosis reduce la densidad ósea y aumenta el riesgo de fracturas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué órgano filtra la sangre y puede dañarse con la diabetes y la hipertensión?",
+   "o": [
+    "La vesícula",
+    "El apéndice",
+    "La próstata",
+    "El riñón"
+   ],
+   "a": 3,
+   "e": "Controlar el azúcar y la tensión protege los riñones.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mide el termómetro clínico?",
+   "o": [
+    "La presión arterial",
+    "La temperatura corporal",
+    "El peso",
+    "El nivel de azúcar"
+   ],
+   "a": 1,
+   "e": "Una temperatura de unos 36,5 °C se considera normal.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es la temperatura corporal normal de una persona sana, aproximadamente?",
+   "o": [
+    "30 a 32 °C",
+    "40 a 42 °C",
+    "36 a 37 °C",
+    "25 a 27 °C"
+   ],
+   "a": 2,
+   "e": "El cuerpo humano mantiene su temperatura entre 36 y 37 grados centígrados.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos latidos por minuto tiene en reposo el corazón de un adulto sano, aproximadamente?",
+   "o": [
+    "10 a 30",
+    "150 a 200",
+    "300 a 400",
+    "60 a 100"
+   ],
+   "a": 3,
+   "e": "La frecuencia cardiaca normal en reposo ronda entre 60 y 100 latidos por minuto.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hace la insulina?",
+   "o": [
+    "Sube la tensión arterial",
+    "Ayuda a que la glucosa entre en las células",
+    "Digiere las grasas",
+    "Fabrica glóbulos rojos"
+   ],
+   "a": 1,
+   "e": "Sin insulina, la glucosa se acumula en la sangre, como ocurre en la diabetes.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién inventó la pila eléctrica en 1800?",
+   "o": [
+    "Alessandro Volta",
+    "Michael Faraday",
+    "Thomas Edison",
+    "André-Marie Ampère"
+   ],
+   "a": 0,
+   "e": "La pila voltaica apilaba discos de zinc y cobre separados por paños húmedos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué inventó Tomás Alva Edison en 1877 para grabar y reproducir sonido?",
+   "o": [
+    "El telégrafo",
+    "El fonógrafo",
+    "La radio",
+    "El micrófono de carbón de Bell"
+   ],
+   "a": 1,
+   "e": "El fonógrafo grababa el sonido sobre un cilindro cubierto de estaño.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué satélite soviético fue el primero que viajó por el espacio con un ser vivo, la perra Laika, en 1957?",
+   "o": [
+    "Apolo 11",
+    "Explorer 1",
+    "Vostok 1",
+    "Sputnik 2"
+   ],
+   "a": 3,
+   "e": "Laika viajó a bordo del Sputnik 2, un mes después del primer Sputnik.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cosmonauta soviético dio la primera vuelta a la Tierra en 1961?",
+   "o": [
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Alan Shepard"
+   ],
+   "a": 0,
+   "e": "Gagarin dio una vuelta a la Tierra a bordo de la Vostok 1.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué astronauta dijo «un pequeño paso para el hombre» al pisar la Luna?",
+   "o": [
+    "Buzz Aldrin",
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "John Glenn"
+   ],
+   "a": 2,
+   "e": "Armstrong bajó de la misión Apolo 11 el 20 de julio de 1969.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué elemento se añade a la sal de cocina para prevenir el bocio?",
+   "o": [
+    "Hierro",
+    "Yodo",
+    "Calcio",
+    "Cloro extra"
+   ],
+   "a": 1,
+   "e": "El yodo es necesario para que la tiroides fabrique sus hormonas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué órgano produce las hormonas que regulan el metabolismo y se encuentra en el cuello?",
+   "o": [
+    "El timo del pecho",
+    "La próstata",
+    "El hígado",
+    "La tiroides"
+   ],
+   "a": 3,
+   "e": "La glándula tiroides tiene forma de mariposa y regula el ritmo del metabolismo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué tipo de lentes se usan para corregir la presbicia o vista cansada?",
+   "o": [
+    "Convergentes",
+    "Divergentes",
+    "Planas",
+    "Ahumadas"
+   ],
+   "a": 0,
+   "e": "Las lentes convergentes ayudan a enfocar de cerca cuando el cristalino pierde flexibilidad.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mide el glucómetro?",
+   "o": [
+    "La presión arterial",
+    "La temperatura",
+    "El azúcar en sangre",
+    "La capacidad pulmonar"
+   ],
+   "a": 2,
+   "e": "Se usa con una gota de sangre, sobre todo en personas con diabetes.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué pasa con la audición con la edad?",
+   "o": [
+    "Se pierden los graves por completo",
+    "Mejora con los años",
+    "Se pierden sobre todo los sonidos agudos",
+    "No cambia nunca"
+   ],
+   "a": 2,
+   "e": "La presbiacusia afecta primero a las frecuencias altas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico inventó el pararrayos a mediados del siglo XVIII?",
+   "o": [
+    "Thomas Edison",
+    "Benjamin Franklin",
+    "Alessandro Volta",
+    "Samuel Morse"
+   ],
+   "a": 1,
+   "e": "Franklin propuso una punta metálica que conduce el rayo a tierra.",
+   "l": 5
+  },
+  {
+   "q": "¿Por qué flota un barco de acero, aunque el acero sea más denso que el agua?",
+   "o": [
+    "Porque el acero no pesa",
+    "Porque el agua empuja de lado",
+    "Porque el aire lo sostiene",
+    "Porque desaloja un volumen de agua con peso igual al suyo"
+   ],
+   "a": 3,
+   "e": "Según Arquímedes, el empuje iguala al peso del agua desplazada, y el casco hueco desplaza mucha.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hormona fabrican las glándulas suprarrenales en situaciones de miedo o susto?",
+   "o": [
+    "La adrenalina",
+    "La insulina",
+    "La melatonina",
+    "La tiroxina"
+   ],
+   "a": 0,
+   "e": "Acelera el corazón y prepara los músculos para actuar.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué le sucede a la piel cuando le damos mucho el sol sin protección?",
+   "o": [
+    "Se vuelve más resistente a los rayos",
+    "Produce más agua",
+    "No le ocurre nada",
+    "Puede quemarse y dañar las células"
+   ],
+   "a": 3,
+   "e": "La radiación ultravioleta daña el ADN de la piel y aumenta el riesgo de cáncer.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué órgano usamos para mantener el equilibrio, situado en el oído interno?",
+   "o": [
+    "El tímpano",
+    "La trompa de Eustaquio",
+    "El laberinto vestibular",
+    "El lóbulo"
+   ],
+   "a": 2,
+   "e": "Los canales semicirculares detectan los giros de la cabeza.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué gas, esencial para respirar, constituye alrededor del 21 % del aire?",
+   "o": [
+    "Oxígeno",
+    "Nitrógeno",
+    "Argón",
+    "Dióxido de carbono"
+   ],
+   "a": 0,
+   "e": "El nitrógeno es el 78 %, y el oxígeno, el 21 %.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué invento del siglo XX, creado por Percy Spencer tras notar que una chocolatina se derretía cerca de un radar, calienta alimentos?",
+   "o": [
+    "La tostadora",
+    "El horno microondas",
+    "El horno de leña",
+    "La plancha de vapor"
+   ],
+   "a": 1,
+   "e": "Spencer descubrió en 1945 que las microondas del radar calentaban los alimentos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hace la vitamina A, abundante en las zanahorias, por el cuerpo?",
+   "o": [
+    "Fortalece los dientes de leche",
+    "Cura el resfriado",
+    "Ayuda a la visión",
+    "Sube la tensión"
+   ],
+   "a": 2,
+   "e": "La vitamina A es importante para ver bien con poca luz.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué le conviene a los huesos a cualquier edad para mantenerse fuertes?",
+   "o": [
+    "Pasar el día sentado",
+    "Hacer ejercicio con carga, como caminar",
+    "Evitar el calcio",
+    "Dormir poco"
+   ],
+   "a": 1,
+   "e": "Caminar, subir escaleras y levantar peso moderado estimulan la fortaleza del hueso.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto tiempo tarda la Luna en dar una vuelta completa alrededor de la Tierra, aproximadamente?",
+   "o": [
+    "Un día",
+    "Un año",
+    "Una semana",
+    "Un mes"
+   ],
+   "a": 3,
+   "e": "La Luna tarda unos 27 a 29 días en completar sus fases y su órbita.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué fenómeno ocurre cuando la Tierra se sitúa entre el Sol y la Luna llena?",
+   "o": [
+    "Un eclipse lunar",
+    "Un eclipse solar",
+    "Una aurora",
+    "Un solsticio"
+   ],
+   "a": 0,
+   "e": "La sombra de la Tierra cubre la Luna y la deja con un tono rojizo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué transmite el cable telefónico de cobre clásico?",
+   "o": [
+    "Aire a presión",
+    "Luz solar",
+    "Agua",
+    "Señales eléctricas con la voz"
+   ],
+   "a": 3,
+   "e": "El micrófono convierte la voz en corriente eléctrica que viaja por el hilo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué vitamina previene el raquitismo en la infancia?",
+   "o": [
+    "La vitamina C",
+    "La vitamina B12",
+    "La vitamina D",
+    "La vitamina K"
+   ],
+   "a": 2,
+   "e": "Sin vitamina D los huesos de los niños no se endurecen bien.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué órgano, situado a la izquierda del abdomen, elimina glóbulos rojos viejos y filtra la sangre?",
+   "o": [
+    "El bazo",
+    "El páncreas",
+    "La vesícula",
+    "El riñón derecho"
+   ],
+   "a": 0,
+   "e": "El bazo ayuda a eliminar células envejecidas y forma parte del sistema inmunitario.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué miden los sismógrafos?",
+   "o": [
+    "La lluvia caída",
+    "Los temblores de la tierra",
+    "La velocidad del viento",
+    "La temperatura del mar"
+   ],
+   "a": 1,
+   "e": "Registran las ondas que generan los terremotos al propagarse por el suelo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hormonas disminuyen con la edad y favorecen la pérdida de masa muscular y ósea?",
+   "o": [
+    "Las hormonas del sueño solo",
+    "Las del hambre solo",
+    "Las hormonas sexuales",
+    "Ninguna cambia"
+   ],
+   "a": 2,
+   "e": "Con los años bajan estrógenos y testosterona, y por eso conviene mantenerse activo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué le ocurre al azúcar al calentarlo mucho en una sartén?",
+   "o": [
+    "Se carameliza",
+    "Se congela",
+    "Se convierte en sal",
+    "Se vuelve metal"
+   ],
+   "a": 0,
+   "e": "Al calentarlo, el azúcar se descompone y toma color y sabor a caramelo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mineral abunda en la leche y los lácteos y es clave para los huesos?",
+   "o": [
+    "Mercurio",
+    "Plomo",
+    "Uranio",
+    "Calcio"
+   ],
+   "a": 3,
+   "e": "El calcio es el mineral más abundante del cuerpo y se guarda sobre todo en huesos y dientes.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué inventó Alexander Fleming con su descubrimiento de 1928 en el campo de la medicina?",
+   "o": [
+    "Creó la radiografía",
+    "Abrió la era de los antibióticos",
+    "Inventó el termómetro",
+    "Descubrió la insulina"
+   ],
+   "a": 1,
+   "e": "El hallazgo de la penicilina dio origen a los antibióticos, que salvaron millones de vidas.",
+   "l": 5
+  }
+ ]
+}

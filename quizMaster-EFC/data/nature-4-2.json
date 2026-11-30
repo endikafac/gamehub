@@ -1,0 +1,485 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Qué es una especie clave en un ecosistema?",
+   "o": [
+    "Una especie cuya presencia tiene un efecto desproporcionado en el equilibrio del sistema",
+    "La especie más numerosa",
+    "La especie más grande",
+    "La especie más antigua"
+   ],
+   "a": 0,
+   "e": "La nutria marina, al comer erizos, protege los bosques de algas kelp.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la bioacumulación?",
+   "o": [
+    "El aumento de especies en un lugar",
+    "El crecimiento de un bosque",
+    "La acumulación de sustancias tóxicas en los tejidos de un organismo",
+    "El consumo de oxígeno"
+   ],
+   "a": 2,
+   "e": "El mercurio se acumula en peces grandes como el atún y el pez espada.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pasa con las sustancias que se bioacumulan al ascender en la cadena trófica?",
+   "o": [
+    "Desaparecen sin rastro",
+    "Se concentran más en los depredadores superiores",
+    "Se diluyen en el mar",
+    "Se convierten en nutrientes"
+   ],
+   "a": 1,
+   "e": "A este aumento se le llama biomagnificación.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué plantas, como los cactus, abren los estomas de noche para ahorrar agua?",
+   "o": [
+    "Las plantas C3 de bosque",
+    "Los helechos acuáticos",
+    "Las algas",
+    "Las plantas CAM"
+   ],
+   "a": 3,
+   "e": "El metabolismo CAM permite fijar CO2 por la noche y reducir pérdidas de agua.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué bacterias fijan nitrógeno en los nódulos de las raíces de las leguminosas?",
+   "o": [
+    "Salmonella",
+    "Lactobacillus",
+    "Escherichia",
+    "Rhizobium"
+   ],
+   "a": 3,
+   "e": "Las leguminosas enriquecen el suelo en nitrógeno, por eso se emplean en rotaciones de cultivo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué asociación entre hongos y raíces de plantas facilita la absorción de agua y minerales?",
+   "o": [
+    "El liquen",
+    "La micorriza",
+    "El parasitismo",
+    "La depredación"
+   ],
+   "a": 1,
+   "e": "Los hongos reciben azúcares de la planta a cambio de nutrientes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la sucesión ecológica?",
+   "o": [
+    "La migración de las aves",
+    "El ciclo del agua",
+    "Cambio gradual de las comunidades de un lugar hasta su etapa estable",
+    "La formación de rocas"
+   ],
+   "a": 2,
+   "e": "Empieza con especies pioneras, como líquenes y musgos, sobre suelo desnudo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué son especies pioneras?",
+   "o": [
+    "Las primeras que colonizan un terreno desnudo",
+    "Las más grandes",
+    "Las más antiguas del planeta",
+    "Las que solo viven en el mar"
+   ],
+   "a": 0,
+   "e": "Los líquenes y musgos colonizan rocas desnudas y preparan el suelo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué isla del océano Índico es famosa por sus lémures, endémicos en su gran mayoría?",
+   "o": [
+    "Sri Lanka",
+    "Mauricio",
+    "Sumatra",
+    "Madagascar"
+   ],
+   "a": 3,
+   "e": "Madagascar se aisló hace unos 88 millones de años, lo que favoreció especies únicas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pájaros de las islas Galápagos ayudaron a Darwin a formular su teoría?",
+   "o": [
+    "Los pinzones",
+    "Las gaviotas",
+    "Los albatros",
+    "Los pingüinos"
+   ],
+   "a": 0,
+   "e": "Los picos de los pinzones variaban según la comida disponible en cada isla.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de clima tiene el sur de Europa, con veranos secos y calurosos e inviernos suaves?",
+   "o": [
+    "Oceánico",
+    "Polar",
+    "Mediterráneo",
+    "Ecuatorial"
+   ],
+   "a": 2,
+   "e": "El clima mediterráneo se da en pocas regiones del mundo, además de la cuenca mediterránea.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué corriente oceánica cálida influye en el clima de Europa occidental?",
+   "o": [
+    "La de Humboldt",
+    "La corriente del Golfo",
+    "La de Benguela",
+    "La de California"
+   ],
+   "a": 1,
+   "e": "Transporta agua cálida del Caribe hacia el Atlántico Norte.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la capacidad de carga de un ecosistema?",
+   "o": [
+    "La cantidad de agua del suelo",
+    "El máximo de individuos de una especie que puede sostener",
+    "El peso de los árboles",
+    "La velocidad del viento"
+   ],
+   "a": 1,
+   "e": "Depende de los recursos disponibles, como alimento y agua.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la fotoperiodicidad en las plantas?",
+   "o": [
+    "La velocidad de crecimiento",
+    "El tipo de flor",
+    "La respuesta a la duración del día y la noche",
+    "La forma de la hoja"
+   ],
+   "a": 2,
+   "e": "Muchas plantas florecen cuando los días se acortan o se alargan.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama la polinización que realiza el viento?",
+   "o": [
+    "Anemófila",
+    "Entomófila",
+    "Zoófila",
+    "Hidrófila"
+   ],
+   "a": 0,
+   "e": "Los pinos y las gramíneas dependen del viento para dispersar el polen.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué grupo de peces realiza migraciones desde el mar a los ríos para reproducirse, como el salmón?",
+   "o": [
+    "Catádromos",
+    "Sedentarios",
+    "Abisales",
+    "Anádromos"
+   ],
+   "a": 3,
+   "e": "Los salmones vuelven al río donde nacieron para desovar.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué acuerdo internacional de 1987 protegió la capa de ozono al limitar los CFC?",
+   "o": [
+    "El Protocolo de Kioto",
+    "El Acuerdo de París",
+    "La Convención de Ramsar",
+    "El Protocolo de Montreal"
+   ],
+   "a": 3,
+   "e": "Es uno de los tratados ambientales más exitosos de la historia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué acuerdo de 2015 busca limitar el calentamiento global muy por debajo de 2 °C?",
+   "o": [
+    "El Acuerdo de París",
+    "El Protocolo de Montreal",
+    "La Convención CITES",
+    "La Cumbre de Helsinki"
+   ],
+   "a": 0,
+   "e": "Casi todos los países se comprometieron a reducir sus emisiones.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tratado internacional regula el comercio de especies amenazadas de fauna y flora?",
+   "o": [
+    "Kioto",
+    "Schengen",
+    "CITES",
+    "Ramsar"
+   ],
+   "a": 2,
+   "e": "CITES evita que el comercio ponga en peligro la supervivencia de especies silvestres.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué espacio natural andaluz es un humedal reconocido como Patrimonio Mundial de la UNESCO?",
+   "o": [
+    "Cabo de Gata",
+    "Doñana",
+    "Sierra Nevada",
+    "Picos de Europa"
+   ],
+   "a": 1,
+   "e": "Doñana es refugio de aves migratorias y del lince ibérico.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué convenio protege los humedales de importancia internacional?",
+   "o": [
+    "El Acuerdo de París",
+    "La Carta de Atenas",
+    "El Convenio de Ramsar",
+    "El Tratado Antártico"
+   ],
+   "a": 2,
+   "e": "Ramsar, de 1971, lleva el nombre de la ciudad iraní donde se firmó.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué lista de la UICN clasifica el estado de conservación de las especies?",
+   "o": [
+    "La Lista Roja",
+    "La Lista Verde de ciudades",
+    "El Registro Civil",
+    "El Índice Michelin"
+   ],
+   "a": 0,
+   "e": "La Lista Roja de la UICN usa categorías de «preocupación menor» a «extinta».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué águila, endémica de la península ibérica, ha ido recuperando su población gracias a la protección?",
+   "o": [
+    "La paloma torcaz",
+    "El gorrión molinero",
+    "El petirrojo",
+    "El águila imperial ibérica"
+   ],
+   "a": 3,
+   "e": "El águila imperial ibérica está catalogada como en peligro, pero su población ha aumentado.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de organismos son los líquenes?",
+   "o": [
+    "Plantas con flores",
+    "Asociaciones de un hongo con un alga o cianobacteria",
+    "Animales marinos",
+    "Virus"
+   ],
+   "a": 1,
+   "e": "Se llaman simbiosis y los líquenes son indicadores de la calidad del aire.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué indica la presencia de abundantes líquenes en un bosque?",
+   "o": [
+    "Contaminación grave",
+    "Falta de lluvia",
+    "Buena calidad del aire",
+    "Suelos tóxicos"
+   ],
+   "a": 2,
+   "e": "Los líquenes son muy sensibles a la contaminación atmosférica.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué se entiende por huella hídrica?",
+   "o": [
+    "La marca del agua en la arena",
+    "El volumen de agua dulce usado para producir bienes y servicios",
+    "El caudal de un río",
+    "La lluvia anual"
+   ],
+   "a": 1,
+   "e": "Producir un kilo de carne de vacuno requiere miles de litros de agua.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué se entiende por economía circular?",
+   "o": [
+    "Un modelo que reduce residuos reutilizando y reciclando recursos",
+    "Un modelo basado en usar y tirar",
+    "Una economía solo de intercambio",
+    "Un modelo basado en la expansión urbana"
+   ],
+   "a": 0,
+   "e": "La economía circular busca mantener los materiales en uso el máximo tiempo posible.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la agroecología?",
+   "o": [
+    "El uso masivo de pesticidas",
+    "El cultivo solo en invernaderos",
+    "La ganadería industrial",
+    "La aplicación de principios ecológicos a la agricultura"
+   ],
+   "a": 3,
+   "e": "Promueve cultivos diversos y menos insumos químicos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la rotación de cultivos?",
+   "o": [
+    "Plantar siempre lo mismo",
+    "Alternar cultivos distintos en un mismo terreno a lo largo del tiempo",
+    "Quemar los campos",
+    "Regar de noche"
+   ],
+   "a": 1,
+   "e": "Ayuda a conservar la fertilidad del suelo y a reducir plagas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un humedal?",
+   "o": [
+    "Un desierto",
+    "Una montaña alta",
+    "Una cueva seca",
+    "Una zona donde el agua cubre el suelo de forma permanente o estacional"
+   ],
+   "a": 3,
+   "e": "Los humedales filtran el agua y protegen contra inundaciones.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la eutrofización causada por fertilizantes en un lago?",
+   "o": [
+    "Exceso de nutrientes que provoca un crecimiento excesivo de algas",
+    "Falta de nutrientes",
+    "Aumento del oxígeno",
+    "Congelación del agua"
+   ],
+   "a": 0,
+   "e": "Al morir las algas, su descomposición consume el oxígeno del agua.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué grupo de animales incluye a las salamandras y los tritones?",
+   "o": [
+    "Reptiles",
+    "Peces óseos",
+    "Anfibios",
+    "Mamíferos"
+   ],
+   "a": 2,
+   "e": "Pertenecen al orden de los caudados, anfibios con cola.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de metamorfosis tiene una mariposa?",
+   "o": [
+    "Sin cambios",
+    "Completa, con fase de pupa",
+    "Parcial sin larva",
+    "Solo en el agua"
+   ],
+   "a": 1,
+   "e": "Pasa por huevo, larva, pupa y adulto.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué animal es el más veloz en picado, llegando a más de 300 km/h?",
+   "o": [
+    "El águila real",
+    "El avestruz",
+    "El colibrí",
+    "El halcón peregrino"
+   ],
+   "a": 3,
+   "e": "El halcón peregrino es el animal más rápido del mundo durante su picado.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una colonia de coral?",
+   "o": [
+    "Un conjunto de pólipos que forman un esqueleto calcáreo",
+    "Un banco de peces",
+    "Un tipo de alga",
+    "Una roca volcánica"
+   ],
+   "a": 0,
+   "e": "Los pólipos secretan carbonato de calcio y forman arrecifes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué animal es capaz de regenerar extremidades y hasta partes del cerebro, y se usa mucho en investigación?",
+   "o": [
+    "El perro",
+    "El gorrión",
+    "El ajolote",
+    "El murciélago"
+   ],
+   "a": 2,
+   "e": "El ajolote, un anfibio mexicano, regenera patas, médula y partes del corazón.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mecanismo permite a los murciélagos y delfines orientarse con sonidos que rebotan en los objetos?",
+   "o": [
+    "La fotosíntesis",
+    "La ecolocalización",
+    "La migración",
+    "La bioluminiscencia"
+   ],
+   "a": 1,
+   "e": "Emiten sonidos y analizan los ecos para «ver» su entorno.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué organismo marino produce luz propia en las profundidades?",
+   "o": [
+    "El delfín",
+    "La gaviota",
+    "El cangrejo ermitaño de playa",
+    "El pez abisal con bioluminiscencia"
+   ],
+   "a": 3,
+   "e": "En las profundidades oscuras la luz se usa para cazar, comunicarse o defenderse.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estudia la etología?",
+   "o": [
+    "El comportamiento animal",
+    "Las rocas",
+    "Las estrellas",
+    "Los virus"
+   ],
+   "a": 0,
+   "e": "Konrad Lorenz y Niko Tinbergen fueron pioneros de esta ciencia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de animales son las ranas y los sapos?",
+   "o": [
+    "Reptiles",
+    "Peces",
+    "Anfibios",
+    "Mamíferos"
+   ],
+   "a": 2,
+   "e": "Pasan su vida entre el agua y la tierra, y respiran en parte por la piel.",
+   "l": 4
+  }
+ ]
+}

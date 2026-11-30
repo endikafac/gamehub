@@ -1,0 +1,485 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Qué color sale al mezclar pintura blanca y negra?",
+   "o": [
+    "Rosa",
+    "Gris",
+    "Verde",
+    "Naranja"
+   ],
+   "a": 1,
+   "e": "Mezclando blanco y negro se obtienen distintos tonos de gris.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento musical se sacude y suena con pequeñas chapitas metálicas?",
+   "o": [
+    "Piano",
+    "Trompeta",
+    "Pandereta",
+    "Violín"
+   ],
+   "a": 2,
+   "e": "La pandereta tiene un aro de madera, un parche y sonajas que tintinean.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué se convierte el patito feo cuando crece?",
+   "o": [
+    "En un pato gris",
+    "En un ganso",
+    "En una gallina",
+    "En un cisne"
+   ],
+   "a": 3,
+   "e": "El cuento de Andersen enseña que no hay que juzgar por las apariencias.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Dumbo, el personaje que vuela con sus grandes orejas?",
+   "o": [
+    "Un elefante",
+    "Un ratón",
+    "Un hipopótamo",
+    "Un conejo"
+   ],
+   "a": 0,
+   "e": "Dumbo es un pequeño elefante protagonista de una película de Disney.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Bambi?",
+   "o": [
+    "Un conejo",
+    "Un zorro",
+    "Un lobo",
+    "Un cervatillo"
+   ],
+   "a": 3,
+   "e": "Bambi es un cervatillo que crece en el bosque con sus amigos Tambor y Flor.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué niño que no quiere crecer vuela por el País de Nunca Jamás?",
+   "o": [
+    "Peter Pan",
+    "Pinocho",
+    "Mowgli",
+    "Tom Sawyer"
+   ],
+   "a": 0,
+   "e": "Peter Pan vive con Campanilla y lucha contra el Capitán Garfio.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal saca un mago de su chistera en un truco clásico?",
+   "o": [
+    "Un elefante",
+    "Un conejo",
+    "Un león",
+    "Una jirafa"
+   ],
+   "a": 1,
+   "e": "El conejo en la chistera es uno de los trucos más conocidos de la magia.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pierde Cenicienta al huir del baile a medianoche?",
+   "o": [
+    "Una corona",
+    "Un collar",
+    "Un zapato de cristal",
+    "Un abanico"
+   ],
+   "a": 2,
+   "e": "El príncipe usó ese zapato para encontrar a la joven.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usa un pintor para mezclar sus colores?",
+   "o": [
+    "Un martillo",
+    "Una regla",
+    "Un peine",
+    "Una paleta"
+   ],
+   "a": 3,
+   "e": "La paleta es una tabla donde el pintor coloca y mezcla las pinturas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para borrar lo que hemos escrito con lápiz?",
+   "o": [
+    "Un sacapuntas",
+    "Una regla",
+    "Una goma",
+    "Un compás"
+   ],
+   "a": 2,
+   "e": "La goma de borrar elimina el grafito del papel.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué material blando usamos para modelar figuras con las manos?",
+   "o": [
+    "Plastilina",
+    "Madera",
+    "Metal",
+    "Cristal"
+   ],
+   "a": 0,
+   "e": "La plastilina se amasa y se moldea para crear figuras.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento tiene teclas, botones y un fuelle que se abre y se cierra?",
+   "o": [
+    "Flauta",
+    "Acordeón",
+    "Guitarra",
+    "Triángulo"
+   ],
+   "a": 1,
+   "e": "El acordeón suena al empujar el aire con el fuelle mientras se pulsan las teclas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué canción se canta al soplar las velas de una tarta?",
+   "o": [
+    "Cumpleaños feliz",
+    "Un villancico",
+    "Una nana",
+    "El himno nacional"
+   ],
+   "a": 0,
+   "e": "Cantamos Cumpleaños feliz cuando alguien celebra un año más.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es una marioneta?",
+   "o": [
+    "Un instrumento de cuerda",
+    "Un tipo de tambor",
+    "Un muñeco que se mueve con hilos",
+    "Un libro de cuentos"
+   ],
+   "a": 2,
+   "e": "Los titiriteros mueven las marionetas desde arriba con hilos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palo usa el director de una orquesta para marcar el ritmo?",
+   "o": [
+    "Una varita de pesca",
+    "Un bastón",
+    "Un palillo chino",
+    "Una batuta"
+   ],
+   "a": 3,
+   "e": "La batuta ayuda al director a marcar el compás y guiar a los músicos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un payaso en el circo?",
+   "o": [
+    "Doma leones",
+    "Hace reír al público",
+    "Vende entradas",
+    "Conduce el autobús"
+   ],
+   "a": 1,
+   "e": "Los payasos hacen gracias y bromas para divertir a los niños.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué personaje de dibujos animados es una esponja amarilla que vive en el fondo del mar?",
+   "o": [
+    "Mickey Mouse",
+    "Pocoyó",
+    "Doraemon",
+    "Bob Esponja"
+   ],
+   "a": 3,
+   "e": "Bob Esponja vive en una piña bajo el mar, en Fondo de Bikini.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué material usó el cerdito más trabajador para construir su casa a prueba del lobo?",
+   "o": [
+    "Paja",
+    "Ladrillos",
+    "Palos",
+    "Cartón"
+   ],
+   "a": 1,
+   "e": "El lobo no pudo derribar la casa de ladrillos del tercer cerdito.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Nemo, el protagonista de la película de Pixar?",
+   "o": [
+    "Un pez payaso",
+    "Un delfín",
+    "Un tiburón",
+    "Una tortuga"
+   ],
+   "a": 0,
+   "e": "Nemo es un pececito naranja con rayas blancas que se pierde en el océano.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué personaje de Toy Story es un vaquero de juguete?",
+   "o": [
+    "Buzz",
+    "Rex",
+    "Woody",
+    "Slinky"
+   ],
+   "a": 2,
+   "e": "Woody es el sheriff de los juguetes de Andy.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es Buzz Lightyear en Toy Story?",
+   "o": [
+    "Un robot gigante",
+    "Un dinosaurio",
+    "Un astronauta de juguete",
+    "Un coche de carreras"
+   ],
+   "a": 2,
+   "e": "Buzz dice «¡Al infinito y más allá!».",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color son los pitufos?",
+   "o": [
+    "Rojo",
+    "Azul",
+    "Verde",
+    "Amarillo"
+   ],
+   "a": 1,
+   "e": "Los pitufos son duendecillos azules que viven en un pueblo con setas.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde se sientan los espectadores en un cine?",
+   "o": [
+    "En butacas",
+    "En bancos de piedra",
+    "En el suelo",
+    "En hamacas"
+   ],
+   "a": 0,
+   "e": "Las butacas son asientos cómodos mirando a la pantalla.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué niña cae por una madriguera persiguiendo a un conejo blanco con reloj?",
+   "o": [
+    "Caperucita",
+    "Dorothy",
+    "Heidi",
+    "Alicia"
+   ],
+   "a": 3,
+   "e": "Es la protagonista de «Alicia en el País de las Maravillas».",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Baloo en «El libro de la selva»?",
+   "o": [
+    "Un oso",
+    "Un tigre",
+    "Una pantera",
+    "Un mono"
+   ],
+   "a": 0,
+   "e": "Baloo es un oso perezoso que enseña a Mowgli a disfrutar de la vida.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento musical se sacude y lleva semillas dentro?",
+   "o": [
+    "El arpa",
+    "El piano",
+    "Las maracas",
+    "El violonchelo"
+   ],
+   "a": 2,
+   "e": "Las maracas son sonajeros que suenan al agitarlos, típicos de la música caribeña.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué tipo de canciones se cantan en Navidad?",
+   "o": [
+    "Marchas militares",
+    "Himnos deportivos",
+    "Rap",
+    "Villancicos"
+   ],
+   "a": 3,
+   "e": "Los villancicos son canciones tradicionales navideñas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento tocan los gaiteros?",
+   "o": [
+    "La trompeta",
+    "La gaita",
+    "El piano",
+    "El tambor"
+   ],
+   "a": 1,
+   "e": "La gaita es típica de regiones como Galicia y Asturias.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace una persona que cuenta cuentos en voz alta?",
+   "o": [
+    "Pinta paredes",
+    "Narra historias",
+    "Construye casas",
+    "Vende flores"
+   ],
+   "a": 1,
+   "e": "Los cuentacuentos entretienen con historias contadas con gestos y voz.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué se escribe en una pizarra clásica?",
+   "o": [
+    "Con tinta",
+    "Con arcilla",
+    "Con pintura de dedos",
+    "Con tiza"
+   ],
+   "a": 3,
+   "e": "La tiza deja un trazo blanco o de colores sobre la pizarra.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde podemos pedir libros prestados para leer?",
+   "o": [
+    "En una biblioteca",
+    "En una zapatería",
+    "En una panadería",
+    "En una farmacia"
+   ],
+   "a": 0,
+   "e": "En la biblioteca podemos leer, estudiar y llevarnos libros a casa.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde se exponen cuadros y esculturas para que la gente los vea?",
+   "o": [
+    "En un supermercado",
+    "En una piscina",
+    "En un museo",
+    "En un garaje"
+   ],
+   "a": 2,
+   "e": "En los museos se conservan y se enseñan obras de arte.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un cantante?",
+   "o": [
+    "Pinta cuadros",
+    "Construye casas",
+    "Cocina platos",
+    "Canta canciones"
+   ],
+   "a": 3,
+   "e": "Un cantante usa su voz para interpretar canciones.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un bailarín?",
+   "o": [
+    "Escribe cuentos",
+    "Baila",
+    "Esculpe estatuas",
+    "Toca el tambor"
+   ],
+   "a": 1,
+   "e": "Los bailarines expresan música y emociones con el movimiento.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un escritor?",
+   "o": [
+    "Dirige películas",
+    "Compone melodías",
+    "Escribe libros",
+    "Esculpe piedras"
+   ],
+   "a": 2,
+   "e": "Un escritor crea cuentos, novelas o poemas.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es el ogro Shrek?",
+   "o": [
+    "Verde",
+    "Azul",
+    "Rojo",
+    "Amarillo"
+   ],
+   "a": 0,
+   "e": "Shrek es un ogro verde que vive en un pantano.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pato de dibujos animados lleva traje de marinero?",
+   "o": [
+    "El pato Donald",
+    "Patoruzú",
+    "El pato Lucas",
+    "El patito feo"
+   ],
+   "a": 0,
+   "e": "Donald es un famoso personaje de Disney, amigo de Mickey.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace el público cuando una función le ha gustado mucho?",
+   "o": [
+    "Se duerme",
+    "Se marcha corriendo",
+    "Aplaude",
+    "Llora de aburrimiento"
+   ],
+   "a": 2,
+   "e": "Aplaudir es la forma de agradecer a los artistas.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué pintamos con barritas de colores hechas de cera?",
+   "o": [
+    "Con tizas mojadas",
+    "Con arena",
+    "Con agua sola",
+    "Con ceras"
+   ],
+   "a": 3,
+   "e": "Las ceras de colores dejan un trazo graso y brillante sobre el papel.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la novia de Mickey Mouse?",
+   "o": [
+    "Daisy",
+    "Minnie",
+    "Margarita",
+    "Blancanieves"
+   ],
+   "a": 1,
+   "e": "Minnie Mouse lleva un lazo y un vestido de lunares.",
+   "l": 0
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "cat": "nature",
+ "items": [
+  {
+   "q": "¿Cómo se llama la relación en la que un ser vivo se alimenta a costa de otro al que perjudica?",
+   "o": [
+    "Mutualismo",
+    "Parasitismo",
+    "Comensalismo",
+    "Competencia"
+   ],
+   "a": 1,
+   "e": "Las garrapatas y las pulgas son parásitos que se alimentan de su huésped.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de relación hay entre las abejas y las flores?",
+   "o": [
+    "Mutualismo",
+    "Parasitismo",
+    "Depredación",
+    "Competencia"
+   ],
+   "a": 0,
+   "e": "La abeja obtiene néctar y la flor consigue ser polinizada.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una cadena trófica?",
+   "o": [
+    "Una lista de plantas de un jardín",
+    "Un tipo de roca",
+    "Una corriente marina",
+    "Una serie de seres vivos en la que cada uno se alimenta del anterior"
+   ],
+   "a": 3,
+   "e": "La energía pasa de los productores a los herbívoros y luego a los carnívoros.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué seres vivos son los productores en un ecosistema?",
+   "o": [
+    "Los leones",
+    "Los hongos",
+    "Las plantas y las algas",
+    "Las ardillas"
+   ],
+   "a": 2,
+   "e": "Los productores fabrican su alimento con la luz del sol mediante fotosíntesis.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué son los consumidores primarios?",
+   "o": [
+    "Los carnívoros",
+    "Los descomponedores",
+    "Los herbívoros",
+    "Las plantas"
+   ],
+   "a": 2,
+   "e": "Los consumidores primarios se alimentan directamente de los productores.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué parte de la planta se produce el polen?",
+   "o": [
+    "En las raíces",
+    "En el tallo",
+    "En las hojas",
+    "En los estambres"
+   ],
+   "a": 3,
+   "e": "Los estambres son los órganos masculinos de la flor.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estructura de la flor se convierte en fruto?",
+   "o": [
+    "El ovario",
+    "El pétalo",
+    "El sépalo",
+    "El estambre"
+   ],
+   "a": 0,
+   "e": "El ovario fecundado se transforma en fruto, y los óvulos, en semillas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué diferencia a las aves de los demás animales?",
+   "o": [
+    "Tienen pelo",
+    "Tienen plumas",
+    "Tienen escamas duras",
+    "Tienen caparazón"
+   ],
+   "a": 1,
+   "e": "Todas las aves tienen plumas, incluso las que no vuelan.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal es un ave que no vuela y vive en el hemisferio sur?",
+   "o": [
+    "El pingüino",
+    "La golondrina",
+    "El colibrí",
+    "La cigüeña"
+   ],
+   "a": 0,
+   "e": "Los pingüinos usan sus alas como aletas para nadar.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el único mamífero capaz de volar de verdad?",
+   "o": [
+    "La ardilla voladora",
+    "El colibrí",
+    "El pato",
+    "El murciélago"
+   ],
+   "a": 3,
+   "e": "Las ardillas voladoras solo planean; el murciélago bate las alas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de ecosistema es un arrecife de coral?",
+   "o": [
+    "Desértico",
+    "De alta montaña",
+    "Marino",
+    "De tundra"
+   ],
+   "a": 2,
+   "e": "Los arrecifes ocupan menos del 1 % del océano, pero albergan una cuarta parte de la vida marina.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué bioma es el más seco y con mayores diferencias de temperatura entre el día y la noche?",
+   "o": [
+    "La selva",
+    "El desierto",
+    "La pradera templada",
+    "El bosque de ribera"
+   ],
+   "a": 1,
+   "e": "En el desierto casi no llueve y las noches pueden ser muy frías.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el efecto invernadero?",
+   "o": [
+    "La creación de invernaderos de cristal",
+    "La subida del mar por lluvias",
+    "La falta de oxígeno",
+    "Retención de calor en la atmósfera por ciertos gases"
+   ],
+   "a": 3,
+   "e": "Gases como el CO2 y el metano atrapan parte del calor y mantienen la Tierra habitable.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué fuente de energía no produce gases de efecto invernadero al generar electricidad?",
+   "o": [
+    "El carbón",
+    "La solar fotovoltaica",
+    "El gas natural",
+    "El petróleo"
+   ],
+   "a": 1,
+   "e": "Los paneles solares transforman la luz en electricidad sin quemar combustibles.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento mide la cantidad de lluvia caída?",
+   "o": [
+    "El pluviómetro",
+    "El barómetro",
+    "El anemómetro",
+    "El termómetro"
+   ],
+   "a": 0,
+   "e": "El pluviómetro recoge agua y se mide en litros por metro cuadrado.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento mide la velocidad del viento?",
+   "o": [
+    "El barómetro",
+    "El higrómetro",
+    "El anemómetro",
+    "El pluviómetro"
+   ],
+   "a": 2,
+   "e": "El anemómetro tiene unas copas que giran más deprisa cuanto más fuerte sopla el viento.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el viento que cambia de sentido según la estación y trae lluvias a Asia?",
+   "o": [
+    "El tornado",
+    "El huracán",
+    "El monzón",
+    "La brisa marina"
+   ],
+   "a": 2,
+   "e": "El monzón trae lluvias intensas en verano al sur de Asia.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el ciclo por el que el agua pasa del mar a la atmósfera, a las nubes y vuelve?",
+   "o": [
+    "El ciclo del agua",
+    "El ciclo del carbono",
+    "El ciclo solar",
+    "El ciclo lunar"
+   ],
+   "a": 0,
+   "e": "El agua se evapora, se condensa y cae como lluvia o nieve.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de nube se asocia con las tormentas y es muy vertical?",
+   "o": [
+    "Cirro",
+    "Estrato",
+    "Altocúmulo",
+    "Cumulonimbo"
+   ],
+   "a": 3,
+   "e": "Los cumulonimbos pueden alcanzar más de diez kilómetros de altura.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal tiene el corazón más grande en términos absolutos?",
+   "o": [
+    "El colibrí",
+    "La ballena azul",
+    "La mosca",
+    "El ratón"
+   ],
+   "a": 1,
+   "e": "El corazón de la ballena azul puede pesar unos 180 kilos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el ave más pequeña del mundo?",
+   "o": [
+    "El gorrión",
+    "El canario",
+    "El colibrí abeja",
+    "La paloma"
+   ],
+   "a": 2,
+   "e": "El colibrí abeja de Cuba mide unos 5 cm.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal puede regenerar un brazo perdido, un tentáculo o hasta casi todo el cuerpo?",
+   "o": [
+    "El delfín",
+    "El elefante",
+    "El águila",
+    "La estrella de mar"
+   ],
+   "a": 3,
+   "e": "Las estrellas de mar pueden regenerar brazos perdidos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal vive más de 150 años, según los registros conocidos, entre estos?",
+   "o": [
+    "El perro",
+    "La tortuga gigante",
+    "El gato",
+    "El caballo"
+   ],
+   "a": 1,
+   "e": "Algunas tortugas gigantes de las islas Galápagos superan el siglo y medio.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué recurso natural es el petróleo?",
+   "o": [
+    "No renovable",
+    "Renovable",
+    "Infinito",
+    "Reciclable en un día"
+   ],
+   "a": 0,
+   "e": "Se formó durante millones de años y su consumo lo agota más rápido de lo que se regenera.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa reciclar?",
+   "o": [
+    "Reutilizar materiales para crear nuevos productos",
+    "Quemar la basura al aire libre",
+    "Enterrar los residuos en cualquier sitio",
+    "Tirar objetos por la ventana"
+   ],
+   "a": 0,
+   "e": "Reciclar ahorra materias primas, energía y reduce los residuos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuáles son las tres erres de la ecología?",
+   "o": [
+    "Reír, recordar y reparar",
+    "Reducir, reutilizar y reciclar",
+    "Rellenar, rascar y rehacer",
+    "Rodar, rodear y rescatar"
+   ],
+   "a": 1,
+   "e": "Reducir, reutilizar y reciclar es la jerarquía de acciones para cuidar el planeta.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un ave rapaz diurna típica de las montañas de España?",
+   "o": [
+    "El búho real",
+    "La lechuza",
+    "El quebrantahuesos",
+    "El mochuelo"
+   ],
+   "a": 2,
+   "e": "El quebrantahuesos se alimenta de huesos y vive en los Pirineos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planta carnívora atrapa insectos con unas trampas de hojas abiertas como bocas?",
+   "o": [
+    "El girasol",
+    "La rosa",
+    "El olivo",
+    "La dionea atrapamoscas"
+   ],
+   "a": 3,
+   "e": "La dionea cierra sus hojas en milésimas de segundo al notar el roce de un insecto.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de organismo es la seta?",
+   "o": [
+    "Una planta",
+    "Un animal",
+    "Un hongo",
+    "Una bacteria"
+   ],
+   "a": 2,
+   "e": "Los hongos forman un reino aparte, ni plantas ni animales.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mineral raya a todos los demás por ser el más duro de la escala de Mohs?",
+   "o": [
+    "El cuarzo",
+    "El yeso",
+    "La calcita",
+    "El diamante"
+   ],
+   "a": 3,
+   "e": "El diamante ocupa el 10 de la escala de dureza de Mohs.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de roca es el mármol?",
+   "o": [
+    "Ígnea",
+    "Metamórfica",
+    "Sedimentaria",
+    "Volcánica"
+   ],
+   "a": 1,
+   "e": "El mármol procede de la transformación de la caliza por calor y presión.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal es el gran depredador de la sabana africana y caza en grupo gracias a las leonas?",
+   "o": [
+    "El león",
+    "El guepardo",
+    "La jirafa",
+    "El elefante"
+   ],
+   "a": 0,
+   "e": "Las leonas cazan en equipo y los machos defienden el territorio de la manada.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tienen en común el murciélago, la ballena y el ser humano?",
+   "o": [
+    "Son aves",
+    "Son reptiles",
+    "Son mamíferos",
+    "Son anfibios"
+   ],
+   "a": 2,
+   "e": "Los tres respiran con pulmones y alimentan a sus crías con leche.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué les ocurre a las hojas de los árboles caducifolios en otoño?",
+   "o": [
+    "Pierden la clorofila y caen",
+    "Se vuelven de piedra",
+    "Se hacen más grandes",
+    "Se convierten en flores"
+   ],
+   "a": 0,
+   "e": "Al bajar la luz y el calor, el árbol deja de fabricar clorofila y las hojas cambian de color.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal calienta su huevo sobre las patas durante el invierno antártico?",
+   "o": [
+    "La foca leopardo",
+    "El pingüino emperador",
+    "La gaviota",
+    "El albatros"
+   ],
+   "a": 1,
+   "e": "Los machos del pingüino emperador cuidan el huevo sin comer durante semanas.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el letargo que sufren algunos animales durante el verano, cuando hay mucho calor o sequía?",
+   "o": [
+    "Migración",
+    "Muda",
+    "Metamorfosis",
+    "Estivación"
+   ],
+   "a": 3,
+   "e": "Algunos caracoles y anfibios se quedan inactivos para sobrevivir al calor intenso.",
+   "l": 2
+  },
+  {
+   "q": "¿A qué grupo de plantas pertenecen los pinos?",
+   "o": [
+    "Palmeras",
+    "Coníferas",
+    "Helechos",
+    "Musgos"
+   ],
+   "a": 1,
+   "e": "Las coníferas tienen conos en vez de flores y hojas en forma de aguja.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué seres vivos producen cerca de la mitad del oxígeno que respiramos?",
+   "o": [
+    "Los mamíferos",
+    "Los hongos",
+    "Las medusas",
+    "El fitoplancton marino"
+   ],
+   "a": 3,
+   "e": "El fitoplancton hace fotosíntesis en la superficie de los océanos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas aves es un ave marina que pasa la mayor parte de su vida volando sobre el océano?",
+   "o": [
+    "El albatros",
+    "El gorrión",
+    "La gallina",
+    "El canario"
+   ],
+   "a": 0,
+   "e": "El albatros viajero tiene la mayor envergadura entre las aves, de más de tres metros.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mamífero acuático de agua dulce de la Amazonía tiene el apodo de «vaca marina»?",
+   "o": [
+    "La nutria europea",
+    "La foca",
+    "El manatí",
+    "El delfín mular"
+   ],
+   "a": 2,
+   "e": "El manatí es herbívoro y de movimientos lentos, y se alimenta de plantas acuáticas.",
+   "l": 2
+  }
+ ]
+}

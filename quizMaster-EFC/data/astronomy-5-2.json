@@ -1,0 +1,485 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué fue el programa Apolo?",
+   "o": [
+    "Una misión a Marte",
+    "El programa estadounidense que llevó astronautas a la Luna",
+    "Un satélite de comunicaciones",
+    "Un laboratorio orbital soviético"
+   ],
+   "a": 1,
+   "e": "Entre 1969 y 1972 seis misiones alunizaron con tripulación.",
+   "l": 5
+  },
+  {
+   "q": "¿De qué astro procede el nombre del día lunes?",
+   "o": [
+    "Marte",
+    "El Sol",
+    "Mercurio",
+    "La Luna"
+   ],
+   "a": 3,
+   "e": "Lunes viene del latín dies Lunae, día de la Luna.",
+   "l": 5
+  },
+  {
+   "q": "¿De qué planeta procede el nombre del día miércoles?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "Venus",
+    "Saturno"
+   ],
+   "a": 0,
+   "e": "Miércoles viene del latín dies Mercurii.",
+   "l": 5
+  },
+  {
+   "q": "¿De qué planeta procede el nombre del día jueves?",
+   "o": [
+    "Marte",
+    "Saturno",
+    "Júpiter",
+    "Urano"
+   ],
+   "a": 2,
+   "e": "Jueves viene del latín dies Iovis, día de Júpiter.",
+   "l": 5
+  },
+  {
+   "q": "¿De qué planeta procede el nombre del día viernes?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "Venus",
+    "Neptuno"
+   ],
+   "a": 2,
+   "e": "Viernes viene del latín dies Veneris, día de Venus.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué fenómeno astronómico ocurre cerca de la noche de San Juan?",
+   "o": [
+    "El equinoccio de otoño",
+    "El solsticio de verano",
+    "Un eclipse de Luna",
+    "El solsticio de invierno"
+   ],
+   "a": 1,
+   "e": "La noche más corta del año en el hemisferio norte se celebra con hogueras.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué dios representaba al Sol en el antiguo Egipto?",
+   "o": [
+    "Anubis",
+    "Osiris",
+    "Isis",
+    "Ra"
+   ],
+   "a": 3,
+   "e": "Ra recorría el cielo cada día en su barca solar.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «De revolutionibus orbium coelestium», que defendía el heliocentrismo?",
+   "o": [
+    "Nicolás Copérnico",
+    "Galileo Galilei",
+    "Tycho Brahe",
+    "Ptolomeo"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1543, el año de la muerte de Copérnico.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué obra de Galileo defendía el sistema copernicano y le costó el juicio de 1633?",
+   "o": [
+    "El Mensajero de los astros",
+    "Cosmos",
+    "Principia Mathematica",
+    "Diálogo sobre los dos máximos sistemas del mundo"
+   ],
+   "a": 3,
+   "e": "La Inquisición lo obligó a retractarse y pasó sus últimos años bajo arresto domiciliario.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el modelo antiguo que situaba la Tierra en el centro del universo?",
+   "o": [
+    "Heliocentrismo",
+    "Big Bang",
+    "Geocentrismo",
+    "Relatividad"
+   ],
+   "a": 2,
+   "e": "Fue el modelo dominante durante unos catorce siglos.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos astronautas viajaban en la nave del Apolo 11?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Seis"
+   ],
+   "a": 1,
+   "e": "Armstrong, Aldrin y Collins formaban la tripulación.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país lanzó el primer satélite artificial?",
+   "o": [
+    "La Unión Soviética",
+    "Estados Unidos",
+    "China",
+    "Francia"
+   ],
+   "a": 0,
+   "e": "El Sputnik 1 se lanzó el 4 de octubre de 1957.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué director rodó la película «2001: una odisea del espacio», estrenada en 1968?",
+   "o": [
+    "Steven Spielberg",
+    "George Lucas",
+    "Stanley Kubrick",
+    "Alfred Hitchcock"
+   ],
+   "a": 2,
+   "e": "La película se estrenó un año antes de que el ser humano pisara la Luna.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué mes de 1969 pisó el ser humano la Luna?",
+   "o": [
+    "Enero",
+    "Octubre",
+    "Diciembre",
+    "Julio"
+   ],
+   "a": 3,
+   "e": "El alunizaje del Apolo 11 fue el 20 de julio de 1969.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué nombre popular recibe la constelación de la Osa Mayor?",
+   "o": [
+    "La Balanza",
+    "El Carro",
+    "El Arco",
+    "La Cruz"
+   ],
+   "a": 1,
+   "e": "Sus siete estrellas principales dibujan la forma de un carro.",
+   "l": 5
+  },
+  {
+   "q": "¿De dónde viene el nombre «Vía Láctea»?",
+   "o": [
+    "Del latín, camino de leche",
+    "Del griego, río de luz",
+    "Del árabe, luz del Sol",
+    "Del latín, mar de estrellas"
+   ],
+   "a": 0,
+   "e": "Los antiguos creían que era leche derramada por la diosa Hera.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el eclipse en el que la Luna deja visible un anillo brillante del Sol?",
+   "o": [
+    "Eclipse anular",
+    "Eclipse total",
+    "Eclipse penumbral",
+    "Eclipse lunar"
+   ],
+   "a": 0,
+   "e": "Ocurre cuando la Luna está algo más lejos y no cubre del todo el disco solar.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió la novela «De la Tierra a la Luna»?",
+   "o": [
+    "H. G. Wells",
+    "Isaac Asimov",
+    "Arthur C. Clarke",
+    "Julio Verne"
+   ],
+   "a": 3,
+   "e": "Julio Verne publicó la novela en 1865, un siglo antes de las misiones Apolo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cometa brillante fue visible a simple vista en 1997?",
+   "o": [
+    "Halley",
+    "Shoemaker-Levy",
+    "Hale-Bopp",
+    "Encke"
+   ],
+   "a": 2,
+   "e": "Hale-Bopp fue uno de los cometas más observados del siglo XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos días tiene febrero en un año bisiesto?",
+   "o": [
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "a": 1,
+   "e": "Los años bisiestos se repiten cada cuatro años, salvo excepciones seculares.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llamó la nave en la que viajó Yuri Gagarin?",
+   "o": [
+    "Soyuz 1",
+    "Sputnik 2",
+    "Mercury 3",
+    "Vostok 1"
+   ],
+   "a": 3,
+   "e": "Vostok significa Oriente en ruso.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llamaba el módulo lunar del Apolo 11?",
+   "o": [
+    "Columbia",
+    "Eagle",
+    "Challenger",
+    "Odyssey"
+   ],
+   "a": 1,
+   "e": "Eagle, el águila, fue el módulo que descendió a la superficie lunar.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llamaba el módulo de mando del Apolo 11?",
+   "o": [
+    "Eagle",
+    "Discovery",
+    "Columbia",
+    "Atlantis"
+   ],
+   "a": 2,
+   "e": "Michael Collins lo pilotó en órbita mientras sus compañeros descendían a la Luna.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué físico británico escribió «Breve historia del tiempo»?",
+   "o": [
+    "Stephen Hawking",
+    "Isaac Newton",
+    "Paul Dirac",
+    "Roger Penrose"
+   ],
+   "a": 0,
+   "e": "El libro divulgó la cosmología y los agujeros negros a millones de lectores.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico formuló la teoría de la relatividad?",
+   "o": [
+    "Niels Bohr",
+    "Max Planck",
+    "Albert Einstein",
+    "Marie Curie"
+   ],
+   "a": 2,
+   "e": "Einstein publicó la relatividad especial en 1905 y la general en 1915.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad británica da nombre al meridiano de referencia o meridiano cero?",
+   "o": [
+    "Oxford",
+    "Greenwich",
+    "Manchester",
+    "Liverpool"
+   ],
+   "a": 1,
+   "e": "Greenwich, en Londres, alberga un célebre observatorio astronómico.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué astro aparece en la bandera de Japón?",
+   "o": [
+    "La Luna",
+    "Una estrella",
+    "Un cometa",
+    "El Sol"
+   ],
+   "a": 3,
+   "e": "Japón es conocido como el País del Sol Naciente.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué gobernante romano introdujo el calendario juliano en el año 45 a. C.?",
+   "o": [
+    "Julio César",
+    "Augusto",
+    "Nerón",
+    "Trajano"
+   ],
+   "a": 0,
+   "e": "Se basaba en un año de 365 días con un día añadido cada cuatro años.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué papa promulgó el calendario gregoriano?",
+   "o": [
+    "Gregorio XIII",
+    "Julio II",
+    "Pío IX",
+    "Juan XXIII"
+   ],
+   "a": 0,
+   "e": "Corrigió el desfase del calendario juliano eliminando diez días en 1582.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama, según la tradición, la estrella que guió a los Reyes Magos?",
+   "o": [
+    "Estrella Polar",
+    "Sirio",
+    "Estrella de Belén",
+    "Aldebarán"
+   ],
+   "a": 2,
+   "e": "Se ha especulado si fue una conjunción planetaria o un cometa.",
+   "l": 5
+  },
+  {
+   "q": "¿De qué astro viene el nombre del elemento químico helio?",
+   "o": [
+    "La Luna",
+    "Marte",
+    "Una estrella lejana",
+    "El Sol"
+   ],
+   "a": 3,
+   "e": "Helio viene del griego helios; se detectó primero en el Sol en 1868.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué elemento químico lleva el nombre de la Luna en griego?",
+   "o": [
+    "Teluro",
+    "Selenio",
+    "Silicio",
+    "Helio"
+   ],
+   "a": 1,
+   "e": "Selenio viene de selene, la Luna.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué elemento químico recibe el nombre del planeta Urano?",
+   "o": [
+    "Uranio",
+    "Neptunio",
+    "Plutonio",
+    "Titanio"
+   ],
+   "a": 0,
+   "e": "Se descubrió pocos años después que el planeta, en 1789.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué misión conjunta de EE. UU. y la URSS acopló dos naves en órbita en 1975?",
+   "o": [
+    "Gemini-Vostok",
+    "Apolo-Soyuz",
+    "Skylab-Mir",
+    "Voyager-Venera"
+   ],
+   "a": 1,
+   "e": "Fue un gesto de distensión en plena Guerra Fría.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué país está el cosmódromo de Baikonur, de donde despegó Gagarin?",
+   "o": [
+    "Rusia",
+    "Ucrania",
+    "Kazajistán",
+    "Mongolia"
+   ],
+   "a": 2,
+   "e": "Baikonur está en territorio kazajo y lo alquila Rusia.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué sonda soviética fotografió por primera vez la cara oculta de la Luna en 1959?",
+   "o": [
+    "Venera 4",
+    "Vostok 1",
+    "Mariner 2",
+    "Luna 3"
+   ],
+   "a": 3,
+   "e": "Luna 3 mostró que la cara oculta tiene muchos más cráteres y menos mares.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el primer ser humano en el espacio?",
+   "o": [
+    "Neil Armstrong",
+    "Alan Shepard",
+    "Valentina Tereshkova",
+    "Yuri Gagarin"
+   ],
+   "a": 3,
+   "e": "Gagarin voló el 12 de abril de 1961 y se convirtió en héroe mundial.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué animal fue el primer ser vivo en orbitar la Tierra, en 1957?",
+   "o": [
+    "Un mono llamado Ham",
+    "Un gato llamado Félicette",
+    "Una perra llamada Laika",
+    "Un conejo llamado Pepe"
+   ],
+   "a": 2,
+   "e": "Laika viajó en el Sputnik 2 y su misión abrió camino a los vuelos tripulados.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué estrella marca la dirección del norte?",
+   "o": [
+    "La Estrella Polar",
+    "Sirio",
+    "Aldebarán",
+    "Betelgeuse"
+   ],
+   "a": 0,
+   "e": "Está casi alineada con el eje de rotación terrestre.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué instrumento inventó Galileo perfeccionando una idea holandesa para mirar el cielo?",
+   "o": [
+    "El microscopio",
+    "El telescopio",
+    "El sextante",
+    "La brújula"
+   ],
+   "a": 1,
+   "e": "En 1609 construyó su primer telescopio y observó la Luna y Júpiter.",
+   "l": 5
+  }
+ ]
+}

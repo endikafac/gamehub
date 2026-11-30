@@ -34,12 +34,12 @@ const QuizMaster = (() => {
     const today = () => new Date().toISOString().slice(0, 10);
 
     /* ── Data (lazy, in parts) ─────────────────────────────── */
-    let index = null;
-    async function getIndex() {
-        if (index) return index;
-        try { const r = await fetch('data/index.json'); index = r.ok ? (await r.json()).parts : {}; }
-        catch (_) { index = {}; }
-        return index;
+    let indexPromise = null;
+    function getIndex() {
+        if (!indexPromise) {
+            indexPromise = fetch('data/index.json').then(r => r.ok ? r.json() : { parts: {} }).then(j => j.parts || {}).catch(() => ({}));
+        }
+        return indexPromise;
     }
     // Loads one part file (e.g. "history-3" or "history-3-2")
     async function loadPart(name) {
@@ -60,13 +60,12 @@ const QuizMaster = (() => {
     // One random part per category+level first; the rest only if more questions are needed.
     async function poolFor(cat, band, need) {
         const idx = await getIndex();
-        const groups = levelsFor(band).map(l => shuffle([...(idx[cat + '-' + l] || [])]));
+        // Own level first (random order of its parts); lower level only if more questions are needed.
+        const seq = levelsFor(band).flatMap(l => shuffle([...(idx[cat + '-' + l] || [])]));
         const pool = [];
-        let round = 0;
-        while (pool.length < need && groups.some(g => g.length > round)) {
-            const names = groups.map(g => g[round]).filter(Boolean);
-            (await Promise.all(names.map(loadPart))).forEach(l => pool.push(...l));
-            round++;
+        for (const name of seq) {
+            if (pool.length >= need) break;
+            pool.push(...await loadPart(name));
         }
         return pool;
     }
