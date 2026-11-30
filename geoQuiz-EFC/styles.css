@@ -15,7 +15,7 @@ body {
 }
 
 /* ── SCREENS ── */
-.gq-screen { display: none; padding: 1rem; max-width: 900px; margin: 0 auto; }
+.gq-screen { display: none; padding: 1rem; max-width: none; margin: 0 auto; }
 .gq-screen.active { display: block; }
 
 /* ── HOME ── */
@@ -133,7 +133,7 @@ body {
 .gq-card .card-info { font-size: 0.8rem; color: var(--text-secondary); margin: 0; line-height: 1.4; }
 
 /* ── QUIZ SETUP ── */
-#gq-quiz-setup { text-align: center; max-width: 600px; margin: 0 auto; padding-top: 1rem; }
+#gq-quiz-setup { text-align: center; max-width: none; margin: 0 auto; padding-top: 1rem; }
 #gq-quiz-setup h2 { margin-bottom: 0.3rem; }
 #gq-quiz-setup p { color: var(--text-secondary); margin-bottom: 1.5rem; }
 
@@ -181,7 +181,7 @@ body {
 }
 
 /* ── QUIZ GAME ── */
-#gq-quiz { max-width: 680px; margin: 0 auto; }
+#gq-quiz { max-width: none; margin: 0 auto; }
 
 .gq-quiz-topbar {
     display: flex;
@@ -251,7 +251,7 @@ body {
 .gq-feedback.bad  { color: var(--gq-wrong);   font-weight: 700; }
 
 /* ── RESULTS ── */
-#gq-results { text-align: center; max-width: 600px; margin: 0 auto; padding-top: 1.5rem; }
+#gq-results { text-align: center; max-width: none; margin: 0 auto; padding-top: 1.5rem; }
 #gq-results h2 { font-size: 1.8rem; margin-bottom: 0.5rem; }
 
 .gq-score-circle {

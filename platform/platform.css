@@ -15,18 +15,18 @@
     --hub-success:       #10b981;
     --hub-danger:        #ef4444;
 
-    /* Dark theme (default) */
-    --bg-page:       #0f172a;
-    --bg-surface:    #1e293b;
-    --bg-raised:     #334155;
-    --bg-overlay:    rgba(0, 0, 0, 0.7);
-    --text-primary:  #f8fafc;
-    --text-secondary:#a8b8cc;
+    /* Light theme (default): soft tinted page, white cards */
+    --bg-page:       #eef2f9;
+    --bg-surface:    #ffffff;
+    --bg-raised:     #e4eaf7;
+    --bg-overlay:    rgba(15, 23, 42, 0.55);
+    --text-primary:  #1e293b;
+    --text-secondary:#475569;
     --text-muted:    #64748b;
-    --border-color:  #334155;
-    --shadow-sm:     0 2px 4px rgba(0,0,0,.3);
-    --shadow-md:     0 4px 12px rgba(0,0,0,.4);
-    --shadow-lg:     0 8px 24px rgba(0,0,0,.5);
+    --border-color:  #d5ddec;
+    --shadow-sm:     0 2px 4px rgba(15,23,42,.08);
+    --shadow-md:     0 4px 12px rgba(15,23,42,.12);
+    --shadow-lg:     0 8px 24px rgba(15,23,42,.16);
 
     /* Typography */
     --font-display: 'Orbitron', 'Segoe UI', sans-serif;
@@ -47,18 +47,19 @@
     --header-height: 56px;
 }
 
-/* Light theme override */
-[data-theme="light"] {
-    --bg-page:       #f8fafc;
-    --bg-surface:    #ffffff;
-    --bg-raised:     #f1f5f9;
-    --text-primary:  #1e293b;
-    --text-secondary:#475569;
-    --text-muted:    #64748b;
-    --border-color:  #e2e8f0;
-    --shadow-sm:     0 2px 4px rgba(0,0,0,.08);
-    --shadow-md:     0 4px 12px rgba(0,0,0,.12);
-    --shadow-lg:     0 8px 24px rgba(0,0,0,.16);
+/* Dark theme (opt-in via the header toggle) */
+[data-theme="dark"] {
+    --bg-page:       #0f172a;
+    --bg-surface:    #1e293b;
+    --bg-raised:     #334155;
+    --bg-overlay:    rgba(0, 0, 0, 0.7);
+    --text-primary:  #f8fafc;
+    --text-secondary:#a8b8cc;
+    --text-muted:    #94a3b8;
+    --border-color:  #334155;
+    --shadow-sm:     0 2px 4px rgba(0,0,0,.3);
+    --shadow-md:     0 4px 12px rgba(0,0,0,.4);
+    --shadow-lg:     0 8px 24px rgba(0,0,0,.5);
 }
 
 /* High-contrast override (WCAG AAA) */
@@ -580,3 +581,8 @@ a.platform-dropdown-item:hover { background: var(--bg-raised); }
         transform: scale(0.97);
     }
 }
+
+/* ── Common game layout: every game uses the full width, same rhythm ── */
+:root { --page-pad: clamp(12px, 3vw, 32px); }
+main, .game-page { width: 100%; }
+button, [role="button"], select, input[type="checkbox"] + label { min-height: 44px; }

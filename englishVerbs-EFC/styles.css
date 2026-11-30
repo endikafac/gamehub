@@ -29,7 +29,7 @@ body {
 }
 
 .ev-page {
-    max-width: 680px;
+    max-width: none;
     margin: 0 auto;
     padding: 0.5rem 0 3rem;
 }

@@ -1897,10 +1897,8 @@ function loadSettings() {
     const savedTheme = localStorage.getItem('games_hub_theme') || localStorage.getItem('mathmaster_theme');
     if (savedTheme) {
         setTheme(savedTheme);
-    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-        setTheme('light');
     } else {
-        setTheme('dark');
+        setTheme('light');
     }
 
     // Alto contraste
@@ -1947,7 +1945,7 @@ function closeSettings() {
 }
 
 function toggleTheme() {
-    const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+    const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
     const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
     setTheme(newTheme);
 }

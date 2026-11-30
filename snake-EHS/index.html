@@ -13,7 +13,7 @@
     <link rel="apple-touch-icon" href="../icons/icon-192.png">
     <title>Snake — Games Hub</title>
 
-    <script>if (self !== top) document.documentElement.classList.add('hub-embedded');</script>
+    <script>if (self !== top) document.documentElement.classList.add('hub-embedded');try{document.documentElement.setAttribute('data-theme',localStorage.getItem('games_hub_theme')||'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
     <link rel="stylesheet" href="../platform/platform.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +29,7 @@
     <script src="../platform/platform-header.js"></script>
 
     <style>
-        body { background: #0a0a0f; color: #e2e8f0; }
+        body { background: var(--bg-page); color: var(--text-primary); }
 
         #game-wrap {
             display: flex;
@@ -46,10 +46,10 @@
             font-family: 'Orbitron', monospace;
         }
         .score-item { display: flex; flex-direction: column; align-items: center; gap: 2px; }
-        .score-lbl { font-size: 0.65rem; color: #94a3b8; text-transform: uppercase; letter-spacing: .08em; }
-        .score-val { font-size: 2rem; font-weight: 700; color: #f8fafc; line-height: 1; }
-        #sv-score { color: #a78bfa; }
-        #sv-best  { color: #34d399; }
+        .score-lbl { font-size: 0.65rem; color: #475569; text-transform: uppercase; letter-spacing: .08em; }
+        .score-val { font-size: 2rem; font-weight: 700; color: #1e293b; line-height: 1; }
+        #sv-score { color: #6d28d9; }
+        #sv-best  { color: #047857; }
 
         #canvas-box {
             position: relative;
@@ -101,7 +101,7 @@
         #ov-gameover .btn-secondary { color: #475569; border-color: #cbd5e1; }
         #ov-gameover .btn-secondary:hover { background: #f1f5f9; }
 
-        #hint { font-size: .72rem; color: #64748b; font-family: 'Roboto', sans-serif; }
+        #hint { font-size: .8rem; color: #475569; font-family: 'Roboto', sans-serif; }
 
         /* touch controls — cross layout */
         #touch-pad { display: none; }
@@ -116,8 +116,8 @@
             justify-content: center;
             margin-top: 8px;
         }
-        .tch { background: #1e293b; border: 2px solid #334155; border-radius: 14px;
-               font-size: 1.8rem; color: #e2e8f0; cursor: pointer;
+        .tch { background: #ffffff; border: 2px solid #94a3b8; border-radius: 14px;
+               font-size: 1.8rem; color: #1e293b; cursor: pointer;
                display: flex; align-items: center; justify-content: center;
                touch-action: manipulation; user-select: none; -webkit-user-select: none;
                transition: background 0.1s, transform 0.1s; }
@@ -144,7 +144,7 @@
         </div>
     </div>
 
-    <div id="bg-selector" style="display:flex;gap:8px;align-items:center;font-size:0.75rem;color:#94a3b8;">
+    <div id="bg-selector" style="display:flex;gap:8px;align-items:center;font-size:0.8rem;color:#475569;">
         <span>Fondo:</span>
         <button class="bg-opt active" data-bg="dark" title="Oscuro" style="width:44px;height:44px;border-radius:50%;background:transparent;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;">
             <span style="width:22px;height:22px;border-radius:50%;background:#0d1f0d;border:2px solid #334155;display:block;" class="bg-opt-dot"></span>
