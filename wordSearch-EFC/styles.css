@@ -7,7 +7,7 @@
 
 /* ── Page wrapper ─────────────────────────────────────────── */
 .ws-page {
-    max-width: 960px;
+    max-width: none;
     margin: 0 auto;
     padding: 80px 16px 40px;
 }

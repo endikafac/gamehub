@@ -1,0 +1,485 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué nos da el Sol cada día?",
+   "o": [
+    "Frío y nieve",
+    "Lluvia y truenos",
+    "Música y sonidos",
+    "Luz y calor"
+   ],
+   "a": 3,
+   "e": "El Sol ilumina y calienta la Tierra, y gracias a él hay vida en nuestro planeta.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos soles hay en nuestro sistema solar?",
+   "o": [
+    "Dos",
+    "Uno",
+    "Tres",
+    "Diez"
+   ],
+   "a": 1,
+   "e": "Solo hay un Sol, la estrella alrededor de la cual giran la Tierra y los demás planetas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la ropa especial que usa un astronauta en el espacio?",
+   "o": [
+    "Traje espacial",
+    "Pijama de lunares",
+    "Bañador",
+    "Abrigo de lana"
+   ],
+   "a": 0,
+   "e": "El traje espacial protege al astronauta del frío, del calor y le da aire para respirar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es más grande: la Luna o la Tierra?",
+   "o": [
+    "La Luna",
+    "Son iguales",
+    "La Tierra",
+    "Depende del día"
+   ],
+   "a": 2,
+   "e": "La Tierra es unas cuatro veces más ancha que la Luna.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay casi siempre entre un planeta y otro en el espacio?",
+   "o": [
+    "Agua",
+    "Aire como en la Tierra",
+    "Nubes de algodón",
+    "Vacío, casi nada"
+   ],
+   "a": 3,
+   "e": "El espacio está casi vacío, por eso los astronautas necesitan llevar su propio aire.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué puntitos brillantes vemos en el cielo oscuro de la noche?",
+   "o": [
+    "Estrellas",
+    "Gotas de agua",
+    "Luciérnagas gigantes",
+    "Monedas"
+   ],
+   "a": 0,
+   "e": "Las estrellas son enormes bolas de gas que brillan y están muy lejos de nosotros.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es más grande: el Sol o la Tierra?",
+   "o": [
+    "La Tierra",
+    "Son iguales",
+    "El Sol",
+    "La Luna"
+   ],
+   "a": 2,
+   "e": "El Sol es tan grande que dentro de él cabrían más de un millón de Tierras.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se ponen los astronautas en la cabeza para salir al espacio?",
+   "o": [
+    "Un sombrero de paja",
+    "Un casco",
+    "Una gorra",
+    "Una corona"
+   ],
+   "a": 1,
+   "e": "El casco les protege y les permite respirar y hablar con sus compañeros.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo está el lado de la Tierra que no mira al Sol?",
+   "o": [
+    "Más caliente",
+    "Lleno de arcoíris",
+    "Sin gravedad",
+    "Oscuro, es de noche"
+   ],
+   "a": 3,
+   "e": "Cuando una parte de la Tierra no recibe luz del Sol, allí es de noche.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es más grande: una estrella como el Sol o un cohete?",
+   "o": [
+    "La estrella",
+    "El cohete",
+    "Son iguales",
+    "Un avión grande"
+   ],
+   "a": 0,
+   "e": "Aunque se ven pequeñas, las estrellas son gigantescas y están muy lejos.",
+   "l": 0
+  },
+  {
+   "q": "Si miras el cielo de día sin nubes, ¿de qué color lo ves?",
+   "o": [
+    "Verde",
+    "Azul",
+    "Rosa",
+    "Negro"
+   ],
+   "a": 1,
+   "e": "La luz del Sol se dispersa en la atmósfera y por eso vemos el cielo azul.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el momento en que el Sol se asoma por la mañana?",
+   "o": [
+    "Atardecer",
+    "Medianoche",
+    "Amanecer",
+    "Anochecer"
+   ],
+   "a": 2,
+   "e": "El amanecer es cuando sale el Sol y empieza un nuevo día.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sale por debajo de un cohete cuando despega?",
+   "o": [
+    "Fuego y humo",
+    "Agua fría",
+    "Flores",
+    "Hojas"
+   ],
+   "a": 0,
+   "e": "Los motores del cohete lanzan gases muy calientes que lo empujan hacia arriba.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la bola que representa la Tierra con sus mares y continentes?",
+   "o": [
+    "Balón",
+    "Pelota de tenis",
+    "Globo terráqueo",
+    "Peonza"
+   ],
+   "a": 2,
+   "e": "El globo terráqueo es una maqueta de nuestro planeta.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas estaciones tiene el año?",
+   "o": [
+    "Dos",
+    "Seis",
+    "Tres",
+    "Cuatro"
+   ],
+   "a": 3,
+   "e": "Primavera, verano, otoño e invierno son las cuatro estaciones.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué estación viene después del invierno?",
+   "o": [
+    "Verano",
+    "Primavera",
+    "Otoño",
+    "Otro invierno"
+   ],
+   "a": 1,
+   "e": "El orden es primavera, verano, otoño e invierno, y vuelta a empezar.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué estación del año suele hacer más calor?",
+   "o": [
+    "Verano",
+    "Invierno",
+    "Otoño",
+    "Primavera"
+   ],
+   "a": 0,
+   "e": "En verano los rayos del Sol llegan más directos y los días son más largos.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué estación caen las hojas de muchos árboles?",
+   "o": [
+    "Verano",
+    "Primavera",
+    "Otoño",
+    "Siempre"
+   ],
+   "a": 2,
+   "e": "Muchos árboles pierden sus hojas en otoño, cuando bajan las temperaturas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué necesitan llevar los astronautas para poder respirar en el espacio?",
+   "o": [
+    "Arena",
+    "Oxígeno",
+    "Nieve",
+    "Humo"
+   ],
+   "a": 1,
+   "e": "En el espacio no hay aire, así que los astronautas llevan oxígeno en sus trajes y naves.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué ocurre si sueltas una pelota en la Tierra?",
+   "o": [
+    "Sube al cielo",
+    "Se queda flotando",
+    "Desaparece",
+    "Cae al suelo"
+   ],
+   "a": 3,
+   "e": "La Tierra atrae a todos los objetos hacia el suelo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la fuerza que nos mantiene pegados al suelo?",
+   "o": [
+    "Magia",
+    "Viento",
+    "Eco",
+    "Gravedad"
+   ],
+   "a": 3,
+   "e": "La gravedad atrae los objetos hacia la Tierra y hace que no salgamos flotando.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el gran grupo de estrellas donde vive nuestro Sol?",
+   "o": [
+    "Arcoíris",
+    "Vía Láctea",
+    "Océano",
+    "Desierto"
+   ],
+   "a": 1,
+   "e": "La Vía Láctea es una galaxia con cientos de miles de millones de estrellas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué les pasa a los astronautas dentro de una nave en el espacio?",
+   "o": [
+    "Flotan",
+    "Corren más rápido",
+    "Se hacen pequeños",
+    "Se vuelven invisibles"
+   ],
+   "a": 0,
+   "e": "Dentro de la nave en órbita no sienten su peso y flotan.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es más pequeño: la Tierra o Júpiter?",
+   "o": [
+    "Júpiter",
+    "Son iguales",
+    "La Tierra",
+    "Ninguno"
+   ],
+   "a": 2,
+   "e": "Júpiter es tan grande que cabrían más de mil Tierras dentro de él.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué miraban los marineros antiguos de noche para saber hacia dónde ir?",
+   "o": [
+    "Las nubes",
+    "Las estrellas",
+    "Los peces",
+    "Las olas"
+   ],
+   "a": 1,
+   "e": "Antes de las brújulas y los mapas modernos, las estrellas servían de guía.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué astro tapa al Sol durante un eclipse de Sol?",
+   "o": [
+    "Júpiter",
+    "Una estrella",
+    "La Luna",
+    "Una nube de la Tierra"
+   ],
+   "a": 2,
+   "e": "En un eclipse de Sol la Luna se coloca justo delante del Sol y lo tapa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué viaja por el espacio y tiene una cola brillante?",
+   "o": [
+    "Un avión",
+    "Una pelota",
+    "Un pez",
+    "Un cometa"
+   ],
+   "a": 3,
+   "e": "Los cometas son bolas de hielo y polvo que dejan una cola luminosa cuando se acercan al Sol.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es más grande: el Sol o la Luna?",
+   "o": [
+    "El Sol",
+    "La Luna",
+    "Son iguales",
+    "Una estrella fugaz"
+   ],
+   "a": 0,
+   "e": "El Sol es mucho más grande, pero está tan lejos que lo vemos casi del mismo tamaño que la Luna.",
+   "l": 0
+  },
+  {
+   "q": "¿Para qué sirve un planetario?",
+   "o": [
+    "Para comprar planetas",
+    "Para nadar",
+    "Para ver el cielo y las estrellas en una cúpula",
+    "Para cocinar"
+   ],
+   "a": 2,
+   "e": "En un planetario se proyectan las estrellas y los planetas sobre una gran cúpula.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué le puede pasar a tus ojos si miras directamente al Sol?",
+   "o": [
+    "Se vuelven azules",
+    "Ven mejor",
+    "Nada",
+    "Se pueden dañar"
+   ],
+   "a": 3,
+   "e": "Mirar al Sol sin protección puede dañar los ojos de forma grave.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay que usar para mirar un eclipse de Sol sin peligro?",
+   "o": [
+    "Gafas de sol normales",
+    "Gafas especiales para eclipses",
+    "Gafas de piscina",
+    "Una radiografía vieja doblada"
+   ],
+   "a": 1,
+   "e": "Solo las gafas homologadas para eclipses filtran la luz del Sol lo suficiente.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas veces sale el Sol cada día?",
+   "o": [
+    "Una",
+    "Dos",
+    "Tres",
+    "Ninguna"
+   ],
+   "a": 0,
+   "e": "El Sol sale una vez al día y se pone una vez al día.",
+   "l": 0
+  },
+  {
+   "q": "¿Por qué lado del cielo sale el Sol?",
+   "o": [
+    "Por el este",
+    "Por el oeste",
+    "Por el norte",
+    "Por el sur"
+   ],
+   "a": 0,
+   "e": "La Tierra gira hacia el este, por eso el Sol parece salir por ese lado.",
+   "l": 0
+  },
+  {
+   "q": "¿Por qué lado del cielo se pone el Sol?",
+   "o": [
+    "Por el este",
+    "Por el norte",
+    "Por el oeste",
+    "Por el sur"
+   ],
+   "a": 2,
+   "e": "El Sol se esconde por el oeste, justo al lado contrario de donde sale.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde está el Sol en el cielo a mediodía?",
+   "o": [
+    "Muy bajo",
+    "Debajo de la Tierra",
+    "En ninguna parte",
+    "Muy alto"
+   ],
+   "a": 3,
+   "e": "Al mediodía el Sol alcanza su punto más alto del día.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuándo es más oscura la noche?",
+   "o": [
+    "A mediodía",
+    "A medianoche",
+    "Al amanecer",
+    "A media mañana"
+   ],
+   "a": 1,
+   "e": "La medianoche es el punto medio de la noche, cuando más lejos está el Sol.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama un astronauta ruso?",
+   "o": [
+    "Marinero",
+    "Cosmonauta",
+    "Piloto de coches",
+    "Buzo"
+   ],
+   "a": 1,
+   "e": "Cosmonauta es la palabra rusa para astronauta.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacen los astronautas para comer en el espacio?",
+   "o": [
+    "Cocinan en una gran olla",
+    "Pescan",
+    "Comen comida en bolsas o envases especiales",
+    "Cortan fruta con cuchillo"
+   ],
+   "a": 2,
+   "e": "En ingravidez la comida podría flotar, por eso se envasa de forma especial.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué forma tienen casi todos los planetas?",
+   "o": [
+    "Cuadrada",
+    "Triangular",
+    "De estrella",
+    "De bola"
+   ],
+   "a": 3,
+   "e": "Los planetas son esferas casi perfectas, redondeadas por su propia gravedad.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estos astros es un planeta?",
+   "o": [
+    "Marte",
+    "Sirio",
+    "La Luna",
+    "Un cometa"
+   ],
+   "a": 0,
+   "e": "Marte es un planeta; Sirio es una estrella y la Luna es un satélite.",
+   "l": 0
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué número decimal representa el hexadecimal FF?",
+   "o": [
+    "256",
+    "255",
+    "15",
+    "16"
+   ],
+   "a": 1,
+   "e": "FF vale 15 × 16 + 15 = 255, el valor máximo de un byte.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántos bits tiene una dirección IPv4?",
+   "o": [
+    "32",
+    "64",
+    "128",
+    "16"
+   ],
+   "a": 0,
+   "e": "Las direcciones IPv4 tienen 32 bits; IPv6 amplía el espacio a 128 bits.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántos bits tiene una dirección IPv6?",
+   "o": [
+    "32",
+    "64",
+    "128",
+    "256"
+   ],
+   "a": 2,
+   "e": "IPv6 permite un número casi inagotable de direcciones.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué puerto usa por defecto el protocolo HTTPS?",
+   "o": [
+    "80",
+    "21",
+    "25",
+    "443"
+   ],
+   "a": 3,
+   "e": "El 80 es de HTTP, el 21 de FTP y el 25 de correo SMTP.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué lenguaje de programación se ejecuta de forma nativa en los navegadores web?",
+   "o": [
+    "Java",
+    "JavaScript",
+    "C#",
+    "Fortran"
+   ],
+   "a": 1,
+   "e": "JavaScript dota de interactividad a las páginas y es la base de muchas aplicaciones web.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa API en desarrollo de software?",
+   "o": [
+    "Aplicación de Programación Interna",
+    "Algoritmo de Procesamiento Integrado",
+    "Interfaz de programación de aplicaciones",
+    "Acceso Público de Internet"
+   ],
+   "a": 2,
+   "e": "Una API define cómo se comunican dos programas entre sí.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién creó el lenguaje de programación Python?",
+   "o": [
+    "James Gosling",
+    "Bjarne Stroustrup",
+    "Brendan Eich",
+    "Guido van Rossum"
+   ],
+   "a": 3,
+   "e": "Guido van Rossum lo lanzó en 1991 y lo nombró por el grupo humorístico Monty Python.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién diseñó el lenguaje Java en Sun Microsystems?",
+   "o": [
+    "James Gosling",
+    "Dennis Ritchie",
+    "Guido van Rossum",
+    "Larry Wall"
+   ],
+   "a": 0,
+   "e": "Java nació en los años noventa con la idea de escribir una vez y ejecutar en cualquier sitio.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una función recursiva?",
+   "o": [
+    "Una función que no devuelve nada",
+    "Una función que solo se ejecuta una vez",
+    "Una función que se llama a sí misma",
+    "Una función sin parámetros"
+   ],
+   "a": 2,
+   "e": "Necesita un caso base para detenerse.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué principio sigue una cola (queue) en estructuras de datos?",
+   "o": [
+    "LIFO: el último en entrar sale primero",
+    "FIFO: el primero en entrar es el primero en salir",
+    "Orden aleatorio",
+    "Orden alfabético siempre"
+   ],
+   "a": 1,
+   "e": "Es como la cola del supermercado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significan las siglas IoT?",
+   "o": [
+    "Intercambio de objetos y texto",
+    "Interfaz de operaciones técnicas",
+    "Instrucciones de transmisión",
+    "Internet de las cosas"
+   ],
+   "a": 3,
+   "e": "IoT conecta objetos cotidianos, como termostatos o bombillas, a la red.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el aprendizaje automático (machine learning)?",
+   "o": [
+    "Sistemas que mejoran a partir de datos sin programar cada regla",
+    "Un tipo de robot industrial",
+    "Un lenguaje de programación",
+    "Una red social"
+   ],
+   "a": 0,
+   "e": "Los modelos aprenden patrones a partir de ejemplos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué identifica una dirección MAC?",
+   "o": [
+    "La tarjeta de red de un dispositivo",
+    "El país de un usuario",
+    "La contraseña del wifi",
+    "El sistema operativo"
+   ],
+   "a": 0,
+   "e": "Es un identificador físico de 48 bits asignado por el fabricante.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el cifrado César?",
+   "o": [
+    "Un cifrado cuántico",
+    "Un cifrado de clave pública",
+    "Un antivirus",
+    "Un cifrado que desplaza las letras un número fijo de posiciones"
+   ],
+   "a": 3,
+   "e": "Se atribuye a Julio César, que lo usaba para sus mensajes militares.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un troyano en informática?",
+   "o": [
+    "Un programa antivirus",
+    "Un tipo de red",
+    "Un programa malicioso que se disfraza de software legítimo",
+    "Un lenguaje"
+   ],
+   "a": 2,
+   "e": "Su nombre alude al caballo de Troya de la mitología.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la ingeniería social en seguridad informática?",
+   "o": [
+    "Diseñar redes sociales",
+    "Manipular a las personas para obtener información o acceso",
+    "Programar chips",
+    "Un tipo de cifrado"
+   ],
+   "a": 1,
+   "e": "El phishing es un ejemplo habitual de ingeniería social.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ventaja ofrece un gestor de contraseñas?",
+   "o": [
+    "Hace el internet más rápido",
+    "Borra los virus",
+    "Permite usar contraseñas largas y distintas sin memorizarlas",
+    "Evita todos los ataques"
+   ],
+   "a": 2,
+   "e": "Almacena las claves cifradas y las rellena automáticamente.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué país estaba Bletchley Park, donde Alan Turing y su equipo descifraron la máquina Enigma?",
+   "o": [
+    "Alemania",
+    "Estados Unidos",
+    "Francia",
+    "Reino Unido"
+   ],
+   "a": 3,
+   "e": "El trabajo de Bletchley Park aceleró el fin de la Segunda Guerra Mundial.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el núcleo (kernel) de un sistema operativo?",
+   "o": [
+    "El componente central que gestiona los recursos del hardware",
+    "Un tipo de virus",
+    "Un navegador",
+    "Una carpeta"
+   ],
+   "a": 0,
+   "e": "El kernel comunica los programas con el procesador, la memoria y los dispositivos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significan los colores RGB en una pantalla?",
+   "o": [
+    "Rojo, gris y blanco",
+    "Rojo, verde y azul",
+    "Rosa, gris y beis",
+    "Rojo, grande y brillante"
+   ],
+   "a": 1,
+   "e": "Mezclando luz roja, verde y azul se obtienen todos los colores de la pantalla.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un protocolo de red?",
+   "o": [
+    "Un cable",
+    "Un tipo de ordenador",
+    "Una dirección",
+    "Un conjunto de reglas para comunicarse entre dispositivos"
+   ],
+   "a": 3,
+   "e": "TCP/IP y HTTP son ejemplos de protocolos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la memoria caché?",
+   "o": [
+    "Una memoria que no se borra jamás",
+    "Un tipo de disco duro",
+    "Una memoria muy rápida que guarda datos usados con frecuencia",
+    "Una tarjeta SIM"
+   ],
+   "a": 2,
+   "e": "Reduce el tiempo que el procesador espera por los datos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un array o arreglo en programación?",
+   "o": [
+    "Una colección de elementos accesibles por índice",
+    "Una función matemática",
+    "Un error",
+    "Un tipo de red"
+   ],
+   "a": 0,
+   "e": "Un array guarda valores en posiciones numeradas, normalmente desde 0.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué paradigma de programación organiza el código en objetos con datos y métodos?",
+   "o": [
+    "Programación en ensamblador",
+    "Programación orientada a objetos",
+    "Programación lógica pura",
+    "Programación funcional pura"
+   ],
+   "a": 1,
+   "e": "Java y C# son lenguajes orientados a objetos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué empresa lanzó el primer iPhone en 2007?",
+   "o": [
+    "Nokia",
+    "Samsung",
+    "Apple",
+    "Microsoft"
+   ],
+   "a": 2,
+   "e": "El primer iPhone popularizó los móviles con pantalla táctil capacitiva.",
+   "l": 3
+  },
+  {
+   "q": "¿Quiénes fundaron Google en 1998?",
+   "o": [
+    "Bill Gates y Paul Allen",
+    "Steve Jobs y Steve Wozniak",
+    "Mark Zuckerberg y Eduardo Saverin",
+    "Larry Page y Sergey Brin"
+   ],
+   "a": 3,
+   "e": "Se conocieron como estudiantes de doctorado en la Universidad de Stanford.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estándar define el funcionamiento del wifi?",
+   "o": [
+    "IEEE 802.3",
+    "IEEE 802.11",
+    "RFC 791",
+    "ISO 9001"
+   ],
+   "a": 1,
+   "e": "El 802.3 es para Ethernet cableado y el 802.11 para redes inalámbricas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la computación en la nube a nivel de infraestructura?",
+   "o": [
+    "Alquilar recursos informáticos remotos bajo demanda",
+    "Instalar un servidor propio sin red",
+    "Reparar ordenadores",
+    "Almacenar solo en USB"
+   ],
+   "a": 0,
+   "e": "Se paga por lo que se usa y se puede escalar fácilmente.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un sistema de gestión de bases de datos (SGBD)?",
+   "o": [
+    "Un software para crear, consultar y administrar bases de datos",
+    "Un virus",
+    "Un navegador",
+    "Un cable de red"
+   ],
+   "a": 0,
+   "e": "MySQL, PostgreSQL y Oracle son ejemplos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa que un lenguaje sea interpretado?",
+   "o": [
+    "Que no tiene sintaxis",
+    "Que se ejecuta línea a línea sin compilación previa completa",
+    "Que solo funciona sin internet",
+    "Que es más antiguo que el ensamblador"
+   ],
+   "a": 1,
+   "e": "Python y JavaScript suelen ser interpretados.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué hace el comando «ping» en una red?",
+   "o": [
+    "Borra la caché",
+    "Cifra los datos",
+    "Reinicia el router",
+    "Comprueba si un equipo responde y mide el tiempo de respuesta"
+   ],
+   "a": 3,
+   "e": "Envía paquetes ICMP y mide la latencia.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tecnología se usa en los pagos sin contacto con el móvil o la tarjeta?",
+   "o": [
+    "VPN",
+    "HDMI",
+    "NFC",
+    "SSD"
+   ],
+   "a": 2,
+   "e": "La comunicación de campo cercano funciona a unos pocos centímetros.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un bit?",
+   "o": [
+    "Un conjunto de ocho bytes",
+    "La unidad mínima de información, con valor 0 o 1",
+    "Un tipo de memoria",
+    "Un lenguaje"
+   ],
+   "a": 1,
+   "e": "Del inglés binary digit, es la base de todo el procesamiento digital.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «open data»?",
+   "o": [
+    "Datos públicos que cualquiera puede usar y reutilizar",
+    "Datos secretos",
+    "Datos de pago",
+    "Datos cifrados con contraseña"
+   ],
+   "a": 0,
+   "e": "Los portales de datos abiertos publican información de administraciones públicas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué función tiene un servidor DNS secundario?",
+   "o": [
+    "Cifrar el correo",
+    "Acelerar los videojuegos",
+    "Cargar las baterías",
+    "Respaldar al primario si falla"
+   ],
+   "a": 3,
+   "e": "La redundancia mantiene la resolución de nombres si falla el servidor principal.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un sistema operativo de código abierto como Linux?",
+   "o": [
+    "Uno sin licencia",
+    "Uno solo para móviles",
+    "Uno cuyo código fuente puede estudiarse y modificarse",
+    "Uno que no se actualiza"
+   ],
+   "a": 2,
+   "e": "Su código está disponible bajo licencias que permiten modificarlo y redistribuirlo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estructura de datos permite acceder a un valor mediante una clave, como un diccionario?",
+   "o": [
+    "Mapa o tabla hash",
+    "Pila",
+    "Cola",
+    "Árbol binario de búsqueda sin claves"
+   ],
+   "a": 0,
+   "e": "Muchas veces el acceso por clave es casi instantáneo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un firewall de aplicaciones web (WAF)?",
+   "o": [
+    "Un navegador",
+    "Un lenguaje",
+    "Un filtro que protege aplicaciones web de ataques",
+    "Una base de datos"
+   ],
+   "a": 2,
+   "e": "Filtra peticiones HTTP maliciosas, como inyecciones o XSS.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué mide la frecuencia del reloj de un procesador, en hercios?",
+   "o": [
+    "Cuánta memoria tiene",
+    "Cuántos ciclos por segundo realiza",
+    "La resolución",
+    "El tamaño del disco"
+   ],
+   "a": 1,
+   "e": "Un procesador de 3 GHz realiza unos tres mil millones de ciclos por segundo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué diferencia hay entre una copia incremental y una completa?",
+   "o": [
+    "La completa no guarda nada",
+    "La incremental guarda todo siempre",
+    "Ninguna",
+    "La incremental solo guarda lo que cambió desde la última copia"
+   ],
+   "a": 3,
+   "e": "Ahorra espacio y tiempo, aunque la restauración puede requerir varias copias.",
+   "l": 3
+  }
+ ]
+}

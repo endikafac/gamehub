@@ -1,0 +1,725 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿En qué año pisó el ser humano la Luna por primera vez?",
+   "o": [
+    "1957",
+    "1975",
+    "1969",
+    "1961"
+   ],
+   "a": 2,
+   "e": "El 20 de julio de 1969 el Apolo 11 alunizó y Neil Armstrong dio el primer paso.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué frase pronunció Neil Armstrong al pisar la Luna?",
+   "o": [
+    "Houston, tenemos un problema",
+    "Un pequeño paso para el hombre, un gran salto para la humanidad",
+    "Lo hemos conseguido",
+    "Aquí estoy"
+   ],
+   "a": 1,
+   "e": "La dijo al descender del módulo lunar Eagle ante cientos de millones de espectadores.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cosmonauta fue el primero en salir al espacio exterior?",
+   "o": [
+    "Yuri Gagarin",
+    "Alexéi Leónov",
+    "Valentina Tereshkova",
+    "Ed White"
+   ],
+   "a": 1,
+   "e": "Salió de su nave el 18 de marzo de 1965.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué es el ocaso?",
+   "o": [
+    "El amanecer",
+    "El momento en que el Sol se pone",
+    "El mediodía",
+    "Un eclipse"
+   ],
+   "a": 1,
+   "e": "La palabra ocaso significa puesta del Sol, y también declive.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué es el cenit en astronomía?",
+   "o": [
+    "El horizonte",
+    "El punto del cielo situado sobre nuestra cabeza",
+    "El polo",
+    "El centro de la Tierra"
+   ],
+   "a": 1,
+   "e": "Viene del árabe samt ar-ra's, «camino de la cabeza».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué novela de Julio Verne narra un viaje a la Luna en un proyectil?",
+   "o": [
+    "Veinte mil leguas de viaje submarino",
+    "La vuelta al mundo en ochenta días",
+    "De la Tierra a la Luna",
+    "Miguel Strogoff"
+   ],
+   "a": 2,
+   "e": "Escrita en 1865, imaginó el lanzamiento de una cápsula tripulada desde Florida.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué director rodó «2001: Una odisea del espacio» en 1968?",
+   "o": [
+    "Steven Spielberg",
+    "George Lucas",
+    "Ridley Scott",
+    "Stanley Kubrick"
+   ],
+   "a": 3,
+   "e": "La película anticipó la inteligencia artificial y los viajes espaciales.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue la primera mujer en el espacio?",
+   "o": [
+    "Sally Ride",
+    "Valentina Tereshkova",
+    "Svetlana Savitskaya",
+    "Eileen Collins"
+   ],
+   "a": 1,
+   "e": "Su vuelo en 1963 duró casi tres días.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hito logró el satélite Telstar en 1962?",
+   "o": [
+    "El primer alunizaje",
+    "La foto de la Tierra",
+    "La llegada a Marte",
+    "La primera retransmisión de televisión por satélite"
+   ],
+   "a": 3,
+   "e": "Permitió ver imágenes de televisión entre Estados Unidos y Europa en directo.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué año se lanzó el primer satélite artificial?",
+   "o": [
+    "1930",
+    "1970",
+    "1957",
+    "1990"
+   ],
+   "a": 2,
+   "e": "El Sputnik 1 despegó el 4 de octubre de 1957.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué astronauta se quedó en órbita mientras Armstrong y Aldrin pisaban la Luna?",
+   "o": [
+    "Buzz Aldrin",
+    "Alan Shepard",
+    "John Glenn",
+    "Michael Collins"
+   ],
+   "a": 3,
+   "e": "Collins pilotó el módulo de mando Columbia.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planeta se llama popularmente «lucero del alba»?",
+   "o": [
+    "Marte",
+    "Venus",
+    "Mercurio",
+    "Saturno"
+   ],
+   "a": 1,
+   "e": "Venus es muy brillante antes del amanecer o tras el ocaso.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué constelación es conocida popularmente como el Carro?",
+   "o": [
+    "Orión",
+    "Casiopea",
+    "Osa Mayor",
+    "Escorpio"
+   ],
+   "a": 2,
+   "e": "Sus siete estrellas ayudan a encontrar la Polar.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué instrumento servía a los marinos para orientarse con los astros?",
+   "o": [
+    "Reloj de arena",
+    "Balanza",
+    "Telar",
+    "Sextante"
+   ],
+   "a": 3,
+   "e": "Mide el ángulo entre un astro y el horizonte para calcular la posición del barco.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cohete llevó al hombre a la Luna?",
+   "o": [
+    "Ariane 5",
+    "Soyuz",
+    "Saturno V",
+    "Falcon 9"
+   ],
+   "a": 2,
+   "e": "Medía 110 metros y sigue siendo uno de los cohetes más potentes que han volado.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el primer estadounidense en orbitar la Tierra, en 1962?",
+   "o": [
+    "John Glenn",
+    "Alan Shepard",
+    "Neil Armstrong",
+    "Buzz Aldrin"
+   ],
+   "a": 0,
+   "e": "Glenn dio tres vueltas a la Tierra en la cápsula Friendship 7.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál fue la estación espacial soviética lanzada en 1986?",
+   "o": [
+    "Mir",
+    "Skylab",
+    "Salyut 1",
+    "Tiangong"
+   ],
+   "a": 0,
+   "e": "Mir estuvo 15 años en órbita y se hundió en el Pacífico en 2001.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico italiano fue juzgado por defender que la Tierra se mueve?",
+   "o": [
+    "Galileo Galilei",
+    "Leonardo da Vinci",
+    "Marco Polo",
+    "Dante Alighieri"
+   ],
+   "a": 0,
+   "e": "Fue procesado por la Inquisición en 1633 por defender el sistema copernicano.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué significa «Sputnik» en ruso?",
+   "o": [
+    "Estrella nueva",
+    "Luna pequeña",
+    "Compañero de viaje",
+    "Bola de fuego"
+   ],
+   "a": 2,
+   "e": "El Sputnik 1 fue el primer satélite artificial.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el primer español en viajar al espacio?",
+   "o": [
+    "Miguel López-Alegría",
+    "Severo Ochoa",
+    "Pedro Duque",
+    "Santiago Ramón y Cajal"
+   ],
+   "a": 2,
+   "e": "Pedro Duque viajó en 1998 en el transbordador Discovery.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué año viajó Pedro Duque al espacio por primera vez?",
+   "o": [
+    "1969",
+    "1985",
+    "1998",
+    "2010"
+   ],
+   "a": 2,
+   "e": "Participó en la misión STS-95 del transbordador Discovery.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué observatorio de California estaba el telescopio Hale de 5 metros?",
+   "o": [
+    "Monte Palomar",
+    "Mauna Kea",
+    "Teide",
+    "Calar Alto"
+   ],
+   "a": 0,
+   "e": "Fue el mayor telescopio del mundo entre 1948 y 1993.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué mes es el solsticio de verano en el hemisferio norte?",
+   "o": [
+    "Diciembre",
+    "Junio",
+    "Septiembre",
+    "Marzo"
+   ],
+   "a": 1,
+   "e": "Hacia el 21 de junio es el día más largo del año.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hace la Estrella Polar en el cielo del norte?",
+   "o": [
+    "Cambia de color",
+    "Gira muy rápido",
+    "Desaparece de día",
+    "Parece no moverse"
+   ],
+   "a": 3,
+   "e": "Polaris está casi sobre el eje de la Tierra y señala el norte.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué dios romano reinaba sobre los demás y da nombre al mayor planeta?",
+   "o": [
+    "Júpiter",
+    "Venus",
+    "Neptuno",
+    "Saturno"
+   ],
+   "a": 0,
+   "e": "Júpiter era el dios supremo, equivalente al Zeus griego.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué es el mediodía solar?",
+   "o": [
+    "El momento en que el Sol está en su punto más alto",
+    "El amanecer",
+    "El crepúsculo",
+    "La aurora"
+   ],
+   "a": 0,
+   "e": "Ocurre cuando el Sol cruza el meridiano del lugar.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué nave viajó Pedro Duque a la ISS en 2003?",
+   "o": [
+    "Soyuz TMA-3",
+    "Apolo 11",
+    "Columbia",
+    "Challenger"
+   ],
+   "a": 0,
+   "e": "En octubre de 2003 viajó a la Estación Espacial Internacional a bordo de la Soyuz TMA-3.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué día es el solsticio de invierno en el hemisferio norte?",
+   "o": [
+    "21 de junio",
+    "20 de marzo",
+    "23 de septiembre",
+    "21 de diciembre"
+   ],
+   "a": 3,
+   "e": "Es el día más corto del año.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué nave dio Gagarin la vuelta a la Tierra?",
+   "o": [
+    "Soyuz 1",
+    "Vostok 1",
+    "Sputnik 2",
+    "Mir"
+   ],
+   "a": 1,
+   "e": "Vostok significa «Oriente» en ruso.",
+   "l": 5
+  },
+  {
+   "q": "¿Con qué frase empieza «La guerra de las galaxias»?",
+   "o": [
+    "Hace mucho tiempo, en una galaxia muy lejana",
+    "Érase una vez en la Tierra",
+    "En el año 3000",
+    "Más allá del infinito"
+   ],
+   "a": 0,
+   "e": "Dirigida por George Lucas, se estrenó en 1977.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso telescopio espacial lleva el nombre de un astrónomo y fue lanzado en 1990?",
+   "o": [
+    "Galileo",
+    "Hubble",
+    "Copérnico",
+    "Kepler"
+   ],
+   "a": 1,
+   "e": "El Hubble envía imágenes desde hace más de tres décadas.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué misión llevó a John Glenn de nuevo al espacio en 1998, con 77 años?",
+   "o": [
+    "Apolo 11",
+    "Gemini 3",
+    "STS-95",
+    "STS-1"
+   ],
+   "a": 2,
+   "e": "Fue el astronauta de más edad en volar en el espacio en ese momento.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mes del año 1969 pisó el hombre la Luna?",
+   "o": [
+    "Julio",
+    "Enero",
+    "Diciembre",
+    "Abril"
+   ],
+   "a": 0,
+   "e": "Fue el 20 de julio de 1969.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos astronautas viajaban en el Apolo 11?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Cinco",
+    "Siete"
+   ],
+   "a": 1,
+   "e": "Armstrong, Aldrin y Collins.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad británica da nombre al meridiano 0?",
+   "o": [
+    "Oxford",
+    "Cambridge",
+    "Greenwich",
+    "Liverpool"
+   ],
+   "a": 2,
+   "e": "El Real Observatorio de Greenwich fijó el meridiano de referencia en 1884.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué naves tripuladas llevaban a los cosmonautas soviéticos desde los años 60?",
+   "o": [
+    "Apolo",
+    "Vostok",
+    "Gemini",
+    "Columbia"
+   ],
+   "a": 1,
+   "e": "El programa Vostok llevó a Gagarin al espacio en 1961.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico describió el Sol en el centro en «Diálogo sobre los dos máximos sistemas del mundo»?",
+   "o": [
+    "Copérnico",
+    "Kepler",
+    "Galileo",
+    "Newton"
+   ],
+   "a": 2,
+   "e": "Galileo publicó el Diálogo en 1632 y le costó un proceso.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país tuvo el primer astronauta en la Luna?",
+   "o": [
+    "Unión Soviética",
+    "China",
+    "Estados Unidos",
+    "Francia"
+   ],
+   "a": 2,
+   "e": "Los doce astronautas lunares fueron estadounidenses.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Breve historia del tiempo» sobre agujeros negros?",
+   "o": [
+    "Stephen Hawking",
+    "Carl Sagan",
+    "Albert Einstein",
+    "Arthur C. Clarke"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1988 y vendió millones de copias.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico presentó la serie de televisión «Cosmos» en 1980?",
+   "o": [
+    "Carl Sagan",
+    "Stephen Hawking",
+    "Neil deGrasse Tyson",
+    "Isaac Asimov"
+   ],
+   "a": 0,
+   "e": "Cosmos fue una de las series de divulgación más vistas de la historia.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué nombre popular tiene la constelación de Orión con tres estrellas alineadas?",
+   "o": [
+    "Los Siete Enanitos",
+    "Las Cuatro Estaciones",
+    "Las Tres Marías",
+    "Los Tres Reyes"
+   ],
+   "a": 2,
+   "e": "Las tres estrellas del cinturón de Orión se llaman Alnitak, Alnilam y Mintaka.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos días tiene el mes de febrero en un año bisiesto?",
+   "o": [
+    "29",
+    "28",
+    "30",
+    "31"
+   ],
+   "a": 0,
+   "e": "Se añade un día cada cuatro años, salvo excepciones seculares.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué astro aparece en la bandera de Turquía junto a una estrella?",
+   "o": [
+    "El Sol",
+    "Un cometa",
+    "La Luna creciente",
+    "Saturno"
+   ],
+   "a": 2,
+   "e": "La media luna con una estrella es un símbolo muy antiguo en la región.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué gobernante romano introdujo el calendario juliano?",
+   "o": [
+    "Julio César",
+    "Augusto",
+    "Nerón",
+    "Trajano"
+   ],
+   "a": 0,
+   "e": "En el 46 a. C. fijó el año en 365 días con un día extra cada cuatro años.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué filósofo griego defendía un universo con la Tierra en el centro?",
+   "o": [
+    "Aristarco",
+    "Copérnico",
+    "Galileo",
+    "Aristóteles"
+   ],
+   "a": 3,
+   "e": "Su modelo geocéntrico dominó casi dos mil años.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cometa brillante fue visible en 1997?",
+   "o": [
+    "Hale-Bopp",
+    "Halley",
+    "Shoemaker-Levy",
+    "Encke"
+   ],
+   "a": 0,
+   "e": "Pudo verse a simple vista durante varios meses.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué obra de Copérnico defendía el heliocentrismo?",
+   "o": [
+    "Almagesto",
+    "Los Principia",
+    "Mensajero sideral",
+    "Sobre las revoluciones de las esferas celestes"
+   ],
+   "a": 3,
+   "e": "Fue publicada en 1543, año de su muerte.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el modelo antiguo que ponía la Tierra en el centro?",
+   "o": [
+    "Heliocéntrico",
+    "Galáctico",
+    "Copernicano",
+    "Geocéntrico"
+   ],
+   "a": 3,
+   "e": "Se asocia con Ptolomeo y su obra Almagesto.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el primer satélite español?",
+   "o": [
+    "Intasat",
+    "Hispasat",
+    "Sputnik",
+    "Galileo"
+   ],
+   "a": 0,
+   "e": "Intasat fue lanzado en 1974 y fue el primero de España.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué década llegó el hombre a la Luna?",
+   "o": [
+    "1960",
+    "1940",
+    "1980",
+    "2000"
+   ],
+   "a": 0,
+   "e": "Fue en julio de 1969, al final de la década.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué nombre recibe la fase en la que la Luna se ve completa?",
+   "o": [
+    "Luna llena",
+    "Luna nueva",
+    "Cuarto menguante",
+    "Cuarto creciente"
+   ],
+   "a": 0,
+   "e": "Ocurre cuando la Tierra queda entre el Sol y la Luna.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué es un telescopio refractor?",
+   "o": [
+    "Uno que usa espejos",
+    "Uno de radio",
+    "Uno que usa lentes",
+    "Uno de rayos X"
+   ],
+   "a": 2,
+   "e": "Galileo usó un refractor con lentes en 1609.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué científico alemán escribió «Misterio cósmico» y formuló las leyes planetarias?",
+   "o": [
+    "Johannes Kepler",
+    "Isaac Newton",
+    "Albert Einstein",
+    "Max Planck"
+   ],
+   "a": 0,
+   "e": "Kepler publicó el Mysterium Cosmographicum en 1596.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el primer hombre en el espacio?",
+   "o": [
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Alan Shepard"
+   ],
+   "a": 0,
+   "e": "Yuri Gagarin, el 12 de abril de 1961.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante británico de «Space Oddity» cantaba sobre el Major Tom?",
+   "o": [
+    "Elton John",
+    "Freddie Mercury",
+    "David Bowie",
+    "Mick Jagger"
+   ],
+   "a": 2,
+   "e": "La canción se publicó en 1969, pocos días antes del alunizaje.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso astrónomo danés observó durante años el cielo a simple vista en la isla de Hven?",
+   "o": [
+    "Galileo",
+    "Kepler",
+    "Herschel",
+    "Tycho Brahe"
+   ],
+   "a": 3,
+   "e": "Sus precisas observaciones permitieron después a Kepler formular sus leyes.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué hito tuvo lugar el 12 de abril de 1961?",
+   "o": [
+    "El primer alunizaje",
+    "El lanzamiento del Sputnik",
+    "El primer vuelo humano al espacio",
+    "La caída del Muro de Berlín"
+   ],
+   "a": 2,
+   "e": "Yuri Gagarin dio una vuelta a la Tierra en 108 minutos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué planeta fue considerado el noveno hasta 2006?",
+   "o": [
+    "Ceres",
+    "Eris",
+    "Plutón",
+    "Sedna"
+   ],
+   "a": 2,
+   "e": "Fue reclasificado como planeta enano por la Unión Astronómica Internacional.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famosa misión de rescate espacial de 1970 acabó bien por poco?",
+   "o": [
+    "Apolo 11",
+    "Gemini 8",
+    "Apolo 13",
+    "Mercury 7"
+   ],
+   "a": 2,
+   "e": "La frase «Houston, tenemos un problema» pasó a la historia con esta misión.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué instrumento se usa para orientarse con el norte magnético?",
+   "o": [
+    "Telescopio",
+    "Astrolabio",
+    "Sextante",
+    "Brújula"
+   ],
+   "a": 3,
+   "e": "La brújula señala el norte magnético, que no coincide exactamente con el geográfico.",
+   "l": 5
+  }
+ ]
+}

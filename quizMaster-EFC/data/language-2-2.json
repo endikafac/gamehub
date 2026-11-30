@@ -1,0 +1,485 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Qué es un adverbio?",
+   "o": [
+    "Una palabra que nombra personas",
+    "Una palabra que sustituye al nombre",
+    "Una palabra que modifica a un verbo, a un adjetivo o a otro adverbio",
+    "Una palabra que une oraciones"
+   ],
+   "a": 2,
+   "e": "«Rápidamente», «muy» y «aquí» son adverbios.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un pronombre?",
+   "o": [
+    "Una palabra que indica acciones",
+    "Una palabra que sustituye a un nombre",
+    "Una palabra que describe cómo es algo",
+    "Un signo de puntuación"
+   ],
+   "a": 1,
+   "e": "Yo, tú, él o ella son pronombres personales.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas palabras es una preposición?",
+   "o": [
+    "Sobre",
+    "Rápido",
+    "Mesa",
+    "Cantar"
+   ],
+   "a": 0,
+   "e": "Las preposiciones, como a, de, en, con o sobre, relacionan palabras dentro de la frase.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas palabras es una conjunción?",
+   "o": [
+    "Casa",
+    "Verde",
+    "Correr",
+    "Pero"
+   ],
+   "a": 3,
+   "e": "Las conjunciones, como y, o, pero, enlazan palabras u oraciones.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué tiempo está el verbo «cantaré»?",
+   "o": [
+    "Pretérito perfecto simple",
+    "Futuro simple",
+    "Presente",
+    "Pretérito imperfecto"
+   ],
+   "a": 1,
+   "e": "Cantaré indica una acción que ocurrirá más adelante.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué tiempo está el verbo «cantaba»?",
+   "o": [
+    "Futuro",
+    "Presente",
+    "Pretérito perfecto simple",
+    "Pretérito imperfecto"
+   ],
+   "a": 3,
+   "e": "Cantaba expresa una acción pasada que se alargaba en el tiempo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el infinitivo de la forma verbal «hicimos»?",
+   "o": [
+    "Hacer",
+    "Hizar",
+    "Hecer",
+    "Haber"
+   ],
+   "a": 0,
+   "e": "Hicimos es una forma irregular del verbo hacer.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el infinitivo de la forma verbal «supe»?",
+   "o": [
+    "Sapar",
+    "Supir",
+    "Saber",
+    "Sabrar"
+   ],
+   "a": 2,
+   "e": "Supe es el pretérito de saber.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el gerundio del verbo «comer»?",
+   "o": [
+    "Comido",
+    "Comiendo",
+    "Comer",
+    "Comeando"
+   ],
+   "a": 1,
+   "e": "El gerundio de los verbos en -er se forma con -iendo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estos verbos es irregular?",
+   "o": [
+    "Cantar",
+    "Comer",
+    "Ir",
+    "Vivir"
+   ],
+   "a": 2,
+   "e": "Ir es muy irregular: voy, fui, iba.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el plural de «examen»?",
+   "o": [
+    "Exámenes",
+    "Examenos",
+    "Exámens",
+    "Examenses"
+   ],
+   "a": 0,
+   "e": "En el plural, examen cambia la sílaba tónica y lleva tilde.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el plural de «joven»?",
+   "o": [
+    "Joveses",
+    "Jovens",
+    "Jóvenos",
+    "Jóvenes"
+   ],
+   "a": 3,
+   "e": "Joven pasa a esdrújula en el plural y por eso lleva tilde.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el plural de «país»?",
+   "o": [
+    "Paisos",
+    "Paíss",
+    "Paisses",
+    "Países"
+   ],
+   "a": 3,
+   "e": "País lleva tilde en la i, que se mantiene en el plural: países.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «Espero que mañana ___ buen tiempo»",
+   "o": [
+    "Halla",
+    "Haya",
+    "Aya",
+    "Allá"
+   ],
+   "a": 1,
+   "e": "Haya es una forma del verbo haber; halla es del verbo hallar.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «___ está mi libro, sobre la mesa»",
+   "o": [
+    "Ahí",
+    "Ay",
+    "Hay",
+    "Ahy"
+   ],
+   "a": 0,
+   "e": "Ahí es un adverbio de lugar; hay es del verbo haber.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «Voy ___ cine esta tarde»",
+   "o": [
+    "Del",
+    "A el",
+    "Al",
+    "En"
+   ],
+   "a": 2,
+   "e": "Al es la contracción de a más el.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se escribe lo que introduce una pregunta sobre el motivo, como en «¿___ no viniste a la fiesta?»?",
+   "o": [
+    "Porque, en una palabra y sin tilde",
+    "Por qué, en dos palabras y con tilde",
+    "Porqué, en una palabra y con tilde",
+    "Por que, en dos palabras y sin tilde"
+   ],
+   "a": 1,
+   "e": "En las preguntas directas se escribe por qué, separado y con tilde.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se escribe lo que introduce la causa en «No fui ___ estaba enfermo»?",
+   "o": [
+    "Por qué, en dos palabras y con tilde",
+    "Porqué, en una palabra y con tilde",
+    "Por que, en dos palabras y sin tilde",
+    "Porque, en una palabra y sin tilde"
+   ],
+   "a": 3,
+   "e": "Porque, junto y sin tilde, introduce la respuesta o la causa.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas palabras es llana y lleva tilde?",
+   "o": [
+    "Canción",
+    "Mesa",
+    "Árbol",
+    "Cantar"
+   ],
+   "a": 2,
+   "e": "Las llanas llevan tilde cuando no terminan en n, s ni vocal, como árbol.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas palabras es sobresdrújula?",
+   "o": [
+    "Cómpramelo",
+    "Canción",
+    "Teléfono",
+    "Camino"
+   ],
+   "a": 0,
+   "e": "Las sobresdrújulas se acentúan antes de la antepenúltima sílaba y siempre llevan tilde.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas palabras contiene un triptongo?",
+   "o": [
+    "Estudiéis",
+    "Piano",
+    "Cuidado",
+    "Aire"
+   ],
+   "a": 0,
+   "e": "Estudiéis tiene tres vocales seguidas en una sílaba: uiéi.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «valiente»?",
+   "o": [
+    "Cobarde",
+    "Tímido",
+    "Perezoso",
+    "Audaz"
+   ],
+   "a": 3,
+   "e": "Valiente y audaz significan que no se tiene miedo al peligro.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «hermoso»?",
+   "o": [
+    "Feo",
+    "Triste",
+    "Bello",
+    "Pequeño"
+   ],
+   "a": 2,
+   "e": "Hermoso y bello son sinónimos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el antónimo de «temprano»?",
+   "o": [
+    "Pronto",
+    "Tarde",
+    "Ahora",
+    "Siempre"
+   ],
+   "a": 1,
+   "e": "Temprano y tarde indican momentos opuestos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el antónimo de «antiguo»?",
+   "o": [
+    "Viejo",
+    "Moderno",
+    "Lejano",
+    "Ruinoso"
+   ],
+   "a": 1,
+   "e": "Antiguo es lo de hace mucho tiempo; moderno es lo actual.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el antónimo de «claro»?",
+   "o": [
+    "Oscuro",
+    "Brillante",
+    "Nítido",
+    "Puro"
+   ],
+   "a": 0,
+   "e": "Claro y oscuro son opuestos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el antónimo de «humilde»?",
+   "o": [
+    "Sencillo",
+    "Modesto",
+    "Pobre",
+    "Soberbio"
+   ],
+   "a": 3,
+   "e": "Humilde es el que no presume; soberbio es el que presume o se cree superior.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa el refrán «Más vale tarde que nunca»?",
+   "o": [
+    "Hay que llegar siempre tarde",
+    "Nunca hay que hacer nada",
+    "Es mejor hacer algo tarde que no hacerlo",
+    "El tiempo no importa"
+   ],
+   "a": 2,
+   "e": "Se dice para animar a quien hace algo con retraso.",
+   "l": 2
+  },
+  {
+   "q": "Completa el refrán: «Cuando el río suena, ...»",
+   "o": [
+    "Pescados hay",
+    "Piedras trae",
+    "Nadie escucha",
+    "Agua lleva"
+   ],
+   "a": 3,
+   "e": "Quiere decir que si se oye un rumor, probablemente tenga algo de cierto.",
+   "l": 2
+  },
+  {
+   "q": "Completa el refrán: «Año de nieves, ...»",
+   "o": [
+    "Año de males",
+    "Año de sol",
+    "Año de bienes",
+    "Año de nada"
+   ],
+   "a": 2,
+   "e": "Se decía porque la nieve aporta agua para las cosechas.",
+   "l": 2
+  },
+  {
+   "q": "Completa el refrán: «De tal palo, ...»",
+   "o": [
+    "Tal astilla",
+    "Buen fuego",
+    "Gran árbol",
+    "Poca sombra"
+   ],
+   "a": 0,
+   "e": "Indica que los hijos se parecen a sus padres.",
+   "l": 2
+  },
+  {
+   "q": "Completa el refrán: «Entre col y col, ...»",
+   "o": [
+    "Cebolla",
+    "Lechuga",
+    "Nabo",
+    "Patata"
+   ],
+   "a": 1,
+   "e": "Se dice de lo que se alterna para variar.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué lengua procede la palabra «tomate»?",
+   "o": [
+    "Del árabe",
+    "Del griego",
+    "Del náhuatl",
+    "Del inglés"
+   ],
+   "a": 2,
+   "e": "Tomate viene del náhuatl tomatl, lengua de los aztecas.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué lengua procede la palabra «azúcar»?",
+   "o": [
+    "Del náhuatl",
+    "Del árabe",
+    "Del latín",
+    "Del francés"
+   ],
+   "a": 1,
+   "e": "Muchas palabras españolas que empiezan por al- o az- vienen del árabe.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué lengua procede la palabra «canoa»?",
+   "o": [
+    "Del latín",
+    "Del alemán",
+    "Del griego",
+    "Del taíno"
+   ],
+   "a": 3,
+   "e": "Canoa es de las primeras palabras americanas que entraron en español.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién es el autor de «Campos de Castilla»?",
+   "o": [
+    "Antonio Machado",
+    "Federico García Lorca",
+    "Rafael Alberti",
+    "Miguel Hernández"
+   ],
+   "a": 0,
+   "e": "Machado publicó este libro en 1912, tras vivir en Soria.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un sinónimo de «inmenso»?",
+   "o": [
+    "Gigantesco",
+    "Minúsculo",
+    "Diminuto",
+    "Medio"
+   ],
+   "a": 0,
+   "e": "Inmenso y gigantesco indican algo de enorme tamaño.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la fuerza de intensidad de una sílaba al pronunciar?",
+   "o": [
+    "Rima",
+    "Tilde",
+    "Acento",
+    "Sílaba"
+   ],
+   "a": 2,
+   "e": "El acento es la mayor fuerza con que pronunciamos una sílaba; la tilde es el signo que lo marca por escrito.",
+   "l": 2
+  },
+  {
+   "q": "Completa el refrán: «A palabras necias, ...»",
+   "o": [
+    "Lengua larga",
+    "Oídos sordos",
+    "Boca cerrada",
+    "Ojos abiertos"
+   ],
+   "a": 1,
+   "e": "Aconseja no hacer caso a lo que dicen quienes hablan sin sentido.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el comparativo de superioridad de «bueno»?",
+   "o": [
+    "Más bueno",
+    "Buenísimo",
+    "Óptimamente",
+    "Mejor"
+   ],
+   "a": 3,
+   "e": "Bueno, malo, grande y pequeño tienen comparativos propios: mejor, peor, mayor y menor.",
+   "l": 2
+  }
+ ]
+}

@@ -1,0 +1,725 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Qué actriz protagonizó «Lo que el viento se llevó» como Scarlett O'Hara?",
+   "o": [
+    "Ingrid Bergman",
+    "Bette Davis",
+    "Vivien Leigh",
+    "Greta Garbo"
+   ],
+   "a": 2,
+   "e": "Se estrenó en 1939 y ganó diez premios Óscar.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz de Hollywood se convirtió en princesa de Mónaco?",
+   "o": [
+    "Audrey Hepburn",
+    "Marilyn Monroe",
+    "Grace Kelly",
+    "Doris Day"
+   ],
+   "a": 2,
+   "e": "Se casó con Raniero III en 1956.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz italiana protagonizó «La ciociara», por la que ganó el Óscar en 1962?",
+   "o": [
+    "Gina Lollobrigida",
+    "Sophia Loren",
+    "Claudia Cardinale",
+    "Anna Magnani"
+   ],
+   "a": 1,
+   "e": "Fue la primera actriz en ganar un Óscar con una interpretación en lengua no inglesa.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor interpretó al vagabundo Charlot?",
+   "o": [
+    "Buster Keaton",
+    "Charles Chaplin",
+    "Harold Lloyd",
+    "Oliver Hardy"
+   ],
+   "a": 1,
+   "e": "Charlot tiene bigote, bombín y bastón.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién dirigió «Un perro andaluz» junto a Salvador Dalí?",
+   "o": [
+    "Carlos Saura",
+    "Luis García Berlanga",
+    "Luis Buñuel",
+    "Edgar Neville"
+   ],
+   "a": 2,
+   "e": "Se estrenó en 1929.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor y cantante protagonizó «Mary Poppins» como Bert?",
+   "o": [
+    "Gene Kelly",
+    "Fred Astaire",
+    "Frank Sinatra",
+    "Dick Van Dyke"
+   ],
+   "a": 3,
+   "e": "La película de 1964 mezcla animación y imagen real.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz interpretó a Mary Poppins en la película de 1964?",
+   "o": [
+    "Audrey Hepburn",
+    "Julie Andrews",
+    "Doris Day",
+    "Judy Garland"
+   ],
+   "a": 1,
+   "e": "Ganó el Óscar a la mejor actriz por este papel.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué niña actriz fue famosa en Hollywood en los años treinta por sus rizos y su canto?",
+   "o": [
+    "Judy Garland",
+    "Shirley Temple",
+    "Elizabeth Taylor",
+    "Natalie Wood"
+   ],
+   "a": 1,
+   "e": "Fue la gran estrella infantil de la época.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién cantó «Strangers in the Night» y «Fly Me to the Moon»?",
+   "o": [
+    "Frank Sinatra",
+    "Bing Crosby",
+    "Dean Martin",
+    "Tony Bennett"
+   ],
+   "a": 0,
+   "e": "Sinatra fue apodado «La Voz».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante se conoce como «el Rey del Rock and Roll»?",
+   "o": [
+    "Elvis Presley",
+    "Chuck Berry",
+    "Little Richard",
+    "Buddy Holly"
+   ],
+   "a": 0,
+   "e": "Nació en Tupelo, Misisipi, en 1935.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué grupo británico formado por John, Paul, George y Ringo triunfó en los sesenta?",
+   "o": [
+    "The Beatles",
+    "The Rolling Stones",
+    "The Who",
+    "The Kinks"
+   ],
+   "a": 0,
+   "e": "Eran de Liverpool y se separaron en 1970.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién cantó «Que sera, sera», que ganó el Óscar a la mejor canción en la película de 1956?",
+   "o": [
+    "Ella Fitzgerald",
+    "Judy Garland",
+    "Rosemary Clooney",
+    "Doris Day"
+   ],
+   "a": 3,
+   "e": "Se escuchó en «El hombre que sabía demasiado».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante francesa fue llamada «el gorrión de París»?",
+   "o": [
+    "Juliette Gréco",
+    "Françoise Hardy",
+    "Édith Piaf",
+    "Dalida"
+   ],
+   "a": 2,
+   "e": "Su canción más famosa es «La vie en rose».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante francés es autor de «La Bohème» y «She»?",
+   "o": [
+    "Charles Aznavour",
+    "Jacques Brel",
+    "Georges Brassens",
+    "Yves Montand"
+   ],
+   "a": 0,
+   "e": "Aznavour compuso y cantó «La Bohème» en 1965.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante mexicano es conocido como el «Rey de la canción ranchera»?",
+   "o": [
+    "Jorge Negrete",
+    "Pedro Infante",
+    "Vicente Fernández",
+    "José Alfredo Jiménez"
+   ],
+   "a": 1,
+   "e": "Fue actor y cantante icónico del cine mexicano.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante español popularizó «La Violetera» y «Nena»?",
+   "o": [
+    "Concha Piquer",
+    "Sara Montiel",
+    "Lola Flores",
+    "Marifé de Triana"
+   ],
+   "a": 1,
+   "e": "Sara Montiel triunfó en cine con «El último cuplé», de 1957.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante española fue conocida como «la Faraona»?",
+   "o": [
+    "Concha Piquer",
+    "Marifé de Triana",
+    "Rocío Jurado",
+    "Lola Flores"
+   ],
+   "a": 3,
+   "e": "Lola Flores nació en Jerez y pasó a la historia por su desparpajo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante española fue conocida como «la más grande»?",
+   "o": [
+    "Lola Flores",
+    "Isabel Pantoja",
+    "Marujita Díaz",
+    "Rocío Jurado"
+   ],
+   "a": 3,
+   "e": "Era de Chipiona y falleció en 2006.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué compositor de «Granada», «Solamente una vez» y muchos boleros fue mexicano?",
+   "o": [
+    "Agustín Lara",
+    "Armando Manzanero",
+    "Consuelo Velázquez",
+    "Álvaro Carrillo"
+   ],
+   "a": 0,
+   "e": "Agustín Lara escribió «Granada» en 1932 sin haber estado en la ciudad.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante argentino es el rey del tango y murió en un accidente aéreo en 1935?",
+   "o": [
+    "Astor Piazzolla",
+    "Julio Sosa",
+    "Carlos Gardel",
+    "Alberto Castillo"
+   ],
+   "a": 2,
+   "e": "Gardel murió en Medellín.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso tenor español actuó con Plácido Domingo y Luciano Pavarotti en «Los Tres Tenores»?",
+   "o": [
+    "Alfredo Kraus",
+    "José Carreras",
+    "Jaume Aragall",
+    "Pedro Lavirgen"
+   ],
+   "a": 1,
+   "e": "El primer concierto fue en Roma, 1990, en las Termas de Caracalla.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué soprano catalana popularizó «Barcelona» junto a Freddie Mercury?",
+   "o": [
+    "Victoria de los Ángeles",
+    "Teresa Berganza",
+    "Pilar Lorengar",
+    "Montserrat Caballé"
+   ],
+   "a": 3,
+   "e": "La canción se publicó en 1987.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué violonchelista catalán era famoso por «El cant dels ocells»?",
+   "o": [
+    "Gaspar Cassadó",
+    "Andrés Segovia",
+    "Narciso Yepes",
+    "Pau Casals"
+   ],
+   "a": 3,
+   "e": "Casals interpretó la canción catalana en la ONU en 1971.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué guitarrista de Linares fue maestro de la guitarra clásica española?",
+   "o": [
+    "Narciso Yepes",
+    "Paco de Lucía",
+    "Francisco Tárrega",
+    "Andrés Segovia"
+   ],
+   "a": 3,
+   "e": "Segovia llevó la guitarra a las grandes salas de concierto.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué grupo musical sueco triunfó con «Dancing Queen» en los setenta?",
+   "o": [
+    "Roxette",
+    "Europe",
+    "ABBA",
+    "Ace of Base"
+   ],
+   "a": 2,
+   "e": "ABBA ganó Eurovisión en 1974 con «Waterloo».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante de «Billie Jean» y «Thriller» fue conocido como el rey del pop?",
+   "o": [
+    "Prince",
+    "Stevie Wonder",
+    "Michael Jackson",
+    "Lionel Richie"
+   ],
+   "a": 2,
+   "e": "Thriller, de 1982, es el álbum más vendido de la historia.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante colombiano ganó fama con «La gota fría» y otros vallenatos?",
+   "o": [
+    "Juanes",
+    "Carlos Vives",
+    "Diomedes Díaz",
+    "Ricardo Arjona"
+   ],
+   "a": 1,
+   "e": "«La gota fría» es un vallenato de Emiliano Zuleta.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famosa cantante cubana fue conocida como «la Reina de la Salsa»?",
+   "o": [
+    "Celia Cruz",
+    "La Lupe",
+    "Gloria Estefan",
+    "Olga Guillot"
+   ],
+   "a": 0,
+   "e": "Su grito «¡Azúcar!» era su sello.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué pintor catalán es autor de «La masía»?",
+   "o": [
+    "Salvador Dalí",
+    "Antoni Tàpies",
+    "Joan Miró",
+    "Ramon Casas"
+   ],
+   "a": 2,
+   "e": "Fue pintada entre 1921 y 1922 y la compró Hemingway.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso pintor francés pintó «Los nenúfares» y fue el fundador del impresionismo?",
+   "o": [
+    "Claude Monet",
+    "Edgar Degas",
+    "Auguste Renoir",
+    "Henri Matisse"
+   ],
+   "a": 0,
+   "e": "«Impresión, sol naciente» (1872) dio nombre al movimiento.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cuadro de Velázquez representa la rendición de una ciudad holandesa?",
+   "o": [
+    "La rendición de Breda",
+    "Las meninas",
+    "Las hilanderas",
+    "La fragua de Vulcano"
+   ],
+   "a": 0,
+   "e": "Se conoce como «Las lanzas» y se conserva en el Prado.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué museo de Madrid conserva el «Guernica»?",
+   "o": [
+    "Museo Reina Sofía",
+    "Museo del Prado",
+    "Museo Thyssen",
+    "Museo Sorolla"
+   ],
+   "a": 0,
+   "e": "Se instaló allí en 1992, tras estar en Nueva York muchos años.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso museo de París conserva «La Gioconda»?",
+   "o": [
+    "Museo de Orsay",
+    "Museo del Louvre",
+    "Museo Rodin",
+    "Centro Pompidou"
+   ],
+   "a": 1,
+   "e": "El Louvre se inauguró como museo en 1793.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué museo de Florencia alberga «El nacimiento de Venus» de Botticelli?",
+   "o": [
+    "Galería de los Uffizi",
+    "Galería de la Academia",
+    "Museo del Bargello",
+    "Palacio Pitti"
+   ],
+   "a": 0,
+   "e": "Los Uffizi conservan una de las mejores colecciones del Renacimiento.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso museo de San Petersburgo fue residencia de los zares?",
+   "o": [
+    "El Hermitage",
+    "El Louvre",
+    "El Prado",
+    "El Rijksmuseum"
+   ],
+   "a": 0,
+   "e": "El Palacio de Invierno es parte del Hermitage.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso museo de Ámsterdam conserva «La ronda de noche»?",
+   "o": [
+    "Museo Van Gogh",
+    "Mauritshuis",
+    "Rijksmuseum",
+    "Stedelijk"
+   ],
+   "a": 2,
+   "e": "«La ronda de noche» de Rembrandt está en el Rijksmuseum.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué arquitecto canadiense-estadounidense diseñó el Guggenheim de Bilbao?",
+   "o": [
+    "Frank Gehry",
+    "Frank Lloyd Wright",
+    "Norman Foster",
+    "Zaha Hadid"
+   ],
+   "a": 0,
+   "e": "Su exterior de titanio se inauguró en 1997.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso edificio de Barcelona diseñó Gaudí con fachada ondulante y chimeneas de formas extrañas?",
+   "o": [
+    "La Pedrera",
+    "El Liceo",
+    "El Palau Güell",
+    "El Palau de la Música"
+   ],
+   "a": 0,
+   "e": "Casa Milà, o La Pedrera, se construyó entre 1906 y 1912.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué estilo caracterizó la arquitectura de Gaudí?",
+   "o": [
+    "Neoclasicismo",
+    "Barroco",
+    "Futurismo",
+    "Modernismo catalán"
+   ],
+   "a": 3,
+   "e": "El Modernismo catalán se desarrolló entre finales del siglo XIX y principios del XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Platero y yo», sobre un burro?",
+   "o": [
+    "Antonio Machado",
+    "Juan Ramón Jiménez",
+    "Miguel de Unamuno",
+    "Federico García Lorca"
+   ],
+   "a": 1,
+   "e": "Ganó el Premio Nobel en 1956.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cuento de Hans Christian Andersen trata de una pequeña vendedora de cerillas?",
+   "o": [
+    "El soldadito de plomo",
+    "La reina de las nieves",
+    "El traje nuevo del emperador",
+    "La pequeña cerillera"
+   ],
+   "a": 3,
+   "e": "Es una historia triste que sucede en Nochevieja.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso escritor escribió «Los viajes de Gulliver»?",
+   "o": [
+    "Daniel Defoe",
+    "Henry Fielding",
+    "Samuel Richardson",
+    "Jonathan Swift"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1726.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso ballet de Chaikovski cuenta la historia de una niña y un cascanueces en Navidad?",
+   "o": [
+    "El lago de los cisnes",
+    "El cascanueces",
+    "La bella durmiente",
+    "Romeo y Julieta"
+   ],
+   "a": 1,
+   "e": "Se estrenó en San Petersburgo en 1892.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué instrumento tocaba Paco de Lucía?",
+   "o": [
+    "El piano",
+    "El violín",
+    "La guitarra",
+    "La trompeta"
+   ],
+   "a": 2,
+   "e": "Nació en Algeciras en 1947 y revolucionó el flamenco.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué baile puso de moda Chubby Checker en 1960?",
+   "o": [
+    "El vals",
+    "El charlestón",
+    "El mambo",
+    "El twist"
+   ],
+   "a": 3,
+   "e": "La canción «The Twist» fue un éxito mundial.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso actor español protagonizó «Bienvenido, Mister Marshall» y «El verdugo»?",
+   "o": [
+    "Fernando Fernán Gómez",
+    "Paco Martínez Soria",
+    "Alfredo Landa",
+    "José Isbert"
+   ],
+   "a": 3,
+   "e": "Isbert fue uno de los grandes secundarios del cine español.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué director y actor español dirigió «El viaje a ninguna parte»?",
+   "o": [
+    "Luis García Berlanga",
+    "Fernando Fernán Gómez",
+    "José Luis Garci",
+    "Carlos Saura"
+   ],
+   "a": 1,
+   "e": "Se estrenó en 1986.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué película de José Luis Garci ganó el Óscar a la mejor película de habla no inglesa en 1983?",
+   "o": [
+    "Volver a empezar",
+    "El verdugo",
+    "Cría cuervos",
+    "La vaquilla"
+   ],
+   "a": 0,
+   "e": "Fue la primera película española en recibir el premio.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz protagonizó «Con faldas y a lo loco» junto a Tony Curtis y Jack Lemmon?",
+   "o": [
+    "Audrey Hepburn",
+    "Marilyn Monroe",
+    "Rita Hayworth",
+    "Ava Gardner"
+   ],
+   "a": 1,
+   "e": "La película de Billy Wilder es de 1959.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz protagonizó «Gilda»?",
+   "o": [
+    "Rita Hayworth",
+    "Ava Gardner",
+    "Lauren Bacall",
+    "Katharine Hepburn"
+   ],
+   "a": 0,
+   "e": "Se estrenó en 1946.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor protagonizó «Centauros del desierto» (1956)?",
+   "o": [
+    "John Wayne",
+    "Gary Cooper",
+    "James Stewart",
+    "Henry Fonda"
+   ],
+   "a": 0,
+   "e": "La película es de John Ford.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor y director protagonizó «Cantando bajo la lluvia»?",
+   "o": [
+    "Fred Astaire",
+    "James Cagney",
+    "Bing Crosby",
+    "Gene Kelly"
+   ],
+   "a": 3,
+   "e": "Se estrenó en 1952.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz sueca protagonizó «Casablanca» junto a Humphrey Bogart?",
+   "o": [
+    "Greta Garbo",
+    "Anita Ekberg",
+    "Ingrid Bergman",
+    "Liv Ullmann"
+   ],
+   "a": 2,
+   "e": "Casablanca (1942) es de Michael Curtiz.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz sueca protagonizó «Ninotchka» («Garbo ríe»)?",
+   "o": [
+    "Ingrid Bergman",
+    "Anita Ekberg",
+    "Zarah Leander",
+    "Greta Garbo"
+   ],
+   "a": 3,
+   "e": "Ninotchka se estrenó en 1939.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién cantó «Cielito lindo» y era conocido como «El Charro Cantor» del cine mexicano?",
+   "o": [
+    "Pedro Infante",
+    "Javier Solís",
+    "Jorge Negrete",
+    "Antonio Aguilar"
+   ],
+   "a": 2,
+   "e": "Fue una de las grandes estrellas de la época dorada del cine mexicano.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué dúo cantó «Sound of Silence» en 1964?",
+   "o": [
+    "Simon & Garfunkel",
+    "The Everly Brothers",
+    "Hall & Oates",
+    "Sonny & Cher"
+   ],
+   "a": 0,
+   "e": "Se hizo célebre con la película «El graduado».",
+   "l": 5
+  },
+  {
+   "q": "¿Quién cantó «Imagine» en 1971?",
+   "o": [
+    "John Lennon",
+    "Paul McCartney",
+    "Elton John",
+    "Bob Dylan"
+   ],
+   "a": 0,
+   "e": "Es una de las canciones más versionadas del siglo XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué grupo de rock cantó «Satisfaction» en 1965?",
+   "o": [
+    "The Beatles",
+    "The Kinks",
+    "The Rolling Stones",
+    "The Who"
+   ],
+   "a": 2,
+   "e": "La canción lleva el famoso riff de Keith Richards.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantautor estadounidense ganó el Nobel de Literatura en 2016?",
+   "o": [
+    "Leonard Cohen",
+    "Paul Simon",
+    "Neil Young",
+    "Bob Dylan"
+   ],
+   "a": 3,
+   "e": "Fue el primer músico en recibirlo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso cantante colombiano nació en Barranquilla y ganó varios Grammy?",
+   "o": [
+    "Juanes",
+    "Carlos Vives",
+    "Fonseca",
+    "Shakira"
+   ],
+   "a": 3,
+   "e": "Es famosa por «Hips Don't Lie» y «Waka Waka».",
+   "l": 5
+  }
+ ]
+}

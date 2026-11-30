@@ -1,0 +1,485 @@
+{
+ "cat": "math",
+ "items": [
+  {
+   "q": "¿Cuánto es 5 + 1?",
+   "o": [
+    "5",
+    "7",
+    "6",
+    "4"
+   ],
+   "a": 2,
+   "e": "Si a 5 le añadimos 1, contamos un número más: 6.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 6 + 2?",
+   "o": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "a": 0,
+   "e": "Contando dos números más a partir del 6 llegamos al 8.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 7 + 3?",
+   "o": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "a": 1,
+   "e": "7 y 3 forman una pareja que suma 10.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 9 - 3?",
+   "o": [
+    "5",
+    "7",
+    "12",
+    "6"
+   ],
+   "a": 3,
+   "e": "Si de 9 quitas 3, quedan 6.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 10 - 7?",
+   "o": [
+    "4",
+    "2",
+    "3",
+    "17"
+   ],
+   "a": 2,
+   "e": "Contando hacia atrás desde 10, siete pasos nos dejan en 3.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 4 + 5?",
+   "o": [
+    "9",
+    "8",
+    "10",
+    "1"
+   ],
+   "a": 0,
+   "e": "Cuatro más cinco son nueve.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 8 - 2?",
+   "o": [
+    "7",
+    "5",
+    "10",
+    "6"
+   ],
+   "a": 3,
+   "e": "Si a 8 le quitas 2, te quedan 6.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 2 + 6?",
+   "o": [
+    "7",
+    "8",
+    "4",
+    "9"
+   ],
+   "a": 1,
+   "e": "Sumar en cualquier orden da lo mismo: 2 + 6 = 6 + 2 = 8.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número viene justo después del 9?",
+   "o": [
+    "8",
+    "10",
+    "11",
+    "19"
+   ],
+   "a": 1,
+   "e": "Después del 9 empieza la decena: el 10.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número viene justo después del 14?",
+   "o": [
+    "15",
+    "13",
+    "16",
+    "24"
+   ],
+   "a": 0,
+   "e": "Contamos: 13, 14, 15.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número viene justo antes del 10?",
+   "o": [
+    "11",
+    "8",
+    "9",
+    "1"
+   ],
+   "a": 2,
+   "e": "Antes del 10 está el 9.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el número más pequeño: 3, 8 o 5?",
+   "o": [
+    "8",
+    "5",
+    "Todos son iguales",
+    "3"
+   ],
+   "a": 3,
+   "e": "El 3 está antes que el 5 y el 8 al contar, por eso es el menor.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es mayor: 7 u 11?",
+   "o": [
+    "11",
+    "7",
+    "Son iguales",
+    "No se puede saber"
+   ],
+   "a": 0,
+   "e": "El 11 viene después del 7 al contar, así que es mayor.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas esquinas tiene un triángulo?",
+   "o": [
+    "Cuatro",
+    "Dos",
+    "Tres",
+    "Cinco"
+   ],
+   "a": 2,
+   "e": "Un triángulo tiene tres lados y tres esquinas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué forma tiene una moneda de un euro, vista de frente?",
+   "o": [
+    "Cuadrado",
+    "Triángulo",
+    "Rectángulo",
+    "Círculo"
+   ],
+   "a": 3,
+   "e": "Las monedas son redondas, como un círculo.",
+   "l": 0
+  },
+  {
+   "q": "Si cada pájaro tiene 2 patas, ¿cuántas patas tienen 3 pájaros?",
+   "o": [
+    "5",
+    "6",
+    "8",
+    "3"
+   ],
+   "a": 1,
+   "e": "Contamos de dos en dos: 2, 4, 6.",
+   "l": 0
+  },
+  {
+   "q": "Si tienes 3 caramelos y te dan 2 más, ¿cuántos tienes?",
+   "o": [
+    "4",
+    "6",
+    "1",
+    "5"
+   ],
+   "a": 3,
+   "e": "Tres y dos caramelos más son cinco.",
+   "l": 0
+  },
+  {
+   "q": "Tienes 9 globos y se escapan 4. ¿Cuántos te quedan?",
+   "o": [
+    "5",
+    "4",
+    "6",
+    "13"
+   ],
+   "a": 0,
+   "e": "De 9 quitamos 4 y quedan 5.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos dedos tiene una mano?",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "10"
+   ],
+   "a": 1,
+   "e": "Una mano tiene cinco dedos; las dos manos, diez.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos días tiene el fin de semana?",
+   "o": [
+    "3",
+    "1",
+    "2",
+    "5"
+   ],
+   "a": 2,
+   "e": "El fin de semana lo forman el sábado y el domingo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas ruedas tiene un triciclo?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "a": 1,
+   "e": "Tri significa tres: el triciclo tiene tres ruedas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas ruedas tiene un coche, sin contar la de repuesto?",
+   "o": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "a": 0,
+   "e": "La mayoría de los coches tienen cuatro ruedas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 10 + 10?",
+   "o": [
+    "11",
+    "100",
+    "20",
+    "15"
+   ],
+   "a": 2,
+   "e": "Diez más diez son veinte, es decir, dos decenas.",
+   "l": 0
+  },
+  {
+   "q": "Contamos de 2 en 2: 2, 4, 6... ¿qué número sigue?",
+   "o": [
+    "7",
+    "9",
+    "10",
+    "8"
+   ],
+   "a": 3,
+   "e": "Cada vez sumamos 2, así que después del 6 viene el 8.",
+   "l": 0
+  },
+  {
+   "q": "Contamos de 5 en 5: 5, 10, 15... ¿qué número sigue?",
+   "o": [
+    "20",
+    "16",
+    "25",
+    "30"
+   ],
+   "a": 0,
+   "e": "Sumamos 5 cada vez: 15 más 5 son 20.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el doble de 3?",
+   "o": [
+    "5",
+    "6",
+    "9",
+    "4"
+   ],
+   "a": 1,
+   "e": "El doble es multiplicar por dos: 3 + 3 = 6.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es la mitad de 8?",
+   "o": [
+    "2",
+    "6",
+    "4",
+    "3"
+   ],
+   "a": 2,
+   "e": "Repartir 8 en dos grupos iguales da 4 en cada uno.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es la mitad de 10?",
+   "o": [
+    "4",
+    "2",
+    "20",
+    "5"
+   ],
+   "a": 3,
+   "e": "Dos grupos de 5 forman 10.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número va entre el 12 y el 14?",
+   "o": [
+    "11",
+    "15",
+    "10",
+    "13"
+   ],
+   "a": 3,
+   "e": "Al contar: 12, 13, 14.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué cuerpo geométrico se parece a una lata de refresco?",
+   "o": [
+    "Cilindro",
+    "Cubo",
+    "Cono",
+    "Pirámide"
+   ],
+   "a": 0,
+   "e": "La lata tiene dos círculos iguales arriba y abajo: es un cilindro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué cuerpo geométrico se parece a un dado?",
+   "o": [
+    "Esfera",
+    "Cono",
+    "Cubo",
+    "Cilindro"
+   ],
+   "a": 2,
+   "e": "Un dado tiene seis caras cuadradas, como un cubo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué cuerpo geométrico se parece a un cucurucho de helado?",
+   "o": [
+    "Cubo",
+    "Cono",
+    "Esfera",
+    "Prisma"
+   ],
+   "a": 1,
+   "e": "El cono termina en punta y tiene la base redonda.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas manos tienen tres personas?",
+   "o": [
+    "3",
+    "6",
+    "5",
+    "9"
+   ],
+   "a": 1,
+   "e": "Cada persona tiene 2 manos: 2 + 2 + 2 = 6.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas orejas tienen 4 conejos?",
+   "o": [
+    "4",
+    "6",
+    "10",
+    "8"
+   ],
+   "a": 3,
+   "e": "Cada conejo tiene 2 orejas: 2 + 2 + 2 + 2 = 8.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el número de una sola cifra más grande?",
+   "o": [
+    "9",
+    "10",
+    "1",
+    "0"
+   ],
+   "a": 0,
+   "e": "El 9 es el último número antes de llegar al 10, que ya tiene dos cifras.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 1 + 2 + 3?",
+   "o": [
+    "5",
+    "7",
+    "6",
+    "4"
+   ],
+   "a": 2,
+   "e": "Uno más dos son tres, y tres más tres son seis.",
+   "l": 0
+  },
+  {
+   "q": "Si hoy es lunes, ¿qué día será mañana?",
+   "o": [
+    "Martes",
+    "Domingo",
+    "Miércoles",
+    "Viernes"
+   ],
+   "a": 0,
+   "e": "Después del lunes viene el martes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número es uno más que 19?",
+   "o": [
+    "18",
+    "21",
+    "20",
+    "29"
+   ],
+   "a": 2,
+   "e": "Después del 19 empieza la segunda decena completa: el 20.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas monedas de 1 euro hacen 5 euros?",
+   "o": [
+    "4",
+    "5",
+    "10",
+    "2"
+   ],
+   "a": 1,
+   "e": "Cada moneda vale un euro, así que cinco monedas son cinco euros.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuánto es 12 - 2?",
+   "o": [
+    "11",
+    "9",
+    "14",
+    "10"
+   ],
+   "a": 3,
+   "e": "Doce menos dos son diez.",
+   "l": 0
+  }
+ ]
+}

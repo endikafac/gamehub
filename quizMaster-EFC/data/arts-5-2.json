@@ -1,0 +1,485 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Qué actriz protagonizó «Con faldas y a lo loco»?",
+   "o": [
+    "Marilyn Monroe",
+    "Audrey Hepburn",
+    "Ingrid Bergman",
+    "Elizabeth Taylor"
+   ],
+   "a": 0,
+   "e": "La película de Billy Wilder se estrenó en 1959.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién cantó «Love Me Tender» y «Heartbreak Hotel»?",
+   "o": [
+    "Frank Sinatra",
+    "Elvis Presley",
+    "Chuck Berry",
+    "Buddy Holly"
+   ],
+   "a": 1,
+   "e": "Elvis fue conocido como el Rey del Rock and Roll.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién popularizó la canción «My Way» en su versión en inglés?",
+   "o": [
+    "Elvis Presley",
+    "Dean Martin",
+    "Frank Sinatra",
+    "Tony Bennett"
+   ],
+   "a": 2,
+   "e": "La melodía procede de una canción francesa, «Comme d'habitude».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante francesa es famosa por «La vie en rose»?",
+   "o": [
+    "Dalida",
+    "Juliette Gréco",
+    "Mireille Mathieu",
+    "Édith Piaf"
+   ],
+   "a": 3,
+   "e": "Piaf era conocida como el Gorrión de París.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué grupo sueco cantó «Dancing Queen» y «Mamma Mia»?",
+   "o": [
+    "ABBA",
+    "Roxette",
+    "Europe",
+    "Ace of Base"
+   ],
+   "a": 0,
+   "e": "ABBA ganó Eurovisión en 1974 con «Waterloo».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantaor, nacido en San Fernando (Cádiz), grabó «La leyenda del tiempo»?",
+   "o": [
+    "Antonio Mairena",
+    "Camarón de la Isla",
+    "Manolo Caracol",
+    "Enrique Morente"
+   ],
+   "a": 1,
+   "e": "El álbum de 1979 renovó el flamenco con otros estilos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué guitarrista de Algeciras revolucionó el flamenco?",
+   "o": [
+    "Vicente Amigo",
+    "Tomatito",
+    "Manolo Sanlúcar",
+    "Paco de Lucía"
+   ],
+   "a": 3,
+   "e": "Paco de Lucía llevó el flamenco a escenarios de todo el mundo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué guitarrista compuso «Recuerdos de la Alhambra»?",
+   "o": [
+    "Andrés Segovia",
+    "Narciso Yepes",
+    "Francisco Tárrega",
+    "Joaquín Rodrigo"
+   ],
+   "a": 2,
+   "e": "La pieza es famosa por su trémolo en guitarra clásica.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué dúo cómico del cine mudo y sonoro estaba formado por «el Gordo y el Flaco»?",
+   "o": [
+    "Laurel y Hardy",
+    "Abbott y Costello",
+    "Gila y Tip",
+    "Martin y Lewis"
+   ],
+   "a": 0,
+   "e": "Stan Laurel y Oliver Hardy rodaron más de cien películas juntos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz interpretó a Dorothy en «El mago de Oz» de 1939?",
+   "o": [
+    "Shirley Temple",
+    "Deanna Durbin",
+    "Debbie Reynolds",
+    "Judy Garland"
+   ],
+   "a": 3,
+   "e": "Con la canción «Over the Rainbow» ganó fama mundial.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor interpretó a Vito Corleone en «El Padrino»?",
+   "o": [
+    "Al Pacino",
+    "Robert De Niro",
+    "Marlon Brando",
+    "James Caan"
+   ],
+   "a": 2,
+   "e": "Brando rechazó el Óscar que ganó por este papel.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor protagonizó «Rebelde sin causa»?",
+   "o": [
+    "Marlon Brando",
+    "James Dean",
+    "Paul Newman",
+    "Montgomery Clift"
+   ],
+   "a": 1,
+   "e": "Dean murió muy joven, con 24 años, en un accidente de coche.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz protagonizó «Desayuno con diamantes»?",
+   "o": [
+    "Grace Kelly",
+    "Marilyn Monroe",
+    "Rita Hayworth",
+    "Audrey Hepburn"
+   ],
+   "a": 3,
+   "e": "La película de 1961 se basa en una novela de Truman Capote.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor mexicano ganó un Globo de Oro por «La vuelta al mundo en 80 días»?",
+   "o": [
+    "Pedro Infante",
+    "Cantinflas",
+    "Jorge Negrete",
+    "Tin Tan"
+   ],
+   "a": 1,
+   "e": "Mario Moreno, Cantinflas, era el cómico más popular del cine de habla hispana.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «La colmena», novela publicada en 1951?",
+   "o": [
+    "Camilo José Cela",
+    "Miguel Delibes",
+    "Ramón J. Sender",
+    "Carmen Laforet"
+   ],
+   "a": 0,
+   "e": "Cela ganó el Nobel de Literatura en 1989.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió la novela «Marianela»?",
+   "o": [
+    "Leopoldo Alas Clarín",
+    "Emilia Pardo Bazán",
+    "Benito Pérez Galdós",
+    "Pío Baroja"
+   ],
+   "a": 2,
+   "e": "Galdós es el gran novelista realista del siglo XIX en España.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «La Regenta»?",
+   "o": [
+    "Leopoldo Alas, Clarín",
+    "Benito Pérez Galdós",
+    "Juan Valera",
+    "Emilia Pardo Bazán"
+   ],
+   "a": 0,
+   "e": "La novela se publicó en 1884-1885 y ocurre en la ciudad de Vetusta.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «El árbol de la ciencia»?",
+   "o": [
+    "Azorín",
+    "Miguel de Unamuno",
+    "Ramón del Valle-Inclán",
+    "Pío Baroja"
+   ],
+   "a": 3,
+   "e": "Es una novela de 1911 del escritor vasco de la generación del 98.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué pintor catalán pintó «Cristo de San Juan de la Cruz»?",
+   "o": [
+    "Joan Miró",
+    "Antoni Tàpies",
+    "Salvador Dalí",
+    "Pablo Picasso"
+   ],
+   "a": 2,
+   "e": "El Cristo visto desde arriba está en un museo de Glasgow.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué museo madrileño alberga el «Guernica» de Picasso?",
+   "o": [
+    "Museo del Prado",
+    "Museo Reina Sofía",
+    "Museo Thyssen",
+    "Museo Sorolla"
+   ],
+   "a": 1,
+   "e": "El mural llegó a España en 1981, tras el fin de la dictadura.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué gran teatro de ópera de Barcelona se encuentra en las Ramblas?",
+   "o": [
+    "Palau de la Música",
+    "Gran Teatre del Liceu",
+    "Teatro Real",
+    "Teatro Calderón"
+   ],
+   "a": 1,
+   "e": "El Liceu se inauguró en 1847.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué baile tradicional gallego se acompaña con gaita y tamboril?",
+   "o": [
+    "La sardana",
+    "La jota",
+    "La muñeira",
+    "El zortziko"
+   ],
+   "a": 2,
+   "e": "La muñeira es una danza de ritmo alegre típica de Galicia.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué baile tradicional catalán se baila en corro y con las manos unidas?",
+   "o": [
+    "La muñeira",
+    "El fandango",
+    "La jota",
+    "La sardana"
+   ],
+   "a": 3,
+   "e": "La sardana se acompaña con una cobla, una banda con instrumentos típicos.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué tenor italiano fue uno de los primeros grandes artistas grabados en disco?",
+   "o": [
+    "Enrico Caruso",
+    "Luciano Pavarotti",
+    "Plácido Domingo",
+    "Mario Lanza"
+   ],
+   "a": 0,
+   "e": "Caruso vendió millones de discos a principios del siglo XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué tenor italiano formó parte de Los Tres Tenores junto a Plácido Domingo y José Carreras?",
+   "o": [
+    "Enrico Caruso",
+    "Luciano Pavarotti",
+    "Andrea Bocelli",
+    "Mario Lanza"
+   ],
+   "a": 1,
+   "e": "Su primer concierto conjunto fue en Roma en 1990, en vísperas del Mundial.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué soprano greco-estadounidense, apodada La Divina, brilló en la ópera del siglo XX?",
+   "o": [
+    "María Callas",
+    "Renata Tebaldi",
+    "Montserrat Caballé",
+    "Joan Sutherland"
+   ],
+   "a": 0,
+   "e": "Callas fue célebre por su dramatismo y su personalidad.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante cubana, apodada la Reina de la Salsa, popularizó el grito «¡Azúcar!»?",
+   "o": [
+    "La Lupe",
+    "Gloria Estefan",
+    "Celia Cruz",
+    "Olga Guillot"
+   ],
+   "a": 2,
+   "e": "Celia Cruz nació en La Habana y triunfó en Nueva York.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién compuso la canción «Gracias a la vida»?",
+   "o": [
+    "Mercedes Sosa",
+    "Atahualpa Yupanqui",
+    "Víctor Jara",
+    "Violeta Parra"
+   ],
+   "a": 3,
+   "e": "Violeta Parra, chilena, la incluyó en su último disco de 1966.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién compuso el bolero «Bésame mucho»?",
+   "o": [
+    "Agustín Lara",
+    "Consuelo Velázquez",
+    "Armando Manzanero",
+    "Pedro Infante"
+   ],
+   "a": 1,
+   "e": "La compositora mexicana la escribió siendo adolescente.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué grupo británico cantó «Satisfaction»?",
+   "o": [
+    "The Who",
+    "The Kinks",
+    "The Rolling Stones",
+    "Pink Floyd"
+   ],
+   "a": 2,
+   "e": "Mick Jagger y Keith Richards la compusieron en 1965.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué artista española fue apodada «La Faraona»?",
+   "o": [
+    "Carmen Sevilla",
+    "Rocío Jurado",
+    "Concha Piquer",
+    "Lola Flores"
+   ],
+   "a": 3,
+   "e": "Lola Flores unió flamenco, copla y cine con fuerza arrolladora.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué película dirigida por José Luis Garci ganó en 1983 el primer Óscar para el cine español?",
+   "o": [
+    "Volver a empezar",
+    "El verdugo",
+    "Viridiana",
+    "Cría cuervos"
+   ],
+   "a": 0,
+   "e": "Fue premiada como mejor película de habla no inglesa.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Cuento de Navidad», con el avaro Scrooge?",
+   "o": [
+    "Mark Twain",
+    "Oscar Wilde",
+    "Charles Dickens",
+    "Lewis Carroll"
+   ],
+   "a": 2,
+   "e": "Se publicó en 1843 y popularizó el espíritu de la Navidad.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Heidi»?",
+   "o": [
+    "Johanna Spyri",
+    "Louisa May Alcott",
+    "Astrid Lindgren",
+    "Selma Lagerlöf"
+   ],
+   "a": 0,
+   "e": "La autora suiza publicó las aventuras de Heidi en los Alpes en 1880.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién compuso las «Rapsodias húngaras»?",
+   "o": [
+    "Johannes Brahms",
+    "Franz Liszt",
+    "Béla Bartók",
+    "Franz Schubert"
+   ],
+   "a": 1,
+   "e": "Liszt fue un virtuoso del piano del siglo XIX.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién compuso «El carnaval de los animales»?",
+   "o": [
+    "Maurice Ravel",
+    "Claude Debussy",
+    "Georges Bizet",
+    "Camille Saint-Saëns"
+   ],
+   "a": 3,
+   "e": "La obra incluye «El cisne», una pieza para violonchelo.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién compuso «Preludio a la siesta de un fauno»?",
+   "o": [
+    "Maurice Ravel",
+    "Erik Satie",
+    "Gabriel Fauré",
+    "Claude Debussy"
+   ],
+   "a": 3,
+   "e": "La obra de 1894 se considera el inicio de la música moderna.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién cantó la canción «Volare» en 1958?",
+   "o": [
+    "Luciano Pavarotti",
+    "Claudio Villa",
+    "Domenico Modugno",
+    "Renato Carosone"
+   ],
+   "a": 2,
+   "e": "Ganó el Festival de San Remo y se hizo famosa en todo el mundo.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién compuso la zarzuela «La verbena de la Paloma»?",
+   "o": [
+    "Federico Chueca",
+    "Tomás Bretón",
+    "Ruperto Chapí",
+    "Francisco Asenjo Barbieri"
+   ],
+   "a": 1,
+   "e": "Se estrenó en Madrid en 1894.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién cantaba «Imagine»?",
+   "o": [
+    "John Lennon",
+    "Paul McCartney",
+    "Elton John",
+    "Bob Dylan"
+   ],
+   "a": 0,
+   "e": "Lennon la publicó en 1971, tras la separación de Los Beatles.",
+   "l": 5
+  }
+ ]
+}

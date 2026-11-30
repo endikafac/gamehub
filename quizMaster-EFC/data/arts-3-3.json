@@ -1,0 +1,725 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Quién pintó «Las meninas»?",
+   "o": [
+    "Francisco de Goya",
+    "El Greco",
+    "Diego Velázquez",
+    "Bartolomé Esteban Murillo"
+   ],
+   "a": 2,
+   "e": "Pintado en 1656, muestra a la infanta Margarita rodeada de su séquito y al propio pintor.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién pintó «El tres de mayo de 1808 en Madrid»?",
+   "o": [
+    "Diego Velázquez",
+    "Joaquín Sorolla",
+    "Salvador Dalí",
+    "Francisco de Goya"
+   ],
+   "a": 3,
+   "e": "Representa los fusilamientos de la Moncloa tras el levantamiento contra los franceses.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor valenciano es famoso por sus escenas luminosas de playa?",
+   "o": [
+    "Ignacio Zuloaga",
+    "Santiago Rusiñol",
+    "Francisco Ribalta",
+    "Joaquín Sorolla"
+   ],
+   "a": 3,
+   "e": "Sorolla pintó a niños bañándose en las playas de Valencia con una luz espectacular.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué movimiento artístico representa «Impresión, sol naciente» de Monet?",
+   "o": [
+    "Impresionismo",
+    "Cubismo",
+    "Surrealismo",
+    "Barroco"
+   ],
+   "a": 0,
+   "e": "El título de la obra dio nombre al movimiento.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor es considerado el padre del cubismo junto con Braque?",
+   "o": [
+    "Salvador Dalí",
+    "Paul Cézanne",
+    "Pablo Picasso",
+    "Henri Matisse"
+   ],
+   "a": 2,
+   "e": "El cubismo descompone las formas en figuras geométricas.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién pintó «Guernica»?",
+   "o": [
+    "Joan Miró",
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "Francisco de Goya"
+   ],
+   "a": 1,
+   "e": "Lo pintó en 1937 como protesta por el bombardeo de la ciudad vasca.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra de Edvard Munch expresa la angustia existencial?",
+   "o": [
+    "El grito",
+    "El beso",
+    "La noche estrellada",
+    "El jardín de las delicias"
+   ],
+   "a": 0,
+   "e": "Existen varias versiones, de 1893 a 1910.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor neerlandés pintó «La ronda de noche»?",
+   "o": [
+    "Vermeer",
+    "Rembrandt",
+    "Van Gogh",
+    "Rubens"
+   ],
+   "a": 1,
+   "e": "Se terminó en 1642 y es su obra más famosa.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué artista creó «La Piedad» del Vaticano?",
+   "o": [
+    "Miguel Ángel",
+    "Bernini",
+    "Donatello",
+    "Rodin"
+   ],
+   "a": 0,
+   "e": "La esculpió con solo veintitantos años, entre 1498 y 1499.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué movimiento artístico comenzó con el «Manifiesto» de André Breton en 1924?",
+   "o": [
+    "Dadaísmo",
+    "Surrealismo",
+    "Futurismo",
+    "Cubismo"
+   ],
+   "a": 1,
+   "e": "Intentaba liberar el inconsciente en el arte.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor ruso es pionero del arte abstracto?",
+   "o": [
+    "Marc Chagall",
+    "Kazimir Malévich",
+    "Wassily Kandinsky",
+    "Ilia Repin"
+   ],
+   "a": 2,
+   "e": "Kandinsky pintó su primera acuarela abstracta hacia 1910.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué artista pintó las latas de sopa Campbell?",
+   "o": [
+    "Roy Lichtenstein",
+    "Andy Warhol",
+    "Jackson Pollock",
+    "Mark Rothko"
+   ],
+   "a": 1,
+   "e": "Fue uno de los grandes del pop art.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué técnica usó Jackson Pollock en sus cuadros?",
+   "o": [
+    "Goteo de pintura sobre el lienzo",
+    "Pintura al fresco",
+    "Acuarela",
+    "Grabado"
+   ],
+   "a": 0,
+   "e": "Se llama «action painting» o «dripping».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra de Leonardo da Vinci se encuentra en el refectorio de Santa Maria delle Grazie?",
+   "o": [
+    "La Gioconda",
+    "La última cena",
+    "El hombre de Vitruvio",
+    "La dama del armiño"
+   ],
+   "a": 1,
+   "e": "La pintó en seco sobre la pared, lo que causó su deterioro.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió «Ciudadano Kane»?",
+   "o": [
+    "Alfred Hitchcock",
+    "John Ford",
+    "Frank Capra",
+    "Orson Welles"
+   ],
+   "a": 3,
+   "e": "La película de 1941 se considera una de las mejores del cine.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió «Casablanca»?",
+   "o": [
+    "Michael Curtiz",
+    "John Huston",
+    "Orson Welles",
+    "Billy Wilder"
+   ],
+   "a": 0,
+   "e": "La película de 1942 está protagonizada por Humphrey Bogart e Ingrid Bergman.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió «Psicosis»?",
+   "o": [
+    "Stanley Kubrick",
+    "Billy Wilder",
+    "Alfred Hitchcock",
+    "Orson Welles"
+   ],
+   "a": 2,
+   "e": "La famosa escena de la ducha dura cuarenta y cinco segundos.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió «El padrino»?",
+   "o": [
+    "Martin Scorsese",
+    "Brian De Palma",
+    "Sidney Lumet",
+    "Francis Ford Coppola"
+   ],
+   "a": 3,
+   "e": "Se estrenó en 1972.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió «Pulp Fiction»?",
+   "o": [
+    "Martin Scorsese",
+    "David Fincher",
+    "Quentin Tarantino",
+    "Steven Soderbergh"
+   ],
+   "a": 2,
+   "e": "Ganó la Palma de Oro en Cannes en 1994.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director español dirigió «El espíritu de la colmena»?",
+   "o": [
+    "Luis García Berlanga",
+    "Carlos Saura",
+    "Pedro Almodóvar",
+    "Víctor Erice"
+   ],
+   "a": 3,
+   "e": "Es una película de 1973 sobre una niña que ve «Frankenstein».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director español dirigió «Bienvenido, Mister Marshall»?",
+   "o": [
+    "Juan Antonio Bardem",
+    "Luis García Berlanga",
+    "Luis Buñuel",
+    "Carlos Saura"
+   ],
+   "a": 1,
+   "e": "Es una comedia de 1953.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director español dirigió «Viridiana»?",
+   "o": [
+    "Pedro Almodóvar",
+    "Luis Buñuel",
+    "Carlos Saura",
+    "Luis García Berlanga"
+   ],
+   "a": 1,
+   "e": "Obtuvo la Palma de Oro en Cannes en 1961.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director chileno-español dirigió «Los otros»?",
+   "o": [
+    "Guillermo del Toro",
+    "Juan José Campanella",
+    "Alejandro Amenábar",
+    "Álex de la Iglesia"
+   ],
+   "a": 2,
+   "e": "Se estrenó en 2001 con Nicole Kidman.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso la ópera «Don Giovanni»?",
+   "o": [
+    "Wolfgang Amadeus Mozart",
+    "Giuseppe Verdi",
+    "Gioachino Rossini",
+    "Giacomo Puccini"
+   ],
+   "a": 0,
+   "e": "Se estrenó en Praga en 1787.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso «La Traviata»?",
+   "o": [
+    "Giacomo Puccini",
+    "Gioachino Rossini",
+    "Richard Wagner",
+    "Giuseppe Verdi"
+   ],
+   "a": 3,
+   "e": "Se estrenó en Venecia en 1853.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso «La Valquiria» y el ciclo «El anillo del nibelungo»?",
+   "o": [
+    "Giuseppe Verdi",
+    "Johannes Brahms",
+    "Richard Strauss",
+    "Richard Wagner"
+   ],
+   "a": 3,
+   "e": "El Anillo se compone de cuatro óperas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor ruso escribió «La consagración de la primavera»?",
+   "o": [
+    "Serguéi Prokófiev",
+    "Piotr Chaikovski",
+    "Ígor Stravinski",
+    "Dmitri Shostakóvich"
+   ],
+   "a": 2,
+   "e": "Su estreno en 1913 provocó un escándalo en París.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor polaco es famoso por sus nocturnos y polonesas para piano?",
+   "o": [
+    "Franz Liszt",
+    "Frédéric Chopin",
+    "Robert Schumann",
+    "Johannes Brahms"
+   ],
+   "a": 1,
+   "e": "Chopin nació en Żelazowa Wola en 1810.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor austriaco escribió «El Danubio azul»?",
+   "o": [
+    "Wolfgang Amadeus Mozart",
+    "Franz Schubert",
+    "Joseph Haydn",
+    "Johann Strauss hijo"
+   ],
+   "a": 3,
+   "e": "Es un vals de 1866 muy popular en Viena.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor francés escribió el «Bolero»?",
+   "o": [
+    "Claude Debussy",
+    "Maurice Ravel",
+    "Erik Satie",
+    "Georges Bizet"
+   ],
+   "a": 1,
+   "e": "Se estrenó en 1928 como música de ballet.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor español escribió «Noches en los jardines de España»?",
+   "o": [
+    "Isaac Albéniz",
+    "Enrique Granados",
+    "Manuel de Falla",
+    "Joaquín Rodrigo"
+   ],
+   "a": 2,
+   "e": "Se estrenó en 1916.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor español escribió «Iberia»?",
+   "o": [
+    "Isaac Albéniz",
+    "Manuel de Falla",
+    "Enrique Granados",
+    "Joaquín Turina"
+   ],
+   "a": 0,
+   "e": "Es una suite para piano compuesta entre 1905 y 1908.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor español escribió «Goyescas»?",
+   "o": [
+    "Enrique Granados",
+    "Isaac Albéniz",
+    "Joaquín Rodrigo",
+    "Manuel de Falla"
+   ],
+   "a": 0,
+   "e": "Está inspirada en cuadros de Goya.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué instrumento solista destaca en el «Concierto de Aranjuez»?",
+   "o": [
+    "El piano",
+    "El violín",
+    "La flauta",
+    "La guitarra"
+   ],
+   "a": 3,
+   "e": "Es la obra más famosa del repertorio para guitarra y orquesta.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama la técnica de Schönberg que usa las doce notas sin jerarquía entre ellas?",
+   "o": [
+    "Pentatonismo",
+    "Modalismo",
+    "Dodecafonismo",
+    "Impresionismo"
+   ],
+   "a": 2,
+   "e": "Fue ideado por Arnold Schönberg hacia 1923.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué quiere decir «crescendo»?",
+   "o": [
+    "Disminuir el volumen",
+    "Acelerar solo",
+    "Aumentar poco a poco la intensidad",
+    "Detener la música"
+   ],
+   "a": 2,
+   "e": "Su opuesto es «decrescendo» o «diminuendo».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor alemán escribió «La Pasión según san Mateo»?",
+   "o": [
+    "Georg Friedrich Händel",
+    "Ludwig van Beethoven",
+    "Johann Sebastian Bach",
+    "Johannes Brahms"
+   ],
+   "a": 2,
+   "e": "Se estrenó en 1727.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas cuerdas tiene un violonchelo?",
+   "o": [
+    "Seis",
+    "Cuatro",
+    "Tres",
+    "Cinco"
+   ],
+   "a": 1,
+   "e": "Se afinan en do, sol, re y la, de grave a agudo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de voz femenina es la más aguda?",
+   "o": [
+    "Contralto",
+    "Mezzosoprano",
+    "Soprano",
+    "Barítono"
+   ],
+   "a": 2,
+   "e": "La soprano canta las notas más agudas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué escritor escribió «Madame Bovary»?",
+   "o": [
+    "Honoré de Balzac",
+    "Gustave Flaubert",
+    "Émile Zola",
+    "Stendhal"
+   ],
+   "a": 1,
+   "e": "La novela se publicó en 1857 y le valió un juicio por inmoral.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué escritor es autor de «Los miserables»?",
+   "o": [
+    "Alexandre Dumas",
+    "Émile Zola",
+    "Víctor Hugo",
+    "Honoré de Balzac"
+   ],
+   "a": 2,
+   "e": "Jean Valjean es su protagonista.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué escritor ruso es autor de «Anna Karénina»?",
+   "o": [
+    "Fiódor Dostoievski",
+    "Antón Chéjov",
+    "Lev Tolstói",
+    "Nikolái Gógol"
+   ],
+   "a": 2,
+   "e": "Se publicó entre 1873 y 1877.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué escritora escribió «Orgullo y prejuicio»?",
+   "o": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "George Eliot",
+    "Virginia Woolf"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1813.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué escritor irlandés escribió «Ulises» y «Dublineses»?",
+   "o": [
+    "Samuel Beckett",
+    "James Joyce",
+    "Oscar Wilde",
+    "W. B. Yeats"
+   ],
+   "a": 1,
+   "e": "«Ulises» transcurre en un solo día, el 16 de junio de 1904, en Dublín.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué escritor es autor de «Ensayo sobre la ceguera»?",
+   "o": [
+    "Antonio Lobo Antunes",
+    "José Saramago",
+    "Fernando Pessoa",
+    "Paulo Coelho"
+   ],
+   "a": 1,
+   "e": "Saramago ganó el Nobel en 1998.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué escritor portugués es autor de «Mensagem» y de los heterónimos?",
+   "o": [
+    "José Saramago",
+    "Camões",
+    "Eça de Queirós",
+    "Fernando Pessoa"
+   ],
+   "a": 3,
+   "e": "Escribió bajo nombres como Álvaro de Campos y Ricardo Reis.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué filósofo y escritor francés es autor de «La náusea» y «El existencialismo es un humanismo»?",
+   "o": [
+    "Albert Camus",
+    "Jean-Paul Sartre",
+    "Simone de Beauvoir",
+    "Voltaire"
+   ],
+   "a": 1,
+   "e": "Sartre rechazó el Nobel en 1964.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El extranjero», novela de 1942?",
+   "o": [
+    "Albert Camus",
+    "Jean-Paul Sartre",
+    "André Gide",
+    "Marcel Proust"
+   ],
+   "a": 0,
+   "e": "Camus ganó el Nobel en 1957.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El proceso»?",
+   "o": [
+    "Franz Kafka",
+    "Thomas Mann",
+    "Hermann Hesse",
+    "Stefan Zweig"
+   ],
+   "a": 0,
+   "e": "Se publicó póstumamente en 1925.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Siddhartha»?",
+   "o": [
+    "Franz Kafka",
+    "Thomas Mann",
+    "Hermann Hesse",
+    "Günter Grass"
+   ],
+   "a": 2,
+   "e": "Hesse ganó el Nobel en 1946.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El nombre de la rosa»?",
+   "o": [
+    "Italo Calvino",
+    "Primo Levi",
+    "Umberto Eco",
+    "Alberto Moravia"
+   ],
+   "a": 2,
+   "e": "La novela de 1980 es un misterio medieval en una abadía.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El Decamerón»?",
+   "o": [
+    "Dante Alighieri",
+    "Petrarca",
+    "Maquiavelo",
+    "Giovanni Boccaccio"
+   ],
+   "a": 3,
+   "e": "Es una colección de cien cuentos escritos en el siglo XIV.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estilo arquitectónico es típico de la Grecia clásica?",
+   "o": [
+    "Arquitectura de arcos apuntados",
+    "Arquitectura adintelada con columnas",
+    "Rascacielos de acero",
+    "Cúpulas de cristal"
+   ],
+   "a": 1,
+   "e": "Los órdenes dórico, jónico y corintio caracterizan sus templos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué arquitecto español diseñó el Puente del Alamillo en Sevilla?",
+   "o": [
+    "Rafael Moneo",
+    "Santiago Calatrava",
+    "Ricardo Bofill",
+    "Norman Foster"
+   ],
+   "a": 1,
+   "e": "Fue construido para la Expo 92.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué arquitecto español ganó el premio Pritzker en 1996?",
+   "o": [
+    "Rafael Moneo",
+    "Santiago Calatrava",
+    "Alejandro de la Sota",
+    "Ricardo Bofill"
+   ],
+   "a": 0,
+   "e": "Diseñó el Kursaal de San Sebastián y la ampliación del Prado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué director mexicano dirigió «El laberinto del fauno»?",
+   "o": [
+    "Alfonso Cuarón",
+    "Alejandro González Iñárritu",
+    "Guillermo del Toro",
+    "Carlos Reygadas"
+   ],
+   "a": 2,
+   "e": "Se estrenó en 2006 y ganó tres premios Óscar.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué escultor creó «El éxtasis de santa Teresa»?",
+   "o": [
+    "Miguel Ángel",
+    "Donatello",
+    "Gian Lorenzo Bernini",
+    "Canova"
+   ],
+   "a": 2,
+   "e": "Se encuentra en la iglesia de Santa Maria della Vittoria en Roma.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién pintó «El nacimiento de Venus» en el siglo XV?",
+   "o": [
+    "Leonardo da Vinci",
+    "Rafael",
+    "Tiziano",
+    "Sandro Botticelli"
+   ],
+   "a": 3,
+   "e": "Se conserva en la Galería de los Uffizi de Florencia.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué corriente artística creó Le Corbusier junto a la arquitectura moderna?",
+   "o": [
+    "Racionalismo",
+    "Barroco",
+    "Modernismo",
+    "Rococó"
+   ],
+   "a": 0,
+   "e": "Defendía casas como «máquinas para vivir».",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso «La flauta mágica»?",
+   "o": [
+    "Haydn",
+    "Mozart",
+    "Beethoven",
+    "Rossini"
+   ],
+   "a": 1,
+   "e": "Se estrenó en Viena en 1791.",
+   "l": 3
+  }
+ ]
+}

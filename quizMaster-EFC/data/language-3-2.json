@@ -1,0 +1,485 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Qué figura literaria hay en «Tus labios son rubíes»?",
+   "o": [
+    "Símil",
+    "Hipérbole",
+    "Aliteración",
+    "Metáfora"
+   ],
+   "a": 3,
+   "e": "En la metáfora se identifica una cosa con otra sin usar «como».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un pleonasmo?",
+   "o": [
+    "Una pregunta sin respuesta",
+    "Una palabra inventada",
+    "Una repetición innecesaria de ideas, como «subir arriba»",
+    "Un sonido repetido"
+   ],
+   "a": 2,
+   "e": "Subir arriba es redundante porque subir ya indica ir hacia arriba.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la ironía?",
+   "o": [
+    "Exagerar una idea",
+    "Dar a entender lo contrario de lo que se dice",
+    "Repetir una palabra",
+    "Imitar un sonido"
+   ],
+   "a": 1,
+   "e": "Decir «Qué buen día» bajo la lluvia es un ejemplo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un eufemismo?",
+   "o": [
+    "Una expresión suave para evitar una palabra desagradable",
+    "Una exageración",
+    "Una repetición de sonidos",
+    "Una comparación"
+   ],
+   "a": 0,
+   "e": "Decir «ha fallecido» en lugar de «ha muerto» es un eufemismo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un hipérbaton?",
+   "o": [
+    "La alteración del orden habitual de las palabras",
+    "La repetición de una palabra",
+    "La exageración de una idea",
+    "La unión de dos opuestos"
+   ],
+   "a": 0,
+   "e": "«Del salón en el ángulo oscuro» es un hipérbaton de Bécquer.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una sinécdoque?",
+   "o": [
+    "Comparar dos cosas con «como»",
+    "Atribuir vida a objetos",
+    "Repetir sonidos",
+    "Designar el todo por una parte o al revés"
+   ],
+   "a": 3,
+   "e": "«Cien velas en el puerto» por cien barcos es una sinécdoque.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué figura expresa una idea aparentemente contradictoria que encierra una verdad, como «Vivo sin vivir en mí»?",
+   "o": [
+    "Aliteración",
+    "Hipérbaton",
+    "Paradoja",
+    "Epíteto"
+   ],
+   "a": 2,
+   "e": "«Solo sé que no sé nada» es otro ejemplo clásico de paradoja.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la sinestesia?",
+   "o": [
+    "Repetir la misma palabra",
+    "Mezclar sensaciones de sentidos distintos",
+    "Cambiar el orden de una frase",
+    "Omitir palabras"
+   ],
+   "a": 1,
+   "e": "«Un color cálido» mezcla vista y tacto.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas sílabas tienen como máximo los versos de arte menor?",
+   "o": [
+    "Seis",
+    "Diez",
+    "Doce",
+    "Ocho"
+   ],
+   "a": 3,
+   "e": "Los versos de arte menor tienen entre dos y ocho sílabas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas sílabas tienen como mínimo los versos de arte mayor?",
+   "o": [
+    "Nueve",
+    "Siete",
+    "Cinco",
+    "Once"
+   ],
+   "a": 0,
+   "e": "Los de arte mayor tienen nueve sílabas o más, como el endecasílabo.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama una estrofa de tres versos endecasílabos?",
+   "o": [
+    "Cuarteto",
+    "Quinteto",
+    "Terceto",
+    "Serventesio"
+   ],
+   "a": 2,
+   "e": "El soneto combina dos cuartetos y dos tercetos.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama una estrofa de cuatro versos de arte mayor con rima consonante?",
+   "o": [
+    "Terceto",
+    "Cuarteto",
+    "Redondilla",
+    "Seguidilla"
+   ],
+   "a": 1,
+   "e": "Si los versos son de arte menor, se llama redondilla.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Luces de bohemia»?",
+   "o": [
+    "Federico García Lorca",
+    "Antonio Machado",
+    "Ramón María del Valle-Inclán",
+    "Pío Baroja"
+   ],
+   "a": 2,
+   "e": "Es la obra que dio origen al esperpento.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué género creó Valle-Inclán deformando grotescamente la realidad?",
+   "o": [
+    "La zarzuela",
+    "El esperpento",
+    "El sainete",
+    "La égloga"
+   ],
+   "a": 1,
+   "e": "El esperpento refleja la realidad con espejos cóncavos, como en un callejón del Gato.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El burlador de Sevilla», con la primera aparición de Don Juan?",
+   "o": [
+    "Lope de Vega",
+    "Calderón de la Barca",
+    "Gil Vicente",
+    "Tirso de Molina"
+   ],
+   "a": 3,
+   "e": "Tirso de Molina creó el mito de Don Juan hacia 1630.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El perro del hortelano»?",
+   "o": [
+    "Lope de Vega",
+    "Tirso de Molina",
+    "Calderón de la Barca",
+    "Cervantes"
+   ],
+   "a": 0,
+   "e": "Es una comedia de enredo del Siglo de Oro.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Veinte poemas de amor y una canción desesperada»?",
+   "o": [
+    "Pablo Neruda",
+    "Octavio Paz",
+    "Rafael Alberti",
+    "Vicente Huidobro"
+   ],
+   "a": 0,
+   "e": "El libro se publicó en 1924, cuando Neruda tenía 20 años.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «La familia de Pascual Duarte»?",
+   "o": [
+    "Miguel Delibes",
+    "Carmen Laforet",
+    "Camilo José Cela",
+    "Juan Benet"
+   ],
+   "a": 2,
+   "e": "Esta novela de 1942 inauguró el tremendismo.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió la novela «Nada», ganadora del Premio Nadal en 1944?",
+   "o": [
+    "Ana María Matute",
+    "Carmen Martín Gaite",
+    "Rosa Chacel",
+    "Carmen Laforet"
+   ],
+   "a": 3,
+   "e": "Laforet tenía solo 23 años cuando la publicó.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El camino», novela de 1950?",
+   "o": [
+    "Camilo José Cela",
+    "Miguel Delibes",
+    "Ramón J. Sender",
+    "Gonzalo Torrente Ballester"
+   ],
+   "a": 1,
+   "e": "Narra los recuerdos de un niño, Daniel, antes de marchar a la ciudad.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió el poema épico «Martín Fierro»?",
+   "o": [
+    "Jorge Luis Borges",
+    "Ricardo Güiraldes",
+    "José Hernández",
+    "Domingo Faustino Sarmiento"
+   ],
+   "a": 2,
+   "e": "Es la gran obra de la literatura gauchesca argentina.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «¿___ si vienes a la fiesta?»",
+   "o": [
+    "Haber",
+    "A ber",
+    "Ha ver",
+    "A ver"
+   ],
+   "a": 3,
+   "e": "A ver expresa una invitación a comprobar algo; haber es un verbo.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se escribe correctamente el verbo que significa «prever con antelación»?",
+   "o": [
+    "Prever",
+    "Preveer",
+    "Prebeer",
+    "Prever con h"
+   ],
+   "a": 0,
+   "e": "Prever se conjuga como ver: previó, prevería.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se escribe correctamente lo contrario de «hacer»?",
+   "o": [
+    "Desacer",
+    "Deshacer",
+    "Deshaser",
+    "Deshazer"
+   ],
+   "a": 1,
+   "e": "Deshacer lleva la h del verbo hacer.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el pretérito perfecto simple del verbo «andar» en primera persona?",
+   "o": [
+    "Anduve",
+    "Andé",
+    "Andaba",
+    "Andi"
+   ],
+   "a": 0,
+   "e": "Anduve es una forma irregular.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el participio del verbo «abrir»?",
+   "o": [
+    "Abrido",
+    "Abrado",
+    "Abierto",
+    "Abierido"
+   ],
+   "a": 2,
+   "e": "Abierto es un participio irregular.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el participio del verbo «escribir»?",
+   "o": [
+    "Escribido",
+    "Escrito",
+    "Escribo",
+    "Escribado"
+   ],
+   "a": 1,
+   "e": "Escrito es un participio irregular.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el imperativo de «hacer» para tú?",
+   "o": [
+    "Hace",
+    "Hagas",
+    "Hazte",
+    "Haz"
+   ],
+   "a": 3,
+   "e": "Haz es la forma de segunda persona del singular del imperativo.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el imperativo de «poner» para tú?",
+   "o": [
+    "Pone",
+    "Ponas",
+    "Pones",
+    "Pon"
+   ],
+   "a": 3,
+   "e": "Pon es la forma irregular y sin tilde.",
+   "l": 3
+  },
+  {
+   "q": "Completa: «Si tuviera dinero, ___ un coche»",
+   "o": [
+    "Compraría",
+    "Compro",
+    "Compré",
+    "Comprara si"
+   ],
+   "a": 0,
+   "e": "Después de una condición en pasado se usa el condicional.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué frase es correcta para decir que existían muchas personas en la plaza?",
+   "o": [
+    "Habían muchas personas",
+    "Había muchas personas",
+    "Hubieron muchas personas",
+    "Habían muchos personas"
+   ],
+   "a": 1,
+   "e": "Haber con sentido de existir es impersonal y va en singular.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué frase es correcta para expresar alegría por una visita?",
+   "o": [
+    "Me alegro que vengas",
+    "Me alegro de eso que vengas",
+    "Me alegro de que vengas",
+    "Me alegré que vengas"
+   ],
+   "a": 2,
+   "e": "Alegrarse exige la preposición de.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de oración es «Llueve mucho en abril»?",
+   "o": [
+    "Pasiva",
+    "Reflexiva",
+    "Impersonal",
+    "Recíproca"
+   ],
+   "a": 2,
+   "e": "En una oración impersonal no hay sujeto, como al hablar del tiempo atmosférico.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el sujeto de «Los niños juegan en el parque»?",
+   "o": [
+    "Los niños",
+    "En el parque",
+    "Juegan",
+    "El parque"
+   ],
+   "a": 0,
+   "e": "El sujeto es quien realiza la acción del verbo.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «La ciudad y los perros»?",
+   "o": [
+    "Gabriel García Márquez",
+    "Julio Cortázar",
+    "Carlos Fuentes",
+    "Mario Vargas Llosa"
+   ],
+   "a": 3,
+   "e": "Fue la primera novela de Vargas Llosa y ganó el Premio Biblioteca Breve en 1962.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El laberinto de la soledad»?",
+   "o": [
+    "Carlos Fuentes",
+    "Octavio Paz",
+    "Juan Rulfo",
+    "Alfonso Reyes"
+   ],
+   "a": 1,
+   "e": "El ensayo de 1950 analiza la identidad mexicana.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una elegía?",
+   "o": [
+    "Un poema de alabanza",
+    "Un poema sobre el campo",
+    "Un poema que lamenta una pérdida o muerte",
+    "Un poema humorístico"
+   ],
+   "a": 2,
+   "e": "La «Elegía a Ramón Sijé», de Miguel Hernández, es un ejemplo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una égloga?",
+   "o": [
+    "Un poema de lamento",
+    "Un poema pastoril sobre la vida en el campo",
+    "Una obra de teatro corta",
+    "Un cuento de terror"
+   ],
+   "a": 1,
+   "e": "Garcilaso de la Vega escribió tres églogas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una oda?",
+   "o": [
+    "Un poema de lamento",
+    "Una obra de teatro",
+    "Una narración en prosa",
+    "Un poema que ensalza a una persona o una cosa"
+   ],
+   "a": 3,
+   "e": "Neruda escribió muchas «Odas elementales» sobre objetos cotidianos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un romance en métrica?",
+   "o": [
+    "Una serie de versos octosílabos con rima asonante en los pares",
+    "Un soneto de amor",
+    "Un poema de cuatro versos",
+    "Un poema sin rima"
+   ],
+   "a": 0,
+   "e": "Los romances son una forma muy popular de la poesía tradicional española.",
+   "l": 3
+  }
+ ]
+}

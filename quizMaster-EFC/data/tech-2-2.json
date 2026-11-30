@@ -1,0 +1,485 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué significa «URL» en internet?",
+   "o": [
+    "Un tipo de virus",
+    "Dirección que identifica una página o recurso web",
+    "Un lenguaje de programación",
+    "Un cable de red"
+   ],
+   "a": 1,
+   "e": "Una URL, como https://ejemplo.org, indica dónde está un recurso en la web.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es mayor: un gigabyte o un megabyte?",
+   "o": [
+    "Un megabyte",
+    "Son iguales",
+    "Un gigabyte",
+    "No se pueden comparar"
+   ],
+   "a": 2,
+   "e": "Un gigabyte equivale a unos mil megabytes.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significan las siglas PDF?",
+   "o": [
+    "Portable Document Format",
+    "Personal Data File",
+    "Print Document Folder",
+    "Public Data Form"
+   ],
+   "a": 0,
+   "e": "El formato PDF mantiene el diseño del documento en cualquier dispositivo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué lenguaje de programación visual por bloques creó el MIT para enseñar a programar a niños?",
+   "o": [
+    "Java",
+    "Python",
+    "C++",
+    "Scratch"
+   ],
+   "a": 3,
+   "e": "En Scratch se encajan bloques como piezas de puzle para crear animaciones y juegos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una variable en programación?",
+   "o": [
+    "Un tipo de cable",
+    "Un error de sintaxis",
+    "Una pantalla",
+    "Un espacio con nombre donde se guarda un dato"
+   ],
+   "a": 3,
+   "e": "Los valores guardados en variables pueden cambiar durante la ejecución.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un bucle en programación?",
+   "o": [
+    "Una instrucción que repite acciones varias veces",
+    "Un error del ordenador",
+    "Un tipo de virus",
+    "Un cable circular"
+   ],
+   "a": 0,
+   "e": "Un bucle for o while repite un bloque de código mientras se cumpla una condición.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué hace una instrucción condicional «if»?",
+   "o": [
+    "Repite siempre el código",
+    "Apaga el programa",
+    "Ejecuta código solo si se cumple una condición",
+    "Borra la memoria"
+   ],
+   "a": 2,
+   "e": "Permite que un programa tome decisiones según los datos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una cookie en el navegador?",
+   "o": [
+    "Un virus muy dañino",
+    "Un pequeño archivo que guarda información de una web",
+    "Un tipo de cable",
+    "Un programa de edición"
+   ],
+   "a": 1,
+   "e": "Las cookies recuerdan datos como el idioma o el carrito de la compra.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué indica el candado junto a la dirección web de una página?",
+   "o": [
+    "Que la página es gratis",
+    "Que la página tiene muchas visitas",
+    "Que la conexión está cifrada",
+    "Que está en construcción"
+   ],
+   "a": 2,
+   "e": "El candado de HTTPS protege los datos que viajan entre tu navegador y la web.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el spam?",
+   "o": [
+    "Un virus que borra discos",
+    "Correo no deseado enviado en masa",
+    "Un tipo de conexión",
+    "Una red social"
+   ],
+   "a": 1,
+   "e": "Muchos filtros de correo apartan el spam a una carpeta especial.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el ciberacoso?",
+   "o": [
+    "Acoso o maltrato a través de medios digitales",
+    "Un tipo de videojuego",
+    "Un programa antivirus",
+    "Una red social"
+   ],
+   "a": 0,
+   "e": "Si lo sufres, conviene guardar pruebas y pedir ayuda a un adulto.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estos es un sistema operativo para móviles?",
+   "o": [
+    "Excel",
+    "Chrome",
+    "Photoshop",
+    "Android"
+   ],
+   "a": 3,
+   "e": "Android e iOS son los sistemas operativos más usados en móviles.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué material se combina con el cemento y la grava para hacer hormigón armado?",
+   "o": [
+    "Barras de acero",
+    "Madera",
+    "Cristal",
+    "Papel"
+   ],
+   "a": 0,
+   "e": "El acero soporta tracciones y el hormigón, compresiones.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un circuito integrado?",
+   "o": [
+    "Un cable con enchufe",
+    "Una pila grande",
+    "Un chip con miles o millones de componentes electrónicos",
+    "Una pantalla"
+   ],
+   "a": 2,
+   "e": "Un chip integra transistores, resistencias y otros elementos en un trozo de silicio.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué fundó Steve Jobs junto con Steve Wozniak en 1976?",
+   "o": [
+    "Microsoft",
+    "Apple",
+    "Google",
+    "Amazon"
+   ],
+   "a": 1,
+   "e": "Apple nació en un garaje y presentó el Apple I.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué empresa fundó Bill Gates con Paul Allen en 1975?",
+   "o": [
+    "Apple",
+    "Intel",
+    "IBM",
+    "Microsoft"
+   ],
+   "a": 3,
+   "e": "Microsoft creó el sistema operativo MS-DOS y luego Windows.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién creó el sistema operativo Linux en 1991?",
+   "o": [
+    "Linus Torvalds",
+    "Bill Gates",
+    "Steve Jobs",
+    "Dennis Ritchie"
+   ],
+   "a": 0,
+   "e": "Torvalds empezó Linux como proyecto de estudiante en Finlandia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es la fibra óptica?",
+   "o": [
+    "Un cable de cobre grueso",
+    "Un tipo de antena",
+    "Un cable que transmite datos mediante pulsos de luz",
+    "Una pila"
+   ],
+   "a": 2,
+   "e": "La fibra óptica permite velocidades muy altas y poca pérdida de señal.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa LED?",
+   "o": [
+    "Luz eléctrica directa",
+    "Lámpara económica doméstica",
+    "Línea de energía digital",
+    "Diodo emisor de luz"
+   ],
+   "a": 3,
+   "e": "Los LED consumen poca energía y duran mucho.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un disco SSD?",
+   "o": [
+    "Un disco de vinilo",
+    "Una unidad de almacenamiento sin partes móviles",
+    "Una cámara",
+    "Una tarjeta de sonido"
+   ],
+   "a": 1,
+   "e": "Los SSD usan memoria flash y son mucho más rápidos que los discos duros mecánicos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué formato de audio popularizó la música digital y comprime los archivos?",
+   "o": [
+    "PDF",
+    "MP3",
+    "DOC",
+    "ZIP"
+   ],
+   "a": 1,
+   "e": "El MP3 reduce mucho el tamaño de los archivos de sonido con poca pérdida perceptible.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa «streaming»?",
+   "o": [
+    "Descargar un programa",
+    "Imprimir en 3D",
+    "Reproducir contenido por internet sin descargarlo por completo",
+    "Grabar un disco"
+   ],
+   "a": 2,
+   "e": "Ves el vídeo mientras llega por la red.",
+   "l": 2
+  },
+  {
+   "q": "¿Para qué sirve un CAPTCHA?",
+   "o": [
+    "Para acelerar internet",
+    "Para borrar cookies",
+    "Para guardar contraseñas",
+    "Para comprobar que quien accede es una persona y no un robot"
+   ],
+   "a": 3,
+   "e": "Los CAPTCHA piden descifrar letras o elegir imágenes.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué hace un procesador gráfico (GPU)?",
+   "o": [
+    "Acelera el cálculo de imágenes y gráficos",
+    "Guarda las contraseñas",
+    "Enfría el ordenador",
+    "Conecta a internet"
+   ],
+   "a": 0,
+   "e": "Las GPU son claves en videojuegos y en inteligencia artificial.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un emoji?",
+   "o": [
+    "Un tipo de virus",
+    "Un navegador",
+    "Una red social",
+    "Un pictograma digital que representa una emoción u objeto"
+   ],
+   "a": 3,
+   "e": "Los emojis se codifican con Unicode y se ven en casi todos los dispositivos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un puerto HDMI?",
+   "o": [
+    "Un enchufe de red",
+    "Un cargador",
+    "Una conexión para transmitir vídeo y audio en alta definición",
+    "Un puerto de impresora antiguo"
+   ],
+   "a": 2,
+   "e": "HDMI conecta televisores, consolas y ordenadores con un solo cable.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué función tiene un disipador en un ordenador?",
+   "o": [
+    "Aumentar la memoria",
+    "Evacuar el calor del procesador",
+    "Cargar la batería",
+    "Reproducir música"
+   ],
+   "a": 1,
+   "e": "Los disipadores y ventiladores evitan que los chips se sobrecalienten.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una tarjeta SIM?",
+   "o": [
+    "Una tarjeta que identifica al usuario en la red móvil",
+    "Una tarjeta gráfica",
+    "Una tarjeta de crédito",
+    "Una memoria USB"
+   ],
+   "a": 0,
+   "e": "La tarjeta SIM almacena el número de teléfono y datos de abonado.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es la banda ancha?",
+   "o": [
+    "Una antena de radio",
+    "Un tipo de cable de teléfono",
+    "Una conexión a internet de gran capacidad",
+    "Una moneda digital"
+   ],
+   "a": 2,
+   "e": "Permite descargar y subir datos a gran velocidad.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mide el ancho de banda de una conexión?",
+   "o": [
+    "El peso de un archivo",
+    "La cantidad de datos que puede transmitir por segundo",
+    "La edad de un ordenador",
+    "El tamaño de la pantalla"
+   ],
+   "a": 1,
+   "e": "Se expresa en megabits por segundo (Mbps).",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el firmware?",
+   "o": [
+    "El software incorporado en un dispositivo para controlar su hardware",
+    "Un programa de edición de fotos",
+    "Un virus",
+    "Un cable"
+   ],
+   "a": 0,
+   "e": "Un router o una impresora tienen firmware que se puede actualizar.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un servidor?",
+   "o": [
+    "Un juego",
+    "Una pantalla",
+    "Un cable",
+    "Un ordenador que presta servicios a otros a través de una red"
+   ],
+   "a": 3,
+   "e": "Un servidor web envía las páginas que visitamos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es la energía eólica?",
+   "o": [
+    "Energía del sol",
+    "Energía del petróleo",
+    "Energía de las mareas",
+    "Energía obtenida del viento"
+   ],
+   "a": 3,
+   "e": "Los aerogeneradores convierten el movimiento del aire en electricidad.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué hace un panel solar térmico?",
+   "o": [
+    "Produce vapor de gasolina",
+    "Calienta agua con la energía del sol",
+    "Genera viento",
+    "Enfría la casa de noche"
+   ],
+   "a": 1,
+   "e": "A diferencia del fotovoltaico, no produce electricidad sino calor.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un semiconductor?",
+   "o": [
+    "Un aislante perfecto",
+    "Un metal puro",
+    "Un material que conduce la electricidad en condiciones controladas",
+    "Un gas noble"
+   ],
+   "a": 2,
+   "e": "El silicio dopado es la base de transistores y chips.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estos dispositivos usa pantalla OLED?",
+   "o": [
+    "Muchos móviles y televisores modernos",
+    "Una linterna",
+    "Un ábaco",
+    "Una brújula"
+   ],
+   "a": 0,
+   "e": "Los píxeles OLED emiten luz propia, lo que da negros muy profundos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué función tiene la tecla Ctrl más la letra C en la mayoría de los programas?",
+   "o": [
+    "Copiar la selección",
+    "Cerrar el programa",
+    "Cortar el cable",
+    "Cambiar de ventana"
+   ],
+   "a": 0,
+   "e": "Ctrl + C copia y Ctrl + V pega lo copiado.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un archivo comprimido, como un ZIP?",
+   "o": [
+    "Un archivo infectado",
+    "Un archivo cifrado siempre",
+    "Un archivo que ocupa menos espacio al agrupar y reducir otros archivos",
+    "Un archivo de música"
+   ],
+   "a": 2,
+   "e": "La compresión reduce el tamaño para almacenar y enviar mejor.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pasa si una página web empieza por «https» en lugar de «http»?",
+   "o": [
+    "Que es más antigua",
+    "Que no tiene imágenes",
+    "Que es de pago",
+    "Que usa una conexión cifrada"
+   ],
+   "a": 3,
+   "e": "La «s» significa «secure»: seguridad.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa Wi-Fi?",
+   "o": [
+    "Fibra de alta fidelidad",
+    "Tecnología de red local inalámbrica",
+    "Wire Fire",
+    "Web Finder"
+   ],
+   "a": 1,
+   "e": "Wi-Fi es una marca que certifica la interoperabilidad de redes inalámbricas.",
+   "l": 2
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Con qué letra empieza la palabra «perro»?",
+   "o": [
+    "P",
+    "B",
+    "D",
+    "T"
+   ],
+   "a": 0,
+   "e": "La palabra «perro» empieza por la letra P.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué letra termina la palabra «sol»?",
+   "o": [
+    "S",
+    "O",
+    "L",
+    "R"
+   ],
+   "a": 2,
+   "e": "Sol se escribe con tres letras: S, O y L, y la última es la L.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «sol»?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Una"
+   ],
+   "a": 3,
+   "e": "Sol es una palabra de una sola sílaba, la decimos de un solo golpe de voz.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «gato»?",
+   "o": [
+    "Una",
+    "Dos",
+    "Tres",
+    "Cuatro"
+   ],
+   "a": 1,
+   "e": "Se divide así: ga-to.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «cocodrilo»?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Cinco",
+    "Cuatro"
+   ],
+   "a": 3,
+   "e": "Se divide así: co-co-dri-lo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «pelota»?",
+   "o": [
+    "Tres",
+    "Dos",
+    "Cuatro",
+    "Cinco"
+   ],
+   "a": 0,
+   "e": "Se divide así: pe-lo-ta.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «luna»?",
+   "o": [
+    "Sol",
+    "Mesa",
+    "Cuna",
+    "Gato"
+   ],
+   "a": 2,
+   "e": "Luna y cuna terminan con el mismo sonido: una.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «mesa»?",
+   "o": [
+    "Libro",
+    "Fresa",
+    "Silla",
+    "Coche"
+   ],
+   "a": 1,
+   "e": "Mesa y fresa terminan igual: esa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «botón»?",
+   "o": [
+    "Bota",
+    "Mano",
+    "Queso",
+    "Camión"
+   ],
+   "a": 3,
+   "e": "Botón y camión terminan con el mismo sonido: ón.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «pato»?",
+   "o": [
+    "Perro",
+    "Vaca",
+    "Zapato",
+    "Luna"
+   ],
+   "a": 2,
+   "e": "Pato y zapato terminan igual: ato.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «flor»?",
+   "o": [
+    "Color",
+    "Hoja",
+    "Rosa",
+    "Árbol"
+   ],
+   "a": 0,
+   "e": "Flor y color terminan igual: or.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «ojo»?",
+   "o": [
+    "Nariz",
+    "Rojo",
+    "Boca",
+    "Mano"
+   ],
+   "a": 1,
+   "e": "Ojo y rojo terminan con el mismo sonido: ojo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «mano»?",
+   "o": [
+    "Pie",
+    "Dedo",
+    "Brazo",
+    "Hermano"
+   ],
+   "a": 3,
+   "e": "Mano y hermano terminan igual: ano.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «alto»?",
+   "o": [
+    "Grande",
+    "Bajo",
+    "Lento",
+    "Fuerte"
+   ],
+   "a": 1,
+   "e": "Alto y bajo son palabras con significados opuestos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «abierto»?",
+   "o": [
+    "Roto",
+    "Limpio",
+    "Cerrado",
+    "Lleno"
+   ],
+   "a": 2,
+   "e": "Una puerta puede estar abierta o cerrada.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «dentro»?",
+   "o": [
+    "Fuera",
+    "Cerca",
+    "Arriba",
+    "Detrás"
+   ],
+   "a": 0,
+   "e": "Dentro y fuera indican lugares opuestos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «mucho»?",
+   "o": [
+    "Poco",
+    "Grande",
+    "Largo",
+    "Nunca"
+   ],
+   "a": 0,
+   "e": "Mucho y poco indican cantidades opuestas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «limpio»?",
+   "o": [
+    "Nuevo",
+    "Sucio",
+    "Bonito",
+    "Frío"
+   ],
+   "a": 1,
+   "e": "Limpio y sucio son opuestos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «nuevo»?",
+   "o": [
+    "Pequeño",
+    "Rápido",
+    "Gordo",
+    "Viejo"
+   ],
+   "a": 3,
+   "e": "Un juguete nuevo se hace viejo con el tiempo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «subir»?",
+   "o": [
+    "Correr",
+    "Saltar",
+    "Bajar",
+    "Caminar"
+   ],
+   "a": 2,
+   "e": "Subir y bajar son verbos opuestos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal dice «muuu»?",
+   "o": [
+    "La vaca",
+    "El gato",
+    "El perro",
+    "El pollito"
+   ],
+   "a": 0,
+   "e": "La vaca muge y de ella obtenemos la leche.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal hace «pío, pío»?",
+   "o": [
+    "El caballo",
+    "La rana",
+    "El león",
+    "El pollito"
+   ],
+   "a": 3,
+   "e": "Los pollitos piden comida con su pío, pío.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el plural de «gato»?",
+   "o": [
+    "Gatas",
+    "Gato",
+    "Gatos",
+    "Gatoses"
+   ],
+   "a": 2,
+   "e": "Para formar el plural de muchas palabras añadimos una s.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el plural de «pez»?",
+   "o": [
+    "Pezes",
+    "Peces",
+    "Pezs",
+    "Pecis"
+   ],
+   "a": 1,
+   "e": "Las palabras que acaban en z cambian la z por c y añaden es.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el plural de «árbol»?",
+   "o": [
+    "Árbols",
+    "Arbolos",
+    "Árbolas",
+    "Árboles"
+   ],
+   "a": 3,
+   "e": "El plural de árbol lleva tilde igual que el singular: árboles.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué tipo de letra empieza un nombre propio, como Ana?",
+   "o": [
+    "Con minúscula",
+    "Con mayúscula",
+    "Con un número",
+    "Con cualquier letra pequeña"
+   ],
+   "a": 1,
+   "e": "Los nombres de personas, ciudades y animales con nombre propio empiezan con mayúscula.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué signos usamos para escribir una frase de alegría o sorpresa?",
+   "o": [
+    "Los de exclamación",
+    "Los de pregunta",
+    "Las comillas",
+    "Los paréntesis"
+   ],
+   "a": 0,
+   "e": "Escribimos ¡Qué bien! con signos de exclamación.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas letras tiene la palabra «gato»?",
+   "o": [
+    "Tres",
+    "Cinco",
+    "Cuatro",
+    "Seis"
+   ],
+   "a": 2,
+   "e": "G, A, T y O son las cuatro letras de gato.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas letras tiene la palabra «mamá»?",
+   "o": [
+    "Cuatro",
+    "Tres",
+    "Cinco",
+    "Dos"
+   ],
+   "a": 0,
+   "e": "M, A, M y Á: cuatro letras.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas palabras empieza por la letra B?",
+   "o": [
+    "Casa",
+    "Dedo",
+    "Sol",
+    "Balón"
+   ],
+   "a": 3,
+   "e": "Balón empieza por b, la letra que llamamos be.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas palabras se escribe con «ll»?",
+   "o": [
+    "Luna",
+    "Rosa",
+    "Llave",
+    "Mesa"
+   ],
+   "a": 2,
+   "e": "La palabra llave empieza por ll.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe bien el insecto de alas de colores?",
+   "o": [
+    "Marriposa",
+    "Mariposa",
+    "Maripoza",
+    "Mariposha"
+   ],
+   "a": 1,
+   "e": "Mariposa se escribe con s y una sola r.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe bien el postre frío que se toma en verano?",
+   "o": [
+    "Helado",
+    "Elado",
+    "Helao",
+    "Jelado"
+   ],
+   "a": 0,
+   "e": "Helado empieza con h, aunque esa letra no suena.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe bien el insecto pequeño que vive en un hormiguero?",
+   "o": [
+    "Ormiga",
+    "Hormija",
+    "Ormija",
+    "Hormiga"
+   ],
+   "a": 3,
+   "e": "Hormiga lleva h al principio y g en la segunda sílaba.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la letra L?",
+   "o": [
+    "Ese",
+    "Erre",
+    "Ele",
+    "Eme"
+   ],
+   "a": 2,
+   "e": "La L se pronuncia ele.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «caracol»?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Cinco"
+   ],
+   "a": 1,
+   "e": "Se divide así: ca-ra-col.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «ordenador»?",
+   "o": [
+    "Tres",
+    "Cinco",
+    "Dos",
+    "Cuatro"
+   ],
+   "a": 3,
+   "e": "Se divide así: or-de-na-dor.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra se escribe con la letra «ñ»?",
+   "o": [
+    "Nube",
+    "Niño",
+    "Mano",
+    "Ratón"
+   ],
+   "a": 1,
+   "e": "Niño lleva eñe, una letra propia del español.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe bien lo que nos ponemos en los pies para salir a la calle?",
+   "o": [
+    "Sapato",
+    "Capato",
+    "Zapato",
+    "Zappato"
+   ],
+   "a": 2,
+   "e": "Zapato se escribe con z.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el plural de «casa»?",
+   "o": [
+    "Casas",
+    "Casos",
+    "Cases",
+    "Casaes"
+   ],
+   "a": 0,
+   "e": "Añadimos una s al final de las palabras que acaban en vocal.",
+   "l": 0
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué significa la «S» de los principios SOLID?",
+   "o": [
+    "Responsabilidad única: una clase debe tener un único motivo para cambiar",
+    "Seguridad total del sistema",
+    "Simplicidad de sintaxis",
+    "Servidor dedicado"
+   ],
+   "a": 0,
+   "e": "El principio de responsabilidad única reduce el acoplamiento y facilita el mantenimiento.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un contenedor, como los de Docker?",
+   "o": [
+    "Un disco duro externo",
+    "Un paquete ligero que incluye una aplicación y sus dependencias",
+    "Un tipo de virus",
+    "Un servidor físico"
+   ],
+   "a": 1,
+   "e": "Los contenedores comparten el kernel del anfitrión y arrancan en segundos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una arquitectura de microservicios?",
+   "o": [
+    "Un único programa muy grande",
+    "Una red de sensores",
+    "Una aplicación dividida en servicios pequeños e independientes",
+    "Un chip pequeño"
+   ],
+   "a": 2,
+   "e": "Cada microservicio puede desplegarse y escalarse por separado.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué busca la cultura DevOps?",
+   "o": [
+    "Eliminar los equipos de desarrollo",
+    "Dar más trabajo manual",
+    "Retrasar los lanzamientos",
+    "Unir desarrollo y operaciones para entregar software de forma más rápida y fiable"
+   ],
+   "a": 3,
+   "e": "Automatiza pruebas, despliegues y monitorización.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué indica el principio KISS en diseño de software?",
+   "o": [
+    "Hacerlo lo más complejo posible",
+    "Cifrar todo",
+    "Mantenerlo simple",
+    "Copiar código ajeno"
+   ],
+   "a": 2,
+   "e": "KISS significa «keep it simple, stupid»: la simplicidad facilita entender y mantener.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es refactorizar código?",
+   "o": [
+    "Añadir nuevas funcionalidades",
+    "Borrarlo entero",
+    "Traducirlo a otro lenguaje",
+    "Reestructurarlo sin cambiar su comportamiento externo"
+   ],
+   "a": 3,
+   "e": "Mejora legibilidad y mantenibilidad con la ayuda de pruebas automáticas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la deuda técnica?",
+   "o": [
+    "Una factura de licencias",
+    "El coste futuro de elegir soluciones rápidas en lugar de las mejores",
+    "Un error del compilador",
+    "Una multa por usar software pirata"
+   ],
+   "a": 1,
+   "e": "Como una deuda, acumula intereses en forma de dificultad para cambiar el sistema.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el desarrollo guiado por pruebas (TDD)?",
+   "o": [
+    "Escribir primero la prueba y luego el código que la hace pasar",
+    "Probar solo al final",
+    "No hacer pruebas",
+    "Probar a mano en producción"
+   ],
+   "a": 0,
+   "e": "El ciclo es rojo, verde y refactor.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un ataque XSS?",
+   "o": [
+    "Saturar un servidor con tráfico",
+    "Inyectar scripts maliciosos en páginas que ven otros usuarios",
+    "Robar una contraseña a mano",
+    "Romper un cable"
+   ],
+   "a": 1,
+   "e": "Cross-Site Scripting se previene validando y escapando la entrada y la salida.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una vulnerabilidad de día cero (zero-day)?",
+   "o": [
+    "Un fallo corregido hace un día",
+    "Un virus que dura un día",
+    "Una copia de seguridad diaria",
+    "Un fallo desconocido para el fabricante y sin parche disponible"
+   ],
+   "a": 3,
+   "e": "No hay «días» de margen para corregirlo antes de que se explote.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué garantiza el cifrado de extremo a extremo?",
+   "o": [
+    "Que solo emisor y receptor pueden leer el mensaje",
+    "Que el servidor puede leerlo todo",
+    "Que nadie puede borrarlo",
+    "Que viaja más rápido"
+   ],
+   "a": 0,
+   "e": "Ni siquiera el proveedor del servicio puede descifrar el contenido.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué clave de un par de claves asimétricas debe mantenerse secreta?",
+   "o": [
+    "La clave pública",
+    "Ambas se publican",
+    "La clave privada",
+    "Ninguna"
+   ],
+   "a": 2,
+   "e": "La clave pública se comparte, pero la privada nunca debe salir del propietario.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué reglamento europeo de 2018 regula la protección de datos personales?",
+   "o": [
+    "La PSD2",
+    "El DMA",
+    "El RGPD",
+    "La HIPAA"
+   ],
+   "a": 2,
+   "e": "El Reglamento General de Protección de Datos se aplica desde mayo de 2018.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hace un RAID 1?",
+   "o": [
+    "Duplica los datos en dos discos como espejo",
+    "Reparte datos sin copia",
+    "Cifra los discos",
+    "Comprime archivos"
+   ],
+   "a": 0,
+   "e": "Si un disco falla, el otro mantiene los datos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué diferencia hay entre latencia y ancho de banda?",
+   "o": [
+    "Son lo mismo",
+    "La latencia es el retardo y el ancho de banda es la capacidad",
+    "La latencia es capacidad y el ancho de banda es retardo",
+    "Ninguna, solo cambia el nombre"
+   ],
+   "a": 1,
+   "e": "Una conexión puede tener mucho ancho de banda pero alta latencia, como un satélite.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el aprendizaje supervisado?",
+   "o": [
+    "Dejar que el modelo aprenda sin datos",
+    "Programar reglas a mano",
+    "Borrar los datos",
+    "Entrenar un modelo con ejemplos etiquetados"
+   ],
+   "a": 3,
+   "e": "Se usa en clasificación de imágenes o detección de correo no deseado.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el sobreajuste (overfitting) en machine learning?",
+   "o": [
+    "Un modelo con pocos datos",
+    "Un modelo que no se entrena",
+    "Un modelo demasiado simple",
+    "Un modelo que memoriza los datos de entrenamiento y generaliza mal"
+   ],
+   "a": 3,
+   "e": "Rinde bien con los datos de entrenamiento y mal con datos nuevos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un modelo de lenguaje de gran tamaño (LLM)?",
+   "o": [
+    "Una red neuronal entrenada con mucho texto para generar lenguaje",
+    "Un traductor de código",
+    "Un cable de red",
+    "Un tipo de procesador"
+   ],
+   "a": 0,
+   "e": "Predice la palabra siguiente basándose en patrones aprendidos.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué juego derrotó AlphaGo al campeón Lee Sedol en 2016?",
+   "o": [
+    "Ajedrez",
+    "Damas",
+    "Go",
+    "Póker"
+   ],
+   "a": 2,
+   "e": "Fue un hito porque el Go tiene muchas más posibilidades que el ajedrez.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ordenador de IBM derrotó al campeón mundial de ajedrez Garri Kaspárov en 1997?",
+   "o": [
+    "Watson",
+    "Deep Blue",
+    "Eniac",
+    "Colossus"
+   ],
+   "a": 1,
+   "e": "Deep Blue ganó un match completo a un campeón del mundo en condiciones de torneo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué protocolo se usa para enviar correo electrónico entre servidores?",
+   "o": [
+    "FTP",
+    "SSH",
+    "DHCP",
+    "SMTP"
+   ],
+   "a": 3,
+   "e": "SMTP envía; IMAP y POP3 sirven para recibir.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué garantiza un certificado digital en una web?",
+   "o": [
+    "Que la web es gratis",
+    "Que no tiene anuncios",
+    "Que la identidad del sitio ha sido verificada por una autoridad",
+    "Que no es lenta"
+   ],
+   "a": 2,
+   "e": "Los certificados TLS enlazan una clave pública con una identidad.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué código de estado HTTP indica «No encontrado»?",
+   "o": [
+    "404",
+    "200",
+    "500",
+    "301"
+   ],
+   "a": 0,
+   "e": "El 200 es éxito, 301 redirección permanente y 500 error del servidor.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué código de estado HTTP indica un error interno del servidor?",
+   "o": [
+    "404",
+    "500",
+    "403",
+    "204"
+   ],
+   "a": 1,
+   "e": "La serie 5xx identifica fallos del lado del servidor.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es JSON?",
+   "o": [
+    "Un formato ligero de intercambio de datos",
+    "Un lenguaje de programación compilado",
+    "Un tipo de base de datos",
+    "Un protocolo de red"
+   ],
+   "a": 0,
+   "e": "JSON representa datos con pares clave-valor y listas, y es legible por personas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué puerto usa SSH por defecto?",
+   "o": [
+    "80",
+    "443",
+    "3306",
+    "22"
+   ],
+   "a": 3,
+   "e": "SSH permite acceder a equipos remotos de forma cifrada.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una base de datos NoSQL?",
+   "o": [
+    "Una base de datos sin datos",
+    "Una base de datos que no usa servidor",
+    "Una base de datos que no usa el modelo relacional de tablas tradicional",
+    "Una base de datos antigua"
+   ],
+   "a": 2,
+   "e": "Incluye almacenes clave-valor, documentales o de grafos.",
+   "l": 4
+  },
+  {
+   "q": "¿Para qué sirve un índice en una base de datos?",
+   "o": [
+    "Para cifrar datos",
+    "Para acelerar las búsquedas",
+    "Para hacer copias",
+    "Para borrar filas"
+   ],
+   "a": 1,
+   "e": "Un índice evita recorrer toda la tabla, pero ocupa espacio y ralentiza las escrituras.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una clave foránea?",
+   "o": [
+    "La contraseña de un administrador",
+    "Un índice cifrado",
+    "Una columna que referencia la clave primaria de otra tabla",
+    "Un tipo de dato"
+   ],
+   "a": 2,
+   "e": "Mantiene la integridad referencial entre tablas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué separa el patrón MVC?",
+   "o": [
+    "Modelo, vista y controlador",
+    "Memoria, video y CPU",
+    "Módulo, versión y compilador",
+    "Mensaje, validación y cliente"
+   ],
+   "a": 0,
+   "e": "Distingue datos, presentación y lógica de control.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la diferencia entre una librería y un framework?",
+   "o": [
+    "La librería controla todo",
+    "No hay diferencia",
+    "El framework solo es para móviles",
+    "El framework controla el flujo y llama a tu código"
+   ],
+   "a": 3,
+   "e": "Es el llamado principio de inversión de control.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hace un «commit» en Git?",
+   "o": [
+    "Borra el repositorio",
+    "Registra un conjunto de cambios en el historial",
+    "Descarga una web",
+    "Reinicia el ordenador"
+   ],
+   "a": 1,
+   "e": "Cada commit es una instantánea del proyecto con un mensaje.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una rama (branch) en Git?",
+   "o": [
+    "Una línea independiente de desarrollo",
+    "Un servidor",
+    "Un error",
+    "Una carpeta de datos"
+   ],
+   "a": 0,
+   "e": "Permite trabajar en cambios sin afectar a la línea principal.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pseudónimo firmó el documento original de Bitcoin en 2008?",
+   "o": [
+    "Vitalik Buterin",
+    "Elon Musk",
+    "Satoshi Nakamoto",
+    "Linus Torvalds"
+   ],
+   "a": 2,
+   "e": "Su identidad real sigue sin conocerse.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué proyecto de software libre inició Richard Stallman en 1983?",
+   "o": [
+    "Linux",
+    "GNU",
+    "Android",
+    "Firefox"
+   ],
+   "a": 1,
+   "e": "El proyecto GNU buscaba un sistema operativo completamente libre.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué laboratorio se desarrolló la interfaz gráfica con ventanas y ratón antes de que llegara a Apple y Microsoft?",
+   "o": [
+    "Bell Labs",
+    "CERN",
+    "IBM Zurich",
+    "Xerox PARC"
+   ],
+   "a": 3,
+   "e": "El Xerox Alto de 1973 introdujo muchas ideas de la interfaz moderna.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una API REST?",
+   "o": [
+    "Una interfaz web basada en recursos y verbos HTTP",
+    "Un dispositivo de hardware",
+    "Un lenguaje de base de datos",
+    "Un tipo de cifrado"
+   ],
+   "a": 0,
+   "e": "Usa operaciones como GET, POST, PUT y DELETE.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la autenticación multifactor (MFA)?",
+   "o": [
+    "Usar una contraseña muy larga",
+    "Usar solo huellas",
+    "Verificar la identidad con dos o más factores distintos",
+    "Usar la misma clave en varios sitios"
+   ],
+   "a": 2,
+   "e": "Combina algo que sabes, algo que tienes y algo que eres.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué diferencia a una máquina virtual de un contenedor?",
+   "o": [
+    "Que el contenedor no puede ejecutar programas",
+    "Que la virtual es más ligera siempre",
+    "No existe diferencia",
+    "La máquina virtual incluye un sistema operativo completo"
+   ],
+   "a": 3,
+   "e": "Los contenedores comparten el kernel y son más ligeros.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un cluster de servidores?",
+   "o": [
+    "Un servidor individual",
+    "Un grupo de equipos que trabajan juntos como un único sistema",
+    "Una base de datos",
+    "Un lenguaje"
+   ],
+   "a": 1,
+   "e": "Se usa para ganar capacidad y tolerancia a fallos.",
+   "l": 4
+  }
+ ]
+}

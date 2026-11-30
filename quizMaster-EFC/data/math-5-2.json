@@ -1,0 +1,485 @@
+{
+ "cat": "math",
+ "items": [
+  {
+   "q": "¿Cuántos años tiene un siglo?",
+   "o": [
+    "10",
+    "1.000",
+    "100",
+    "50"
+   ],
+   "a": 2,
+   "e": "Un siglo reúne cien años, como el siglo XX, del 1901 al 2000.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos años son un cuarto de siglo?",
+   "o": [
+    "20",
+    "25",
+    "40",
+    "50"
+   ],
+   "a": 1,
+   "e": "Un cuarto de 100 años son 25 años.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es el 50 % de 240?",
+   "o": [
+    "100",
+    "24",
+    "140",
+    "120"
+   ],
+   "a": 3,
+   "e": "El 50 % es la mitad: 240 ÷ 2 = 120.",
+   "l": 5
+  },
+  {
+   "q": "Una docena de huevos cuesta 3 euros. ¿Cuánto cuestan dos docenas?",
+   "o": [
+    "6 euros",
+    "5 euros",
+    "9 euros",
+    "4 euros"
+   ],
+   "a": 0,
+   "e": "El doble de huevos cuesta el doble: 3 × 2 = 6.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 75 + 25?",
+   "o": [
+    "90",
+    "110",
+    "95",
+    "100"
+   ],
+   "a": 3,
+   "e": "75 y 25 son un par de números complementarios que suman cien.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 18 + 27?",
+   "o": [
+    "35",
+    "45",
+    "44",
+    "46"
+   ],
+   "a": 1,
+   "e": "18 + 20 = 38 y 38 + 7 = 45.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 100 - 64?",
+   "o": [
+    "36",
+    "46",
+    "34",
+    "26"
+   ],
+   "a": 0,
+   "e": "64 + 36 = 100.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 6 × 15?",
+   "o": [
+    "80",
+    "96",
+    "90",
+    "75"
+   ],
+   "a": 2,
+   "e": "6 × 10 = 60 y 6 × 5 = 30; 60 + 30 = 90.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 200 ÷ 5?",
+   "o": [
+    "50",
+    "40",
+    "25",
+    "400"
+   ],
+   "a": 1,
+   "e": "Dividir entre 5 es multiplicar por 2 y dividir entre 10: 40.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 3 × 33?",
+   "o": [
+    "66",
+    "93",
+    "96",
+    "99"
+   ],
+   "a": 3,
+   "e": "Tres veces 33 son 99.",
+   "l": 5
+  },
+  {
+   "q": "Compras algo de 13,50 euros y pagas con un billete de 20. ¿Cuánto te devuelven?",
+   "o": [
+    "7,50 euros",
+    "6 euros",
+    "6,50 euros",
+    "7 euros"
+   ],
+   "a": 2,
+   "e": "De 13,50 a 20 faltan 6,50.",
+   "l": 5
+  },
+  {
+   "q": "Un café cuesta 1,20 euros. ¿Cuánto pagas por tres?",
+   "o": [
+    "3,60 euros",
+    "3,20 euros",
+    "4,20 euros",
+    "3,40 euros"
+   ],
+   "a": 0,
+   "e": "1,20 × 3 = 3,60.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos euros son cuatro monedas de 50 céntimos?",
+   "o": [
+    "4 euros",
+    "1 euro",
+    "2 euros",
+    "5 euros"
+   ],
+   "a": 2,
+   "e": "Dos monedas de 50 céntimos forman un euro, así que cuatro forman dos.",
+   "l": 5
+  },
+  {
+   "q": "Una película dura 90 minutos. ¿Cuántas horas son?",
+   "o": [
+    "Hora y media",
+    "Dos horas",
+    "Una hora",
+    "Hora y cuarto"
+   ],
+   "a": 0,
+   "e": "60 minutos más 30 minutos son una hora y media.",
+   "l": 5
+  },
+  {
+   "q": "Si hoy es 28 de febrero de un año no bisiesto, ¿qué fecha será mañana?",
+   "o": [
+    "29 de febrero",
+    "1 de marzo",
+    "2 de marzo",
+    "28 de marzo"
+   ],
+   "a": 1,
+   "e": "En los años no bisiestos febrero tiene 28 días.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos meses del año tienen 31 días?",
+   "o": [
+    "6",
+    "5",
+    "8",
+    "7"
+   ],
+   "a": 3,
+   "e": "Enero, marzo, mayo, julio, agosto, octubre y diciembre.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántas horas hay en dos días?",
+   "o": [
+    "48",
+    "24",
+    "36",
+    "72"
+   ],
+   "a": 0,
+   "e": "Cada día tiene 24 horas: 24 × 2 = 48.",
+   "l": 5
+  },
+  {
+   "q": "Una receta lleva 250 g de harina para 4 personas. ¿Cuánta harina hace falta para 8 personas?",
+   "o": [
+    "750 g",
+    "500 g",
+    "1 kg",
+    "400 g"
+   ],
+   "a": 1,
+   "e": "Para el doble de personas se necesita el doble de ingredientes.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es tres cuartos de 100?",
+   "o": [
+    "25",
+    "34",
+    "80",
+    "75"
+   ],
+   "a": 3,
+   "e": "Un cuarto de 100 es 25, y tres cuartos son 75.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es un tercio de 90?",
+   "o": [
+    "45",
+    "60",
+    "30",
+    "33"
+   ],
+   "a": 2,
+   "e": "90 dividido entre 3 es 30.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es el 5 % de 200?",
+   "o": [
+    "5",
+    "10",
+    "20",
+    "2"
+   ],
+   "a": 1,
+   "e": "El 10 % de 200 es 20, por lo que el 5 % es la mitad: 10.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es el 20 % de 50?",
+   "o": [
+    "5",
+    "20",
+    "10",
+    "25"
+   ],
+   "a": 2,
+   "e": "El 10 % de 50 es 5 y el 20 %, el doble: 10.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos puntos suman siempre las dos caras opuestas de un dado normal?",
+   "o": [
+    "6",
+    "8",
+    "9",
+    "7"
+   ],
+   "a": 3,
+   "e": "En un dado, 1 está frente al 6, el 2 frente al 5 y el 3 frente al 4.",
+   "l": 5
+  },
+  {
+   "q": "Cada tarde juegas con tus nietos y gastas 12 minutos en cada juego. ¿Cuánto duran tres juegos?",
+   "o": [
+    "36 minutos",
+    "24 minutos",
+    "30 minutos",
+    "48 minutos"
+   ],
+   "a": 0,
+   "e": "12 × 3 = 36.",
+   "l": 5
+  },
+  {
+   "q": "En un corral hay 5 gallinas y 2 vacas. ¿Cuántas patas hay en total?",
+   "o": [
+    "14",
+    "16",
+    "20",
+    "18"
+   ],
+   "a": 3,
+   "e": "Las gallinas aportan 5 × 2 = 10 y las vacas 2 × 4 = 8; 10 + 8 = 18.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántas semanas tiene un año aproximadamente?",
+   "o": [
+    "52",
+    "48",
+    "56",
+    "60"
+   ],
+   "a": 0,
+   "e": "365 días divididos entre 7 son algo más de 52 semanas.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos días tiene febrero cuando el año es bisiesto?",
+   "o": [
+    "28",
+    "30",
+    "29",
+    "31"
+   ],
+   "a": 2,
+   "e": "Los años bisiestos añaden un día a febrero.",
+   "l": 5
+  },
+  {
+   "q": "¿Cada cuántos años hay un año bisiesto, por lo general?",
+   "o": [
+    "2",
+    "4",
+    "5",
+    "10"
+   ],
+   "a": 1,
+   "e": "Se repite cada cuatro años, salvo excepciones en los años de siglo.",
+   "l": 5
+  },
+  {
+   "q": "Un tren sale a las 9:40 y llega a las 11:10. ¿Cuánto dura el viaje?",
+   "o": [
+    "1 hora y 20 minutos",
+    "1 hora y 30 minutos",
+    "1 hora y 50 minutos",
+    "2 horas y 30 minutos"
+   ],
+   "a": 1,
+   "e": "De 9:40 a 10:40 hay una hora y de 10:40 a 11:10, otros 30 minutos.",
+   "l": 5
+  },
+  {
+   "q": "Si ahorras 5 euros a la semana, ¿cuánto tendrás en 10 semanas?",
+   "o": [
+    "15 euros",
+    "45 euros",
+    "55 euros",
+    "50 euros"
+   ],
+   "a": 3,
+   "e": "5 × 10 = 50.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 1.000 ÷ 8?",
+   "o": [
+    "120",
+    "150",
+    "125",
+    "80"
+   ],
+   "a": 2,
+   "e": "8 × 125 = 1.000.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 35 × 3?",
+   "o": [
+    "105",
+    "95",
+    "115",
+    "100"
+   ],
+   "a": 0,
+   "e": "30 × 3 = 90 y 5 × 3 = 15; 90 + 15 = 105.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 250 + 750?",
+   "o": [
+    "900",
+    "1.200",
+    "1.000",
+    "1.050"
+   ],
+   "a": 2,
+   "e": "Son dos cantidades que suman justo mil.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto suman 1 + 2 + 3 + 4 + 5?",
+   "o": [
+    "15",
+    "10",
+    "12",
+    "20"
+   ],
+   "a": 0,
+   "e": "1 + 5 = 6, 2 + 4 = 6 y el 3 del medio: 6 + 6 + 3 = 15.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué número falta en la serie 12, 18, 24, ..., 36?",
+   "o": [
+    "28",
+    "32",
+    "34",
+    "30"
+   ],
+   "a": 3,
+   "e": "Se suma 6 cada vez: 24 + 6 = 30.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos centímetros tiene medio metro?",
+   "o": [
+    "5",
+    "50",
+    "500",
+    "25"
+   ],
+   "a": 1,
+   "e": "Un metro tiene 100 cm y la mitad es 50.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos gramos son tres kilos?",
+   "o": [
+    "300",
+    "30.000",
+    "30",
+    "3.000"
+   ],
+   "a": 3,
+   "e": "Un kilo tiene 1.000 gramos.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántos litros hay en dos garrafas de 5 litros cada una?",
+   "o": [
+    "7",
+    "12",
+    "10",
+    "25"
+   ],
+   "a": 2,
+   "e": "Cinco litros más cinco litros son diez litros en total.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuántas pesetas equivalían aproximadamente a un euro cuando se adoptó la moneda?",
+   "o": [
+    "166",
+    "100",
+    "250",
+    "340"
+   ],
+   "a": 0,
+   "e": "El tipo de conversión fijado fue de 166,386 pesetas por euro.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuánto es 9 × 11?",
+   "o": [
+    "90",
+    "99",
+    "101",
+    "109"
+   ],
+   "a": 1,
+   "e": "Nueve veces once es 99.",
+   "l": 5
+  }
+ ]
+}

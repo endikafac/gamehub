@@ -1,0 +1,485 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Qué tipo de enlace une los átomos de hidrógeno y oxígeno en una molécula de agua?",
+   "o": [
+    "Enlace iónico puro",
+    "Enlace covalente",
+    "Enlace metálico",
+    "Enlace nuclear"
+   ],
+   "a": 1,
+   "e": "Los átomos comparten electrones, con el oxígeno atrayéndolos algo más.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elemento tiene número atómico 8?",
+   "o": [
+    "Nitrógeno",
+    "Boro",
+    "Flúor",
+    "Oxígeno"
+   ],
+   "a": 3,
+   "e": "El oxígeno tiene 8 protones en su núcleo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elemento es el principal componente del acero junto con el carbono?",
+   "o": [
+    "Aluminio",
+    "Cobre",
+    "Hierro",
+    "Níquel"
+   ],
+   "a": 2,
+   "e": "El acero es una aleación de hierro con una pequeña proporción de carbono.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué partículas se mueven por un cable al circular la corriente eléctrica?",
+   "o": [
+    "Electrones",
+    "Protones",
+    "Neutrones",
+    "Átomos enteros"
+   ],
+   "a": 0,
+   "e": "En los metales, los electrones libres se desplazan al aplicar una tensión.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el valor aproximado de la aceleración de la gravedad en la superficie terrestre?",
+   "o": [
+    "1,6 m/s²",
+    "9,8 m/s²",
+    "98 m/s²",
+    "3,7 m/s²"
+   ],
+   "a": 1,
+   "e": "En caída libre la velocidad aumenta unos 9,8 metros por segundo cada segundo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de energía se transforma en cinética cuando cae un objeto?",
+   "o": [
+    "Energía potencial gravitatoria",
+    "Energía nuclear",
+    "Energía química",
+    "Energía eólica"
+   ],
+   "a": 0,
+   "e": "Al caer, la altura se convierte en velocidad, conservando la energía total.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico italiano estudió la caída de los cuerpos y sentó las bases del método experimental?",
+   "o": [
+    "Charles Darwin",
+    "Max Planck",
+    "Louis Pasteur",
+    "Galileo Galilei"
+   ],
+   "a": 3,
+   "e": "Galileo combinó observación, medida y experimento para estudiar el movimiento.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué principio explica el empuje hacia arriba que recibe un cuerpo sumergido en un fluido?",
+   "o": [
+    "Principio de Pascal",
+    "Ley de Ohm",
+    "Principio de Arquímedes",
+    "Efecto Joule"
+   ],
+   "a": 2,
+   "e": "Arquímedes enunció que el empuje iguala al peso del fluido desalojado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué afirma el principio de Pascal?",
+   "o": [
+    "La presión es nula en el agua",
+    "La presión depende del color",
+    "La presión se transmite por igual en un fluido encerrado",
+    "La presión baja al calentar un sólido"
+   ],
+   "a": 2,
+   "e": "Este principio se aplica en los frenos hidráulicos y en los gatos de coche.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué naturalista británico explicó la selección natural en el siglo XIX?",
+   "o": [
+    "Gregor Mendel",
+    "Louis Pasteur",
+    "Alexander Fleming",
+    "Charles Darwin"
+   ],
+   "a": 3,
+   "e": "Darwin la publicó en 1859 en «El origen de las especies».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué organismo se usa en la fabricación de pan para que la masa suba?",
+   "o": [
+    "La amiba",
+    "La levadura",
+    "El alga",
+    "El helecho"
+   ],
+   "a": 1,
+   "e": "La levadura fermenta los azúcares y libera CO2, que esponja la masa.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué molécula transporta el oxígeno en la sangre humana?",
+   "o": [
+    "La hemoglobina",
+    "La insulina",
+    "La queratina",
+    "El colágeno"
+   ],
+   "a": 0,
+   "e": "La hemoglobina contiene hierro y da su color rojo a los glóbulos rojos.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llaman las células encargadas de la defensa inmunitaria?",
+   "o": [
+    "Eritrocitos",
+    "Leucocitos",
+    "Plaquetas",
+    "Neuronas"
+   ],
+   "a": 1,
+   "e": "Los leucocitos o glóbulos blancos combaten agentes infecciosos.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántos cromosomas tiene una célula humana normal, no sexual?",
+   "o": [
+    "23",
+    "44",
+    "48",
+    "46"
+   ],
+   "a": 3,
+   "e": "Los humanos tenemos 23 pares de cromosomas, es decir, 46 en total.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué par de cromosomas sexuales tiene un varón?",
+   "o": [
+    "XY",
+    "XX",
+    "YY",
+    "XO"
+   ],
+   "a": 0,
+   "e": "Los varones heredan un cromosoma X y uno Y; las mujeres, dos X.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de reacción es la combustión del metano con oxígeno?",
+   "o": [
+    "Endotérmica",
+    "De neutralización",
+    "Exotérmica",
+    "De precipitación"
+   ],
+   "a": 2,
+   "e": "La combustión libera calor y produce CO2 y agua.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué indica un pH igual a 7?",
+   "o": [
+    "Neutralidad",
+    "Acidez fuerte",
+    "Basicidad fuerte",
+    "Radiactividad"
+   ],
+   "a": 0,
+   "e": "El agua pura a 25 °C es neutra, con pH 7.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama la reacción entre un ácido y una base?",
+   "o": [
+    "Fotosíntesis",
+    "Neutralización",
+    "Fisión",
+    "Sublimación"
+   ],
+   "a": 1,
+   "e": "Produce una sal y agua, como HCl con NaOH, que da cloruro de sodio.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué gas se desprende al mezclar bicarbonato con vinagre?",
+   "o": [
+    "Oxígeno",
+    "Hidrógeno",
+    "Helio",
+    "Dióxido de carbono"
+   ],
+   "a": 3,
+   "e": "La reacción ácido-base libera CO2, que forma la espuma.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la fórmula del dióxido de carbono?",
+   "o": [
+    "CO",
+    "C2O",
+    "CO2",
+    "O2C2"
+   ],
+   "a": 2,
+   "e": "Cada molécula tiene un átomo de carbono y dos de oxígeno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué fórmula tiene el amoníaco?",
+   "o": [
+    "NH3",
+    "NO2",
+    "N2O",
+    "CH4"
+   ],
+   "a": 0,
+   "e": "El amoníaco tiene un átomo de nitrógeno y tres de hidrógeno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de onda es la luz visible?",
+   "o": [
+    "Onda sonora",
+    "Onda electromagnética",
+    "Onda sísmica",
+    "Onda en una cuerda"
+   ],
+   "a": 1,
+   "e": "La luz es una onda electromagnética y no necesita medio para propagarse.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué color de la luz visible tiene mayor longitud de onda?",
+   "o": [
+    "Violeta",
+    "Azul",
+    "Rojo",
+    "Verde"
+   ],
+   "a": 2,
+   "e": "El rojo tiene la longitud de onda más larga del espectro visible; el violeta, la más corta.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué fenómeno explica que el cielo sea azul de día?",
+   "o": [
+    "La reflexión en el mar",
+    "La emisión de las nubes",
+    "El color del ozono",
+    "La dispersión de la luz en la atmósfera"
+   ],
+   "a": 3,
+   "e": "Las moléculas del aire dispersan más la luz azul que la roja.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué enuncia la ley de Hooke?",
+   "o": [
+    "La fuerza es siempre constante",
+    "La presión es inversa al volumen",
+    "La masa depende del tiempo",
+    "La deformación de un muelle es proporcional a la fuerza"
+   ],
+   "a": 3,
+   "e": "Un muelle se alarga en proporción a la fuerza, dentro de su límite elástico.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el efecto por el que un conductor se calienta al pasar corriente?",
+   "o": [
+    "Efecto Doppler",
+    "Efecto Joule",
+    "Efecto Hall",
+    "Efecto fotoeléctrico"
+   ],
+   "a": 1,
+   "e": "El efecto Joule explica el calor de una plancha o una estufa eléctrica.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de molécula forma las membranas celulares?",
+   "o": [
+    "Almidón",
+    "Sales minerales",
+    "Lípidos",
+    "Gases nobles"
+   ],
+   "a": 2,
+   "e": "Los fosfolípidos forman una doble capa que rodea las células.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué glúcido de reserva almacenan los animales en el hígado y los músculos?",
+   "o": [
+    "Glucógeno",
+    "Almidón",
+    "Celulosa",
+    "Quitina"
+   ],
+   "a": 0,
+   "e": "El glucógeno es la reserva de glucosa en animales; las plantas usan almidón.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué biomolécula forma las paredes de las células vegetales?",
+   "o": [
+    "Colágeno",
+    "Queratina",
+    "Glucógeno",
+    "Celulosa"
+   ],
+   "a": 3,
+   "e": "La celulosa es el polímero más abundante en las plantas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el proceso por el que se copia el ADN en ARN mensajero?",
+   "o": [
+    "Transcripción",
+    "Traducción",
+    "Replicación",
+    "Mutación"
+   ],
+   "a": 0,
+   "e": "La transcripción pasa la información del ADN a un ARN; la traducción la convierte en proteína.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué base nitrogenada aparece en el ARN pero no en el ADN?",
+   "o": [
+    "Timina",
+    "Uracilo",
+    "Adenina",
+    "Citosina"
+   ],
+   "a": 1,
+   "e": "El ARN sustituye la timina por uracilo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico desarrolló la primera vacuna contra la rabia?",
+   "o": [
+    "Robert Koch",
+    "Edward Jenner",
+    "Louis Pasteur",
+    "Carl Linneo"
+   ],
+   "a": 2,
+   "e": "Pasteur la probó en 1885 y también impulsó la pasteurización.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué unidad mide la cantidad de sustancia en el SI?",
+   "o": [
+    "El kelvin",
+    "El mol",
+    "El culombio",
+    "La candela"
+   ],
+   "a": 1,
+   "e": "Un mol contiene el número de Avogadro de partículas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué indica el número másico de un átomo?",
+   "o": [
+    "Solo los electrones",
+    "Solo los protones",
+    "La carga total",
+    "La suma de protones y neutrones"
+   ],
+   "a": 3,
+   "e": "El número másico A es el total de partículas del núcleo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un isótopo?",
+   "o": [
+    "Átomo del mismo elemento con distinto número de neutrones",
+    "Átomo con distinto número de protones",
+    "Molécula de tres átomos",
+    "Ion con carga negativa"
+   ],
+   "a": 0,
+   "e": "El carbono 12 y el carbono 14 son isótopos del carbono.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estado de la materia es el más abundante en el universo visible, como en las estrellas?",
+   "o": [
+    "Sólido",
+    "Líquido",
+    "Plasma",
+    "Gas frío"
+   ],
+   "a": 2,
+   "e": "Las estrellas están formadas por plasma, un gas ionizado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué unidad usamos para medir la temperatura en el Sistema Internacional?",
+   "o": [
+    "Kelvin",
+    "Celsius",
+    "Fahrenheit",
+    "Julio"
+   ],
+   "a": 0,
+   "e": "El kelvin es la unidad oficial, con el cero absoluto en 0 K.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elemento químico se utiliza para fabricar chips y paneles solares?",
+   "o": [
+    "Sodio",
+    "Azufre",
+    "Silicio",
+    "Cobalto"
+   ],
+   "a": 2,
+   "e": "El silicio es un semiconductor, base de la electrónica moderna.",
+   "l": 3
+  },
+  {
+   "q": "¿A qué temperatura hierve el agua al nivel del mar?",
+   "o": [
+    "90 °C",
+    "212 °C",
+    "0 °C",
+    "100 °C"
+   ],
+   "a": 3,
+   "e": "A presión normal el agua hierve a 100 °C; en altura lo hace a menos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico propuso el modelo atómico con núcleo central y electrones orbitando, en 1911?",
+   "o": [
+    "John Dalton",
+    "Ernest Rutherford",
+    "Marie Curie",
+    "Linus Pauling"
+   ],
+   "a": 1,
+   "e": "Rutherford descubrió el núcleo atómico al bombardear una lámina de oro con partículas alfa.",
+   "l": 3
+  }
+ ]
+}

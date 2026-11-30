@@ -1,0 +1,305 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Qué nombre tuvo San Petersburgo durante buena parte de la época soviética?",
+   "o": [
+    "Stalingrado",
+    "Novgorod",
+    "Sebastopol",
+    "Leningrado"
+   ],
+   "a": 3,
+   "e": "La ciudad, fundada por Pedro el Grande en 1703, se llamó Petrogrado y Leningrado antes de recuperar su nombre en 1991.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué estrecho une el Atlántico y el Mediterráneo y tiene una famosa roca en su orilla norte?",
+   "o": [
+    "El Bósforo",
+    "Los Dardanelos",
+    "El estrecho de Gibraltar",
+    "El canal de la Mancha"
+   ],
+   "a": 2,
+   "e": "La roca de Gibraltar y el monte Yebel Musa, en África, eran las antiguas «columnas de Hércules».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué río pasa por París?",
+   "o": [
+    "El Sena",
+    "El Loira",
+    "El Garona",
+    "El Ródano"
+   ],
+   "a": 0,
+   "e": "El Sena cruza París y desemboca en el canal de la Mancha, en Normandía.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es la capital de Austria, ciudad de Mozart y los Strauss?",
+   "o": [
+    "Salzburgo",
+    "Viena",
+    "Graz",
+    "Innsbruck"
+   ],
+   "a": 1,
+   "e": "Viena está a orillas del Danubio y fue capital del imperio de los Habsburgo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué río italiano atraviesa Roma?",
+   "o": [
+    "El Tíber",
+    "El Po",
+    "El Arno",
+    "El Adigio"
+   ],
+   "a": 0,
+   "e": "Según la leyenda, Rómulo y Remo fueron hallados a orillas del Tíber.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad es la capital de Cuba?",
+   "o": [
+    "Santiago de Cuba",
+    "Varadero",
+    "Camagüey",
+    "La Habana"
+   ],
+   "a": 3,
+   "e": "La Habana fue fundada en 1519 y fue puerto clave de la ruta de la flota española de Indias.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad española se conoce por la Alhambra?",
+   "o": [
+    "Córdoba",
+    "Granada",
+    "Sevilla",
+    "Málaga"
+   ],
+   "a": 1,
+   "e": "La Alhambra, en Granada, es un conjunto palaciego construido por los nazaríes en los siglos XIII y XIV.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué nombre tiene el mar que baña Dinamarca, Suecia, Polonia y los países bálticos?",
+   "o": [
+    "El mar Negro",
+    "El mar Caspio",
+    "El mar Báltico",
+    "El mar Adriático"
+   ],
+   "a": 2,
+   "e": "El Báltico es un mar interior casi cerrado y poco salado.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es la capital de Polonia?",
+   "o": [
+    "Cracovia",
+    "Varsovia",
+    "Gdansk",
+    "Poznań"
+   ],
+   "a": 1,
+   "e": "Varsovia fue reconstruida casi por completo tras la Segunda Guerra Mundial.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué ciudad estaba el Muro que dividía en dos una capital europea hasta 1989?",
+   "o": [
+    "Viena",
+    "Budapest",
+    "Berlín",
+    "Praga"
+   ],
+   "a": 2,
+   "e": "El Muro de Berlín se levantó en 1961 y separó la ciudad en sectores este y oeste.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país se llamaba antiguamente Persia?",
+   "o": [
+    "Irak",
+    "Afganistán",
+    "Pakistán",
+    "Irán"
+   ],
+   "a": 3,
+   "e": "Persia pasó a llamarse oficialmente Irán en 1935.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país se conocía antiguamente como Ceilán?",
+   "o": [
+    "Sri Lanka",
+    "Birmania",
+    "Siam",
+    "Malasia"
+   ],
+   "a": 0,
+   "e": "Ceilán adoptó el nombre de Sri Lanka en 1972, y su capital es Colombo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país se llamaba antiguamente Siam?",
+   "o": [
+    "Vietnam",
+    "Tailandia",
+    "Laos",
+    "Camboya"
+   ],
+   "a": 1,
+   "e": "Siam cambió su nombre por Tailandia en 1939, y su capital es Bangkok.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país se llamaba antiguamente Birmania hasta que su nombre oficial pasó a ser Myanmar?",
+   "o": [
+    "Bangladés",
+    "Tailandia",
+    "Myanmar",
+    "Nepal"
+   ],
+   "a": 2,
+   "e": "El cambio de nombre se hizo en 1989, aunque aún se usa Birmania en español.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué dos repúblicas se dividió pacíficamente Checoslovaquia en 1993?",
+   "o": [
+    "Serbia y Croacia",
+    "Polonia y Hungría",
+    "Austria y Chequia",
+    "República Checa y Eslovaquia"
+   ],
+   "a": 3,
+   "e": "Fue el llamado «divorcio de terciopelo», sin violencia, tras la «revolución de terciopelo» de 1989.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad fue capital de la antigua Yugoslavia?",
+   "o": [
+    "Belgrado",
+    "Zagreb",
+    "Sarajevo",
+    "Liubliana"
+   ],
+   "a": 0,
+   "e": "Yugoslavia se disgregó en los años 90 en varios países independientes.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué mar separa África de la península arábiga y está unido al Mediterráneo por el canal de Suez?",
+   "o": [
+    "El mar Muerto",
+    "El mar Negro",
+    "El mar Amarillo",
+    "El mar Rojo"
+   ],
+   "a": 3,
+   "e": "El canal de Suez se abrió en 1869 y acortó la ruta marítima entre Europa y Asia.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué río pasa por Valladolid y Oporto?",
+   "o": [
+    "El Duero",
+    "El Miño",
+    "El Tajo",
+    "El Ebro"
+   ],
+   "a": 0,
+   "e": "El Duero nace en Soria, cruza Castilla y León y desemboca en el Atlántico junto a Oporto.",
+   "l": 5
+  },
+  {
+   "q": "¿Cuál es el nombre del cabo que marca el extremo sur de Sudamérica, famoso por sus tormentas?",
+   "o": [
+    "El cabo de Buena Esperanza",
+    "El cabo Finisterre",
+    "El cabo de Hornos",
+    "El cabo Norte"
+   ],
+   "a": 2,
+   "e": "Está en Chile y fue durante siglos una ruta peligrosa para los veleros.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cabo de Sudáfrica fue doblado por Bartolomeu Dias en 1488?",
+   "o": [
+    "El cabo de Hornos",
+    "El cabo de Buena Esperanza",
+    "El cabo Verde",
+    "El cabo Bojador"
+   ],
+   "a": 1,
+   "e": "Su nombre inicial fue «Cabo de las Tormentas», cambiado después por el rey de Portugal.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué río es el eje del Antiguo Egipto y los antiguos faraones?",
+   "o": [
+    "El Éufrates",
+    "El Tigris",
+    "El Jordán",
+    "El Nilo"
+   ],
+   "a": 3,
+   "e": "Cada año inundaba sus orillas y dejaba un limo fértil que permitía la agricultura.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país es la antigua Mesopotamia entre el Tigris y el Éufrates?",
+   "o": [
+    "Irak",
+    "Siria",
+    "Turquía",
+    "Jordania"
+   ],
+   "a": 0,
+   "e": "La actual Irak abarca gran parte del territorio de Mesopotamia, «tierra entre ríos».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cordillera del norte de España se extiende por Asturias, Cantabria y León, con los Picos de Europa?",
+   "o": [
+    "Sierra Nevada",
+    "El Sistema Ibérico",
+    "La cordillera Cantábrica",
+    "Sierra Morena"
+   ],
+   "a": 2,
+   "e": "En los Picos de Europa está el Naranjo de Bulnes (Picu Urriellu), símbolo del alpinismo español.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué país de Europa tiene capital Budapest?",
+   "o": [
+    "Rumanía",
+    "Hungría",
+    "Bulgaria",
+    "Serbia"
+   ],
+   "a": 1,
+   "e": "Budapest nació de la unión de Buda y Pest, a ambos lados del Danubio.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué ciudad de Italia está construida sobre canales y es conocida como «la Serenísima»?",
+   "o": [
+    "Génova",
+    "Venecia",
+    "Florencia",
+    "Turín"
+   ],
+   "a": 1,
+   "e": "Venecia está formada por más de 100 islas conectadas por puentes, en una laguna del Adriático.",
+   "l": 5
+  }
+ ]
+}

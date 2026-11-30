@@ -1,0 +1,485 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Qué compositor escribió «Las bodas de Fígaro»?",
+   "o": [
+    "Wolfgang Amadeus Mozart",
+    "Giuseppe Verdi",
+    "Richard Wagner",
+    "Giacomo Puccini"
+   ],
+   "a": 0,
+   "e": "La ópera se estrenó en Viena en 1786.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ópera de Puccini cuenta la historia de unos jóvenes bohemios en París?",
+   "o": [
+    "Tosca",
+    "La bohème",
+    "Turandot",
+    "Aída"
+   ],
+   "a": 1,
+   "e": "Contiene la famosa aria «Che gelida manina».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ópera de Puccini narra la historia de una joven geisha japonesa?",
+   "o": [
+    "Tosca",
+    "La bohème",
+    "Norma",
+    "Madama Butterfly"
+   ],
+   "a": 3,
+   "e": "Cio-Cio-San espera el regreso de un oficial norteamericano.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso la obertura de «Guillermo Tell»?",
+   "o": [
+    "Giuseppe Verdi",
+    "Gaetano Donizetti",
+    "Gioachino Rossini",
+    "Vincenzo Bellini"
+   ],
+   "a": 2,
+   "e": "Su final es una de las melodías más reconocibles de la música clásica.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor ruso escribió el cuento musical «Pedro y el lobo»?",
+   "o": [
+    "Piotr Chaikovski",
+    "Igor Stravinski",
+    "Serguéi Prokófiev",
+    "Dmitri Shostakóvich"
+   ],
+   "a": 2,
+   "e": "Cada personaje está representado por un instrumento distinto.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El conde de Montecristo»?",
+   "o": [
+    "Victor Hugo",
+    "Honoré de Balzac",
+    "Gustave Flaubert",
+    "Alexandre Dumas"
+   ],
+   "a": 3,
+   "e": "La novela narra la venganza de Edmond Dantès.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué príncipe de Dinamarca pronuncia la frase «Ser o no ser»?",
+   "o": [
+    "Macbeth",
+    "Hamlet",
+    "Otelo",
+    "Romeo"
+   ],
+   "a": 1,
+   "e": "Es el protagonista de la tragedia de Shakespeare escrita hacia 1600.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor neerlandés es autor de «El jardín de las delicias»?",
+   "o": [
+    "El Bosco",
+    "Rembrandt",
+    "Vermeer",
+    "Rubens"
+   ],
+   "a": 0,
+   "e": "El tríptico se conserva en el Museo del Prado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor español realizó «Saturno devorando a su hijo»?",
+   "o": [
+    "Francisco de Goya",
+    "Diego Velázquez",
+    "Murillo",
+    "Zurbarán"
+   ],
+   "a": 0,
+   "e": "Forma parte de las Pinturas negras que Goya pintó en su casa.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién pintó «La rendición de Breda», también llamada «Las lanzas»?",
+   "o": [
+    "Francisco de Goya",
+    "Murillo",
+    "Diego Velázquez",
+    "El Greco"
+   ],
+   "a": 2,
+   "e": "El cuadro conmemora la entrega de la ciudad de Breda a los españoles en 1625.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién pintó «El caballero de la mano en el pecho»?",
+   "o": [
+    "Velázquez",
+    "El Greco",
+    "Goya",
+    "Zurbarán"
+   ],
+   "a": 1,
+   "e": "Es un retrato característico del estilo alargado del Greco.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor mexicano es célebre por sus grandes murales sobre la historia de su país?",
+   "o": [
+    "Rufino Tamayo",
+    "José Clemente Orozco",
+    "Joan Miró",
+    "Diego Rivera"
+   ],
+   "a": 3,
+   "e": "Rivera estuvo casado con Frida Kahlo.",
+   "l": 3
+  },
+  {
+   "q": "¿A qué movimiento artístico pertenece Salvador Dalí?",
+   "o": [
+    "Impresionismo",
+    "Cubismo",
+    "Surrealismo",
+    "Barroco"
+   ],
+   "a": 2,
+   "e": "El surrealismo exploraba el mundo de los sueños y el inconsciente.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué movimiento italiano exaltaba la velocidad y la máquina a comienzos del siglo XX?",
+   "o": [
+    "Futurismo",
+    "Romanticismo",
+    "Gótico",
+    "Realismo"
+   ],
+   "a": 0,
+   "e": "Lo lanzó Marinetti con un manifiesto en 1909.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué caracteriza al arte abstracto?",
+   "o": [
+    "Imita exactamente la realidad",
+    "No representa de forma realista objetos o personas",
+    "Solo usa el blanco y negro",
+    "Solo se hace con escultura"
+   ],
+   "a": 1,
+   "e": "Usa formas, líneas y colores por sí mismos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué pintor ruso es considerado pionero de la abstracción?",
+   "o": [
+    "Marc Chagall",
+    "Kazimir Malévich",
+    "Ilia Repin",
+    "Wassily Kandinsky"
+   ],
+   "a": 3,
+   "e": "Kandinsky pintó sus primeras acuarelas abstractas hacia 1910.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué orden clásico griego tiene capiteles con volutas en forma de espiral?",
+   "o": [
+    "Dórico",
+    "Corintio",
+    "Toscano",
+    "Jónico"
+   ],
+   "a": 3,
+   "e": "El jónico es más esbelto y decorado que el dórico.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué orden griego tiene capiteles decorados con hojas de acanto?",
+   "o": [
+    "Dórico",
+    "Jónico",
+    "Corintio",
+    "Compuesto"
+   ],
+   "a": 2,
+   "e": "El orden corintio es el más ornamentado de los tres griegos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elemento arquitectónico exterior sostiene los muros de las catedrales góticas?",
+   "o": [
+    "El arbotante",
+    "La pilastra",
+    "El friso",
+    "El dintel"
+   ],
+   "a": 0,
+   "e": "Los arbotantes transmiten el empuje de las bóvedas a los contrafuertes.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué arquitecto suizo-francés es autor de la Villa Saboya y creó el sistema Modulor?",
+   "o": [
+    "Walter Gropius",
+    "Le Corbusier",
+    "Frank Lloyd Wright",
+    "Antoni Gaudí"
+   ],
+   "a": 1,
+   "e": "Le Corbusier fue uno de los grandes maestros de la arquitectura moderna.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué arquitecto estadounidense diseñó la Casa de la Cascada?",
+   "o": [
+    "Louis Sullivan",
+    "Frank Lloyd Wright",
+    "Philip Johnson",
+    "Frank Gehry"
+   ],
+   "a": 1,
+   "e": "Wright integró la casa en el paisaje, sobre una cascada natural.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué ciudad se encuentra el Teatro Colón, famoso por su acústica?",
+   "o": [
+    "Buenos Aires",
+    "Madrid",
+    "México D. F.",
+    "Santiago de Chile"
+   ],
+   "a": 0,
+   "e": "Es considerado uno de los mejores teatros de ópera del mundo.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué ciudad rusa está el museo del Hermitage?",
+   "o": [
+    "Moscú",
+    "Kiev",
+    "Varsovia",
+    "San Petersburgo"
+   ],
+   "a": 3,
+   "e": "Ocupa el Palacio de Invierno, antigua residencia de los zares.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué ciudad italiana se encuentra la Galería de los Uffizi?",
+   "o": [
+    "Milán",
+    "Venecia",
+    "Florencia",
+    "Nápoles"
+   ],
+   "a": 2,
+   "e": "Contiene obras de Botticelli, Leonardo y Rafael.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ciudad francesa celebra cada año un célebre festival internacional de cine?",
+   "o": [
+    "Lyon",
+    "Burdeos",
+    "Cannes",
+    "Marsella"
+   ],
+   "a": 2,
+   "e": "El festival de Cannes concede la Palma de Oro.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió «Taxi Driver», con Robert De Niro?",
+   "o": [
+    "Francis Ford Coppola",
+    "Martin Scorsese",
+    "Steven Spielberg",
+    "Brian De Palma"
+   ],
+   "a": 1,
+   "e": "La película se estrenó en 1976 y ganó la Palma de Oro en Cannes.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió la película muda «El acorazado Potemkin»?",
+   "o": [
+    "Serguéi Eisenstein",
+    "Fritz Lang",
+    "Charles Chaplin",
+    "Dziga Vértov"
+   ],
+   "a": 0,
+   "e": "Es famosa por la escena de la escalera de Odesa.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió «Mujeres al borde de un ataque de nervios»?",
+   "o": [
+    "Luis Buñuel",
+    "Alejandro Amenábar",
+    "Carlos Saura",
+    "Pedro Almodóvar"
+   ],
+   "a": 3,
+   "e": "Fue nominada al Óscar a la mejor película de habla no inglesa.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién dirigió la película muda de ciencia ficción «Metrópolis»?",
+   "o": [
+    "Friedrich Murnau",
+    "Robert Wiene",
+    "Orson Welles",
+    "Fritz Lang"
+   ],
+   "a": 3,
+   "e": "Se estrenó en 1927 y influyó en toda la ciencia ficción posterior.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué hermanos presentaron en 1895 el cinematógrafo en París?",
+   "o": [
+    "Los hermanos Marx",
+    "Los hermanos Grimm",
+    "Los hermanos Lumière",
+    "Los hermanos Warner"
+   ],
+   "a": 2,
+   "e": "Su primera proyección pública fue el 28 de diciembre de 1895.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Madame Bovary»?",
+   "o": [
+    "Gustave Flaubert",
+    "Émile Zola",
+    "Stendhal",
+    "Honoré de Balzac"
+   ],
+   "a": 0,
+   "e": "La novela provocó un juicio por inmoralidad en 1857.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Guerra y paz»?",
+   "o": [
+    "Fiódor Dostoievski",
+    "León Tolstói",
+    "Antón Chéjov",
+    "Nikolái Gógol"
+   ],
+   "a": 1,
+   "e": "La novela narra la invasión napoleónica de Rusia.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El retrato de Dorian Gray»?",
+   "o": [
+    "Bram Stoker",
+    "Thomas Hardy",
+    "George Orwell",
+    "Oscar Wilde"
+   ],
+   "a": 3,
+   "e": "Wilde la publicó en 1890; es su única novela.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Cumbres borrascosas»?",
+   "o": [
+    "Charlotte Brontë",
+    "Jane Austen",
+    "Emily Brontë",
+    "George Eliot"
+   ],
+   "a": 2,
+   "e": "Es la única novela de Emily Brontë, publicada en 1847.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso un «Réquiem» que quedó inacabado a su muerte en 1791?",
+   "o": [
+    "Mozart",
+    "Haydn",
+    "Beethoven",
+    "Bach"
+   ],
+   "a": 0,
+   "e": "Su discípulo Süssmayr lo terminó.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso «La Pasión según san Mateo»?",
+   "o": [
+    "Georg Friedrich Händel",
+    "Johann Sebastian Bach",
+    "Antonio Vivaldi",
+    "Joseph Haydn"
+   ],
+   "a": 1,
+   "e": "Es una de las grandes obras de la música sacra barroca.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso el oratorio «El Mesías», con su célebre «Aleluya»?",
+   "o": [
+    "Georg Friedrich Händel",
+    "Johann Sebastian Bach",
+    "Mozart",
+    "Haydn"
+   ],
+   "a": 0,
+   "e": "Se estrenó en Dublín en 1742.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué compositor español escribió la suite para piano «Iberia»?",
+   "o": [
+    "Enrique Granados",
+    "Manuel de Falla",
+    "Isaac Albéniz",
+    "Joaquín Turina"
+   ],
+   "a": 2,
+   "e": "Albéniz nació en Camprodon, Girona, y es una figura del nacionalismo español.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién compuso la cantata escénica «Carmina Burana»?",
+   "o": [
+    "Richard Strauss",
+    "Gustav Mahler",
+    "Paul Hindemith",
+    "Carl Orff"
+   ],
+   "a": 3,
+   "e": "Su primera parte, «O Fortuna», es de las más conocidas de la música clásica.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió la novela distópica «Fahrenheit 451»?",
+   "o": [
+    "Isaac Asimov",
+    "Ray Bradbury",
+    "Aldous Huxley",
+    "Arthur C. Clarke"
+   ],
+   "a": 1,
+   "e": "En ella los bomberos queman libros.",
+   "l": 3
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Quién escribió «Coplas a la muerte de su padre»?",
+   "o": [
+    "Garcilaso de la Vega",
+    "Fray Luis de León",
+    "Gonzalo de Berceo",
+    "Jorge Manrique"
+   ],
+   "a": 3,
+   "e": "Son versos elegíacos del siglo XV, con la famosa idea de que nuestras vidas son los ríos que van a dar a la mar.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién es el autor de «El conde Lucanor»?",
+   "o": [
+    "Alfonso X el Sabio",
+    "Don Juan Manuel",
+    "Juan Ruiz, el Arcipreste de Hita",
+    "Gonzalo de Berceo"
+   ],
+   "a": 1,
+   "e": "Es una colección de cuentos con moraleja del siglo XIV.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió el «Libro de buen amor»?",
+   "o": [
+    "Don Juan Manuel",
+    "Jorge Manrique",
+    "Juan Ruiz, Arcipreste de Hita",
+    "Fernando de Rojas"
+   ],
+   "a": 2,
+   "e": "Es una obra del siglo XIV que mezcla lo sagrado y lo burlesco.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió la «Noche oscura del alma»?",
+   "o": [
+    "San Juan de la Cruz",
+    "Santa Teresa de Jesús",
+    "Fray Luis de León",
+    "Garcilaso de la Vega"
+   ],
+   "a": 0,
+   "e": "Es un poema místico del siglo XVI.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió la «Égloga I», con el soneto «En tanto que de rosa y azucena»?",
+   "o": [
+    "Luis de Góngora",
+    "Garcilaso de la Vega",
+    "Francisco de Quevedo",
+    "Lope de Vega"
+   ],
+   "a": 1,
+   "e": "Garcilaso introdujo en España el endecasílabo italiano.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió las «Fábulas literarias» y el cuento del burro flautista?",
+   "o": [
+    "Félix María Samaniego",
+    "Leandro Fernández de Moratín",
+    "Tomás de Iriarte",
+    "José Cadalso"
+   ],
+   "a": 2,
+   "e": "Iriarte es autor de «El burro flautista», con moraleja sobre el talento.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió el drama «Don Álvaro o la fuerza del sino»?",
+   "o": [
+    "José Zorrilla",
+    "José de Espronceda",
+    "Gustavo Adolfo Bécquer",
+    "Duque de Rivas"
+   ],
+   "a": 3,
+   "e": "Estrenado en 1835, es una obra clave del Romanticismo español.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «El estudiante de Salamanca»?",
+   "o": [
+    "José de Espronceda",
+    "José Zorrilla",
+    "Duque de Rivas",
+    "Bécquer"
+   ],
+   "a": 0,
+   "e": "Es un poema narrativo romántico de 1840.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué serie de novelas históricas escribió Benito Pérez Galdós?",
+   "o": [
+    "Novelas ejemplares",
+    "Episodios nacionales",
+    "Cuentos de la Alhambra",
+    "Leyendas"
+   ],
+   "a": 1,
+   "e": "Son 46 novelas que narran la historia de España del siglo XIX.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió el «Romancero gitano»?",
+   "o": [
+    "Rafael Alberti",
+    "Miguel Hernández",
+    "Federico García Lorca",
+    "Luis Cernuda"
+   ],
+   "a": 2,
+   "e": "Se publicó en 1928 y tiene versos como «Verde que te quiero verde».",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Sobre los ángeles»?",
+   "o": [
+    "Rafael Alberti",
+    "Luis Cernuda",
+    "Gerardo Diego",
+    "Pedro Salinas"
+   ],
+   "a": 0,
+   "e": "Es un libro de 1929 y una de las cumbres de la Generación del 27.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «La realidad y el deseo»?",
+   "o": [
+    "Vicente Aleixandre",
+    "Pedro Salinas",
+    "Jorge Guillén",
+    "Luis Cernuda"
+   ],
+   "a": 3,
+   "e": "Cernuda reunió sus poemas en este título a lo largo de su vida.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió la novela «La casa de los espíritus»?",
+   "o": [
+    "Laura Esquivel",
+    "Elena Poniatowska",
+    "Isabel Allende",
+    "Rosario Castellanos"
+   ],
+   "a": 2,
+   "e": "Se publicó en 1982 y es la primera novela de Allende.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Como agua para chocolate»?",
+   "o": [
+    "Isabel Allende",
+    "Ángeles Mastretta",
+    "Elena Garro",
+    "Laura Esquivel"
+   ],
+   "a": 3,
+   "e": "Es una novela de 1989 con recetas de cocina.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de oración es «Ayer comimos paella en casa»?",
+   "o": [
+    "Una oración con sujeto omitido",
+    "Una impersonal",
+    "Una pasiva refleja",
+    "Una oración sin verbo"
+   ],
+   "a": 0,
+   "e": "El sujeto «nosotros» no aparece, pero se deduce de la forma verbal.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué clase de palabra es «cuyo»?",
+   "o": [
+    "Un adjetivo calificativo",
+    "Un relativo posesivo",
+    "Una preposición",
+    "Un adverbio"
+   ],
+   "a": 1,
+   "e": "Cuyo indica pertenencia y concuerda con lo poseído.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un anglicismo?",
+   "o": [
+    "Una palabra tomada del francés",
+    "Una palabra o expresión tomada del inglés",
+    "Una palabra latina",
+    "Una palabra de origen árabe"
+   ],
+   "a": 1,
+   "e": "Fútbol o jersey son anglicismos adaptados al español.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un arcaísmo?",
+   "o": [
+    "Una palabra recién creada",
+    "Una palabra extranjera",
+    "Una palabra o expresión que ya no se usa habitualmente",
+    "Un sonido repetido"
+   ],
+   "a": 2,
+   "e": "«Vuestra merced» es un arcaísmo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la polisemia?",
+   "o": [
+    "Que una palabra tenga varios significados",
+    "Que dos palabras suenen igual",
+    "Que una palabra tenga varios sinónimos",
+    "Que una palabra no tenga plural"
+   ],
+   "a": 0,
+   "e": "«Banco» como asiento y como entidad financiera es un caso de polisemia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué son palabras homófonas?",
+   "o": [
+    "Las que se escriben igual y significan lo mismo",
+    "Las que significan lo contrario",
+    "Las que riman",
+    "Las que suenan igual pero se escriben distinto"
+   ],
+   "a": 3,
+   "e": "«Hola» y «ola» son homófonas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «circunloquio»?",
+   "o": [
+    "Discurso muy breve",
+    "Insulto",
+    "Rodeo de palabras para decir algo",
+    "Poema corto"
+   ],
+   "a": 2,
+   "e": "Un circunloquio evita decir algo de manera directa.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el verbo «eximir»?",
+   "o": [
+    "Obligar a alguien a algo",
+    "Librar a alguien de una obligación",
+    "Examinar con detalle",
+    "Pedir un favor"
+   ],
+   "a": 1,
+   "e": "Una persona eximida no tiene que cumplir la obligación.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el adjetivo «ecuánime»?",
+   "o": [
+    "Imparcial y sereno",
+    "Violento",
+    "Desordenado",
+    "Cobarde"
+   ],
+   "a": 0,
+   "e": "Una persona ecuánime juzga con equilibrio.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el verbo «vilipendiar»?",
+   "o": [
+    "Elogiar",
+    "Ignorar",
+    "Imitar",
+    "Despreciar o hablar mal de alguien"
+   ],
+   "a": 3,
+   "e": "Vilipendiar es tratar a alguien con desprecio.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el adjetivo «inicuo»?",
+   "o": [
+    "Injusto y cruel",
+    "Sin importancia",
+    "Único",
+    "Muy antiguo"
+   ],
+   "a": 0,
+   "e": "Inicuo viene del latín iniquus y significa contrario a la equidad.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el adjetivo «sempiterno»?",
+   "o": [
+    "Que dura un instante",
+    "Que sucede cada año",
+    "Que es muy raro",
+    "Que dura para siempre"
+   ],
+   "a": 3,
+   "e": "Sempiterno viene del latín semper, siempre.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el adjetivo «mendaz»?",
+   "o": [
+    "Pobre",
+    "Mentiroso",
+    "Orgulloso",
+    "Valiente"
+   ],
+   "a": 1,
+   "e": "Mendaz se aplica a quien miente con frecuencia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el adjetivo «proclive»?",
+   "o": [
+    "Muy difícil",
+    "Inclinado en una pendiente",
+    "Con tendencia a algo",
+    "Fácil de ver"
+   ],
+   "a": 2,
+   "e": "Se dice que alguien es proclive a enfadarse si lo hace con facilidad.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el adjetivo «perenne»?",
+   "o": [
+    "Que cambia constantemente",
+    "Que es muy débil",
+    "Que ocurre una vez al año",
+    "Que dura mucho o no se acaba"
+   ],
+   "a": 3,
+   "e": "Las plantas perennes mantienen sus hojas todo el año.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa el adjetivo «acérrimo»?",
+   "o": [
+    "Muy amargo",
+    "Muy tímido",
+    "Muy firme o fanático en una idea",
+    "Muy rápido"
+   ],
+   "a": 2,
+   "e": "Un defensor acérrimo no cede en su postura.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una oración subordinada?",
+   "o": [
+    "La que va siempre al principio",
+    "La que depende de otra oración principal",
+    "La que no tiene verbo",
+    "La que va entre paréntesis"
+   ],
+   "a": 1,
+   "e": "En «Dijo que vendría», «que vendría» es subordinada.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la diferencia entre «a ver» y «haber»?",
+   "o": [
+    "A ver es mirar o comprobar; haber es un verbo",
+    "Son iguales",
+    "A ver es un nombre",
+    "Haber se usa solo para saludar"
+   ],
+   "a": 0,
+   "e": "Haber es un verbo auxiliar o un infinitivo: «debe haber llegado».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa la expresión latina «ad hoc»?",
+   "o": [
+    "Antes de Cristo",
+    "Para esto, adecuado a un fin concreto",
+    "A la vez",
+    "Por favor"
+   ],
+   "a": 1,
+   "e": "Una solución ad hoc está pensada para un caso concreto.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «a priori»?",
+   "o": [
+    "Después de comprobarlo",
+    "En segundo lugar",
+    "Por casualidad",
+    "Antes de la experiencia, de antemano"
+   ],
+   "a": 3,
+   "e": "A priori se opone a a posteriori, que significa después de la experiencia.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama el estudio del origen de las palabras?",
+   "o": [
+    "Fonética",
+    "Sintaxis",
+    "Etimología",
+    "Semántica"
+   ],
+   "a": 2,
+   "e": "La etimología rastrea el origen de las palabras.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama el estudio de los sonidos del habla?",
+   "o": [
+    "Fonética",
+    "Etimología",
+    "Morfología",
+    "Ortografía"
+   ],
+   "a": 0,
+   "e": "La fonética analiza cómo producimos y percibimos los sonidos.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Historia de una escalera»?",
+   "o": [
+    "Alfonso Sastre",
+    "Fernando Arrabal",
+    "Antonio Buero Vallejo",
+    "Miguel Mihura"
+   ],
+   "a": 2,
+   "e": "Obtuvo el Premio Lope de Vega en 1949.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Bodas de sangre»?",
+   "o": [
+    "Federico García Lorca",
+    "Antonio Buero Vallejo",
+    "Ramón del Valle-Inclán",
+    "Jacinto Benavente"
+   ],
+   "a": 0,
+   "e": "Estrenada en 1933, forma una trilogía rural con «Yerma» y «La casa de Bernarda Alba».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué escritor romántico firmaba con el seudónimo de Fígaro?",
+   "o": [
+    "José de Espronceda",
+    "Mariano José de Larra",
+    "Gustavo Adolfo Bécquer",
+    "José Zorrilla"
+   ],
+   "a": 1,
+   "e": "Larra criticó con sátira la sociedad de su época en sus artículos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué poeta mexicana es conocida como la Décima Musa?",
+   "o": [
+    "Rosario Castellanos",
+    "Gabriela Mistral",
+    "Alfonsina Storni",
+    "Sor Juana Inés de la Cruz"
+   ],
+   "a": 3,
+   "e": "Vivió en el siglo XVII y defendió el derecho de las mujeres a estudiar.",
+   "l": 4
+  }
+ ]
+}

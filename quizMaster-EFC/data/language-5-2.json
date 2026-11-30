@@ -1,0 +1,485 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "Completa el refrán: «No hay mal que ...»",
+   "o": [
+    "Cien años dure",
+    "Se pueda curar",
+    "Por bien no venga",
+    "Nadie sufra"
+   ],
+   "a": 2,
+   "e": "Ofrece consuelo: de lo malo puede salir algo bueno.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Quien bien te quiere, ...»",
+   "o": [
+    "Te dará un regalo",
+    "Te hará llorar",
+    "Te dejará en paz",
+    "Te hará reír"
+   ],
+   "a": 1,
+   "e": "Significa que quien nos quiere también nos corrige aunque duela.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Dos no pelean si ...»",
+   "o": [
+    "Se llevan bien",
+    "Hay una pared",
+    "Hay un juez",
+    "Uno no quiere"
+   ],
+   "a": 3,
+   "e": "Un conflicto exige que las dos partes quieran pelear.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «A falta de pan, ...»",
+   "o": [
+    "Buenas son tortas",
+    "Buen vino es",
+    "Todo es sopa",
+    "Nada es bueno"
+   ],
+   "a": 0,
+   "e": "Se dice cuando uno se conforma con lo que hay.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Cría cuervos y ...»",
+   "o": [
+    "Tendrás compañía",
+    "Te cantarán",
+    "Te sacarán los ojos",
+    "Serán tus amigos"
+   ],
+   "a": 2,
+   "e": "Advierte de la ingratitud de quien recibe favores.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «El hábito no hace ...»",
+   "o": [
+    "Al fraile enfermo",
+    "Al sabio viejo",
+    "Al rey cansado",
+    "Al monje"
+   ],
+   "a": 3,
+   "e": "Significa que las apariencias no definen a una persona.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Del árbol caído, ...»",
+   "o": [
+    "Todos hacen leña",
+    "Nadie recoge hojas",
+    "Cuelgan los frutos",
+    "Salen más ramas"
+   ],
+   "a": 0,
+   "e": "Habla de quienes se aprovechan de quien ha tenido mala suerte.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Genio y figura, ...»",
+   "o": [
+    "Para toda la vida",
+    "Hasta la sepultura",
+    "Nunca juntos",
+    "Hasta el amanecer"
+   ],
+   "a": 1,
+   "e": "Quiere decir que el carácter de una persona no cambia.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «La excepción confirma ...»",
+   "o": [
+    "La suerte",
+    "El error",
+    "La regla",
+    "El orden"
+   ],
+   "a": 2,
+   "e": "Se usa para decir que un caso aislado no invalida una norma general.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Antes que te cases, ...»",
+   "o": [
+    "Ahorra mucho",
+    "Mira lo que haces",
+    "Conoce al cura",
+    "Pide consejo al rey"
+   ],
+   "a": 1,
+   "e": "Aconseja pensar bien antes de tomar una decisión importante.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «El que a hierro mata, ...»",
+   "o": [
+    "A hierro muere",
+    "Se queda en prisión",
+    "Nunca duerme",
+    "Teme al fuego"
+   ],
+   "a": 0,
+   "e": "Advierte de que quien actúa con violencia puede sufrirla.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Ande yo caliente, ...»",
+   "o": [
+    "Sufra el vecino",
+    "Duerma el pastor",
+    "Corra el río",
+    "Ríase la gente"
+   ],
+   "a": 3,
+   "e": "Significa que importa más la comodidad propia que la opinión ajena.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «No hay peor sordo que ...»",
+   "o": [
+    "El que no tiene oídos",
+    "El que no quiere oír",
+    "El que grita mucho",
+    "El que duerme"
+   ],
+   "a": 1,
+   "e": "Se dice de quien ignora a propósito lo que no le conviene.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Zapatero, ...»",
+   "o": [
+    "A tu cuchillo",
+    "A tu telar",
+    "A tus zapatos",
+    "A tu rebaño"
+   ],
+   "a": 2,
+   "e": "Aconseja no opinar de lo que no se sabe.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Cuando el gato no está, ...»",
+   "o": [
+    "Los ratones bailan",
+    "Los perros ladran",
+    "Los pájaros duermen",
+    "La casa descansa"
+   ],
+   "a": 0,
+   "e": "Se dice cuando la falta de vigilancia lleva al desorden.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Al pan, pan, ...»",
+   "o": [
+    "Y al queso, sal",
+    "Y al agua, sed",
+    "Y a la mesa, vaso",
+    "Y al vino, vino"
+   ],
+   "a": 3,
+   "e": "Pide hablar claro y llamar a las cosas por su nombre.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Quien no arriesga, ...»",
+   "o": [
+    "No pierde",
+    "No come",
+    "No gana",
+    "No duerme"
+   ],
+   "a": 2,
+   "e": "Anima a asumir riesgos para conseguir algo.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Más vale maña que ...»",
+   "o": [
+    "Fuerza",
+    "Dinero",
+    "Tiempo",
+    "Suerte"
+   ],
+   "a": 0,
+   "e": "Elogia la habilidad frente a la pura fuerza.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Aunque la mona se vista de seda, ...»",
+   "o": [
+    "Seda se llama",
+    "Mona se queda",
+    "Mona se luce",
+    "Seda se rompe"
+   ],
+   "a": 1,
+   "e": "Significa que el aspecto no cambia lo que uno es.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «A río revuelto, ...»",
+   "o": [
+    "Pesca más el sabio",
+    "Se enfría el agua",
+    "Sale la luna",
+    "Ganancia de pescadores"
+   ],
+   "a": 3,
+   "e": "Dice que algunos se benefician de las situaciones de desorden.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Una golondrina no hace ...»",
+   "o": [
+    "Nido",
+    "Verano",
+    "Primavera sola",
+    "Sombra"
+   ],
+   "a": 1,
+   "e": "Una sola señal no basta para sacar conclusiones.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «No dejes para mañana ...»",
+   "o": [
+    "Lo que puedas hacer hoy",
+    "Lo que ya hiciste",
+    "Lo que otro hará",
+    "El desayuno"
+   ],
+   "a": 0,
+   "e": "Aconseja no aplazar las tareas.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Mal de muchos, ...»",
+   "o": [
+    "Alegría de sabios",
+    "Dolor de uno",
+    "Consuelo de tontos",
+    "Remedio de todos"
+   ],
+   "a": 2,
+   "e": "Se dice irónicamente de quienes se consuelan al saber que otros sufren igual.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Más vale solo que ...»",
+   "o": [
+    "Bien dormido",
+    "Con dinero",
+    "Tarde en casa",
+    "Mal acompañado"
+   ],
+   "a": 3,
+   "e": "Prefiere la soledad a una mala compañía.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Ladrón que roba a ladrón, ...»",
+   "o": [
+    "Va siempre a prisión",
+    "Pierde la mitad",
+    "Tiene cien años de perdón",
+    "Duerme mejor"
+   ],
+   "a": 2,
+   "e": "Es una frase popular que se dice con ironía.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama la amada imaginaria de don Quijote?",
+   "o": [
+    "Aldonza Lorenzo",
+    "Teresa Panza",
+    "Marcela",
+    "Dulcinea del Toboso"
+   ],
+   "a": 3,
+   "e": "Dulcinea es, en realidad, una campesina llamada Aldonza Lorenzo.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el asno de Sancho Panza?",
+   "o": [
+    "Rucio",
+    "Rocinante",
+    "Babieca",
+    "Platero"
+   ],
+   "a": 0,
+   "e": "Rucio es el compañero de Sancho; Rocinante es el caballo de don Quijote.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Margarita, está linda la mar»?",
+   "o": [
+    "Antonio Machado",
+    "Rubén Darío",
+    "José Martí",
+    "Pablo Neruda"
+   ],
+   "a": 1,
+   "e": "Es un verso de «Sonatina», poema de «Prosas profanas».",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Yo soy un hombre sincero, de donde crece la palma»?",
+   "o": [
+    "José Martí",
+    "Rubén Darío",
+    "Nicolás Guillén",
+    "Pablo Neruda"
+   ],
+   "a": 0,
+   "e": "Son versos de «Versos sencillos», de 1891.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Marinero en tierra»?",
+   "o": [
+    "Federico García Lorca",
+    "Gerardo Diego",
+    "Rafael Alberti",
+    "Miguel Hernández"
+   ],
+   "a": 2,
+   "e": "Alberti recibió el Premio Nacional de Literatura con este libro, en 1925.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién escribió «Los santos inocentes»?",
+   "o": [
+    "Camilo José Cela",
+    "Gonzalo Torrente Ballester",
+    "Juan Marsé",
+    "Miguel Delibes"
+   ],
+   "a": 3,
+   "e": "La novela se publicó en 1981 y se llevó al cine en 1984.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué fecha se celebra el Día del Libro?",
+   "o": [
+    "El 12 de octubre",
+    "El 23 de abril",
+    "El 6 de enero",
+    "El 1 de mayo"
+   ],
+   "a": 1,
+   "e": "Coincide con la fecha de la muerte de Cervantes y de Shakespeare.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama el máximo galardón literario en lengua española?",
+   "o": [
+    "Premio Cervantes",
+    "Premio Nadal",
+    "Premio Planeta",
+    "Premio Goya"
+   ],
+   "a": 0,
+   "e": "Se concede cada año desde 1976 y lo entrega el rey de España.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué poeta español ganó el Premio Nobel de Literatura en 1956?",
+   "o": [
+    "Camilo José Cela",
+    "Vicente Aleixandre",
+    "Juan Ramón Jiménez",
+    "Jacinto Benavente"
+   ],
+   "a": 2,
+   "e": "Fue autor de «Platero y yo» y obtuvo el Nobel un año antes de morir.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué dramaturgo español ganó el Premio Nobel de Literatura en 1922?",
+   "o": [
+    "José Echegaray",
+    "Jacinto Benavente",
+    "Camilo José Cela",
+    "Vicente Aleixandre"
+   ],
+   "a": 1,
+   "e": "Benavente escribió «Los intereses creados».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué poeta español ganó el Premio Nobel de Literatura en 1977?",
+   "o": [
+    "Juan Ramón Jiménez",
+    "Luis Cernuda",
+    "Gerardo Diego",
+    "Vicente Aleixandre"
+   ],
+   "a": 3,
+   "e": "Aleixandre pertenecía a la Generación del 27.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Al buen callar llaman ...»",
+   "o": [
+    "Pedro",
+    "Santo",
+    "Sancho",
+    "Sabio"
+   ],
+   "a": 2,
+   "e": "Es un refrán con el nombre propio Sancho, usado por rima.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Quien canta, ...»",
+   "o": [
+    "Su suerte gana",
+    "Pierde la voz",
+    "Despierta al gallo",
+    "Sus males espanta"
+   ],
+   "a": 3,
+   "e": "Significa que cantar ayuda a olvidar las penas.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «Ojo por ojo, ...»",
+   "o": [
+    "Diente por diente",
+    "Mano por mano",
+    "Pie por pie",
+    "Boca por boca"
+   ],
+   "a": 0,
+   "e": "Expresa la ley del talión, que pide un castigo igual al daño.",
+   "l": 5
+  },
+  {
+   "q": "Completa el refrán: «A Dios rogando, ...»",
+   "o": [
+    "Y a la vez bailando",
+    "Y con el mazo dando",
+    "Nunca se llega",
+    "Y siempre callando"
+   ],
+   "a": 1,
+   "e": "Aconseja actuar y no solo esperar ayuda.",
+   "l": 5
+  }
+ ]
+}

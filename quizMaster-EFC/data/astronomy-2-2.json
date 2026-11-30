@@ -1,0 +1,485 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué planeta tarda más de 160 años terrestres en dar una vuelta al Sol?",
+   "o": [
+    "Marte",
+    "Saturno",
+    "Neptuno",
+    "Venus"
+   ],
+   "a": 2,
+   "e": "Neptuno está tan lejos del Sol que su año dura unos 165 años terrestres.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta es tan poco denso que flotaría en una bañera gigante de agua?",
+   "o": [
+    "Saturno",
+    "Mercurio",
+    "Marte",
+    "La Tierra"
+   ],
+   "a": 0,
+   "e": "La densidad media de Saturno es menor que la del agua.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la superficie visible del Sol?",
+   "o": [
+    "Corona",
+    "Fotosfera",
+    "Núcleo",
+    "Cromosfera"
+   ],
+   "a": 1,
+   "e": "La fotosfera es la capa de la que procede casi toda la luz que vemos del Sol.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué son las manchas solares?",
+   "o": [
+    "Planetas que pasan por delante",
+    "Nubes de la Tierra",
+    "Cráteres del Sol",
+    "Zonas del Sol más frías y oscuras"
+   ],
+   "a": 3,
+   "e": "Las manchas aparecen donde los campos magnéticos frenan el calor desde el interior.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué provoca las auroras polares?",
+   "o": [
+    "El reflejo del hielo",
+    "Relámpagos en las nubes",
+    "Partículas del Sol que chocan con la atmósfera terrestre",
+    "La luz de la Luna"
+   ],
+   "a": 2,
+   "e": "Las partículas solares, guiadas por el campo magnético, hacen brillar los gases de la atmósfera.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el telescopio espacial lanzado en 2021 como sucesor del Hubble?",
+   "o": [
+    "James Webb",
+    "Kepler",
+    "Galileo",
+    "Spitzer"
+   ],
+   "a": 0,
+   "e": "El James Webb observa sobre todo en infrarrojo y está a 1,5 millones de km de la Tierra.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta exploraron los vehículos Spirit y Opportunity?",
+   "o": [
+    "Venus",
+    "Marte",
+    "Mercurio",
+    "Júpiter"
+   ],
+   "a": 1,
+   "e": "Los dos rovers aterrizaron en Marte en 2004 y aportaron pruebas de que hubo agua líquida.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos días terrestres tarda Mercurio en dar una vuelta al Sol?",
+   "o": [
+    "Unos 365",
+    "Unos 30",
+    "Unos 700",
+    "Unos 88"
+   ],
+   "a": 3,
+   "e": "Mercurio, el más cercano al Sol, tiene el año más corto del sistema solar.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué está formado principalmente Júpiter?",
+   "o": [
+    "Roca y hierro",
+    "Agua y hielo",
+    "Hidrógeno y helio",
+    "Oxígeno y nitrógeno"
+   ],
+   "a": 2,
+   "e": "Júpiter es un gigante gaseoso con una composición parecida a la del Sol.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta tiene una atmósfera de dióxido de carbono y una presión muy alta en su superficie?",
+   "o": [
+    "Marte",
+    "Neptuno",
+    "Mercurio",
+    "Venus"
+   ],
+   "a": 3,
+   "e": "El efecto invernadero descontrolado de Venus lo hace más caliente que Mercurio.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta tiene el día más corto, de unas diez horas?",
+   "o": [
+    "Júpiter",
+    "Mercurio",
+    "Venus",
+    "Marte"
+   ],
+   "a": 0,
+   "e": "Júpiter gira tan rápido que se achata por los polos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el movimiento de la Tierra alrededor del Sol?",
+   "o": [
+    "Rotación",
+    "Traslación",
+    "Precesión",
+    "Nutación"
+   ],
+   "a": 1,
+   "e": "La traslación dura un año; la rotación es el giro sobre su propio eje.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el giro de la Tierra sobre su propio eje?",
+   "o": [
+    "Traslación",
+    "Rotación",
+    "Órbita",
+    "Eclipse"
+   ],
+   "a": 1,
+   "e": "La rotación dura aproximadamente un día y causa el día y la noche.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estación comienza en el equinoccio de marzo en el hemisferio norte?",
+   "o": [
+    "Primavera",
+    "Verano",
+    "Otoño",
+    "Invierno"
+   ],
+   "a": 0,
+   "e": "El equinoccio de marzo marca el inicio de la primavera boreal.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué hemisferio es verano durante el mes de diciembre?",
+   "o": [
+    "Norte",
+    "En los dos",
+    "En ninguno",
+    "Sur"
+   ],
+   "a": 3,
+   "e": "Las estaciones están invertidas entre hemisferios por la inclinación del eje terrestre.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta tiene la mayor gravedad del sistema solar?",
+   "o": [
+    "Tierra",
+    "Saturno",
+    "Júpiter",
+    "Marte"
+   ],
+   "a": 2,
+   "e": "Júpiter es el planeta más masivo, así que su gravedad es la más fuerte.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué zona de la Luna alunizó el Apolo 11?",
+   "o": [
+    "Mar de la Tranquilidad",
+    "Océano de las Tormentas",
+    "Mar de la Lluvia",
+    "Valle del Silencio"
+   ],
+   "a": 0,
+   "e": "El Mar de la Tranquilidad es una llanura de lava solidificada.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué son los llamados mares lunares?",
+   "o": [
+    "Océanos de agua líquida",
+    "Lagos congelados",
+    "Llanuras oscuras de lava solidificada",
+    "Nubes de polvo"
+   ],
+   "a": 2,
+   "e": "Los primeros astrónomos los creyeron mares y les dieron ese nombre.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta lleva el nombre del dios romano de los mares?",
+   "o": [
+    "Urano",
+    "Marte",
+    "Saturno",
+    "Neptuno"
+   ],
+   "a": 3,
+   "e": "Neptuno es el planeta más lejano del Sol y su color azul recuerda al mar.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta lleva el nombre del mensajero de los dioses romanos?",
+   "o": [
+    "Venus",
+    "Mercurio",
+    "Júpiter",
+    "Marte"
+   ],
+   "a": 1,
+   "e": "Mercurio, el más rápido en su órbita, recuerda al ágil mensajero Mercurio.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué país se encuentra el Centro Espacial Kennedy?",
+   "o": [
+    "Estados Unidos",
+    "Rusia",
+    "Francia",
+    "Japón"
+   ],
+   "a": 0,
+   "e": "Está en Florida, y desde allí despegaron los cohetes Apolo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el perihelio?",
+   "o": [
+    "El punto más lejano del Sol",
+    "Un eclipse",
+    "Una estación del año",
+    "El punto de la órbita más cercano al Sol"
+   ],
+   "a": 3,
+   "e": "En el perihelio, un planeta o cometa se mueve más rápido.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el afelio?",
+   "o": [
+    "El punto más cercano al Sol",
+    "Una fase de la Luna",
+    "El punto de la órbita más lejano del Sol",
+    "Un tipo de cometa"
+   ],
+   "a": 2,
+   "e": "El afelio de la Tierra ocurre en julio, aunque en el hemisferio norte sea verano.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuándo está la Tierra más cerca del Sol?",
+   "o": [
+    "En julio",
+    "En enero",
+    "En abril",
+    "En octubre"
+   ],
+   "a": 1,
+   "e": "La Tierra pasa por el perihelio a principios de enero; las estaciones se deben a la inclinación del eje, no a la distancia.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos grados está inclinado, aproximadamente, el eje de la Tierra?",
+   "o": [
+    "90 grados",
+    "23,5 grados",
+    "45 grados",
+    "10 grados"
+   ],
+   "a": 1,
+   "e": "Esa inclinación de 23,5 grados es la causa de las estaciones.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué son las Perseidas, también llamadas lágrimas de San Lorenzo?",
+   "o": [
+    "Un cometa",
+    "Un grupo de planetas",
+    "Una lluvia de meteoros de agosto",
+    "Un eclipse anual"
+   ],
+   "a": 2,
+   "e": "Se producen cada año cuando la Tierra atraviesa restos del cometa Swift-Tuttle.",
+   "l": 2
+  },
+  {
+   "q": "¿A qué velocidad viaja la luz en el vacío, aproximadamente?",
+   "o": [
+    "300.000 km por segundo",
+    "3.000 km por segundo",
+    "30.000 km por hora",
+    "1 millón de km por hora"
+   ],
+   "a": 0,
+   "e": "Nada puede viajar más rápido que la luz en el vacío.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuánto tarda la luz de la Luna en llegar a la Tierra?",
+   "o": [
+    "Ocho minutos",
+    "Un día",
+    "Una hora",
+    "Poco más de un segundo"
+   ],
+   "a": 3,
+   "e": "La Luna está a unos 384.000 km, y la luz recorre eso en 1,3 segundos.",
+   "l": 2
+  },
+  {
+   "q": "¿A qué distancia media está la Luna de la Tierra?",
+   "o": [
+    "Unos 38.000 km",
+    "Unos 3 millones de km",
+    "Unos 150 millones de km",
+    "Unos 384.000 km"
+   ],
+   "a": 3,
+   "e": "La distancia varía algo porque la órbita lunar es elíptica.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué cañón gigantesco recorre la superficie de Marte?",
+   "o": [
+    "Gran Cañón",
+    "Valles Marineris",
+    "Cañón del Colorado",
+    "Valle de la Muerte"
+   ],
+   "a": 1,
+   "e": "Valles Marineris mide unos 4.000 km de largo, mucho más que el Gran Cañón.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué hemisferio se ve la Cruz del Sur?",
+   "o": [
+    "Norte",
+    "En los dos igual",
+    "Sur",
+    "En ninguno"
+   ],
+   "a": 2,
+   "e": "La Cruz del Sur es una constelación austral, visible desde el hemisferio sur.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué ocurre en el solsticio de invierno en el hemisferio norte?",
+   "o": [
+    "Es la noche más larga del año",
+    "Es el día más largo",
+    "Día y noche duran igual",
+    "No sale el Sol"
+   ],
+   "a": 0,
+   "e": "El solsticio de invierno ocurre hacia el 21 de diciembre.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el astro más brillante del cielo después del Sol y la Luna?",
+   "o": [
+    "Sirio",
+    "Marte",
+    "Venus",
+    "Júpiter"
+   ],
+   "a": 2,
+   "e": "Venus refleja mucha luz solar por sus densas nubes.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuánto dura aproximadamente un día en Marte?",
+   "o": [
+    "Unas 10 horas",
+    "Poco más de 24 horas",
+    "Unos 5 días",
+    "Un mes"
+   ],
+   "a": 1,
+   "e": "Un día marciano dura unas 24 horas y 37 minutos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta tarda más en girar sobre sí mismo que en dar una vuelta al Sol?",
+   "o": [
+    "Venus",
+    "Marte",
+    "Júpiter",
+    "La Tierra"
+   ],
+   "a": 0,
+   "e": "Venus rota en unos 243 días terrestres y orbita el Sol en unos 225.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico demostró con su telescopio que Venus tiene fases como la Luna?",
+   "o": [
+    "Newton",
+    "Hubble",
+    "Kepler",
+    "Galileo"
+   ],
+   "a": 3,
+   "e": "Las fases de Venus apoyaron el modelo heliocéntrico.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento mide el ángulo de los astros sobre el horizonte, usado por navegantes?",
+   "o": [
+    "Sextante",
+    "Barómetro",
+    "Termómetro",
+    "Microscopio"
+   ],
+   "a": 0,
+   "e": "El sextante permitió calcular la latitud observando el Sol o las estrellas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué constelación tiene forma de W o M?",
+   "o": [
+    "Escorpio",
+    "Casiopea",
+    "Géminis",
+    "Pegaso"
+   ],
+   "a": 1,
+   "e": "Casiopea tiene cinco estrellas brillantes dispuestas en zigzag.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántas veces es la Tierra más ancha que la Luna, aproximadamente?",
+   "o": [
+    "Dos veces",
+    "Diez veces",
+    "Cien veces",
+    "Cuatro veces"
+   ],
+   "a": 3,
+   "e": "El diámetro terrestre es de unos 12.700 km frente a los 3.500 km de la Luna.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de astro es Sirio, la estrella más brillante de la noche?",
+   "o": [
+    "Un planeta",
+    "Un cometa",
+    "Una estrella",
+    "Una galaxia"
+   ],
+   "a": 2,
+   "e": "Sirio está a unos 8,6 años luz y es una estrella blanca-azulada.",
+   "l": 2
+  }
+ ]
+}

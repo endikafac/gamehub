@@ -1,0 +1,305 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿En qué año llegó el hombre a la Luna por primera vez?",
+   "o": [
+    "1969",
+    "1959",
+    "1972",
+    "1965"
+   ],
+   "a": 0,
+   "e": "El 20 de julio de 1969 el Apolo 11 posó a Neil Armstrong y Buzz Aldrin en la Luna, ante millones de espectadores de televisión.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué año murió Francisco Franco?",
+   "o": [
+    "1969",
+    "1978",
+    "1975",
+    "1981"
+   ],
+   "a": 2,
+   "e": "Franco murió el 20 de noviembre de 1975, y dos días después Juan Carlos I fue proclamado rey.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué intento de golpe de Estado ocurrió en España el 23 de febrero de 1981?",
+   "o": [
+    "La toma de Barcelona",
+    "El asalto al Congreso de los Diputados",
+    "El secuestro de un ministro",
+    "La ocupación de la Zarzuela"
+   ],
+   "a": 1,
+   "e": "Tejero entró armado en el Congreso, y el rey Juan Carlos desautorizó el golpe esa misma noche por televisión.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué presidente de Estados Unidos fue asesinado en Dallas en 1963?",
+   "o": [
+    "Abraham Lincoln",
+    "Richard Nixon",
+    "Franklin D. Roosevelt",
+    "John F. Kennedy"
+   ],
+   "a": 3,
+   "e": "Kennedy murió el 22 de noviembre de 1963; Lee Harvey Oswald fue acusado del crimen.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué crisis de 1962 llevó al mundo al borde de una guerra nuclear por misiles soviéticos instalados en Cuba?",
+   "o": [
+    "La crisis de Suez",
+    "El bloqueo de Berlín",
+    "La guerra de Corea",
+    "La crisis de los misiles"
+   ],
+   "a": 3,
+   "e": "Tras trece días de tensión, EE. UU. y la URSS pactaron retirar los misiles.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué suceso de 1956 enfrentó a Egipto con Francia, Reino Unido e Israel por el control de un canal?",
+   "o": [
+    "La guerra de los Seis Días",
+    "La crisis de Suez",
+    "La crisis de Berlín",
+    "La guerra de Corea"
+   ],
+   "a": 1,
+   "e": "Nasser nacionalizó el canal de Suez, lo que provocó una intervención militar que acabó con presión de EE. UU. y la URSS.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué plan estadounidense de 1948 ayudó a reconstruir Europa tras la Segunda Guerra Mundial?",
+   "o": [
+    "El Plan Marshall",
+    "El Plan Schlieffen",
+    "El Plan Dawes",
+    "El Plan Colbert"
+   ],
+   "a": 0,
+   "e": "España no participó al principio por su régimen político; el plan impulsó la recuperación de Europa occidental.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué dictador portugués gobernó desde 1932 hasta su incapacidad en 1968 y dio nombre al Estado Novo?",
+   "o": [
+    "Marcelo Caetano",
+    "Humberto Delgado",
+    "António de Oliveira Salazar",
+    "Mário Soares"
+   ],
+   "a": 2,
+   "e": "El Estado Novo terminó con la Revolución de los Claveles el 25 de abril de 1974.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué revolución pacífica derrocó la dictadura portuguesa en abril de 1974?",
+   "o": [
+    "La Revolución Naranja",
+    "La Revolución de Terciopelo",
+    "La Primavera Árabe",
+    "La Revolución de los Claveles"
+   ],
+   "a": 3,
+   "e": "Los militares se sublevaron y los ciudadanos pusieron claveles en los fusiles; el cambio fue casi sin víctimas.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el primer presidente del Gobierno de la democracia española tras las elecciones de 1977?",
+   "o": [
+    "Felipe González",
+    "Adolfo Suárez",
+    "Leopoldo Calvo-Sotelo",
+    "José María Aznar"
+   ],
+   "a": 1,
+   "e": "Suárez dirigió la Transición y legalizó el Partido Comunista en 1977, antes de las primeras elecciones libres.",
+   "l": 5
+  },
+  {
+   "q": "¿En qué año ingresó España en la Comunidad Económica Europea, antecesora de la UE?",
+   "o": [
+    "1986",
+    "1978",
+    "1992",
+    "1975"
+   ],
+   "a": 0,
+   "e": "España y Portugal se incorporaron a la CEE el 1 de enero de 1986, durante el gobierno de Felipe González.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué evento deportivo y cultural de 1992 se celebró en Barcelona y en Sevilla de forma simultánea?",
+   "o": [
+    "El Mundial de fútbol",
+    "La Copa de Europa",
+    "Los Juegos Olímpicos y la Expo",
+    "Los Juegos del Mediterráneo"
+   ],
+   "a": 2,
+   "e": "Barcelona acogió los Juegos Olímpicos y Sevilla la Exposición Universal, un año que modernizó España.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué guerra dividió Corea en dos estados entre 1950 y 1953?",
+   "o": [
+    "La guerra de Corea",
+    "La guerra de Vietnam",
+    "La guerra de Suez",
+    "La guerra de Indochina"
+   ],
+   "a": 0,
+   "e": "Terminó con un armisticio, no un tratado de paz, y la frontera sigue en el paralelo 38.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué acontecimiento de 1945 dio nacimiento a la ONU?",
+   "o": [
+    "El Tratado de Versalles",
+    "La conferencia de Yalta",
+    "La Conferencia de Potsdam",
+    "La Conferencia de San Francisco"
+   ],
+   "a": 3,
+   "e": "La Carta de las Naciones Unidas se firmó el 26 de junio de 1945 en San Francisco.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué político británico dirigió su país durante la Segunda Guerra Mundial?",
+   "o": [
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Winston Churchill",
+    "Margaret Thatcher"
+   ],
+   "a": 2,
+   "e": "Churchill fue primer ministro desde 1940 y dio discursos inspiradores para resistir ante Alemania.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué plan de Franco de 1959 liberalizó la economía española y abrió el desarrollo de los años 60?",
+   "o": [
+    "El Plan Marshall",
+    "El Plan de Estabilización",
+    "El Plan Badajoz",
+    "El Plan Nacional de Vivienda"
+   ],
+   "a": 1,
+   "e": "Aprobado en 1959, abrió España al turismo y a la inversión extranjera, y dio paso al «desarrollismo».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué personaje, líder del movimiento por la independencia de la India, defendió la no violencia?",
+   "o": [
+    "Mahatma Gandhi",
+    "Jawaharlal Nehru",
+    "Muhammad Ali Jinnah",
+    "Indira Gandhi"
+   ],
+   "a": 0,
+   "e": "India logró su independencia del Reino Unido en 1947, año en que se separó Pakistán.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué suceso en 1986 en la central de Chernóbil afectó a Ucrania y a gran parte de Europa?",
+   "o": [
+    "Un terremoto",
+    "Una inundación",
+    "Un accidente nuclear",
+    "Un incendio forestal"
+   ],
+   "a": 2,
+   "e": "El 26 de abril de 1986 explotó el reactor 4; fue el peor accidente nuclear de la historia civil.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué político soviético inició la «perestroika» y la «glásnost» en los años 80?",
+   "o": [
+    "Leonid Brézhnev",
+    "Mijaíl Gorbachov",
+    "Nikita Jrushchov",
+    "Borís Yeltsin"
+   ],
+   "a": 1,
+   "e": "Sus reformas abrieron la sociedad y la economía y, sin quererlo, aceleraron el fin de la Unión Soviética en 1991.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué se firmó en 1957 en Roma, base de la actual Unión Europea?",
+   "o": [
+    "El Tratado de Maastricht",
+    "El Tratado de Lisboa",
+    "El Tratado de Utrecht",
+    "El Tratado de Roma"
+   ],
+   "a": 3,
+   "e": "Seis países fundaron la Comunidad Económica Europea: Francia, Alemania Occidental, Italia, Bélgica, Países Bajos y Luxemburgo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué modelo de coche popularizó la motorización de las familias españolas desde 1957?",
+   "o": [
+    "El Mini",
+    "El SEAT 600",
+    "El Citroën 2CV",
+    "El Volkswagen Escarabajo"
+   ],
+   "a": 1,
+   "e": "El SEAT 600, lanzado en 1957, fue el primer coche de muchas familias en el desarrollo de los años 60.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué batalla de 1944 inició la liberación de Francia con el desembarco aliado?",
+   "o": [
+    "Stalingrado",
+    "El Alamein",
+    "El desembarco de Normandía",
+    "Midway"
+   ],
+   "a": 2,
+   "e": "El 6 de junio de 1944, el «Día D», decenas de miles de soldados aliados desembarcaron en las playas de Normandía.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué campo de concentración nazi es símbolo del Holocausto y fue liberado el 27 de enero de 1945?",
+   "o": [
+    "Dachau",
+    "Buchenwald",
+    "Mauthausen",
+    "Auschwitz"
+   ],
+   "a": 3,
+   "e": "Auschwitz, en la Polonia ocupada, fue el mayor centro de exterminio; la fecha de su liberación es hoy el Día de la Memoria del Holocausto.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué guerra de 1959-1975 enfrentó a Vietnam del Norte y del Sur con apoyo de EE. UU.?",
+   "o": [
+    "La guerra de Vietnam",
+    "La guerra de Corea",
+    "La guerra de Laos",
+    "La guerra del Golfo"
+   ],
+   "a": 0,
+   "e": "Terminó en 1975 con la caída de Saigón y la reunificación del país bajo el norte.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué acontecimiento marcó el fin de la Segunda Guerra Mundial en Europa el 8 de mayo de 1945?",
+   "o": [
+    "La caída de Berlín en 1943",
+    "La rendición de Alemania",
+    "La muerte de Mussolini",
+    "El desembarco de Normandía"
+   ],
+   "a": 1,
+   "e": "Alemania firmó la capitulación incondicional, con lo que se celebró el «Día de la Victoria en Europa».",
+   "l": 5
+  }
+ ]
+}

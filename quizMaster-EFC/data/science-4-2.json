@@ -1,0 +1,485 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Qué químico ruso organizó los elementos en una tabla periódica en 1869 y predijo elementos aún desconocidos?",
+   "o": [
+    "Antoine Lavoisier",
+    "Niels Bohr",
+    "Dmitri Mendeléyev",
+    "Linus Pauling"
+   ],
+   "a": 2,
+   "e": "Mendeléyev dejó huecos para elementos como el galio y el germanio, que se descubrieron después.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué grupo de la tabla periódica forman el flúor, el cloro y el bromo?",
+   "o": [
+    "Los gases nobles",
+    "Los metales alcalinos",
+    "Los alcalinotérreos",
+    "Los halógenos"
+   ],
+   "a": 3,
+   "e": "Los halógenos son muy reactivos y forman sales al combinarse con metales.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tienen en común el diamante y el grafito?",
+   "o": [
+    "Ambos son metales",
+    "Ambos están formados solo por carbono",
+    "Ambos son compuestos de silicio",
+    "Ambos son líquidos a temperatura ambiente"
+   ],
+   "a": 1,
+   "e": "Son alótropos del carbono: cambia la disposición de los átomos, no el elemento.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué elemento radiactivo se usa en la datación de restos orgánicos de hasta unos 50.000 años?",
+   "o": [
+    "Carbono 14",
+    "Uranio 238",
+    "Potasio 40",
+    "Radón 222"
+   ],
+   "a": 0,
+   "e": "El carbono 14 decae con una vida media de unos 5.700 años.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «vida media» de un isótopo radiactivo?",
+   "o": [
+    "El tiempo que dura un átomo",
+    "La mitad del tiempo de una reacción química",
+    "El tiempo que tarda en enfriarse",
+    "El tiempo en que se desintegra la mitad de los núcleos"
+   ],
+   "a": 3,
+   "e": "Tras cada vida media queda la mitad del material radiactivo inicial.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué partícula fue confirmada en el CERN en 2012 y se relaciona con el origen de la masa?",
+   "o": [
+    "El neutrino",
+    "El positrón",
+    "El bosón de Higgs",
+    "El quark top"
+   ],
+   "a": 2,
+   "e": "El bosón de Higgs fue observado en el Gran Colisionador de Hadrones.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico recibió el Nobel de Física de 1921 por explicar el efecto fotoeléctrico?",
+   "o": [
+    "Albert Einstein",
+    "Max Planck",
+    "Werner Heisenberg",
+    "Erwin Schrödinger"
+   ],
+   "a": 0,
+   "e": "Einstein recibió el Nobel por el efecto fotoeléctrico, no por la relatividad.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estableció la ley de Boyle para un gas a temperatura constante?",
+   "o": [
+    "Presión y volumen son iguales",
+    "Presión y volumen son inversamente proporcionales",
+    "La temperatura sube con el volumen",
+    "La masa cambia con la presión"
+   ],
+   "a": 1,
+   "e": "Si se comprime un gas a temperatura constante, su presión aumenta en igual proporción.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el cero absoluto?",
+   "o": [
+    "La temperatura mínima teórica, 0 K",
+    "El punto de congelación del agua",
+    "La temperatura de ebullición del nitrógeno",
+    "El valor 0 °C"
+   ],
+   "a": 0,
+   "e": "Equivale a unos -273,15 °C, donde cesaría el movimiento térmico de las partículas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué principio permite que funcione un transformador eléctrico?",
+   "o": [
+    "La fotosíntesis",
+    "El efecto Doppler",
+    "La ósmosis",
+    "La inducción electromagnética"
+   ],
+   "a": 3,
+   "e": "Un campo magnético variable en una bobina induce tensión en otra, según Faraday.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué molécula es la principal «moneda energética» de las células?",
+   "o": [
+    "El ADN",
+    "El ATP",
+    "La hemoglobina",
+    "El colesterol"
+   ],
+   "a": 1,
+   "e": "El ATP libera energía al romper uno de sus enlaces de fosfato.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico estableció las leyes de la herencia con guisantes en el siglo XIX?",
+   "o": [
+    "Charles Darwin",
+    "James Watson",
+    "Gregor Mendel",
+    "Ernst Haeckel"
+   ],
+   "a": 2,
+   "e": "Mendel, monje agustino, cruzó miles de plantas de guisante en su huerto.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué técnica de edición genética, premiada con el Nobel de Química de 2020, usa una proteína guiada por ARN?",
+   "o": [
+    "PCR",
+    "Western blot",
+    "Electroforesis",
+    "CRISPR-Cas9"
+   ],
+   "a": 3,
+   "e": "CRISPR-Cas9 permite cortar el ADN en un punto concreto.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la diferencia esencial entre un virus y una bacteria?",
+   "o": [
+    "La bacteria no tiene material genético",
+    "El virus necesita una célula huésped para replicarse",
+    "El virus es siempre más grande",
+    "La bacteria solo vive en el agua dulce"
+   ],
+   "a": 1,
+   "e": "Las bacterias son células vivas autónomas; los virus dependen de otras células.",
+   "l": 4
+  },
+  {
+   "q": "¿Por qué los antibióticos no sirven contra la gripe?",
+   "o": [
+    "Porque la gripe es una intoxicación",
+    "Porque son demasiado caros",
+    "Porque la gripe la causa un virus",
+    "Porque solo actúan en niños"
+   ],
+   "a": 2,
+   "e": "Los antibióticos atacan bacterias, no virus.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué provoca la resistencia bacteriana a los antibióticos?",
+   "o": [
+    "El uso excesivo o inadecuado de estos fármacos",
+    "La falta de higiene dental",
+    "El frío invernal",
+    "El consumo de verduras"
+   ],
+   "a": 0,
+   "e": "Si se usan mal, sobreviven y se multiplican las bacterias resistentes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de vacunas se basan en enseñar a las células a fabricar una proteína del virus?",
+   "o": [
+    "Las de bacterias vivas",
+    "Las de suero animal",
+    "Las de oro coloidal",
+    "Las de ARN mensajero"
+   ],
+   "a": 3,
+   "e": "Las vacunas de ARNm dan instrucciones temporales para producir un antígeno.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué órgano produce la mayoría de la insulina?",
+   "o": [
+    "El páncreas",
+    "El hígado",
+    "El riñón",
+    "El bazo"
+   ],
+   "a": 0,
+   "e": "Las células beta del páncreas liberan insulina.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el pH normal aproximado de la sangre humana?",
+   "o": [
+    "5,0",
+    "7,4",
+    "9,5",
+    "2,0"
+   ],
+   "a": 1,
+   "e": "El organismo regula la sangre en un margen muy estrecho, en torno a 7,35 a 7,45.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué elemento es el más abundante del universo?",
+   "o": [
+    "Helio",
+    "Oxígeno",
+    "Hidrógeno",
+    "Carbono"
+   ],
+   "a": 2,
+   "e": "El hidrógeno supone cerca del 75 % de la masa ordinaria del universo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué proceso alimenta al Sol?",
+   "o": [
+    "La fusión nuclear de hidrógeno en helio",
+    "La combustión de carbón",
+    "La fisión del uranio",
+    "La reacción química del oxígeno"
+   ],
+   "a": 0,
+   "e": "En el núcleo solar, cuatro núcleos de hidrógeno acaban formando helio y liberando energía.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué materiales no ofrecen resistencia eléctrica por debajo de cierta temperatura crítica?",
+   "o": [
+    "Los aislantes",
+    "Los superconductores",
+    "Los semiconductores",
+    "Los polímeros"
+   ],
+   "a": 1,
+   "e": "Los superconductores conducen sin pérdidas y se usan en los imanes de las resonancias.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué técnica médica usa campos magnéticos intensos y ondas de radio para generar imágenes del interior del cuerpo?",
+   "o": [
+    "La radiografía",
+    "La ecografía",
+    "La resonancia magnética",
+    "La gammagrafía"
+   ],
+   "a": 2,
+   "e": "La resonancia no utiliza radiación ionizante, a diferencia del TAC.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué utiliza una ecografía para obtener imágenes?",
+   "o": [
+    "Rayos X",
+    "Campos gravitatorios",
+    "Radiación gamma",
+    "Ultrasonidos"
+   ],
+   "a": 3,
+   "e": "Los ultrasonidos rebotan en los tejidos y un ordenador construye la imagen.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estructura celular se asocia con el origen endosimbionte y tiene su propio ADN?",
+   "o": [
+    "El aparato de Golgi",
+    "La mitocondria",
+    "El lisosoma",
+    "El nucléolo"
+   ],
+   "a": 1,
+   "e": "Se cree que las mitocondrias fueron bacterias que se integraron en células primitivas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué molécula lleva el código para fabricar proteínas desde el núcleo hasta el ribosoma?",
+   "o": [
+    "El ATP",
+    "La glucosa",
+    "El colesterol",
+    "El ARN mensajero"
+   ],
+   "a": 3,
+   "e": "El ARNm copia un gen y lo lleva al ribosoma para su traducción.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico es considerado el padre de la microbiología por sus microscopios del siglo XVII?",
+   "o": [
+    "Robert Hooke",
+    "Joseph Lister",
+    "Antonie van Leeuwenhoek",
+    "Paul Ehrlich"
+   ],
+   "a": 2,
+   "e": "Leeuwenhoek fue el primero en observar bacterias y protozoos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué instrumento de Hooke le permitió acuñar el término «célula» en 1665?",
+   "o": [
+    "El microscopio",
+    "El telescopio",
+    "La brújula",
+    "El sismógrafo"
+   ],
+   "a": 0,
+   "e": "Observando corcho, vio cavidades que le recordaron las celdas de un monasterio.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué determina el color de los ojos humanos?",
+   "o": [
+    "La cantidad de glucosa en la sangre",
+    "El tamaño de la pupila",
+    "La cantidad de melanina en el iris",
+    "La presión ocular"
+   ],
+   "a": 2,
+   "e": "Más melanina da ojos marrones; menos, tonos azulados.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hormona se asocia con el ritmo de sueño y vigilia?",
+   "o": [
+    "La melatonina",
+    "La insulina",
+    "La adrenalina",
+    "La tiroxina"
+   ],
+   "a": 0,
+   "e": "La glándula pineal libera melatonina cuando disminuye la luz.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hormona prepara al cuerpo para luchar o huir?",
+   "o": [
+    "La melatonina",
+    "La oxitocina",
+    "La insulina",
+    "La adrenalina"
+   ],
+   "a": 3,
+   "e": "La adrenalina aumenta el pulso y moviliza energía en momentos de estrés.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué vitamina es esencial para la coagulación de la sangre?",
+   "o": [
+    "La vitamina A",
+    "La vitamina K",
+    "La vitamina C",
+    "La vitamina B1"
+   ],
+   "a": 1,
+   "e": "La vitamina K interviene en la fabricación de factores de coagulación.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ocurre en la ósmosis?",
+   "o": [
+    "El gas sube por una pared",
+    "La sal se evapora",
+    "El agua pasa a través de una membrana hacia el lado más concentrado en solutos",
+    "El metal se oxida"
+   ],
+   "a": 2,
+   "e": "El agua se desplaza por una membrana semipermeable hacia la zona de mayor concentración.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ley indica que la presión de un gas a volumen constante aumenta con la temperatura?",
+   "o": [
+    "La ley de Ohm",
+    "La ley de Gay-Lussac",
+    "La ley de Faraday",
+    "La ley de Hooke"
+   ],
+   "a": 1,
+   "e": "Al calentar un gas encerrado, sus partículas chocan con más fuerza y frecuencia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico propuso un modelo del átomo con niveles de energía cuantizados en 1913?",
+   "o": [
+    "Niels Bohr",
+    "Isaac Newton",
+    "Louis Pasteur",
+    "Michael Faraday"
+   ],
+   "a": 0,
+   "e": "Bohr explicó el espectro del hidrógeno con electrones en órbitas permitidas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué proyecto internacional completó la secuencia del genoma humano en 2003?",
+   "o": [
+    "El Proyecto Manhattan",
+    "El Proyecto Apolo",
+    "El Proyecto ENIAC",
+    "El Proyecto Genoma Humano"
+   ],
+   "a": 3,
+   "e": "Se tardó unos trece años en leer los aproximadamente 3.000 millones de pares de bases.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una proteína priónica?",
+   "o": [
+    "Un tipo de vitamina",
+    "Un virus con ARN",
+    "Una proteína mal plegada que puede causar enfermedades",
+    "Una enzima del estómago"
+   ],
+   "a": 2,
+   "e": "Los priones se asocian con la enfermedad de las vacas locas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué diferencia hay entre masa y peso?",
+   "o": [
+    "La masa es la cantidad de materia; el peso es la fuerza gravitatoria",
+    "Son lo mismo en cualquier lugar",
+    "El peso se mide en kilogramos en el SI",
+    "La masa depende de la gravedad"
+   ],
+   "a": 0,
+   "e": "Un astronauta conserva su masa en la Luna, pero pesa unas seis veces menos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué diferencia a un metal de un no metal en la conducción eléctrica?",
+   "o": [
+    "Los no metales conducen mejor siempre",
+    "Los metales conducen bien la electricidad",
+    "Ninguno conduce",
+    "Solo los gases conducen"
+   ],
+   "a": 1,
+   "e": "Los electrones libres de los metales permiten el paso de la corriente.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científica tomó la fotografía 51, clave para descubrir la estructura del ADN?",
+   "o": [
+    "Marie Curie",
+    "Ada Lovelace",
+    "Lise Meitner",
+    "Rosalind Franklin"
+   ],
+   "a": 3,
+   "e": "La difracción de rayos X de Franklin reveló la forma helicoidal del ADN.",
+   "l": 4
+  }
+ ]
+}

@@ -1,0 +1,725 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿De qué color vemos el cielo en un día soleado y sin nubes?",
+   "o": [
+    "Verde",
+    "Rojo",
+    "Azul",
+    "Negro"
+   ],
+   "a": 2,
+   "e": "La atmósfera dispersa la luz azul del Sol más que las demás, por eso el cielo se ve azul.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuándo vemos más estrellas en el cielo?",
+   "o": [
+    "A mediodía",
+    "Cuando llueve mucho",
+    "Cuando brilla el Sol",
+    "De noche, con el cielo despejado"
+   ],
+   "a": 3,
+   "e": "Las estrellas siempre están ahí, pero solo se ven cuando el cielo está oscuro y sin nubes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué da vueltas alrededor de la Tierra?",
+   "o": [
+    "El Sol",
+    "Marte",
+    "La Luna",
+    "Una nube"
+   ],
+   "a": 2,
+   "e": "La Luna es nuestro satélite natural y tarda casi un mes en dar una vuelta a la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué forma tiene el Sol?",
+   "o": [
+    "De bola",
+    "De cuadrado",
+    "De triángulo",
+    "De cubo"
+   ],
+   "a": 0,
+   "e": "El Sol es una enorme esfera de gas muy caliente. Las estrellas con puntas son solo un dibujo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta tiene anillos muy bonitos?",
+   "o": [
+    "Mercurio",
+    "La Tierra",
+    "Saturno",
+    "Marte"
+   ],
+   "a": 2,
+   "e": "Los anillos de Saturno están hechos de trocitos de hielo y de roca.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usan los astrónomos para ver mejor las estrellas lejanas?",
+   "o": [
+    "Una cuchara",
+    "Un telescopio",
+    "Un paraguas",
+    "Un peine"
+   ],
+   "a": 1,
+   "e": "Un telescopio junta mucha luz y hace que los astros lejanos se vean más claros.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el momento en que un cohete despega?",
+   "o": [
+    "Cumpleaños",
+    "Merienda",
+    "Excursión",
+    "Lanzamiento"
+   ],
+   "a": 3,
+   "e": "El lanzamiento es el instante en que el cohete se separa del suelo y sube al cielo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta es de color rojizo?",
+   "o": [
+    "La Tierra",
+    "Neptuno",
+    "Marte",
+    "Urano"
+   ],
+   "a": 2,
+   "e": "Marte se ve rojizo porque su suelo tiene óxido de hierro, como una verja oxidada.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace la Luna en el cielo de noche?",
+   "o": [
+    "Producir su propia luz",
+    "Hacer ruido",
+    "Cantar",
+    "Reflejar la luz del Sol"
+   ],
+   "a": 3,
+   "e": "La Luna no tiene luz propia: refleja la del Sol y por eso la vemos brillar.",
+   "l": 0
+  },
+  {
+   "q": "¿De dónde viene la luz que nos da el día?",
+   "o": [
+    "De la Luna",
+    "De las nubes",
+    "Del Sol",
+    "De los árboles"
+   ],
+   "a": 2,
+   "e": "El Sol es una estrella, y su luz tarda unos ocho minutos en llegar a la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas estrellas hay en el cielo?",
+   "o": [
+    "Solo una",
+    "Solo tres",
+    "Muchísimas, millones de millones",
+    "Ninguna"
+   ],
+   "a": 2,
+   "e": "Solo en nuestra galaxia hay cientos de miles de millones de estrellas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en el espacio entre los planetas?",
+   "o": [
+    "Casi nada, es muy vacío",
+    "Agua de mar",
+    "Mucho aire",
+    "Casas"
+   ],
+   "a": 0,
+   "e": "El espacio entre los astros es casi vacío, por eso allí no se oye el sonido.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la galaxia donde está nuestro Sol?",
+   "o": [
+    "Vía Láctea",
+    "Vía Rápida",
+    "Camino Largo",
+    "Río Blanco"
+   ],
+   "a": 0,
+   "e": "La Vía Láctea es una gran isla de estrellas. De noche se ve como una franja blanquecina.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el robot con ruedas que explora Marte?",
+   "o": [
+    "Triciclo",
+    "Rover",
+    "Barco",
+    "Autobús"
+   ],
+   "a": 1,
+   "e": "Un rover recorre otros mundos y envía fotos y datos a la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿A qué hora está el Sol más alto en el cielo?",
+   "o": [
+    "A medianoche",
+    "Al anochecer",
+    "Al despertar",
+    "A mediodía"
+   ],
+   "a": 3,
+   "e": "Hacia el mediodía el Sol está en lo más alto y las sombras son más cortas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué necesitan las plantas del Sol?",
+   "o": [
+    "Ruido",
+    "Sombra total",
+    "Chicles",
+    "Luz"
+   ],
+   "a": 3,
+   "e": "Las plantas usan la luz del Sol para fabricar su alimento.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llaman las personas que viajan al espacio?",
+   "o": [
+    "Pilotos de coche",
+    "Astronautas",
+    "Bomberos",
+    "Pescadores"
+   ],
+   "a": 1,
+   "e": "Astronauta significa «navegante de las estrellas».",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es la estación más fría del año?",
+   "o": [
+    "Invierno",
+    "Verano",
+    "Primavera",
+    "Otoño"
+   ],
+   "a": 0,
+   "e": "En invierno los rayos del Sol llegan más inclinados y dan menos calor.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es la estación más calurosa del año?",
+   "o": [
+    "Invierno",
+    "Otoño",
+    "Primavera",
+    "Verano"
+   ],
+   "a": 3,
+   "e": "En verano el Sol está más alto y los días duran más horas.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué estación florecen muchas plantas?",
+   "o": [
+    "Primavera",
+    "Invierno",
+    "Otoño",
+    "En ninguna"
+   ],
+   "a": 0,
+   "e": "En primavera hay más luz y calor, y por eso brotan las flores.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el lugar donde viven los astronautas en el espacio?",
+   "o": [
+    "Cueva",
+    "Granja",
+    "Estación Espacial",
+    "Castillo"
+   ],
+   "a": 2,
+   "e": "La Estación Espacial Internacional da vueltas a la Tierra con astronautas dentro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué le pasa a un globo de helio si lo sueltas?",
+   "o": [
+    "Cae al suelo",
+    "Sube hacia el cielo",
+    "Se convierte en agua",
+    "Se queda quieto"
+   ],
+   "a": 1,
+   "e": "El helio pesa menos que el aire y por eso el globo sube.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué está hecha la Luna?",
+   "o": [
+    "De queso",
+    "De algodón",
+    "De hielo de helado",
+    "De roca"
+   ],
+   "a": 3,
+   "e": "La Luna es una gran bola de roca, aunque un cuento diga que es de queso.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la estrella más cercana a la Tierra?",
+   "o": [
+    "Luna",
+    "Marte",
+    "Sol",
+    "Júpiter"
+   ],
+   "a": 2,
+   "e": "El Sol está a unos 150 millones de kilómetros y es la única estrella que vemos como un disco.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color vemos la Luna llena?",
+   "o": [
+    "Verde brillante",
+    "Azul oscuro",
+    "Blanco amarillento",
+    "Rosa fuerte"
+   ],
+   "a": 2,
+   "e": "La Luna refleja la luz del Sol y se ve blanca o un poco amarilla.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué astro aparece en el cielo cuando se hace de noche?",
+   "o": [
+    "Un segundo Sol",
+    "La Luna",
+    "Un volcán",
+    "Un cohete"
+   ],
+   "a": 1,
+   "e": "La Luna sale al caer la tarde, y a veces se ve incluso de día.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama una bola de hielo y polvo con una cola brillante?",
+   "o": [
+    "Pelota",
+    "Sol",
+    "Globo",
+    "Cometa"
+   ],
+   "a": 3,
+   "e": "Los cometas dejan una cola luminosa cuando se acercan al Sol.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién fue el primer hombre que pisó la Luna?",
+   "o": [
+    "Pedro Picapiedra",
+    "Superman",
+    "Neil Armstrong",
+    "Cristóbal Colón"
+   ],
+   "a": 2,
+   "e": "Neil Armstrong pisó la Luna el 20 de julio de 1969.",
+   "l": 0
+  },
+  {
+   "q": "¿Por qué los astronautas llevan traje en la Luna?",
+   "o": [
+    "Para hacer fotos",
+    "Porque no hay aire para respirar",
+    "Para jugar",
+    "Para cantar"
+   ],
+   "a": 1,
+   "e": "La Luna casi no tiene aire, así que el traje les da oxígeno y los protege.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el planeta más grande de todos?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "La Tierra",
+    "Júpiter"
+   ],
+   "a": 3,
+   "e": "Júpiter es tan grande que dentro cabrían más de mil Tierras.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántos planetas giran alrededor del Sol?",
+   "o": [
+    "Dos",
+    "Veinte",
+    "Uno",
+    "Ocho"
+   ],
+   "a": 3,
+   "e": "Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno forman la familia del Sol.",
+   "l": 0
+  },
+  {
+   "q": "¿Por qué hay día y noche?",
+   "o": [
+    "Porque el Sol se apaga",
+    "Porque las nubes tapan todo",
+    "Porque la Tierra gira sobre sí misma",
+    "Porque la Luna lo manda"
+   ],
+   "a": 2,
+   "e": "Al girar la Tierra, una parte mira al Sol (día) y la otra queda a oscuras (noche).",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el momento en que sale el Sol?",
+   "o": [
+    "Amanecer",
+    "Atardecer",
+    "Medianoche",
+    "Siesta"
+   ],
+   "a": 0,
+   "e": "El amanecer es cuando el Sol aparece por el horizonte al empezar el día.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el momento en que el Sol se esconde?",
+   "o": [
+    "Amanecer",
+    "Atardecer",
+    "Mediodía",
+    "Madrugada"
+   ],
+   "a": 1,
+   "e": "Al atardecer el Sol baja hasta el horizonte y llega la noche.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta es azul y está muy lejos del Sol?",
+   "o": [
+    "Mercurio",
+    "Venus",
+    "Marte",
+    "Neptuno"
+   ],
+   "a": 3,
+   "e": "Neptuno es azul por el metano de su atmósfera y es el planeta más lejano.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta está más cerca del Sol?",
+   "o": [
+    "Neptuno",
+    "Mercurio",
+    "Saturno",
+    "Urano"
+   ],
+   "a": 1,
+   "e": "Mercurio es el planeta más cercano al Sol y también el más pequeño.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pasa con el agua en el espacio, sin gravedad?",
+   "o": [
+    "Cae como lluvia",
+    "Se vuelve piedra",
+    "Flota formando bolas",
+    "Se esconde"
+   ],
+   "a": 2,
+   "e": "Sin gravedad el agua no cae: se junta en burbujas flotantes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparece en el cielo cuando llueve y brilla el Sol a la vez?",
+   "o": [
+    "Un cohete",
+    "El arcoíris",
+    "Un planeta",
+    "Un cometa"
+   ],
+   "a": 1,
+   "e": "El arcoíris aparece cuando la luz del Sol atraviesa gotitas de agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué astro brilla más en el cielo de noche?",
+   "o": [
+    "Una nube",
+    "Una montaña",
+    "La Luna",
+    "Un avión"
+   ],
+   "a": 2,
+   "e": "La Luna es el astro más brillante de la noche porque está muy cerca de nosotros.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llaman las personas que estudian las estrellas?",
+   "o": [
+    "Panaderos",
+    "Astrónomos",
+    "Carteros",
+    "Peluqueros"
+   ],
+   "a": 1,
+   "e": "Los astrónomos estudian los astros: estrellas, planetas y galaxias.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta se ve muy brillante al atardecer y se llama «lucero»?",
+   "o": [
+    "Plutón",
+    "Neptuno",
+    "Urano",
+    "Venus"
+   ],
+   "a": 3,
+   "e": "Venus brilla tanto que se le llama lucero del alba o de la tarde.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace falta para viajar al espacio?",
+   "o": [
+    "Un paraguas",
+    "Un cohete",
+    "Una bicicleta",
+    "Un patinete"
+   ],
+   "a": 1,
+   "e": "Solo un cohete tiene la fuerza para salir de la atracción de la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el planeta rojo?",
+   "o": [
+    "Marte",
+    "Venus",
+    "La Tierra",
+    "Saturno"
+   ],
+   "a": 0,
+   "e": "Marte lleva el nombre del dios romano de la guerra, quizá por su color de sangre.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué forma tiene la Luna cuando solo vemos una rayita brillante?",
+   "o": [
+    "Forma de cuadrado",
+    "Forma de sonrisa",
+    "Forma de estrella",
+    "Forma de corazón"
+   ],
+   "a": 1,
+   "e": "Cuando solo está iluminada una parte, la Luna parece una media luna.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace la Tierra para darnos el día y la noche?",
+   "o": [
+    "Saltar",
+    "Apagarse",
+    "Girar",
+    "Encogerse"
+   ],
+   "a": 2,
+   "e": "La Tierra da una vuelta sobre sí misma cada 24 horas.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde se ven mejor las estrellas?",
+   "o": [
+    "Dentro de casa",
+    "Lejos de las luces de la ciudad",
+    "En un centro comercial",
+    "Bajo una farola"
+   ],
+   "a": 1,
+   "e": "Las luces de la ciudad apagan las estrellas; en el campo se ven muchísimas más.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en el centro del sistema solar?",
+   "o": [
+    "La Tierra",
+    "La Luna",
+    "Júpiter",
+    "El Sol"
+   ],
+   "a": 3,
+   "e": "Todos los planetas giran alrededor del Sol, que es una estrella.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta es el tercero contando desde el Sol?",
+   "o": [
+    "La Tierra",
+    "Marte",
+    "Mercurio",
+    "Neptuno"
+   ],
+   "a": 0,
+   "e": "Después de Mercurio y Venus viene la Tierra, nuestro hogar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sale por la parte de abajo de un cohete al despegar?",
+   "o": [
+    "Agua",
+    "Flores",
+    "Fuego y humo",
+    "Nieve"
+   ],
+   "a": 2,
+   "e": "Los gases calientes salen hacia abajo y empujan el cohete hacia arriba.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué le pasa a una pelota si la lanzas hacia arriba en la Tierra?",
+   "o": [
+    "Se queda flotando",
+    "Se va a la Luna",
+    "Vuelve a caer",
+    "Se convierte en estrella"
+   ],
+   "a": 2,
+   "e": "La gravedad de la Tierra tira de todos los objetos hacia el suelo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué estación viene después del verano?",
+   "o": [
+    "Invierno",
+    "Primavera",
+    "Otoño",
+    "Verano otra vez"
+   ],
+   "a": 2,
+   "e": "Las estaciones siguen este orden: primavera, verano, otoño e invierno.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién nos da luz y calor a todos?",
+   "o": [
+    "La Luna",
+    "Las estrellas fugaces",
+    "Los planetas",
+    "El Sol"
+   ],
+   "a": 3,
+   "e": "Sin el Sol la Tierra estaría helada y a oscuras.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se pone un astronauta en la cabeza?",
+   "o": [
+    "Un gorro de cocinero",
+    "Una corona",
+    "Un casco",
+    "Un sombrero de paja"
+   ],
+   "a": 2,
+   "e": "El casco le da aire y lo protege del Sol y del frío.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué le pasa a la Luna cuando la miramos cada noche?",
+   "o": [
+    "Siempre tiene la misma forma",
+    "Cambia de forma poco a poco",
+    "Se vuelve verde",
+    "Se hace pequeñita para siempre"
+   ],
+   "a": 1,
+   "e": "Las fases de la Luna cambian en unas cuatro semanas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué planeta tiene una gran mancha roja?",
+   "o": [
+    "Júpiter",
+    "Mercurio",
+    "Venus",
+    "Neptuno"
+   ],
+   "a": 0,
+   "e": "La Gran Mancha Roja de Júpiter es una tormenta enorme.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas Lunas tiene nuestro planeta?",
+   "o": [
+    "Una",
+    "Tres",
+    "Diez",
+    "Ninguna"
+   ],
+   "a": 0,
+   "e": "La Tierra tiene un solo satélite natural: la Luna.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el primer perro que viajó al espacio?",
+   "o": [
+    "Rex",
+    "Laika",
+    "Lassie",
+    "Snoopy"
+   ],
+   "a": 1,
+   "e": "Laika viajó en el Sputnik 2 en 1957.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para protegernos del Sol en la playa?",
+   "o": [
+    "Un abrigo gordo",
+    "Una bufanda",
+    "Crema solar y sombrero",
+    "Unas botas de nieve"
+   ],
+   "a": 2,
+   "e": "El Sol emite rayos que pueden quemar la piel, así que hay que protegerse.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en el cielo de noche que nos hace de farola natural?",
+   "o": [
+    "La Luna",
+    "Un globo",
+    "Una nube",
+    "Un avión"
+   ],
+   "a": 0,
+   "e": "La Luna llena ilumina el paisaje con luz del Sol reflejada.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usan los astronautas para moverse flotando fuera de la nave?",
+   "o": [
+    "Patines",
+    "Un coche",
+    "Una bicicleta",
+    "Propulsores y cuerdas de seguridad"
+   ],
+   "a": 3,
+   "e": "Fuera de la nave no hay suelo, así que se agarran y se sujetan con cables para no alejarse.",
+   "l": 0
+  }
+ ]
+}

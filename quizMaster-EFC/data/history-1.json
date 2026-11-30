@@ -1,0 +1,305 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿En qué año llegó Cristóbal Colón a América?",
+   "o": [
+    "1492",
+    "1392",
+    "1592",
+    "1692"
+   ],
+   "a": 0,
+   "e": "Colón desembarcó el 12 de octubre de 1492 en una isla de las Bahamas, en el viaje financiado por los Reyes Católicos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué civilización construyó Machu Picchu, en los Andes de Perú?",
+   "o": [
+    "Los romanos",
+    "Los egipcios",
+    "Los vikingos",
+    "Los incas"
+   ],
+   "a": 3,
+   "e": "Machu Picchu es una ciudad inca situada a más de 2.400 metros de altura, construida en el siglo XV.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamaba el sistema de escritura del antiguo Egipto?",
+   "o": [
+    "Alfabeto latino",
+    "Jeroglíficos",
+    "Braille",
+    "Cuneiforme"
+   ],
+   "a": 1,
+   "e": "Los jeroglíficos usan dibujos y símbolos; se pudieron leer gracias a la piedra de Rosetta.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pueblo habitaba la península ibérica y fue conquistado por los romanos, famoso por Numancia?",
+   "o": [
+    "Los vikingos",
+    "Los aztecas",
+    "Los celtíberos",
+    "Los mongoles"
+   ],
+   "a": 2,
+   "e": "Numancia resistió a Roma durante años hasta que cayó en el 133 a. C.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué periodo de la prehistoria empieza cuando se descubre cómo trabajar los metales?",
+   "o": [
+    "El Paleolítico",
+    "La Edad de los Metales",
+    "El Neolítico",
+    "La Edad Media"
+   ],
+   "a": 1,
+   "e": "Tras el Neolítico se empezó a usar cobre, bronce y hierro, que mejoraron las herramientas y las armas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué invento permitió a los antiguos pueblos dejar de ser nómadas y vivir en poblados?",
+   "o": [
+    "El teléfono",
+    "La imprenta",
+    "La agricultura",
+    "La máquina de vapor"
+   ],
+   "a": 2,
+   "e": "Al cultivar la tierra y criar animales, las personas pudieron quedarse en un mismo lugar.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la ciudad griega donde nació la democracia?",
+   "o": [
+    "Atenas",
+    "Esparta",
+    "Roma",
+    "Troya"
+   ],
+   "a": 0,
+   "e": "En Atenas los ciudadanos varones podían votar en una asamblea; era una democracia distinta a la actual.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién fue el primer emperador de Roma?",
+   "o": [
+    "Julio César",
+    "Nerón",
+    "Trajano",
+    "Augusto"
+   ],
+   "a": 3,
+   "e": "Augusto gobernó desde el 27 a. C. y acabó con las guerras civiles; Julio César nunca fue emperador.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamó el rey que unió España junto a la reina Isabel de Castilla en el siglo XV?",
+   "o": [
+    "Felipe II",
+    "Carlos III",
+    "Fernando de Aragón",
+    "Alfonso X"
+   ],
+   "a": 2,
+   "e": "Isabel y Fernando se casaron en 1469 y reciben el nombre de Reyes Católicos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué se celebra el 12 de octubre en España?",
+   "o": [
+    "El Día del Libro",
+    "El Día de la Constitución",
+    "La Navidad",
+    "La Fiesta Nacional de España"
+   ],
+   "a": 3,
+   "e": "Esa fecha recuerda la llegada de Colón a América en 1492.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué construyeron los chinos para protegerse de los ataques del norte?",
+   "o": [
+    "La Gran Muralla",
+    "El Coliseo",
+    "El Partenón",
+    "La torre Eiffel"
+   ],
+   "a": 0,
+   "e": "La Gran Muralla china se construyó y amplió durante muchos siglos y mide miles de kilómetros.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién fue Cleopatra?",
+   "o": [
+    "Una reina de Roma",
+    "Una reina de Egipto",
+    "Una diosa griega",
+    "Una guerrera vikinga"
+   ],
+   "a": 1,
+   "e": "Cleopatra VII reinó en Egipto y se alió con Julio César y luego con Marco Antonio.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué enorme imperio de América Central tenía por capital Tenochtitlan?",
+   "o": [
+    "El imperio inca",
+    "El imperio romano",
+    "El imperio azteca",
+    "El imperio persa"
+   ],
+   "a": 2,
+   "e": "Tenochtitlan se levantaba sobre un lago, donde hoy se encuentra la Ciudad de México.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué sistema de gobierno tenía Francia antes de la Revolución de 1789?",
+   "o": [
+    "Una república",
+    "Una democracia directa",
+    "Un imperio romano",
+    "Una monarquía absoluta"
+   ],
+   "a": 3,
+   "e": "El rey tenía todo el poder y la Revolución francesa cambió eso, proclamando los derechos de los ciudadanos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué invento de Gutenberg permitió hacer muchos libros con rapidez?",
+   "o": [
+    "La imprenta",
+    "El microscopio",
+    "El reloj",
+    "La brújula"
+   ],
+   "a": 0,
+   "e": "La imprenta de tipos móviles (hacia 1450) extendió la lectura y las ideas por toda Europa.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién fue el marino portugués que dirigió la primera expedición que dio la vuelta al mundo, completada por Elcano?",
+   "o": [
+    "Vasco da Gama",
+    "Fernando de Magallanes",
+    "Américo Vespucio",
+    "Francis Drake"
+   ],
+   "a": 1,
+   "e": "Magallanes murió en Filipinas y Juan Sebastián Elcano completó el viaje en 1522.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país construyó la torre Eiffel para la Exposición Universal de 1889?",
+   "o": [
+    "Italia",
+    "Inglaterra",
+    "Alemania",
+    "Francia"
+   ],
+   "a": 3,
+   "e": "La torre, de hierro y en París, iba a ser temporal, pero se quedó y es el símbolo de la ciudad.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamó la época de los grandes inventos movidos por vapor, como el tren, en el siglo XIX?",
+   "o": [
+    "La Reconquista",
+    "La Edad de Piedra",
+    "La Revolución Industrial",
+    "La Guerra Fría"
+   ],
+   "a": 2,
+   "e": "Las fábricas y las máquinas cambiaron la forma de producir y de vivir de millones de personas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mujer fue enfermera en la guerra de Crimea y es considerada fundadora de la enfermería moderna?",
+   "o": [
+    "Florence Nightingale",
+    "Marie Curie",
+    "Frida Kahlo",
+    "Isabel la Católica"
+   ],
+   "a": 0,
+   "e": "Nightingale mejoró la higiene en los hospitales de campaña y salvó muchas vidas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pueblo usaba el calendario con glifos y construyó pirámides en la selva del sur de México y Guatemala?",
+   "o": [
+    "Los vikingos",
+    "Los mayas",
+    "Los griegos",
+    "Los romanos"
+   ],
+   "a": 1,
+   "e": "Los mayas destacaron en astronomía, matemáticas y escritura.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué guerra enfrentó a Troya y a los griegos según la «Ilíada» de Homero?",
+   "o": [
+    "La guerra de los Cien Años",
+    "La guerra de Sucesión",
+    "La guerra de Troya",
+    "La guerra de los Treinta Años"
+   ],
+   "a": 2,
+   "e": "La «Ilíada» cuenta una parte de esa guerra, mezclando historia y leyenda.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de barco era el drakkar?",
+   "o": [
+    "Un barco pirata español",
+    "Un barco vikingo",
+    "Una balsa egipcia",
+    "Un submarino"
+   ],
+   "a": 1,
+   "e": "Los drakkar eran barcos largos y estrechos con una cabeza de dragón, aptos para navegar por mar y por ríos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué año se considera el final de la Edad Media, por la llegada de Colón a América?",
+   "o": [
+    "1066",
+    "1789",
+    "1914",
+    "1492"
+   ],
+   "a": 3,
+   "e": "Algunos historiadores usan 1492 y otros 1453, con la caída de Constantinopla, pero ambas marcan el paso a la Edad Moderna.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué reina inglesa dio nombre a una época en el siglo XIX?",
+   "o": [
+    "Victoria",
+    "Isabel I",
+    "María Estuardo",
+    "Ana Bolena"
+   ],
+   "a": 0,
+   "e": "La época victoriana abarca el largo reinado de Victoria (1837-1901), de gran expansión industrial.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién ayudó a mover los libros de ciencia entre Oriente y Occidente, traduciendo textos griegos, en la Edad Media?",
+   "o": [
+    "Los vikingos",
+    "Los sabios árabes",
+    "Los mayas",
+    "Los romanos"
+   ],
+   "a": 1,
+   "e": "En ciudades como Bagdad y Córdoba se tradujeron y ampliaron obras de ciencia y medicina antiguas.",
+   "l": 1
+  }
+ ]
+}

@@ -15,7 +15,7 @@
     <title>MathMaster – Games Hub</title>
 
     <!-- Platform design system first -->
-    <script>if (self !== top) document.documentElement.classList.add('hub-embedded');</script>
+    <script>if (self !== top) document.documentElement.classList.add('hub-embedded');try{document.documentElement.setAttribute('data-theme',localStorage.getItem('games_hub_theme')||'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
     <link rel="stylesheet" href="../platform/platform.css">
     <!-- Game-specific styles -->
     <link rel="stylesheet" href="styles.css">

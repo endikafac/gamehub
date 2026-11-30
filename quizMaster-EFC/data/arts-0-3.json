@@ -1,0 +1,725 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Qué color sale al mezclar azul y rojo?",
+   "o": [
+    "Verde",
+    "Naranja",
+    "Morado",
+    "Marrón claro"
+   ],
+   "a": 2,
+   "e": "El azul y el rojo juntos dan el morado o violeta.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué color sale al mezclar amarillo y rojo?",
+   "o": [
+    "Verde",
+    "Morado",
+    "Gris",
+    "Naranja"
+   ],
+   "a": 3,
+   "e": "Amarillo más rojo da el naranja, como el color de la zanahoria.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué color sale al mezclar blanco y rojo?",
+   "o": [
+    "Verde",
+    "Gris",
+    "Rosa",
+    "Marrón"
+   ],
+   "a": 2,
+   "e": "Con el blanco se aclaran los colores: rojo más blanco da rosa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento tiene tambores y platillos y se toca con baquetas?",
+   "o": [
+    "La batería",
+    "El violín",
+    "La flauta",
+    "El arpa"
+   ],
+   "a": 0,
+   "e": "Las baquetas son los palillos con los que se golpea.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento se toca soplando y tiene agujeros que se tapan con los dedos?",
+   "o": [
+    "El tambor",
+    "El piano",
+    "La pandereta",
+    "La flauta"
+   ],
+   "a": 3,
+   "e": "Al soplar y tapar agujeros se cambian las notas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento hace «pum, pum» cuando lo golpeamos con las manos o con palillos?",
+   "o": [
+    "La flauta",
+    "El violín",
+    "El tambor",
+    "El arpa"
+   ],
+   "a": 2,
+   "e": "El tambor es un instrumento de percusión.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un pintor?",
+   "o": [
+    "Cocina pasteles",
+    "Pinta cuadros",
+    "Arregla coches",
+    "Cuida plantas"
+   ],
+   "a": 1,
+   "e": "Los pintores usan pinceles y colores sobre un lienzo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un músico?",
+   "o": [
+    "Corta el pelo",
+    "Toca un instrumento",
+    "Conduce un autobús",
+    "Vende fruta"
+   ],
+   "a": 1,
+   "e": "Los músicos hacen sonar notas con instrumentos o con la voz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un actor?",
+   "o": [
+    "Interpreta personajes",
+    "Arregla tuberías",
+    "Pinta paredes",
+    "Cría vacas"
+   ],
+   "a": 0,
+   "e": "Los actores trabajan en teatro, cine y televisión.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde vemos una obra de teatro?",
+   "o": [
+    "En una panadería",
+    "En una piscina",
+    "En un teatro",
+    "En un aparcamiento"
+   ],
+   "a": 2,
+   "e": "En el teatro los actores representan la historia ante el público.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde se guardan y se enseñan cuadros muy famosos?",
+   "o": [
+    "En una nevera",
+    "En una granja",
+    "En un museo",
+    "En un garaje"
+   ],
+   "a": 2,
+   "e": "Los museos conservan y muestran obras de arte.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para pintar con los dedos?",
+   "o": [
+    "Un martillo",
+    "Pintura de dedos",
+    "Un tenedor",
+    "Un peine"
+   ],
+   "a": 1,
+   "e": "La pintura de dedos es no tóxica y apta para pequeños.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para recortar papel en manualidades?",
+   "o": [
+    "Cuchara",
+    "Tijeras",
+    "Peine",
+    "Martillo"
+   ],
+   "a": 1,
+   "e": "Las tijeras escolares son redondeadas para más seguridad.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué pegamos papeles para hacer un collage?",
+   "o": [
+    "Con agua",
+    "Con sal",
+    "Con pegamento",
+    "Con arena"
+   ],
+   "a": 2,
+   "e": "Un collage se hace pegando recortes de papeles, telas o fotos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es el protagonista de «Los tres cerditos»?",
+   "o": [
+    "Un gato",
+    "Un perro",
+    "Un cerdito",
+    "Un conejo"
+   ],
+   "a": 2,
+   "e": "En el cuento, el lobo no consigue derribar la casa de ladrillos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el muñeco de madera al que le crece la nariz si miente?",
+   "o": [
+    "Pinocho",
+    "Peter Pan",
+    "Aladino",
+    "Pulgarcito"
+   ],
+   "a": 0,
+   "e": "Pinocho es un personaje creado por Carlo Collodi.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué personaje es amigo de Mickey y lleva orejas largas y un sombrero?",
+   "o": [
+    "Pluto",
+    "Donald",
+    "Dumbo",
+    "Goofy"
+   ],
+   "a": 3,
+   "e": "Goofy, o Tribilín, es alto y despistado.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es el protagonista de «El Rey León»?",
+   "o": [
+    "Un oso",
+    "Un león",
+    "Un lobo",
+    "Un tigre"
+   ],
+   "a": 1,
+   "e": "Simba es el joven león que se convierte en rey.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pez payaso busca a su hijo en «Buscando a Nemo»?",
+   "o": [
+    "Dory",
+    "Bruce",
+    "Gill",
+    "Marlin"
+   ],
+   "a": 3,
+   "e": "Marlin es el padre de Nemo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Dory en «Buscando a Nemo»?",
+   "o": [
+    "Un tiburón",
+    "Una tortuga",
+    "Un pez cirujano azul",
+    "Un pulpo"
+   ],
+   "a": 2,
+   "e": "Dory es un pez que olvida todo enseguida.",
+   "l": 0
+  },
+  {
+   "q": "¿Quién vive en un castillo con una bestia y tiene un libro favorito?",
+   "o": [
+    "Cenicienta",
+    "Aurora",
+    "Bella",
+    "Blancanieves"
+   ],
+   "a": 2,
+   "e": "Bella y la Bestia es un cuento tradicional francés.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué princesa tiene un pelo larguísimo y vive en una torre?",
+   "o": [
+    "Cenicienta",
+    "Ariel",
+    "Mulán",
+    "Rapunzel"
+   ],
+   "a": 3,
+   "e": "Rapunzel deja caer su larga trenza para que suba el príncipe.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué sirena de cuento quiere tener piernas?",
+   "o": [
+    "Ariel",
+    "Elsa",
+    "Bella",
+    "Jasmine"
+   ],
+   "a": 0,
+   "e": "Ariel es la protagonista de «La sirenita».",
+   "l": 0
+  },
+  {
+   "q": "¿Qué personaje de «Frozen» hace nieve y hielo con las manos?",
+   "o": [
+    "Anna",
+    "Elsa",
+    "Olaf",
+    "Kristoff"
+   ],
+   "a": 1,
+   "e": "Elsa tiene poderes mágicos de hielo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué muñeco de nieve habla y canta en «Frozen»?",
+   "o": [
+    "Olaf",
+    "Kristoff",
+    "Hans",
+    "Sven"
+   ],
+   "a": 0,
+   "e": "Olaf sueña con ver el verano.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Dumbo?",
+   "o": [
+    "Un elefante",
+    "Un caballo",
+    "Un perro",
+    "Un oso"
+   ],
+   "a": 0,
+   "e": "Dumbo tiene unas enormes orejas con las que vuela.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es Hulk, el superhéroe grande y fuerte?",
+   "o": [
+    "Azul",
+    "Rojo",
+    "Verde",
+    "Amarillo"
+   ],
+   "a": 2,
+   "e": "Hulk se pone verde cuando se enfada.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué superhéroe lleva una telaraña en su traje?",
+   "o": [
+    "Superman",
+    "Batman",
+    "Hulk",
+    "Spider-Man"
+   ],
+   "a": 3,
+   "e": "Spider-Man puede trepar por las paredes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué superhéroe usa una capa y puede volar y es de otro planeta?",
+   "o": [
+    "Batman",
+    "Spider-Man",
+    "Iron Man",
+    "Superman"
+   ],
+   "a": 3,
+   "e": "Superman viene del planeta Krypton.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el niño que vive en la selva y se cría con lobos?",
+   "o": [
+    "Peter Pan",
+    "Aladino",
+    "Mowgli",
+    "Pinocho"
+   ],
+   "a": 2,
+   "e": "Mowgli es el protagonista de «El libro de la selva».",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Rafiki en «El Rey León»?",
+   "o": [
+    "Un elefante",
+    "Un tigre",
+    "Un jabalí",
+    "Un mandril"
+   ],
+   "a": 3,
+   "e": "Rafiki es el sabio mono del reino.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Pumba en «El Rey León»?",
+   "o": [
+    "Un oso",
+    "Un ciervo",
+    "Un jabalí",
+    "Un lobo"
+   ],
+   "a": 2,
+   "e": "Timón y Pumba cantan «Hakuna Matata».",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es la «caja» de colores con la que pintamos en el colegio?",
+   "o": [
+    "Un estuche de colores",
+    "Un microscopio",
+    "Una balanza",
+    "Una brújula"
+   ],
+   "a": 0,
+   "e": "Un estuche guarda lápices, ceras y rotuladores.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento hace «chas, chas» cuando lo agitamos?",
+   "o": [
+    "La flauta",
+    "El piano",
+    "Las maracas",
+    "El violín"
+   ],
+   "a": 2,
+   "e": "Las maracas llevan semillas o bolitas dentro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento suena como una campanita al golpear sus láminas con una baqueta?",
+   "o": [
+    "La trompeta",
+    "El violín",
+    "El xilófono",
+    "La guitarra"
+   ],
+   "a": 2,
+   "e": "El xilófono tiene láminas de diferentes tamaños y cada una suena distinto.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento se sopla y tiene una boquilla grande y es de metal dorado?",
+   "o": [
+    "El violín",
+    "La trompeta",
+    "El tambor",
+    "El arpa"
+   ],
+   "a": 1,
+   "e": "La trompeta se toca soplando y apretando pistones.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué cantamos cuando es el cumpleaños de alguien?",
+   "o": [
+    "Los cuatro caminos",
+    "Cielito lindo",
+    "Cumpleaños feliz",
+    "La Marsellesa"
+   ],
+   "a": 2,
+   "e": "Es una de las canciones más cantadas del mundo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué es una canción de cuna?",
+   "o": [
+    "Una canción de baile rápido",
+    "Una canción suave para dormir",
+    "Una canción de guerra",
+    "Una marcha militar"
+   ],
+   "a": 1,
+   "e": "Las nanas ayudan a los bebés a dormirse.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace una bailarina de ballet?",
+   "o": [
+    "Toca la batería",
+    "Pinta paredes",
+    "Cocina",
+    "Baila de puntillas"
+   ],
+   "a": 3,
+   "e": "El ballet es una danza con pasos muy elegantes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un director de cine?",
+   "o": [
+    "Dirige a los actores y la película",
+    "Toca el piano",
+    "Pinta estatuas",
+    "Cocina comidas"
+   ],
+   "a": 0,
+   "e": "Decide cómo se cuenta la historia en la película.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para ver una película en casa?",
+   "o": [
+    "Un martillo",
+    "Una televisión",
+    "Una lupa",
+    "Una regla"
+   ],
+   "a": 1,
+   "e": "Hoy también se ven en tabletas y ordenadores.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la fiesta con disfraces antes de la Cuaresma?",
+   "o": [
+    "Navidad",
+    "Carnaval",
+    "Pascua",
+    "Halloween"
+   ],
+   "a": 1,
+   "e": "En carnaval la gente se disfraza y hay desfiles y comparsas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos al pintar con acuarela?",
+   "o": [
+    "Cortamos papel",
+    "Tocamos música",
+    "Cantamos",
+    "Mojamos el pincel en agua y color"
+   ],
+   "a": 3,
+   "e": "La acuarela se disuelve en agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué se hace con arcilla o barro?",
+   "o": [
+    "Sopa",
+    "Esculturas y jarrones",
+    "Música",
+    "Cuentos"
+   ],
+   "a": 1,
+   "e": "Con barro se modela y luego se cuece en un horno.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué nombre tiene el papel de colores doblado para hacer figuras, de origen japonés?",
+   "o": [
+    "Collage",
+    "Acuarela",
+    "Mosaico",
+    "Papiroflexia u origami"
+   ],
+   "a": 3,
+   "e": "Con origami se hacen grullas, barcos y aviones sin cortar el papel.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el teatro de títeres o marionetas que se mueven con las manos?",
+   "o": [
+    "Teatro de sombras",
+    "Ópera",
+    "Teatro de guiñol",
+    "Ballet"
+   ],
+   "a": 2,
+   "e": "El guiñol es un teatro con títeres de guante.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un pianista?",
+   "o": [
+    "Dirige una orquesta",
+    "Pinta un cuadro",
+    "Toca el piano",
+    "Cuenta cuentos"
+   ],
+   "a": 2,
+   "e": "Los pianistas pulsan las teclas con los dedos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un guitarrista?",
+   "o": [
+    "Baila ballet",
+    "Toca la guitarra",
+    "Pinta un cuadro",
+    "Escribe novelas"
+   ],
+   "a": 1,
+   "e": "La guitarra se toca rasgando o punteando las cuerdas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para borrar lo que hemos dibujado a lápiz?",
+   "o": [
+    "Un sacapuntas",
+    "Una regla",
+    "Una goma",
+    "Un rotulador"
+   ],
+   "a": 2,
+   "e": "La goma de borrar elimina el grafito del papel.",
+   "l": 0
+  },
+  {
+   "q": "¿Para qué sirve un sacapuntas?",
+   "o": [
+    "Para borrar",
+    "Para pegar",
+    "Para sacar punta al lápiz",
+    "Para medir"
+   ],
+   "a": 2,
+   "e": "Al girar el lápiz se afila la punta.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué instrumento se toca con la boca y se sopla y tiene muchos tubos pequeños alineados?",
+   "o": [
+    "La batería",
+    "El violonchelo",
+    "La flauta de Pan",
+    "El arpa"
+   ],
+   "a": 2,
+   "e": "La flauta de Pan está formada por varios tubos de distinta longitud.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué tiene un guitarrista en la mano para pulsar las cuerdas?",
+   "o": [
+    "Un cuchillo",
+    "Un pincel",
+    "Una cuchara",
+    "Una púa"
+   ],
+   "a": 3,
+   "e": "La púa es una pequeña lámina que se usa para tocar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué color tiene la nariz de Rudolph, el reno?",
+   "o": [
+    "Azul",
+    "Roja",
+    "Verde",
+    "Amarilla"
+   ],
+   "a": 1,
+   "e": "Rudolph guía el trineo de Papá Noel con su nariz brillante.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para dar color a un dibujo en el cole?",
+   "o": [
+    "Una cuchara",
+    "Un zapato",
+    "Lápices de colores",
+    "Una bolsa"
+   ],
+   "a": 2,
+   "e": "Con lápices, ceras o rotuladores coloreamos los dibujos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un cocinero de dibujos animados como Remy en «Ratatouille»?",
+   "o": [
+    "Toca el piano",
+    "Cocina platos ricos",
+    "Dibuja paisajes",
+    "Cuenta chistes"
+   ],
+   "a": 1,
+   "e": "Remy es una rata que sueña con cocinar en París.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué personaje es un oso pardo que vive en el bosque y le gusta la miel?",
+   "o": [
+    "Mickey",
+    "Pluto",
+    "Dumbo",
+    "Winnie the Pooh"
+   ],
+   "a": 3,
+   "e": "Winnie the Pooh vive en el Bosque de los Cien Acres.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Pluto, el amigo de Mickey?",
+   "o": [
+    "Un gato",
+    "Un ratón",
+    "Un perro",
+    "Un pato"
+   ],
+   "a": 2,
+   "e": "Pluto es el fiel perro de Mickey Mouse.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Tom en «Tom y Jerry»?",
+   "o": [
+    "Un ratón",
+    "Un perro",
+    "Un gato",
+    "Un pájaro"
+   ],
+   "a": 2,
+   "e": "Tom siempre persigue al ratón Jerry.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal es Jerry en «Tom y Jerry»?",
+   "o": [
+    "Un gato",
+    "Un perro",
+    "Un conejo",
+    "Un ratón"
+   ],
+   "a": 3,
+   "e": "Jerry siempre se escapa de Tom.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacen los títeres en el teatro de marionetas?",
+   "o": [
+    "Actúan movidos por manos o hilos",
+    "Cantan solos",
+    "Pintan cuadros",
+    "Hacen deporte"
+   ],
+   "a": 0,
+   "e": "Los titiriteros los manejan desde detrás de un escenario.",
+   "l": 0
+  }
+ ]
+}

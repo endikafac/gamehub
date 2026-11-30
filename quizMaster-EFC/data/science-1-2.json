@@ -1,0 +1,485 @@
+{
+ "cat": "science",
+ "items": [
+  {
+   "q": "¿Cómo se llama el cambio de líquido a sólido?",
+   "o": [
+    "Solidificación",
+    "Evaporación",
+    "Condensación",
+    "Fusión"
+   ],
+   "a": 0,
+   "e": "Cuando el agua líquida se congela, pasa a sólido: es la solidificación.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el cambio de sólido a líquido?",
+   "o": [
+    "Solidificación",
+    "Fusión",
+    "Condensación",
+    "Sublimación"
+   ],
+   "a": 1,
+   "e": "El hielo se funde al calentarse y se convierte en agua líquida.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hueso del muslo es el más largo y fuerte de todo el cuerpo?",
+   "o": [
+    "El húmero",
+    "La costilla",
+    "El fémur",
+    "El radio"
+   ],
+   "a": 2,
+   "e": "El fémur está en el muslo y es el hueso más largo y fuerte.",
+   "l": 1
+  },
+  {
+   "q": "¿Dónde se produce la digestión de los alimentos?",
+   "o": [
+    "En los pulmones",
+    "En los oídos",
+    "En el cerebro",
+    "En el aparato digestivo"
+   ],
+   "a": 3,
+   "e": "El estómago y el intestino descomponen la comida para obtener nutrientes.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué órganos limpian la sangre y fabrican la orina?",
+   "o": [
+    "El hígado",
+    "Los riñones",
+    "Los pulmones",
+    "El estómago"
+   ],
+   "a": 1,
+   "e": "Los riñones limpian la sangre de desechos y los eliminan con la orina.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué son los herbívoros, carnívoros y omnívoros?",
+   "o": [
+    "Grupos según su tamaño",
+    "Grupos según su color",
+    "Grupos según su alimentación",
+    "Grupos según dónde duermen"
+   ],
+   "a": 2,
+   "e": "Se clasifican por lo que comen: plantas, carne o ambas cosas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué aparato usan los científicos para ver células?",
+   "o": [
+    "El microscopio",
+    "El telescopio",
+    "El termómetro",
+    "La brújula"
+   ],
+   "a": 0,
+   "e": "El microscopio aumenta muchas veces objetos invisibles al ojo.",
+   "l": 1
+  },
+  {
+   "q": "¿Para qué sirve una brújula?",
+   "o": [
+    "Para medir el peso",
+    "Para ver estrellas",
+    "Para medir la lluvia",
+    "Para orientarnos con el norte"
+   ],
+   "a": 3,
+   "e": "La aguja imantada se alinea con el campo magnético terrestre.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento mide el peso de los objetos?",
+   "o": [
+    "La regla",
+    "El termómetro",
+    "El reloj",
+    "La balanza"
+   ],
+   "a": 3,
+   "e": "La balanza compara o mide la masa o el peso de lo que se coloca.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un circuito eléctrico cerrado?",
+   "o": [
+    "Un cable roto",
+    "Una pila sin usar",
+    "Un camino completo por donde pasa la corriente",
+    "Una bombilla apagada"
+   ],
+   "a": 2,
+   "e": "La corriente solo fluye si el circuito forma un camino completo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué material es un buen aislante de la electricidad?",
+   "o": [
+    "El cobre",
+    "El plástico",
+    "El hierro",
+    "La plata"
+   ],
+   "a": 1,
+   "e": "El plástico no deja pasar la corriente, por eso recubre los cables.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de energía tiene una pila?",
+   "o": [
+    "Energía química",
+    "Energía del viento",
+    "Energía de las olas",
+    "Energía nuclear"
+   ],
+   "a": 0,
+   "e": "La pila transforma una reacción química en electricidad.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué fuente de energía renovable usa molinos de aspas?",
+   "o": [
+    "El viento",
+    "El carbón",
+    "El petróleo",
+    "El gas natural"
+   ],
+   "a": 0,
+   "e": "Los aerogeneradores convierten el movimiento del aire en electricidad.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué fuente de energía NO es renovable?",
+   "o": [
+    "El sol",
+    "El viento",
+    "El agua de los ríos",
+    "El petróleo"
+   ],
+   "a": 3,
+   "e": "El petróleo tardó millones de años en formarse y se agota al usarlo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la energía que viene del Sol?",
+   "o": [
+    "Energía eólica",
+    "Energía solar",
+    "Energía hidráulica",
+    "Energía fósil"
+   ],
+   "a": 1,
+   "e": "Los paneles solares convierten la luz del Sol en electricidad.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué provoca el día y la noche en la Tierra?",
+   "o": [
+    "El giro de la Luna",
+    "Las nubes",
+    "La rotación de la Tierra",
+    "El viento"
+   ],
+   "a": 2,
+   "e": "Al girar sobre sí misma, cada lado de la Tierra queda unas horas hacia el Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué provoca las estaciones del año?",
+   "o": [
+    "La inclinación del eje de la Tierra",
+    "La distancia a la Luna",
+    "El tamaño del Sol",
+    "Las mareas"
+   ],
+   "a": 0,
+   "e": "La Tierra está inclinada y recibe la luz solar de forma distinta durante el año.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos planetas giran alrededor del Sol en nuestro sistema?",
+   "o": [
+    "Seis",
+    "Nueve",
+    "Doce",
+    "Ocho"
+   ],
+   "a": 3,
+   "e": "Desde 2006 se consideran ocho planetas oficiales, de Mercurio a Neptuno.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué fenómeno ocurre cuando la Luna tapa al Sol?",
+   "o": [
+    "Una marea",
+    "Un eclipse solar",
+    "Un terremoto",
+    "Una aurora"
+   ],
+   "a": 1,
+   "e": "En el eclipse solar la Luna se interpone entre la Tierra y el Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el órgano que usamos para respirar y tiene forma de dos bolsas?",
+   "o": [
+    "El hígado",
+    "El páncreas",
+    "Los pulmones",
+    "El corazón"
+   ],
+   "a": 2,
+   "e": "Los pulmones intercambian oxígeno y dióxido de carbono con la sangre.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos dientes tiene una persona adulta con la dentadura completa?",
+   "o": [
+    "20",
+    "32",
+    "28",
+    "40"
+   ],
+   "a": 1,
+   "e": "Los adultos tienen 32 dientes, contando las muelas del juicio.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos dientes de leche tiene un niño?",
+   "o": [
+    "20",
+    "32",
+    "28",
+    "16"
+   ],
+   "a": 0,
+   "e": "La dentición infantil se compone de 20 dientes, que luego se caen.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué vitamina abunda en las naranjas y ayuda a las defensas?",
+   "o": [
+    "Vitamina K",
+    "Vitamina B12",
+    "Vitamina C",
+    "Vitamina D"
+   ],
+   "a": 2,
+   "e": "Los cítricos son ricos en vitamina C, que cuida las defensas y las encías.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué nutriente nos da la mayor parte de la energía rápida?",
+   "o": [
+    "Las sales minerales",
+    "El agua",
+    "La fibra",
+    "Los hidratos de carbono"
+   ],
+   "a": 3,
+   "e": "Pan, pasta y arroz aportan hidratos de carbono que usamos como combustible.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué nutrientes ayudan sobre todo a construir y reparar músculos?",
+   "o": [
+    "Las proteínas",
+    "Los azúcares",
+    "Las grasas",
+    "La sal"
+   ],
+   "a": 0,
+   "e": "Las proteínas de carne, pescado, huevos o legumbres forman los tejidos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué le sucede al sonido cuando se aleja de su origen?",
+   "o": [
+    "Se hace más fuerte",
+    "Se vuelve luz",
+    "Se hace más débil",
+    "Se congela"
+   ],
+   "a": 2,
+   "e": "La energía del sonido se reparte y llega con menos intensidad.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es el eco?",
+   "o": [
+    "Un sonido muy agudo",
+    "Un sonido que rebota y se repite",
+    "Un sonido sin vibración",
+    "Un tipo de luz"
+   ],
+   "a": 1,
+   "e": "El eco se produce cuando el sonido choca con una pared lejana y vuelve.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué le pasa a la luz al pasar por un prisma?",
+   "o": [
+    "Se apaga",
+    "Se vuelve sonido",
+    "Se congela",
+    "Se descompone en colores"
+   ],
+   "a": 3,
+   "e": "El prisma separa la luz blanca en los colores del arcoíris.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántos colores se suelen contar en el arcoíris?",
+   "o": [
+    "Tres",
+    "Siete",
+    "Cinco",
+    "Diez"
+   ],
+   "a": 1,
+   "e": "Tradicionalmente se cuentan siete: rojo, naranja, amarillo, verde, azul, añil y violeta.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué materiales son transparentes?",
+   "o": [
+    "La madera",
+    "El metal",
+    "El cartón",
+    "El vidrio de una ventana"
+   ],
+   "a": 3,
+   "e": "Los materiales transparentes dejan pasar la luz y permiten ver a través de ellos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la fuerza que frena un objeto al deslizarse sobre una superficie?",
+   "o": [
+    "Magnetismo",
+    "Flotación",
+    "Rozamiento",
+    "Electricidad"
+   ],
+   "a": 2,
+   "e": "El rozamiento aparece al rozar dos superficies y reduce la velocidad.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una mezcla homogénea?",
+   "o": [
+    "Una mezcla donde no se distinguen sus partes",
+    "Una mezcla con trozos visibles",
+    "Un solo elemento puro",
+    "Un metal sin mezclar"
+   ],
+   "a": 0,
+   "e": "En una mezcla homogénea, como el agua con sal disuelta, no se ven los componentes.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué método sirve para separar la sal del agua salada?",
+   "o": [
+    "El imán",
+    "El tamiz",
+    "La evaporación",
+    "La decantación de arena"
+   ],
+   "a": 2,
+   "e": "Al evaporar el agua queda la sal, como en las salinas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento sirve para separar arena de piedras grandes?",
+   "o": [
+    "Un tamiz",
+    "Un imán",
+    "Un termómetro",
+    "Una lupa"
+   ],
+   "a": 0,
+   "e": "El tamiz deja pasar lo fino y retiene lo grueso.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la roca que se usa para hacer los lápices «de mina»?",
+   "o": [
+    "El diamante",
+    "El grafito",
+    "El mármol",
+    "El cuarzo"
+   ],
+   "a": 1,
+   "e": "La mina del lápiz es de grafito mezclado con arcilla.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ocurre con el hierro al estar mucho tiempo expuesto a la humedad?",
+   "o": [
+    "Se convierte en oro",
+    "Se vuelve más ligero que el aire",
+    "Se funde",
+    "Se oxida"
+   ],
+   "a": 3,
+   "e": "El hierro reacciona con el oxígeno y el agua y forma óxido rojizo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hacen los glóbulos rojos?",
+   "o": [
+    "Fabrican huesos",
+    "Producen sonido",
+    "Transportan oxígeno",
+    "Digieren grasa"
+   ],
+   "a": 2,
+   "e": "Los glóbulos rojos llevan el oxígeno de los pulmones a todo el cuerpo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué parte del ojo nos permite ver la luz y enviar la imagen al cerebro?",
+   "o": [
+    "La uña",
+    "El tímpano",
+    "La córnea del oído",
+    "La retina"
+   ],
+   "a": 3,
+   "e": "La retina está al fondo del ojo y convierte la luz en señales nerviosas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué parte del oído vibra con el sonido?",
+   "o": [
+    "El tímpano",
+    "La retina",
+    "El iris",
+    "La pupila"
+   ],
+   "a": 0,
+   "e": "El tímpano es una membrana que vibra con el sonido y lo transmite al interior.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ciencia estudia a los animales, las plantas y las personas?",
+   "o": [
+    "La geología",
+    "La biología",
+    "La astronomía",
+    "La química"
+   ],
+   "a": 1,
+   "e": "La biología estudia la vida, desde bacterias hasta ballenas.",
+   "l": 1
+  }
+ ]
+}

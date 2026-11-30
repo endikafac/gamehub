@@ -1,0 +1,725 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué establece la primera ley de Kepler?",
+   "o": [
+    "Los planetas orbitan en círculos perfectos",
+    "El Sol gira alrededor de la Tierra",
+    "Los planetas orbitan en elipses con el Sol en un foco",
+    "Los planetas van más rápido cuanto más lejos están"
+   ],
+   "a": 2,
+   "e": "Kepler demostró que las órbitas son elípticas, no circulares como se creía desde la Antigüedad.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una supernova?",
+   "o": [
+    "El nacimiento de una estrella",
+    "Un cometa muy brillante",
+    "La explosión final de una estrella masiva",
+    "Un eclipse total"
+   ],
+   "a": 2,
+   "e": "En una supernova el brillo de la estrella aumenta enormemente durante semanas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico formuló la teoría de la relatividad general?",
+   "o": [
+    "Isaac Newton",
+    "Edwin Hubble",
+    "Niels Bohr",
+    "Albert Einstein"
+   ],
+   "a": 3,
+   "e": "Publicada en 1915, explica la gravedad como una curvatura del espacio-tiempo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué observó Edwin Hubble en 1929 sobre las galaxias?",
+   "o": [
+    "Que se acercan a la Vía Láctea",
+    "Que se alejan, más rápido cuanto más lejos están",
+    "Que no se mueven",
+    "Que son todas iguales"
+   ],
+   "a": 1,
+   "e": "Esta relación es la base de la expansión del universo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la radiación de fondo de microondas?",
+   "o": [
+    "La luz del Sol",
+    "Las ondas de una antena",
+    "Un resplandor residual del Big Bang",
+    "El rastro de los cometas"
+   ],
+   "a": 2,
+   "e": "Descubierta en 1965 por Penzias y Wilson, es una prueba del origen caliente del universo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una nebulosa?",
+   "o": [
+    "Una estrella doble",
+    "Un tipo de cometa",
+    "Una nube de gas y polvo en el espacio",
+    "Un agujero negro"
+   ],
+   "a": 2,
+   "e": "Las nebulosas pueden ser cunas de estrellas o restos de estrellas muertas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué elemento químico es el más abundante en el universo?",
+   "o": [
+    "Hidrógeno",
+    "Oxígeno",
+    "Carbono",
+    "Hierro"
+   ],
+   "a": 0,
+   "e": "El hidrógeno supone cerca del 75 % de la materia normal; después viene el helio.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué módulo de la misión Rosetta se posó en un cometa en 2014?",
+   "o": [
+    "Giotto",
+    "Deep Impact",
+    "Philae",
+    "Stardust"
+   ],
+   "a": 2,
+   "e": "Philae aterrizó en el cometa 67P/Churiumov-Guerasimenko.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el efecto por el que la luz de objetos que se alejan se desplaza al rojo?",
+   "o": [
+    "Efecto invernadero",
+    "Efecto Doppler",
+    "Efecto Coriolis",
+    "Efecto fotoeléctrico"
+   ],
+   "a": 1,
+   "e": "Es el mismo fenómeno por el que una sirena suena más grave al alejarse.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un púlsar?",
+   "o": [
+    "Un tipo de cometa",
+    "Una estrella de neutrones que emite pulsos regulares",
+    "Una estrella doble",
+    "Un planeta pulsante"
+   ],
+   "a": 1,
+   "e": "Gira rápido y su haz de radiación barre la Tierra como un faro.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién formuló la ley de la gravitación universal en 1687?",
+   "o": [
+    "Isaac Newton",
+    "Galileo",
+    "Kepler",
+    "Copérnico"
+   ],
+   "a": 0,
+   "e": "Los Principia de Newton explicaron que la misma fuerza hace caer una manzana y orbitar la Luna.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuáles son los dos gigantes gaseosos del sistema solar?",
+   "o": [
+    "Júpiter y Saturno",
+    "Urano y Neptuno",
+    "Marte y Venus",
+    "Mercurio y Tierra"
+   ],
+   "a": 0,
+   "e": "Urano y Neptuno se suelen llamar gigantes helados.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la heliopausa?",
+   "o": [
+    "Una capa del Sol",
+    "La cola de un cometa",
+    "El límite donde el viento solar deja de dominar",
+    "El centro de la galaxia"
+   ],
+   "a": 2,
+   "e": "Más allá de ella comienza el espacio interestelar.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué planeta tiene una atmósfera con presión 90 veces la terrestre?",
+   "o": [
+    "Marte",
+    "Mercurio",
+    "Venus",
+    "Júpiter"
+   ],
+   "a": 2,
+   "e": "La densa atmósfera de CO2 de Venus provoca un efecto invernadero descontrolado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué misión llevó por primera vez astronautas a orbitar la Luna, en 1968?",
+   "o": [
+    "Apolo 11",
+    "Apolo 8",
+    "Gemini 4",
+    "Apolo 13"
+   ],
+   "a": 1,
+   "e": "Borman, Lovell y Anders vieron la Tierra surgir sobre el horizonte lunar.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ocurrió con el Apolo 13 en 1970?",
+   "o": [
+    "Regresó sin alunizar por una avería",
+    "Alunizó con éxito",
+    "Fue el primero en orbitar la Luna",
+    "Llegó a Marte"
+   ],
+   "a": 0,
+   "e": "La explosión de un tanque de oxígeno obligó a abortar la misión y los tres astronautas volvieron sanos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué telescopio espacial sucedió al Hubble y se lanzó a finales de 2021?",
+   "o": [
+    "Kepler",
+    "James Webb",
+    "Gaia",
+    "Chandra"
+   ],
+   "a": 1,
+   "e": "El James Webb observa en infrarrojo desde el punto de Lagrange L2.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una enana marrón?",
+   "o": [
+    "Un objeto intermedio entre planeta y estrella",
+    "Una estrella roja",
+    "Un planeta rocoso",
+    "Una luna oscura"
+   ],
+   "a": 0,
+   "e": "No tiene masa suficiente para fusionar hidrógeno de forma estable.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el viento solar?",
+   "o": [
+    "Una brisa en Mercurio",
+    "Un flujo de partículas cargadas que emite el Sol",
+    "El aire de la atmósfera",
+    "La luz visible"
+   ],
+   "a": 1,
+   "e": "Es un flujo continuo de protones y electrones que alcanza la Tierra en pocos días.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo detecta Kepler los exoplanetas?",
+   "o": [
+    "Haciéndoles fotos directas",
+    "Escuchando sus radios",
+    "Midiendo la bajada de brillo de la estrella al pasar el planeta",
+    "Pesándolos"
+   ],
+   "a": 2,
+   "e": "Es el llamado método del tránsito.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué telescopio espacial de la NASA descubrió miles de exoplanetas?",
+   "o": [
+    "Kepler",
+    "Hubble",
+    "Spitzer",
+    "Chandra"
+   ],
+   "a": 0,
+   "e": "Lanzado en 2009, Kepler vigiló unas 150.000 estrellas durante años.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién propuso el modelo heliocéntrico moderno en 1543?",
+   "o": [
+    "Ptolomeo",
+    "Galileo",
+    "Tycho Brahe",
+    "Nicolás Copérnico"
+   ],
+   "a": 3,
+   "e": "Su obra De revolutionibus colocaba al Sol y no a la Tierra en el centro.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto tarda Júpiter en orbitar al Sol?",
+   "o": [
+    "Unos 2 años",
+    "Unos 12 años",
+    "Unos 30 años",
+    "Un año"
+   ],
+   "a": 1,
+   "e": "Está a unos 778 millones de km del Sol.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto tarda Neptuno en completar una órbita al Sol?",
+   "o": [
+    "Unos 12 años",
+    "Unos 165 años",
+    "Unos 30 años",
+    "Unos 1.000 años"
+   ],
+   "a": 1,
+   "e": "Descubierto en 1846, completó su primera órbita conocida en 2011.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué luna de Júpiter podría tener un océano bajo su corteza de hielo?",
+   "o": [
+    "Amaltea",
+    "Fobos",
+    "Himalia",
+    "Europa"
+   ],
+   "a": 3,
+   "e": "Europa podría guardar el doble de agua líquida que todos los océanos terrestres.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de estrella es el Sol?",
+   "o": [
+    "Enana amarilla",
+    "Gigante azul",
+    "Enana blanca",
+    "Supergigante roja"
+   ],
+   "a": 0,
+   "e": "Es una estrella de la secuencia principal de tipo espectral G2.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas veces es mayor la masa del Sol que la de la Tierra?",
+   "o": [
+    "Unas 100 veces",
+    "Unas 333.000 veces",
+    "Unas 1.000 veces",
+    "Unas 10 millones de veces"
+   ],
+   "a": 1,
+   "e": "El Sol pesa unos 2×10^30 kg, frente a 6×10^24 kg de la Tierra.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una conjunción planetaria?",
+   "o": [
+    "Un choque de planetas",
+    "Dos astros que parecen estar muy cerca en el cielo",
+    "Un eclipse total",
+    "Una explosión estelar"
+   ],
+   "a": 1,
+   "e": "Es una cercanía aparente desde nuestro punto de vista, no física.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué misión depositó en 1997 el pequeño rover Sojourner en Marte?",
+   "o": [
+    "Viking 1",
+    "Spirit",
+    "Mars Pathfinder",
+    "Phoenix"
+   ],
+   "a": 2,
+   "e": "Sojourner fue el primer rover en rodar por Marte.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país llevó un rover a la cara oculta de la Luna en 2019?",
+   "o": [
+    "Estados Unidos",
+    "China",
+    "India",
+    "Rusia"
+   ],
+   "a": 1,
+   "e": "La misión Chang'e 4 aterrizó en el cráter Von Kármán con el rover Yutu-2.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el horizonte de sucesos de un agujero negro?",
+   "o": [
+    "El límite del que ya nada puede escapar",
+    "El borde de la galaxia",
+    "El horizonte terrestre",
+    "El límite de la atmósfera"
+   ],
+   "a": 0,
+   "e": "Desde dentro del horizonte ni siquiera la luz puede salir.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál fue el primer satélite artificial puesto en órbita?",
+   "o": [
+    "Explorer 1",
+    "Telstar",
+    "Vanguard",
+    "Sputnik 1"
+   ],
+   "a": 3,
+   "e": "Lanzado el 4 de octubre de 1957 por la Unión Soviética, inició la carrera espacial.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuáles son los dos gases que forman la mayor parte de Júpiter?",
+   "o": [
+    "Oxígeno y nitrógeno",
+    "Metano y amoníaco",
+    "Dióxido de carbono y vapor de agua",
+    "Hidrógeno y helio"
+   ],
+   "a": 3,
+   "e": "Su composición se parece mucho a la del Sol.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llamó el módulo lunar del Apolo 11?",
+   "o": [
+    "Columbia",
+    "Odyssey",
+    "Challenger",
+    "Eagle"
+   ],
+   "a": 3,
+   "e": "Eagle (Águila) descendió con Armstrong y Aldrin mientras Collins esperaba en el módulo Columbia.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una estrella cefeida?",
+   "o": [
+    "Una estrella cuyo brillo varía con regularidad",
+    "Una estrella fría",
+    "Una estrella doble",
+    "Un cometa"
+   ],
+   "a": 0,
+   "e": "Su periodo de pulsación se relaciona con su luminosidad y sirve para medir distancias.",
+   "l": 3
+  },
+  {
+   "q": "¿Desde dónde se ve un eclipse solar total?",
+   "o": [
+    "Desde una estrecha franja de la Tierra",
+    "Desde todo el planeta",
+    "Solo desde el polo norte",
+    "Solo desde el mar"
+   ],
+   "a": 0,
+   "e": "La sombra de la Luna sobre la Tierra es pequeña, así que la totalidad se ve solo en una franja.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un meteoroide?",
+   "o": [
+    "Una estrella",
+    "Un fragmento de roca o metal en el espacio",
+    "Una luna",
+    "Un planeta enano"
+   ],
+   "a": 1,
+   "e": "Si entra en la atmósfera y brilla, pasa a llamarse meteoro.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científica demostró que las estrellas son sobre todo hidrógeno y helio?",
+   "o": [
+    "Cecilia Payne",
+    "Henrietta Leavitt",
+    "Annie Cannon",
+    "Vera Rubin"
+   ],
+   "a": 0,
+   "e": "En 1925 lo demostró en su tesis doctoral.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué le ocurrirá a Andrómeda y la Vía Láctea en el futuro lejano?",
+   "o": [
+    "Se alejarán para siempre",
+    "Explotarán",
+    "Nada, nunca interactuarán",
+    "Se fusionarán"
+   ],
+   "a": 3,
+   "e": "Se aproximan y se fusionarán dentro de unos 4.500 millones de años.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién fue el primer humano en orbitar la Tierra?",
+   "o": [
+    "Alan Shepard",
+    "John Glenn",
+    "Yuri Gagarin",
+    "Neil Armstrong"
+   ],
+   "a": 2,
+   "e": "El 12 de abril de 1961 el vuelo del Vostok 1 duró 108 minutos.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la estrella más cercana al Sol?",
+   "o": [
+    "Próxima Centauri",
+    "Sirio",
+    "Vega",
+    "Betelgeuse"
+   ],
+   "a": 0,
+   "e": "Próxima Centauri está a unos 4,24 años luz.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué planeta rocoso tiene la mayor densidad del sistema solar?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "Venus",
+    "La Tierra"
+   ],
+   "a": 3,
+   "e": "La Tierra tiene una densidad media de 5,51 g/cm³.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué sonda estudió Júpiter desde órbita polar a partir de 2016?",
+   "o": [
+    "Galileo",
+    "Cassini",
+    "Dawn",
+    "Juno"
+   ],
+   "a": 3,
+   "e": "Juno analizó la estructura interna y el campo magnético de Júpiter.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama la capa visible del Sol?",
+   "o": [
+    "Fotosfera",
+    "Cromosfera",
+    "Corona",
+    "Núcleo"
+   ],
+   "a": 0,
+   "e": "La fotosfera está a unos 5.500 °C y es lo que vemos como disco solar.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico enunció en 1905 la relatividad especial?",
+   "o": [
+    "Werner Heisenberg",
+    "Max Planck",
+    "Niels Bohr",
+    "Albert Einstein"
+   ],
+   "a": 3,
+   "e": "Establece que la velocidad de la luz es constante para cualquier observador.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el cinturón de Van Allen?",
+   "o": [
+    "Un anillo de asteroides",
+    "Una zona de partículas atrapadas por el campo magnético terrestre",
+    "Una capa de nubes",
+    "Una banda de estrellas"
+   ],
+   "a": 1,
+   "e": "Fue descubierto en 1958 por el satélite Explorer 1.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estrella está en el centro del sistema solar según el modelo de Copérnico?",
+   "o": [
+    "El Sol",
+    "Sirio",
+    "La Polar",
+    "Betelgeuse"
+   ],
+   "a": 0,
+   "e": "El modelo heliocéntrico sitúa al Sol en el centro con los planetas girando a su alrededor.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la temperatura en la superficie del Sol?",
+   "o": [
+    "Unos 100 °C",
+    "Unos 5.500 °C",
+    "Unos 15 millones de °C",
+    "Unos 500 °C"
+   ],
+   "a": 1,
+   "e": "En el núcleo la temperatura es de unos quince millones de grados.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama la teoría del origen del universo a partir de un estado muy denso y caliente?",
+   "o": [
+    "Big Bang",
+    "Big Crunch",
+    "Big Rip",
+    "Estado estacionario"
+   ],
+   "a": 0,
+   "e": "Se estima que ocurrió hace unos 13.800 millones de años.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué satélite de Saturno lanza chorros de vapor de agua?",
+   "o": [
+    "Titán",
+    "Mimas",
+    "Encélado",
+    "Japeto"
+   ],
+   "a": 2,
+   "e": "Los géiseres de Encélado alimentan uno de los anillos de Saturno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué provoca las fases de Venus que observó Galileo?",
+   "o": [
+    "Que cambie de forma",
+    "Los eclipses",
+    "Su posición respecto al Sol y la Tierra",
+    "Las nubes"
+   ],
+   "a": 2,
+   "e": "Fue una prueba clave del sistema heliocéntrico.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué instrumento detectó las ondas de radio del cosmos por primera vez en 1932?",
+   "o": [
+    "Telescopio Hubble",
+    "Antena de Karl Jansky",
+    "Sextante",
+    "Astrolabio"
+   ],
+   "a": 1,
+   "e": "Jansky captó radiación procedente del centro de la Vía Láctea y fundó la radioastronomía.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué sonda explora los confines del sistema solar y fue lanzada en 1977?",
+   "o": [
+    "Cassini",
+    "Juno",
+    "Voyager 2",
+    "Kepler"
+   ],
+   "a": 2,
+   "e": "Las Voyager 1 y 2 llevan un disco de oro con sonidos y saludos de la Tierra.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el año bisiesto?",
+   "o": [
+    "El año con 360 días",
+    "El año sin Luna llena",
+    "El año con dos veranos",
+    "El año con 366 días"
+   ],
+   "a": 3,
+   "e": "Añade el 29 de febrero porque la Tierra tarda unos 365,25 días en orbitar el Sol.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué sondas Voyager llevan un disco de oro con sonidos de la Tierra?",
+   "o": [
+    "Voyager 1 y 2",
+    "Pioneer 10 y 11",
+    "Viking 1 y 2",
+    "Cassini y Huygens"
+   ],
+   "a": 0,
+   "e": "Es un mensaje por si alguna civilización lo encuentra.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el efecto invernadero extremo que sufre Venus?",
+   "o": [
+    "Efecto Coriolis",
+    "Efecto Doppler",
+    "Efecto Hubble",
+    "Efecto invernadero desbocado"
+   ],
+   "a": 3,
+   "e": "El CO2 de su atmósfera atrapa el calor del Sol.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas masas solares aproximadas tiene como mínimo una estrella para acabar como supernova?",
+   "o": [
+    "Una décima",
+    "Unas ocho",
+    "Una",
+    "Unas dos mil"
+   ],
+   "a": 1,
+   "e": "Las estrellas de unas ocho masas solares o más terminan explotando.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la Gran Nube de Magallanes?",
+   "o": [
+    "Una nube de la Tierra",
+    "Una nebulosa dentro del Sol",
+    "Un cometa",
+    "Una galaxia satélite de la Vía Láctea"
+   ],
+   "a": 3,
+   "e": "Es visible desde el hemisferio sur y está a unos 160.000 años luz.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una estrella enana blanca?",
+   "o": [
+    "Una estrella recién nacida",
+    "Una gigante azul",
+    "Un planeta caliente",
+    "El núcleo caliente y denso que deja una estrella como el Sol"
+   ],
+   "a": 3,
+   "e": "No produce energía nueva y se va enfriando durante miles de millones de años.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué mide un espectrógrafo en astronomía?",
+   "o": [
+    "La distancia en kilómetros",
+    "La luz descompuesta por longitudes de onda",
+    "El peso de un planeta",
+    "La velocidad del viento"
+   ],
+   "a": 1,
+   "e": "Permite saber la composición química y la temperatura de las estrellas.",
+   "l": 3
+  }
+ ]
+}

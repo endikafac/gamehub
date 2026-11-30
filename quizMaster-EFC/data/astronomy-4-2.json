@@ -1,0 +1,485 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué relaciona la constante de Hubble?",
+   "o": [
+    "La velocidad de alejamiento de las galaxias con su distancia",
+    "La masa con la energía",
+    "La temperatura con la presión",
+    "El brillo con la edad"
+   ],
+   "a": 0,
+   "e": "Cuanto más lejos está una galaxia, más rápido se aleja de nosotros.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa que una estrella tenga una magnitud aparente más baja?",
+   "o": [
+    "Que está más lejos",
+    "Que se ve más brillante",
+    "Que es más fría",
+    "Que es más joven"
+   ],
+   "a": 1,
+   "e": "La escala es inversa y logarítmica: las muy brillantes tienen valores negativos.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién es considerado padre de la astronáutica teórica y formuló la ecuación del cohete?",
+   "o": [
+    "Wernher von Braun",
+    "Yuri Gagarin",
+    "Konstantín Tsiolkovski",
+    "Robert Goddard"
+   ],
+   "a": 2,
+   "e": "Tsiolkovski publicó sus ideas a principios del siglo XX.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ingeniero alemán dirigió el desarrollo del cohete Saturno V?",
+   "o": [
+    "Serguéi Koroliov",
+    "Robert Oppenheimer",
+    "Albert Speer",
+    "Wernher von Braun"
+   ],
+   "a": 3,
+   "e": "Von Braun diseñó los V-2 en Alemania y después trabajó para la NASA.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ingeniero fue el diseñador jefe del programa espacial soviético?",
+   "o": [
+    "Wernher von Braun",
+    "Yuri Gagarin",
+    "Serguéi Koroliov",
+    "Valentín Glushko"
+   ],
+   "a": 2,
+   "e": "Koroliov dirigió el Sputnik, el Vostok y los primeros éxitos soviéticos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué elementos químicos se formaron principalmente en el Big Bang?",
+   "o": [
+    "Carbono y oxígeno",
+    "Hierro y níquel",
+    "Oro y plata",
+    "Hidrógeno y helio"
+   ],
+   "a": 3,
+   "e": "Los elementos más pesados se forjaron después en las estrellas.",
+   "l": 4
+  },
+  {
+   "q": "¿Dónde se forman los elementos más pesados que el hierro?",
+   "o": [
+    "En supernovas y fusiones de estrellas de neutrones",
+    "En el núcleo de la Tierra",
+    "En los cometas",
+    "En las nubes de gas frío"
+   ],
+   "a": 0,
+   "e": "Estos procesos extremos producen oro, platino y otros elementos pesados.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ley indica cómo disminuye el brillo de una estrella con la distancia?",
+   "o": [
+    "La ley de Hooke",
+    "La ley del inverso del cuadrado",
+    "La ley de Ohm",
+    "La ley de Boyle"
+   ],
+   "a": 1,
+   "e": "Al duplicar la distancia, el brillo aparente se reduce a la cuarta parte.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una estrella de la secuencia principal?",
+   "o": [
+    "Una estrella que funde hidrógeno en su núcleo",
+    "Una estrella moribunda",
+    "Un planeta caliente",
+    "Una estrella de neutrones"
+   ],
+   "a": 0,
+   "e": "El Sol está en la secuencia principal, en la que pasa la mayor parte de su vida.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una nebulosa planetaria?",
+   "o": [
+    "Un sistema de planetas",
+    "Las capas de gas expulsadas por una estrella moribunda",
+    "Una nube donde nacen planetas",
+    "Un conjunto de cometas"
+   ],
+   "a": 1,
+   "e": "El nombre se debe a su aspecto redondeado en los primeros telescopios.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué propuso Stephen Hawking sobre los agujeros negros?",
+   "o": [
+    "Que no existen",
+    "Que son eternos e inmutables",
+    "Que están hechos de luz",
+    "Que emiten radiación y pueden evaporarse"
+   ],
+   "a": 3,
+   "e": "Es la llamada radiación de Hawking, predicha en 1974.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué galaxia está el agujero negro fotografiado por primera vez en 2019?",
+   "o": [
+    "La Vía Láctea",
+    "Andrómeda",
+    "M87",
+    "El Triángulo"
+   ],
+   "a": 2,
+   "e": "La imagen la obtuvo el Telescopio del Horizonte de Sucesos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué son las ondas gravitacionales?",
+   "o": [
+    "Ondulaciones del espacio-tiempo",
+    "Ondas de radio",
+    "Ondas del mar",
+    "Corrientes de aire solar"
+   ],
+   "a": 0,
+   "e": "Las predijo Einstein en 1916 y se detectaron un siglo después.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué observatorio detectó por primera vez ondas gravitacionales en 2015?",
+   "o": [
+    "Hubble",
+    "Arecibo",
+    "LIGO",
+    "Chandra"
+   ],
+   "a": 2,
+   "e": "LIGO detectó la fusión de dos agujeros negros situados a unos 1.300 millones de años luz.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el año sidéreo?",
+   "o": [
+    "El año del calendario civil",
+    "El tiempo que tarda la Tierra en volver a la misma posición respecto a las estrellas",
+    "Un año de 360 días",
+    "El tiempo entre dos eclipses"
+   ],
+   "a": 1,
+   "e": "Dura unos 365,256 días, algo más que el año tropical.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto dura aproximadamente un día sidéreo?",
+   "o": [
+    "24 horas exactas",
+    "25 horas",
+    "12 horas",
+    "23 horas y 56 minutos"
+   ],
+   "a": 3,
+   "e": "Es el tiempo real que tarda la Tierra en girar 360 grados respecto a las estrellas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la libración lunar?",
+   "o": [
+    "Un eclipse parcial",
+    "Un balanceo que permite ver algo más de la mitad de la Luna",
+    "Un cambio de fase",
+    "Una marea"
+   ],
+   "a": 1,
+   "e": "Gracias a ella vemos cerca del 59 por ciento de la superficie lunar desde la Tierra.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el ciclo de Saros?",
+   "o": [
+    "Un periodo de unos 18 años tras el que se repiten eclipses similares",
+    "Un ciclo de manchas solares",
+    "El año de Marte",
+    "La rotación del Sol"
+   ],
+   "a": 0,
+   "e": "Los antiguos babilonios ya lo conocían.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la oposición de un planeta exterior?",
+   "o": [
+    "Cuando se oculta tras el Sol",
+    "Cuando choca con otro planeta",
+    "Cuando la Tierra queda entre el Sol y ese planeta",
+    "Cuando está más cerca del Sol"
+   ],
+   "a": 2,
+   "e": "En oposición, el planeta se ve más brillante y toda la noche.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién midió en 1838 la primera paralaje estelar fiable?",
+   "o": [
+    "Edwin Hubble",
+    "Galileo Galilei",
+    "Isaac Newton",
+    "Friedrich Bessel"
+   ],
+   "a": 3,
+   "e": "Bessel midió la distancia a la estrella 61 Cygni.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la paralaje estelar?",
+   "o": [
+    "El brillo de una estrella",
+    "El desplazamiento aparente de una estrella por el movimiento de la Tierra",
+    "La edad de la estrella",
+    "Su temperatura"
+   ],
+   "a": 1,
+   "e": "Permite calcular distancias a estrellas cercanas por triangulación.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué telescopio espacial de la ESA mide posiciones de más de mil millones de estrellas?",
+   "o": [
+    "Hubble",
+    "Kepler",
+    "Spitzer",
+    "Gaia"
+   ],
+   "a": 3,
+   "e": "Gaia elabora el mapa tridimensional más preciso de la Vía Láctea.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué misión de la ESA depositó el módulo Philae en un cometa en 2014?",
+   "o": [
+    "Huygens",
+    "Cassini",
+    "Rosetta",
+    "Giotto"
+   ],
+   "a": 2,
+   "e": "Philae aterrizó en el cometa 67P/Churiumov-Guerasimenko.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el Grupo Local?",
+   "o": [
+    "El conjunto de galaxias al que pertenecen la Vía Láctea y Andrómeda",
+    "Un cúmulo de estrellas",
+    "Una constelación",
+    "El conjunto de los planetas"
+   ],
+   "a": 0,
+   "e": "Incluye unas 80 galaxias, en su mayoría enanas.",
+   "l": 4
+  },
+  {
+   "q": "¿Dentro de cuánto tiempo se espera que la Vía Láctea colisione con Andrómeda?",
+   "o": [
+    "Unos 4.500 años",
+    "Unos 450 millones de años",
+    "Unos 4.500 millones de años",
+    "Nunca"
+   ],
+   "a": 2,
+   "e": "Las estrellas casi no chocarán por el enorme espacio entre ellas.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuánto mide aproximadamente una unidad astronómica?",
+   "o": [
+    "Unos 15 millones de km",
+    "Unos 1.500 millones de km",
+    "Unos 384.000 km",
+    "Unos 150 millones de km"
+   ],
+   "a": 3,
+   "e": "Es la distancia media entre la Tierra y el Sol.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la magnetosfera terrestre?",
+   "o": [
+    "La capa de ozono",
+    "La región del campo magnético que desvía el viento solar",
+    "Una capa de nubes",
+    "El núcleo líquido"
+   ],
+   "a": 1,
+   "e": "Protege a la Tierra de gran parte de las partículas solares.",
+   "l": 4
+  },
+  {
+   "q": "¿A qué altitud se sitúa convencionalmente la línea de Kármán, límite del espacio?",
+   "o": [
+    "100 km",
+    "10 km",
+    "1.000 km",
+    "36.000 km"
+   ],
+   "a": 0,
+   "e": "Por encima de ella el aire es tan tenue que un avión no puede sustentarse.",
+   "l": 4
+  },
+  {
+   "q": "¿A qué altitud orbita aproximadamente la Estación Espacial Internacional?",
+   "o": [
+    "Unos 40 km",
+    "Unos 4.000 km",
+    "Unos 36.000 km",
+    "Unos 400 km"
+   ],
+   "a": 3,
+   "e": "A esa altura da una vuelta completa a la Tierra en unos 90 minutos.",
+   "l": 4
+  },
+  {
+   "q": "¿A qué altura se encuentra la órbita geoestacionaria?",
+   "o": [
+    "Unos 400 km",
+    "Unos 3.600 km",
+    "Unos 36.000 km",
+    "Unos 384.000 km"
+   ],
+   "a": 2,
+   "e": "A esa altitud el periodo orbital iguala al de rotación de la Tierra.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién fue el primer estadounidense en orbitar la Tierra?",
+   "o": [
+    "John Glenn",
+    "Neil Armstrong",
+    "Alan Shepard",
+    "Buzz Aldrin"
+   ],
+   "a": 0,
+   "e": "Glenn lo hizo en 1962 a bordo del Friendship 7.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién realizó el primer paseo espacial de la historia, en 1965?",
+   "o": [
+    "Yuri Gagarin",
+    "Alexéi Leónov",
+    "Edward White",
+    "Neil Armstrong"
+   ],
+   "a": 1,
+   "e": "Leónov salió de la nave Vosjod 2 durante unos doce minutos.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál fue la última misión Apolo que alunizó?",
+   "o": [
+    "Apolo 17",
+    "Apolo 13",
+    "Apolo 15",
+    "Apolo 11"
+   ],
+   "a": 0,
+   "e": "Apolo 17, en diciembre de 1972, fue la sexta y última misión que pisó la Luna.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué sacerdote y astrónomo belga propuso la teoría del átomo primitivo, origen del Big Bang?",
+   "o": [
+    "Fred Hoyle",
+    "Edwin Hubble",
+    "Georges Lemaître",
+    "Ernest Rutherford"
+   ],
+   "a": 2,
+   "e": "Lemaître propuso en 1927 un universo en expansión a partir de un estado inicial denso.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué teoría rival del Big Bang defendió el astrónomo Fred Hoyle?",
+   "o": [
+    "La del universo oscilante",
+    "La de la Tierra plana",
+    "La del geocentrismo",
+    "La del estado estacionario"
+   ],
+   "a": 3,
+   "e": "Irónicamente, Hoyle acuñó el nombre de Big Bang en una emisión radiofónica.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué afirma el principio cosmológico?",
+   "o": [
+    "Que el universo es infinito en el tiempo",
+    "Que a gran escala el universo es homogéneo e isótropo",
+    "Que la Tierra es el centro",
+    "Que la luz tiene masa"
+   ],
+   "a": 1,
+   "e": "Significa que no hay lugares ni direcciones privilegiadas a escalas muy grandes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una lente gravitacional?",
+   "o": [
+    "Un tipo de telescopio",
+    "La desviación de la luz causada por una gran masa",
+    "Un filtro solar",
+    "Un cristal de observatorio"
+   ],
+   "a": 1,
+   "e": "Predicha por la relatividad general, permite ver galaxias muy lejanas amplificadas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mide el corrimiento al rojo cosmológico?",
+   "o": [
+    "La temperatura de una estrella",
+    "La composición de un planeta",
+    "Cuánto se ha estirado la luz por la expansión del universo",
+    "La masa de un cúmulo"
+   ],
+   "a": 2,
+   "e": "Cuanto mayor es el corrimiento, más lejos y más antigua es la fuente.",
+   "l": 4
+  },
+  {
+   "q": "Un año luz mide…",
+   "o": [
+    "Una unidad de tiempo",
+    "Una velocidad",
+    "Una masa",
+    "Una distancia"
+   ],
+   "a": 3,
+   "e": "Un año luz es la distancia que recorre la luz en un año, unos 9,46 billones de km.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué telescopio espacial de rayos X de la NASA lleva el nombre de un astrofísico indio?",
+   "o": [
+    "Chandra",
+    "Hubble",
+    "Spitzer",
+    "Kepler"
+   ],
+   "a": 0,
+   "e": "Chandra recibe el nombre de Subrahmanyan Chandrasekhar, premio Nobel de Física.",
+   "l": 4
+  }
+ ]
+}

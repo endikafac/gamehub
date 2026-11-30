@@ -1,0 +1,485 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Cuántos movimientos tiene una sinfonía clásica típica?",
+   "o": [
+    "Dos",
+    "Seis",
+    "Cuatro",
+    "Diez"
+   ],
+   "a": 2,
+   "e": "La estructura habitual es allegro, adagio, minueto o scherzo, y final.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un concierto en la música clásica?",
+   "o": [
+    "Una obra solo para coro",
+    "Una obra para un único piano",
+    "Una canción popular",
+    "Una obra para solista y orquesta"
+   ],
+   "a": 3,
+   "e": "Los conciertos permiten el lucimiento de un instrumento solista.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor checo escribió la «Sinfonía del Nuevo Mundo»?",
+   "o": [
+    "Antonín Dvořák",
+    "Bedřich Smetana",
+    "Leoš Janáček",
+    "Gustav Mahler"
+   ],
+   "a": 0,
+   "e": "La compuso en 1893 durante su estancia en Estados Unidos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor noruego escribió la música incidental de «Peer Gynt»?",
+   "o": [
+    "Jean Sibelius",
+    "Edvard Grieg",
+    "Carl Nielsen",
+    "Edvard Munch"
+   ],
+   "a": 1,
+   "e": "La pieza «En la gruta del rey de la montaña» es muy conocida.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor finlandés escribió el poema sinfónico «Finlandia»?",
+   "o": [
+    "Edvard Grieg",
+    "Carl Nielsen",
+    "Oskar Merikanto",
+    "Jean Sibelius"
+   ],
+   "a": 3,
+   "e": "Se convirtió en símbolo de la identidad nacional finlandesa.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso el ciclo sinfónico «Mi patria», que incluye «El Moldava»?",
+   "o": [
+    "Bedřich Smetana",
+    "Antonín Dvořák",
+    "Leoš Janáček",
+    "Franz Liszt"
+   ],
+   "a": 0,
+   "e": "«El Moldava» describe el curso de un río de Bohemia.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso para piano «Cuadros de una exposición»?",
+   "o": [
+    "Piotr Chaikovski",
+    "Serguéi Rajmáninov",
+    "Modest Músorgski",
+    "Nikolái Rimski-Kórsakov"
+   ],
+   "a": 2,
+   "e": "Maurice Ravel hizo la orquestación más popular en 1922.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso la suite sinfónica «Scheherazade»?",
+   "o": [
+    "Modest Músorgski",
+    "Nikolái Rimski-Kórsakov",
+    "Alexander Borodín",
+    "Mijaíl Glinka"
+   ],
+   "a": 1,
+   "e": "Está inspirada en «Las mil y una noches».",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso «Rapsodia en azul»?",
+   "o": [
+    "Aaron Copland",
+    "Leonard Bernstein",
+    "Duke Ellington",
+    "George Gershwin"
+   ],
+   "a": 3,
+   "e": "Fue estrenada en 1924 y mezcla música clásica y jazz.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor austriaco es conocido como el padre de la sinfonía?",
+   "o": [
+    "Wolfgang Amadeus Mozart",
+    "Franz Schubert",
+    "Joseph Haydn",
+    "Anton Bruckner"
+   ],
+   "a": 2,
+   "e": "Haydn compuso más de cien sinfonías y fue maestro de Beethoven.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ópera de Verdi incluye el célebre coro «Va, pensiero»?",
+   "o": [
+    "Nabucco",
+    "La traviata",
+    "Rigoletto",
+    "Aída"
+   ],
+   "a": 0,
+   "e": "El coro de los esclavos hebreos se convirtió en símbolo de la unificación italiana.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso la ópera «Tosca»?",
+   "o": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gioachino Rossini",
+    "Vincenzo Bellini"
+   ],
+   "a": 1,
+   "e": "Se estrenó en Roma en el año 1900.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso la ópera «Peter Grimes»?",
+   "o": [
+    "Benjamin Britten",
+    "Edward Elgar",
+    "Ralph Vaughan Williams",
+    "Gustav Holst"
+   ],
+   "a": 0,
+   "e": "Británico, la estrenó en 1945 y se basa en un poema sobre un pescador.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió la novela «Lolita»?",
+   "o": [
+    "Henry Miller",
+    "William Faulkner",
+    "Truman Capote",
+    "Vladimir Nabokov"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1955 y causó gran polémica.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «El gran Gatsby»?",
+   "o": [
+    "Ernest Hemingway",
+    "John Steinbeck",
+    "F. Scott Fitzgerald",
+    "William Faulkner"
+   ],
+   "a": 2,
+   "e": "Es el gran retrato de la Era del Jazz estadounidense.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Matar a un ruiseñor»?",
+   "o": [
+    "Toni Morrison",
+    "Harper Lee",
+    "Truman Capote",
+    "Flannery O'Connor"
+   ],
+   "a": 1,
+   "e": "Ganó el premio Pulitzer en 1961.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió la novela «Rayuela»?",
+   "o": [
+    "Mario Vargas Llosa",
+    "Jorge Luis Borges",
+    "Julio Cortázar",
+    "Carlos Fuentes"
+   ],
+   "a": 2,
+   "e": "Publicada en 1963, puede leerse en distinto orden de capítulos.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Pedro Páramo»?",
+   "o": [
+    "Juan Rulfo",
+    "Octavio Paz",
+    "Carlos Fuentes",
+    "Mariano Azuela"
+   ],
+   "a": 0,
+   "e": "Esta breve novela mexicana de 1955 es precursora del realismo mágico.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Mujercitas»?",
+   "o": [
+    "Jane Austen",
+    "Louisa May Alcott",
+    "Charlotte Brontë",
+    "Emily Dickinson"
+   ],
+   "a": 1,
+   "e": "Narra la vida de las cuatro hermanas March.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Jane Eyre»?",
+   "o": [
+    "Emily Brontë",
+    "Jane Austen",
+    "Mary Shelley",
+    "Charlotte Brontë"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1847 bajo el seudónimo de Currer Bell.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «La balsa de la Medusa»?",
+   "o": [
+    "Eugène Delacroix",
+    "Jacques-Louis David",
+    "Jean-Auguste-Dominique Ingres",
+    "Théodore Géricault"
+   ],
+   "a": 3,
+   "e": "La obra de 1819 retrata a los supervivientes de un naufragio real.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «El almuerzo sobre la hierba»?",
+   "o": [
+    "Édouard Manet",
+    "Claude Monet",
+    "Edgar Degas",
+    "Paul Cézanne"
+   ],
+   "a": 0,
+   "e": "Su estreno en 1863 causó escándalo en París.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pintor impresionista es famoso por sus bailarinas de ballet?",
+   "o": [
+    "Claude Monet",
+    "Pierre-Auguste Renoir",
+    "Edgar Degas",
+    "Camille Pissarro"
+   ],
+   "a": 2,
+   "e": "Degas retrató con frecuencia a las jóvenes bailarinas de la Ópera de París.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Los jugadores de cartas»?",
+   "o": [
+    "Vincent van Gogh",
+    "Paul Cézanne",
+    "Paul Gauguin",
+    "Georges Seurat"
+   ],
+   "a": 1,
+   "e": "Cézanne es considerado un precursor del cubismo.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Un domingo de verano en la isla de la Grande Jatte»?",
+   "o": [
+    "Paul Signac",
+    "Georges Seurat",
+    "Camille Pissarro",
+    "Henri de Toulouse-Lautrec"
+   ],
+   "a": 1,
+   "e": "Seurat usó el puntillismo, con pequeños puntos de color.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pintor neerlandés usó líneas negras y colores primarios en el neoplasticismo?",
+   "o": [
+    "Piet Mondrian",
+    "Vincent van Gogh",
+    "Johannes Vermeer",
+    "Rembrandt"
+   ],
+   "a": 0,
+   "e": "Su serie «Composición» es una referencia del arte abstracto geométrico.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué escultor barroco realizó «El éxtasis de Santa Teresa»?",
+   "o": [
+    "Miguel Ángel",
+    "Donatello",
+    "Auguste Rodin",
+    "Gian Lorenzo Bernini"
+   ],
+   "a": 3,
+   "e": "Se halla en la iglesia de Santa Maria della Vittoria, en Roma.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto diseñó la columnata de la plaza de San Pedro en el Vaticano?",
+   "o": [
+    "Miguel Ángel",
+    "Francesco Borromini",
+    "Gian Lorenzo Bernini",
+    "Donato Bramante"
+   ],
+   "a": 2,
+   "e": "Bernini concibió los brazos de la plaza como un abrazo a los fieles.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto valenciano creó la Ciudad de las Artes y las Ciencias?",
+   "o": [
+    "Ricardo Bofill",
+    "Rafael Moneo",
+    "Norman Foster",
+    "Santiago Calatrava"
+   ],
+   "a": 3,
+   "e": "Calatrava combina arquitectura e ingeniería con formas orgánicas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto modernista catalán diseñó el Palau de la Música Catalana?",
+   "o": [
+    "Antoni Gaudí",
+    "Lluís Domènech i Montaner",
+    "Josep Puig i Cadafalch",
+    "Ricard Bofill"
+   ],
+   "a": 1,
+   "e": "El palau se inauguró en 1908 y es Patrimonio Mundial de la UNESCO.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto brasileño diseñó los principales edificios de Brasilia?",
+   "o": [
+    "Oscar Niemeyer",
+    "Lúcio Costa",
+    "Le Corbusier",
+    "Paulo Mendes da Rocha"
+   ],
+   "a": 0,
+   "e": "Niemeyer es conocido por sus formas curvas en hormigón.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «Blade Runner»?",
+   "o": [
+    "James Cameron",
+    "David Lynch",
+    "Ridley Scott",
+    "Steven Spielberg"
+   ],
+   "a": 2,
+   "e": "La película de 1982 se basa en una novela de Philip K. Dick.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «La dolce vita»?",
+   "o": [
+    "Luchino Visconti",
+    "Federico Fellini",
+    "Vittorio De Sica",
+    "Roberto Rossellini"
+   ],
+   "a": 1,
+   "e": "Se estrenó en 1960 y ganó la Palma de Oro de Cannes.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «El séptimo sello»?",
+   "o": [
+    "Akira Kurosawa",
+    "Federico Fellini",
+    "Ingmar Bergman",
+    "François Truffaut"
+   ],
+   "a": 2,
+   "e": "Incluye la famosa partida de ajedrez con la Muerte.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué famoso mural de Picasso representa el bombardeo de una ciudad vasca?",
+   "o": [
+    "Guernica",
+    "Las Meninas",
+    "Los fusilamientos",
+    "El grito"
+   ],
+   "a": 0,
+   "e": "Fue pintado en 1937 para el pabellón español de la Exposición de París.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué escritor argentino escribió «Ficciones»?",
+   "o": [
+    "Julio Cortázar",
+    "Ernesto Sabato",
+    "Adolfo Bioy Casares",
+    "Jorge Luis Borges"
+   ],
+   "a": 3,
+   "e": "Borges reunió en este libro cuentos fantásticos como «La biblioteca de Babel».",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió la novela «Cien años de soledad»?",
+   "o": [
+    "Gabriel García Márquez",
+    "Mario Vargas Llosa",
+    "Isabel Allende",
+    "Julio Cortázar"
+   ],
+   "a": 0,
+   "e": "La novela narra la saga de la familia Buendía en Macondo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué movimiento pictórico surgió en Francia en torno a 1874 con pinceladas rápidas y luz cambiante?",
+   "o": [
+    "Barroco",
+    "Impresionismo",
+    "Realismo",
+    "Romanticismo"
+   ],
+   "a": 1,
+   "e": "El nombre procede del cuadro «Impresión, sol naciente» de Monet.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso la Sinfonía n.º 5, con el motivo inicial de cuatro notas?",
+   "o": [
+    "Wolfgang Amadeus Mozart",
+    "Johannes Brahms",
+    "Ludwig van Beethoven",
+    "Franz Schubert"
+   ],
+   "a": 2,
+   "e": "Se estrenó en Viena en 1808.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Los hermanos Karamázov»?",
+   "o": [
+    "León Tolstói",
+    "Antón Chéjov",
+    "Iván Turguénev",
+    "Fiódor Dostoievski"
+   ],
+   "a": 3,
+   "e": "Fue la última novela de Dostoievski, publicada en 1880.",
+   "l": 4
+  }
+ ]
+}

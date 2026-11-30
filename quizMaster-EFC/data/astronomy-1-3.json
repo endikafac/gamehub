@@ -1,0 +1,725 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Cuál es el planeta más caliente del sistema solar?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "Venus",
+    "Júpiter"
+   ],
+   "a": 2,
+   "e": "Venus tiene una atmósfera muy gruesa que atrapa el calor y supera los 460 grados.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la galaxia espiral grande más cercana a la Vía Láctea?",
+   "o": [
+    "Triángulo del Norte",
+    "Orión",
+    "Pegaso",
+    "Andrómeda"
+   ],
+   "a": 3,
+   "e": "Andrómeda está a unos 2,5 millones de años luz y se ve a simple vista como una mancha tenue.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el satélite natural más grande de Júpiter?",
+   "o": [
+    "Titán",
+    "Europa",
+    "Ganímedes",
+    "Tritón"
+   ],
+   "a": 2,
+   "e": "Ganímedes es la luna más grande del sistema solar, incluso mayor que Mercurio.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento mejoró Galileo en 1609 para mirar el cielo?",
+   "o": [
+    "El microscopio",
+    "La brújula",
+    "El telescopio",
+    "El barómetro"
+   ],
+   "a": 2,
+   "e": "Con él descubrió cuatro lunas de Júpiter y las fases de Venus.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la fuerza que mantiene a los planetas girando alrededor del Sol?",
+   "o": [
+    "Imán",
+    "Viento",
+    "Rozamiento",
+    "Gravedad"
+   ],
+   "a": 3,
+   "e": "La gravedad del Sol atrae a los planetas y los mantiene en sus órbitas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas lunas tiene Marte?",
+   "o": [
+    "Dos",
+    "Ninguna",
+    "Cuatro",
+    "Veinte"
+   ],
+   "a": 0,
+   "e": "Marte tiene dos pequeñas lunas llamadas Fobos y Deimos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el lugar de un museo que proyecta el cielo en una cúpula?",
+   "o": [
+    "Acuario",
+    "Herbario",
+    "Velódromo",
+    "Planetario"
+   ],
+   "a": 3,
+   "e": "Un planetario permite ver las estrellas y los planetas aunque sea de día o esté nublado.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ocurre en un eclipse solar?",
+   "o": [
+    "La Tierra tapa a la Luna",
+    "El Sol se apaga",
+    "Marte tapa a Venus",
+    "La Luna tapa al Sol"
+   ],
+   "a": 3,
+   "e": "La Luna se interpone entre el Sol y la Tierra y proyecta su sombra sobre nuestro planeta.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta tiene un día más largo que su año?",
+   "o": [
+    "Júpiter",
+    "Marte",
+    "Neptuno",
+    "Venus"
+   ],
+   "a": 3,
+   "e": "Venus gira tan despacio que un día suyo dura más que su vuelta completa al Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta gira casi «tumbado» sobre su lado?",
+   "o": [
+    "Urano",
+    "Mercurio",
+    "Marte",
+    "Saturno"
+   ],
+   "a": 0,
+   "e": "El eje de Urano está inclinado unos 98 grados, así que rueda como una bola alrededor del Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas horas tiene un día en la Tierra?",
+   "o": [
+    "12 horas",
+    "24 horas",
+    "48 horas",
+    "10 horas"
+   ],
+   "a": 1,
+   "e": "La Tierra tarda unas 24 horas en dar una vuelta completa sobre sí misma.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el rover de la NASA que llegó a Marte en 2021 con un helicóptero?",
+   "o": [
+    "Curiosity",
+    "Opportunity",
+    "Sojourner",
+    "Perseverance"
+   ],
+   "a": 3,
+   "e": "Perseverance llevó el helicóptero Ingenuity, el primer aparato que voló en otro planeta.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué estrella casi no se mueve en el cielo y señala el norte?",
+   "o": [
+    "Sirio",
+    "La Estrella Polar",
+    "Betelgeuse",
+    "Vega"
+   ],
+   "a": 1,
+   "e": "La Estrella Polar está casi sobre el eje de la Tierra y sirve para orientarse.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la capa de gases que rodea la Tierra?",
+   "o": [
+    "Atmósfera",
+    "Corteza",
+    "Manto",
+    "Núcleo"
+   ],
+   "a": 0,
+   "e": "La atmósfera contiene el oxígeno que respiramos y nos protege de muchos meteoritos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuáles son las cuatro fases principales de la Luna?",
+   "o": [
+    "Roja, azul, verde y amarilla",
+    "Nueva, creciente, llena y menguante",
+    "Alta, baja, media y rápida",
+    "Norte, sur, este y oeste"
+   ],
+   "a": 1,
+   "e": "Las fases dependen de cuánta parte iluminada por el Sol vemos desde la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mujer fue la primera en viajar al espacio?",
+   "o": [
+    "Sally Ride",
+    "Amelia Earhart",
+    "Marie Curie",
+    "Valentina Tereshkova"
+   ],
+   "a": 3,
+   "e": "Tereshkova viajó en 1963 a bordo del Vostok 6.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país lanzó la primera nave con una persona al espacio?",
+   "o": [
+    "Estados Unidos",
+    "China",
+    "Unión Soviética",
+    "Francia"
+   ],
+   "a": 2,
+   "e": "En 1961 Yuri Gagarin dio una vuelta a la Tierra en el Vostok 1.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué constelación tiene forma de cazo y se ve en el norte?",
+   "o": [
+    "Cruz del Sur",
+    "Escorpio",
+    "Sagitario",
+    "Osa Mayor"
+   ],
+   "a": 3,
+   "e": "La Osa Mayor tiene siete estrellas brillantes que forman el Carro.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la atmósfera exterior del Sol que se ve en un eclipse total?",
+   "o": [
+    "Corteza",
+    "Cola",
+    "Corona",
+    "Capa de ozono"
+   ],
+   "a": 2,
+   "e": "La corona solar solo es visible en los eclipses totales, cuando la Luna tapa el disco solar.",
+   "l": 1
+  },
+  {
+   "q": "¿Por qué un telescopio espacial ve más nítido que uno en tierra?",
+   "o": [
+    "Porque es más barato",
+    "Porque es más pequeño",
+    "Porque no tiene la atmósfera de por medio",
+    "Porque usa pilas"
+   ],
+   "a": 2,
+   "e": "La atmósfera enturbia las imágenes; en el espacio la vista es limpia.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el planeta enano más grande del cinturón de asteroides?",
+   "o": [
+    "Ceres",
+    "Plutón",
+    "Eris",
+    "Titán"
+   ],
+   "a": 0,
+   "e": "Ceres está entre Marte y Júpiter y mide unos 940 km de diámetro.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto tarda la Tierra en dar una vuelta completa al Sol?",
+   "o": [
+    "Un año",
+    "Un día",
+    "Un mes",
+    "Una semana"
+   ],
+   "a": 0,
+   "e": "La Tierra recorre su órbita en unos 365 días y cuarto.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la fase de la Luna que no se ve desde la Tierra?",
+   "o": [
+    "Luna nueva",
+    "Luna llena",
+    "Cuarto creciente",
+    "Luna roja"
+   ],
+   "a": 0,
+   "e": "En luna nueva el lado iluminado mira al Sol y el que vemos queda a oscuras.",
+   "l": 1
+  },
+  {
+   "q": "¿Dónde está el Monte Olimpo, el mayor volcán del sistema solar?",
+   "o": [
+    "En Venus",
+    "En la Tierra",
+    "En Marte",
+    "En la Luna"
+   ],
+   "a": 2,
+   "e": "El Monte Olimpo mide unos 22 km de altura, casi tres veces el Everest.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué animal viajó en el Sputnik 2 en 1957?",
+   "o": [
+    "Un mono llamado Albert",
+    "Un gato llamado Félicette",
+    "Una perra llamada Laika",
+    "Un ratón llamado Mickey"
+   ],
+   "a": 2,
+   "e": "Laika fue el primer ser vivo en orbitar la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llamó la misión que llevó a Neil Armstrong a la Luna?",
+   "o": [
+    "Apolo 1",
+    "Vostok 1",
+    "Mercury 3",
+    "Apolo 11"
+   ],
+   "a": 3,
+   "e": "El Apolo 11 alunizó el 20 de julio de 1969.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de planeta es Júpiter?",
+   "o": [
+    "Rocoso",
+    "Enano",
+    "Helado y sólido",
+    "Gigante gaseoso"
+   ],
+   "a": 3,
+   "e": "Júpiter está hecho sobre todo de hidrógeno y helio y no tiene superficie sólida.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es en realidad una «estrella fugaz»?",
+   "o": [
+    "Un meteoro que arde en la atmósfera",
+    "Una estrella que se cae",
+    "Un cometa",
+    "Una nave espacial"
+   ],
+   "a": 0,
+   "e": "Es un trocito de roca que brilla al calentarse por el rozamiento con el aire.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta tiene casi el mismo tamaño que la Tierra?",
+   "o": [
+    "Marte",
+    "Venus",
+    "Mercurio",
+    "Júpiter"
+   ],
+   "a": 1,
+   "e": "Venus mide unos 12.100 km de diámetro frente a los 12.742 km de la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuánto tarda la Luna en dar una vuelta a la Tierra, aproximadamente?",
+   "o": [
+    "Un día",
+    "Un mes",
+    "Un año",
+    "Una hora"
+   ],
+   "a": 1,
+   "e": "La Luna tarda unos 27 días en orbitar la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta tiene más de cien lunas confirmadas y es famoso por sus anillos?",
+   "o": [
+    "Mercurio",
+    "Saturno",
+    "Venus",
+    "Marte"
+   ],
+   "a": 1,
+   "e": "Saturno tiene lunas como Titán y Encélado y el sistema de anillos más vistoso.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una constelación?",
+   "o": [
+    "Un tipo de planeta",
+    "Una nave espacial",
+    "Un grupo de estrellas que forma una figura imaginaria",
+    "Un satélite"
+   ],
+   "a": 2,
+   "e": "Los pueblos antiguos unieron estrellas con líneas para trazar animales, héroes y objetos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué estrella forma el centro de nuestro sistema solar?",
+   "o": [
+    "Sirio",
+    "La Polar",
+    "Próxima Centauri",
+    "El Sol"
+   ],
+   "a": 3,
+   "e": "Todos los planetas, asteroides y cometas orbitan alrededor del Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué cuerpo celeste tiene una cola formada por gas y polvo?",
+   "o": [
+    "Un planeta",
+    "Un cometa",
+    "Una luna",
+    "Un satélite"
+   ],
+   "a": 1,
+   "e": "La cola se forma cuando el calor del Sol evapora el hielo del cometa.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la estrella más brillante del cielo nocturno?",
+   "o": [
+    "Sirio",
+    "Polaris",
+    "Rigel",
+    "Antares"
+   ],
+   "a": 0,
+   "e": "Sirio está en la constelación del Can Mayor y se llama también la Estrella del Perro.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ocurre en un eclipse lunar?",
+   "o": [
+    "La Luna tapa al Sol",
+    "La sombra de la Tierra cubre la Luna",
+    "El Sol se apaga",
+    "Un planeta tapa la Luna"
+   ],
+   "a": 1,
+   "e": "La Tierra se interpone entre el Sol y la Luna llena.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué islas está el Observatorio del Teide?",
+   "o": [
+    "Islas Baleares",
+    "Islas Azores",
+    "Islas Feroe",
+    "Islas Canarias"
+   ],
+   "a": 3,
+   "e": "El Observatorio del Teide, en Tenerife, aprovecha cielos muy limpios para observar el Sol y las estrellas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta da la vuelta al Sol más rápido?",
+   "o": [
+    "Neptuno",
+    "Urano",
+    "Saturno",
+    "Mercurio"
+   ],
+   "a": 3,
+   "e": "Mercurio completa su órbita en 88 días terrestres.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta enano era considerado un planeta hasta 2006?",
+   "o": [
+    "Plutón",
+    "Ceres",
+    "Eris",
+    "Haumea"
+   ],
+   "a": 0,
+   "e": "La Unión Astronómica Internacional lo reclasificó como planeta enano en 2006.",
+   "l": 1
+  },
+  {
+   "q": "¿Para qué sirve un satélite artificial de comunicaciones?",
+   "o": [
+    "Para hacer llover",
+    "Para transmitir televisión, teléfono e internet",
+    "Para calentar el Sol",
+    "Para crear estrellas"
+   ],
+   "a": 1,
+   "e": "Los satélites de comunicaciones retransmiten señales entre puntos lejanos de la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué color es la luz del Sol vista desde el espacio?",
+   "o": [
+    "Roja",
+    "Azul",
+    "Blanca",
+    "Verde"
+   ],
+   "a": 2,
+   "e": "La atmósfera hace que desde la Tierra lo veamos amarillento al amanecer y atardecer.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta es famoso por tener las mayores tormentas de viento y es azul oscuro?",
+   "o": [
+    "Marte",
+    "Venus",
+    "Neptuno",
+    "Mercurio"
+   ],
+   "a": 2,
+   "e": "En Neptuno los vientos superan los 2.000 km/h.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué nombre recibe la forma de la Tierra, redonda pero algo achatada?",
+   "o": [
+    "Cubo",
+    "Cono",
+    "Esfera achatada por los polos",
+    "Cilindro"
+   ],
+   "a": 2,
+   "e": "La rotación hace que sea un poco más ancha en el ecuador que de polo a polo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la estrella que da nombre a la Estrella de la Mañana, aunque sea un planeta?",
+   "o": [
+    "Sirio",
+    "Venus",
+    "Marte",
+    "Mercurio"
+   ],
+   "a": 1,
+   "e": "Venus se llama lucero del alba o lucero vespertino aunque no sea una estrella.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué científico italiano apuntó con un telescopio a Júpiter en 1610?",
+   "o": [
+    "Leonardo da Vinci",
+    "Galileo Galilei",
+    "Marco Polo",
+    "Dante Alighieri"
+   ],
+   "a": 1,
+   "e": "Descubrió que Júpiter tiene lunas propias.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué astronauta dio el primer paso en la Luna?",
+   "o": [
+    "Buzz Aldrin",
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Michael Collins"
+   ],
+   "a": 2,
+   "e": "Aldrin lo siguió unos 19 minutos después; Collins esperaba en órbita.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el cuarto planeta contando desde el Sol?",
+   "o": [
+    "Venus",
+    "Júpiter",
+    "Mercurio",
+    "Marte"
+   ],
+   "a": 3,
+   "e": "El orden es Mercurio, Venus, Tierra y Marte.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el sexto planeta contando desde el Sol?",
+   "o": [
+    "Júpiter",
+    "Saturno",
+    "Urano",
+    "Neptuno"
+   ],
+   "a": 1,
+   "e": "Después de Júpiter viene Saturno, el planeta de los anillos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué provoca los cráteres de la Luna?",
+   "o": [
+    "Volcanes de agua",
+    "Choques de meteoritos",
+    "Terremotos marinos",
+    "Pisadas de astronautas"
+   ],
+   "a": 1,
+   "e": "Sin atmósfera ni lluvia, los cráteres se conservan millones de años.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué se llama Vía Láctea en el cielo?",
+   "o": [
+    "Una nube de lluvia",
+    "Un río en la Luna",
+    "Una franja blanquecina de estrellas",
+    "Un camino de cometas"
+   ],
+   "a": 2,
+   "e": "Es el aspecto del disco de nuestra galaxia visto desde dentro.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta es el más alejado del Sol?",
+   "o": [
+    "Urano",
+    "Neptuno",
+    "Saturno",
+    "Júpiter"
+   ],
+   "a": 1,
+   "e": "Neptuno está a unos 4.500 millones de kilómetros del Sol.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento se usa para mirar de noche las estrellas y los planetas?",
+   "o": [
+    "Estetoscopio",
+    "Microscopio",
+    "Periscopio",
+    "Telescopio"
+   ],
+   "a": 3,
+   "e": "Hay telescopios de espejos, de lentes y de radio.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el segundo planeta contando desde el Sol?",
+   "o": [
+    "Marte",
+    "La Tierra",
+    "Mercurio",
+    "Venus"
+   ],
+   "a": 3,
+   "e": "Venus está entre Mercurio y la Tierra.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué famoso telescopio espacial lleva el nombre de un astrónomo estadounidense?",
+   "o": [
+    "Cassini",
+    "Kepler",
+    "Hubble",
+    "Planck"
+   ],
+   "a": 2,
+   "e": "El Hubble fue lanzado en 1990 y envía imágenes de galaxias lejanas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué sonda de la NASA fue la primera en aterrizar con éxito en Marte en 1976?",
+   "o": [
+    "Viking 1",
+    "Perseverance",
+    "Voyager 2",
+    "Cassini"
+   ],
+   "a": 0,
+   "e": "Viking 1 envió las primeras imágenes de la superficie de Marte.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué le ocurre al Sol cada noche, para quien vive en la Tierra?",
+   "o": [
+    "Se apaga",
+    "Se enfría",
+    "Se va a la Luna",
+    "Queda al otro lado, porque la Tierra gira"
+   ],
+   "a": 3,
+   "e": "El Sol sigue brillando siempre, pero la parte de la Tierra donde estamos queda a oscuras.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué planeta tiene el nombre del dios romano de los mares?",
+   "o": [
+    "Marte",
+    "Mercurio",
+    "Neptuno",
+    "Venus"
+   ],
+   "a": 2,
+   "e": "Neptuno era el dios de los mares y su símbolo es el tridente.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento mide la hora observando la sombra del Sol?",
+   "o": [
+    "Reloj de sol",
+    "Cronómetro",
+    "Reloj de arena",
+    "Péndulo"
+   ],
+   "a": 0,
+   "e": "El reloj de sol marca las horas con la sombra de una varilla llamada gnomon.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué científico inventó la teoría de que la gravedad hace caer una manzana?",
+   "o": [
+    "Albert Einstein",
+    "Isaac Newton",
+    "Galileo",
+    "Pitágoras"
+   ],
+   "a": 1,
+   "e": "Según la historia, ver caer una manzana le ayudó a imaginar la gravedad universal.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la luna de la Tierra más famosa por sus cráteres y mares?",
+   "o": [
+    "Fobos",
+    "Ío",
+    "Titán",
+    "La Luna"
+   ],
+   "a": 3,
+   "e": "La Luna tiene miles de cráteres visibles con unos simples prismáticos.",
+   "l": 1
+  }
+ ]
+}

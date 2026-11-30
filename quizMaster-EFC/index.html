@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#6366f1">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="QuizMaster">
+    <link rel="apple-touch-icon" href="../icons/icon-192.png">
+    <meta name="description" content="QuizMaster: preguntas de todo tipo según tu edad. Aprende historia, ciencia, astronomía, matemáticas y más.">
+    <title>QuizMaster · Games Hub</title>
+    <script>if (self !== top) document.documentElement.classList.add('hub-embedded');try{document.documentElement.setAttribute('data-theme',localStorage.getItem('games_hub_theme')||'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
+    <link rel="stylesheet" href="../platform/platform.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="platform-header"></div>
+
+<main id="main-content" class="qm-main">
+
+    <!-- HOME -->
+    <section id="qm-home" class="qm-screen active" aria-labelledby="qm-title">
+        <h1 id="qm-title">🧠 QuizMaster</h1>
+        <p class="qm-sub">Preguntas de todo tipo, a tu medida. Cada respuesta te enseña algo.</p>
+
+        <div class="qm-streak" id="qm-streak" aria-live="polite"></div>
+
+        <h2 class="qm-h2">1. ¿Cuántos años tienes?</h2>
+        <div class="qm-bands" id="qm-bands" role="radiogroup" aria-label="Franja de edad"></div>
+
+        <h2 class="qm-h2">2. Elige temas</h2>
+        <div class="qm-cats" id="qm-cats" role="group" aria-label="Temas"></div>
+
+        <h2 class="qm-h2">3. Número de preguntas</h2>
+        <div class="qm-lens" id="qm-lens" role="radiogroup" aria-label="Número de preguntas">
+            <button type="button" class="qm-chip" role="radio" data-len="10">10</button>
+            <button type="button" class="qm-chip" role="radio" data-len="20">20</button>
+            <button type="button" class="qm-chip" role="radio" data-len="30">30</button>
+        </div>
+
+        <div class="qm-actions">
+            <button type="button" class="qm-btn qm-btn-primary" id="qm-start">Empezar</button>
+            <button type="button" class="qm-btn qm-btn-ghost" id="qm-review" hidden>Repasar falladas</button>
+        </div>
+        <p class="qm-error" id="qm-error" role="alert" hidden></p>
+    </section>
+
+    <!-- PLAY -->
+    <section id="qm-play" class="qm-screen" aria-label="Pregunta">
+        <div class="qm-topbar">
+            <button type="button" class="qm-btn qm-btn-ghost qm-small" id="qm-quit">✕ Salir</button>
+            <div class="qm-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="qm-progress"><span id="qm-progress-bar"></span></div>
+            <div class="qm-counter" id="qm-counter" aria-live="polite">1/10</div>
+        </div>
+        <div class="qm-card">
+            <p class="qm-cat" id="qm-q-cat"></p>
+            <h2 class="qm-question" id="qm-question" tabindex="-1"></h2>
+            <div class="qm-options" id="qm-options" role="group" aria-labelledby="qm-question"></div>
+            <div class="qm-feedback" id="qm-feedback" role="status" aria-live="polite" hidden></div>
+            <button type="button" class="qm-btn qm-btn-primary" id="qm-next" hidden>Siguiente</button>
+        </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="qm-results" class="qm-screen" aria-labelledby="qm-r-title">
+        <h2 id="qm-r-title" class="qm-r-title" tabindex="-1">Resultado</h2>
+        <div class="qm-r-stars" id="qm-r-stars" aria-hidden="true"></div>
+        <p class="qm-r-score" id="qm-r-score"></p>
+        <p class="qm-r-msg" id="qm-r-msg"></p>
+        <div id="qm-r-missed"></div>
+        <div class="qm-actions">
+            <button type="button" class="qm-btn qm-btn-primary" id="qm-again">Jugar otra vez</button>
+            <button type="button" class="qm-btn qm-btn-ghost" id="qm-home-btn">Inicio</button>
+        </div>
+    </section>
+</main>
+
+<script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-firestore-compat.js"></script>
+<script src="../platform/firebase-config.js"></script>
+<script src="../platform/auth.js"></script>
+<script src="../platform/firestore.js"></script>
+<script src="../platform/i18n-platform.js"></script>
+<script src="../platform/achievements.js"></script>
+<script src="../platform/platform-header.js"></script>
+<script src="game.js"></script>
+<script>
+    PlatformHeader.init({ gameName: 'QuizMaster', gameIcon: '🧠', rootPath: '../' });
+    QuizMaster.init();
+</script>
+<script src="../platform/register-sw.js"></script>
+</body>
+</html>

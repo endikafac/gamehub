@@ -1,0 +1,725 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Qué significa la locución latina «in vitro»?",
+   "o": [
+    "En la vida real",
+    "En voz alta",
+    "Por escrito",
+    "En un recipiente de laboratorio, fuera del organismo"
+   ],
+   "a": 3,
+   "e": "Literalmente, «en el vidrio».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa la expresión latina «statu quo»?",
+   "o": [
+    "La condición de un estudiante",
+    "El estado actual de las cosas",
+    "La situación futura",
+    "El estado de ánimo"
+   ],
+   "a": 1,
+   "e": "Se usa para hablar de mantener las cosas como están.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «ipso facto»?",
+   "o": [
+    "A continuación",
+    "Por el mismo hecho, inmediatamente",
+    "Con retraso",
+    "Por escrito"
+   ],
+   "a": 1,
+   "e": "Se usa para indicar consecuencia automática.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «grosso modo»?",
+   "o": [
+    "De manera grosera",
+    "Con exactitud",
+    "En grandes cantidades",
+    "Aproximadamente, sin entrar en detalles"
+   ],
+   "a": 3,
+   "e": "Es una locución latina de uso frecuente.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «sine qua non»?",
+   "o": [
+    "Sin motivo",
+    "Condición indispensable",
+    "Sin dinero",
+    "Sin lugar a dudas"
+   ],
+   "a": 1,
+   "e": "Se dice «condición sine qua non».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «a posteriori»?",
+   "o": [
+    "Antes de la experiencia",
+    "Con mala fe",
+    "En voz baja",
+    "Después de la experiencia o de los hechos"
+   ],
+   "a": 3,
+   "e": "Se opone a «a priori».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa la locución «motu proprio»?",
+   "o": [
+    "Con ayuda ajena",
+    "Con dificultad",
+    "Por propia voluntad",
+    "Por obligación"
+   ],
+   "a": 2,
+   "e": "Se usa para indicar que alguien actúa por iniciativa propia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una oración copulativa?",
+   "o": [
+    "La que tiene complemento directo",
+    "La que no tiene verbo",
+    "La que expresa causa",
+    "La que lleva verbo ser, estar o parecer y un atributo"
+   ],
+   "a": 3,
+   "e": "En «Ana es médica», «médica» es el atributo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de sujeto hay en «Llueve mucho»?",
+   "o": [
+    "Sujeto omitido",
+    "Sujeto pasivo",
+    "Sujeto múltiple",
+    "No tiene sujeto, es impersonal"
+   ],
+   "a": 3,
+   "e": "Los verbos meteorológicos forman oraciones impersonales.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué función tiene «el libro» en «María lee el libro»?",
+   "o": [
+    "Sujeto",
+    "Complemento indirecto",
+    "Complemento directo",
+    "Atributo"
+   ],
+   "a": 2,
+   "e": "Responde a la pregunta «¿qué lee?».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué función tiene «a mi madre» en «Di un regalo a mi madre»?",
+   "o": [
+    "Complemento directo",
+    "Sujeto",
+    "Complemento circunstancial",
+    "Complemento indirecto"
+   ],
+   "a": 3,
+   "e": "Responde a «¿a quién di el regalo?».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de predicado tiene «La casa es grande»?",
+   "o": [
+    "Verbal",
+    "Pasivo",
+    "Impersonal",
+    "Nominal"
+   ],
+   "a": 3,
+   "e": "El predicado nominal lleva verbo copulativo y atributo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una perífrasis verbal?",
+   "o": [
+    "Un verbo sin sujeto",
+    "Una frase larga",
+    "La unión de un verbo auxiliar con otro en forma no personal",
+    "Un verbo irregular"
+   ],
+   "a": 2,
+   "e": "Ejemplo: «tengo que estudiar», «voy a salir».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el laísmo?",
+   "o": [
+    "Usar «la» o «las» como complemento indirecto",
+    "Omitir letras",
+    "Repetir sílabas",
+    "Usar mal las tildes"
+   ],
+   "a": 0,
+   "e": "Es incorrecto decir «la dije la verdad»; lo correcto es «le dije la verdad».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el queísmo?",
+   "o": [
+    "Usar mal «que» y «qué»",
+    "Suprimir indebidamente la preposición antes de «que»",
+    "Repetir «que»",
+    "Añadir tildes"
+   ],
+   "a": 1,
+   "e": "Es incorrecto decir «me alegro que vengas»; lo correcto es «me alegro de que vengas».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el dequeísmo?",
+   "o": [
+    "Omitir «de que»",
+    "Escribir «de que» junto",
+    "No usar «que»",
+    "Usar «de que» donde no corresponde"
+   ],
+   "a": 3,
+   "e": "Es incorrecto «pienso de que»; lo correcto es «pienso que».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué frase es correcta en lengua formal para decir que existían muchas personas?",
+   "o": [
+    "Había muchas personas",
+    "Habían muchas personas",
+    "Habían mucha gente",
+    "Hubieron muchas personas"
+   ],
+   "a": 0,
+   "e": "Haber con sentido de «existir» es impersonal y va siempre en singular.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué frase respeta la concordancia con el verbo haber impersonal?",
+   "o": [
+    "Hubo muchos problemas",
+    "Hubieron muchos problemas",
+    "Habieron muchos problemas",
+    "Huvo muchos problemas"
+   ],
+   "a": 0,
+   "e": "«Hubo» no concuerda con el plural porque es impersonal.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «a fortiori»?",
+   "o": [
+    "Con fuerza",
+    "Con retraso",
+    "Sin fuerza",
+    "Con mayor razón"
+   ],
+   "a": 3,
+   "e": "Se usa para reforzar un argumento.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una cacofonía?",
+   "o": [
+    "Un sonido armonioso",
+    "Un sonido desagradable por la repetición de sonidos",
+    "Una canción",
+    "Una rima perfecta"
+   ],
+   "a": 1,
+   "e": "Un ejemplo es repetir muchas veces la sílaba «ca» seguidas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una elipsis?",
+   "o": [
+    "La repetición de palabras",
+    "La exageración",
+    "La omisión de palabras que se sobreentienden",
+    "La unión de opuestos"
+   ],
+   "a": 2,
+   "e": "Por ejemplo, «Yo, café; tú, té» omite el verbo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una sinestesia?",
+   "o": [
+    "La mezcla de dos idiomas",
+    "Una repetición de sonidos",
+    "La mezcla de sensaciones de distintos sentidos",
+    "Una comparación sin «como»"
+   ],
+   "a": 2,
+   "e": "«Una voz cálida» o «un color chillón» son sinestesias.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un símil?",
+   "o": [
+    "Una metáfora sin nexo",
+    "Una comparación entre dos elementos con nexo",
+    "Una repetición",
+    "Un cambio de orden"
+   ],
+   "a": 1,
+   "e": "Se usa con «como», «cual» o «parece».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la prosopopeya?",
+   "o": [
+    "La personificación de seres inanimados o abstractos",
+    "La exageración de una cualidad",
+    "La imitación de un sonido",
+    "La ocultación de un nombre"
+   ],
+   "a": 0,
+   "e": "Es sinónimo de personificación.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántas sílabas tiene un verso heptasílabo?",
+   "o": [
+    "Siete",
+    "Seis",
+    "Ocho",
+    "Nueve"
+   ],
+   "a": 0,
+   "e": "Se combina con endecasílabos en la silva y en la lira.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estrofa tiene catorce versos endecasílabos?",
+   "o": [
+    "Romance",
+    "Lira",
+    "Cuarteto",
+    "Soneto"
+   ],
+   "a": 3,
+   "e": "Está formado por dos cuartetos y dos tercetos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una décima o espinela?",
+   "o": [
+    "Una estrofa de diez versos de once sílabas",
+    "Una estrofa de cuatro versos",
+    "Una estrofa de diez versos octosílabos",
+    "Un poema de diez estrofas"
+   ],
+   "a": 2,
+   "e": "Debe su nombre a Vicente Espinel.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra escribió Fray Luis de León?",
+   "o": [
+    "La Galatea",
+    "Guzmán de Alfarache",
+    "La Araucana",
+    "La perfecta casada"
+   ],
+   "a": 3,
+   "e": "Fray Luis de León fue un poeta renacentista y teólogo agustino.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «La Araucana»?",
+   "o": [
+    "Garcilaso de la Vega",
+    "Fray Luis de León",
+    "Lope de Vega",
+    "Alonso de Ercilla"
+   ],
+   "a": 3,
+   "e": "Es un poema épico sobre la conquista de Chile.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Guzmán de Alfarache»?",
+   "o": [
+    "Cervantes",
+    "Mateo Alemán",
+    "Quevedo",
+    "Gracián"
+   ],
+   "a": 1,
+   "e": "Es una novela picaresca de 1599.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «El Buscón»?",
+   "o": [
+    "Lope de Vega",
+    "Luis de Góngora",
+    "Baltasar Gracián",
+    "Francisco de Quevedo"
+   ],
+   "a": 3,
+   "e": "Es una novela picaresca publicada en 1626.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Soledades» y «Fábula de Polifemo y Galatea»?",
+   "o": [
+    "Quevedo",
+    "Lope de Vega",
+    "Luis de Góngora",
+    "Garcilaso"
+   ],
+   "a": 2,
+   "e": "Es el máximo representante del culteranismo.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «El criticón»?",
+   "o": [
+    "Quevedo",
+    "Calderón",
+    "Baltasar Gracián",
+    "Cervantes"
+   ],
+   "a": 2,
+   "e": "Es una novela alegórica de 1651-1657 sobre la vida humana.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «El sí de las niñas»?",
+   "o": [
+    "Jovellanos",
+    "Larra",
+    "Leandro Fernández de Moratín",
+    "Espronceda"
+   ],
+   "a": 2,
+   "e": "Es una comedia neoclásica estrenada en 1806.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Marianela»?",
+   "o": [
+    "Clarín",
+    "Emilia Pardo Bazán",
+    "Juan Valera",
+    "Benito Pérez Galdós"
+   ],
+   "a": 3,
+   "e": "Es una novela de 1878 ambientada en una región minera.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Los pazos de Ulloa»?",
+   "o": [
+    "Rosalía de Castro",
+    "Fernán Caballero",
+    "Emilia Pardo Bazán",
+    "Concepción Arenal"
+   ],
+   "a": 2,
+   "e": "Es una novela naturalista de 1886, ambientada en Galicia.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Azul...» y es el creador del Modernismo?",
+   "o": [
+    "Rubén Darío",
+    "Antonio Machado",
+    "Pablo Neruda",
+    "José Martí"
+   ],
+   "a": 0,
+   "e": "Fue publicado en 1888 y renovó la poesía en lengua española.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Versos sencillos»?",
+   "o": [
+    "José Martí",
+    "Rubén Darío",
+    "Gabriela Mistral",
+    "César Vallejo"
+   ],
+   "a": 0,
+   "e": "Fue un poeta y político cubano, héroe de la independencia.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Los heraldos negros»?",
+   "o": [
+    "Pablo Neruda",
+    "Octavio Paz",
+    "Nicanor Parra",
+    "César Vallejo"
+   ],
+   "a": 3,
+   "e": "Fue publicado en 1919 por el poeta peruano.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Ficciones»?",
+   "o": [
+    "Julio Cortázar",
+    "Adolfo Bioy Casares",
+    "Roberto Bolaño",
+    "Jorge Luis Borges"
+   ],
+   "a": 3,
+   "e": "Publicado en 1944, incluye «El jardín de senderos que se bifurcan».",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «La muerte de Artemio Cruz»?",
+   "o": [
+    "Juan Rulfo",
+    "Octavio Paz",
+    "Vargas Llosa",
+    "Carlos Fuentes"
+   ],
+   "a": 3,
+   "e": "Es una novela de 1962 del boom latinoamericano.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Conversación en La Catedral»?",
+   "o": [
+    "Mario Vargas Llosa",
+    "Gabriel García Márquez",
+    "Julio Cortázar",
+    "Ernesto Sabato"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1969.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «La casa de los espíritus»?",
+   "o": [
+    "Isabel Allende",
+    "Laura Esquivel",
+    "Elena Poniatowska",
+    "Rosa Montero"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1982 y la hizo mundialmente famosa.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «circunspecto»?",
+   "o": [
+    "Alegre",
+    "Serio y prudente",
+    "Rápido",
+    "Confuso"
+   ],
+   "a": 1,
+   "e": "Una persona circunspecta guarda las formas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «falaz»?",
+   "o": [
+    "Engañoso",
+    "Veraz",
+    "Ágil",
+    "Duradero"
+   ],
+   "a": 0,
+   "e": "Un argumento falaz parece correcto pero no lo es.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «inexorable»?",
+   "o": [
+    "Que se mueve rápido",
+    "Que no se puede ver",
+    "Que no se deja vencer por ruegos",
+    "Que se puede cambiar"
+   ],
+   "a": 2,
+   "e": "Se usa en «el paso inexorable del tiempo».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «pertinaz»?",
+   "o": [
+    "Rápido",
+    "Obstinado, persistente",
+    "Frágil",
+    "Elegante"
+   ],
+   "a": 1,
+   "e": "Se usa en «una pertinaz sequía».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «atávico»?",
+   "o": [
+    "Que es moderno",
+    "Que viene de los antepasados",
+    "Que es muy raro",
+    "Que es enorme"
+   ],
+   "a": 1,
+   "e": "Se dice de instintos o costumbres heredados.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «ostentoso»?",
+   "o": [
+    "Que muestra lujo con exageración",
+    "Que es discreto",
+    "Que es antiguo",
+    "Que es tímido"
+   ],
+   "a": 0,
+   "e": "Ostentar es hacer gala de algo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «apócrifo»?",
+   "o": [
+    "Falso o de autoría dudosa",
+    "Auténtico",
+    "Antiguo",
+    "Secreto"
+   ],
+   "a": 0,
+   "e": "Se usa para textos atribuidos falsamente a un autor.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «ecuménico»?",
+   "o": [
+    "Local",
+    "Oculto",
+    "Rápido",
+    "Universal"
+   ],
+   "a": 3,
+   "e": "Se aplica, por ejemplo, a un concilio que abarca toda la Iglesia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «lacónico»?",
+   "o": [
+    "Que habla mucho",
+    "Que habla en voz baja",
+    "Que habla con pocas palabras",
+    "Que habla rápido"
+   ],
+   "a": 2,
+   "e": "Viene de Laconia, región cuyos habitantes, los espartanos, eran de pocas palabras.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la deixis?",
+   "o": [
+    "La repetición de sonidos",
+    "La referencia a la situación de comunicación mediante palabras como «aquí» o «yo»",
+    "Una figura poética",
+    "Una forma verbal"
+   ],
+   "a": 1,
+   "e": "Los deícticos señalan persona, lugar o tiempo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una oración pasiva refleja?",
+   "o": [
+    "La que usa «se» con verbo en tercera persona, como «Se venden pisos»",
+    "La que usa el verbo ser",
+    "La que no tiene sujeto",
+    "La que expresa deseo"
+   ],
+   "a": 0,
+   "e": "Equivale a «Los pisos son vendidos».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el voseo?",
+   "o": [
+    "El uso de «vos» en lugar de «tú» en varias zonas hispánicas",
+    "El uso de «vosotros» en España",
+    "La omisión del sujeto",
+    "Una conjugación del futuro"
+   ],
+   "a": 0,
+   "e": "Se usa en Argentina, Uruguay y otros países.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el ceceo?",
+   "o": [
+    "Pronunciar la s como z",
+    "Pronunciar la z como s",
+    "Pronunciar la r como l",
+    "Omitir la d"
+   ],
+   "a": 0,
+   "e": "Es un rasgo presente en algunas zonas del sur de España.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el seseo?",
+   "o": [
+    "Pronunciar la s como z",
+    "Pronunciar la z y la c como s",
+    "Pronunciar la ll como y",
+    "Omitir la h"
+   ],
+   "a": 1,
+   "e": "Es la pronunciación mayoritaria en el español de América y Canarias.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el yeísmo?",
+   "o": [
+    "Pronunciar la «y» como «ll»",
+    "Omitir la «r»",
+    "Pronunciar la «j» como «g»",
+    "Pronunciar la «ll» como «y»"
+   ],
+   "a": 3,
+   "e": "Está muy extendido en el mundo hispanohablante.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «sempiterno»?",
+   "o": [
+    "Que dura un instante",
+    "Que durará para siempre",
+    "Que es muy ruidoso",
+    "Que es muy alto"
+   ],
+   "a": 1,
+   "e": "Viene del latín semper aeternus.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «procaz»?",
+   "o": [
+    "Alegre",
+    "Atrevido o desvergonzado",
+    "Rápido",
+    "Valiente"
+   ],
+   "a": 1,
+   "e": "Se dice de un humor poco decoroso.",
+   "l": 4
+  }
+ ]
+}

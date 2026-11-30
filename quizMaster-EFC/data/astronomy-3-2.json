@@ -1,0 +1,485 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué dice la segunda ley de Kepler?",
+   "o": [
+    "Los planetas giran en círculos",
+    "La fuerza es masa por aceleración",
+    "Un planeta barre áreas iguales en tiempos iguales",
+    "El Sol está inmóvil"
+   ],
+   "a": 2,
+   "e": "Por eso un planeta va más rápido cuando está cerca del Sol.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una enana blanca?",
+   "o": [
+    "El núcleo remanente de una estrella como el Sol",
+    "Una estrella recién nacida",
+    "Un planeta helado",
+    "Un agujero negro pequeño"
+   ],
+   "a": 0,
+   "e": "Tras agotar su combustible, estrellas como el Sol dejan un núcleo caliente y denso.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una estrella de neutrones?",
+   "o": [
+    "Una estrella fría",
+    "Un astro muy denso resto de una supernova",
+    "Un planeta gaseoso",
+    "Un cometa gigante"
+   ],
+   "a": 1,
+   "e": "Una cucharadita de su materia pesaría millones de toneladas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué mide la magnitud aparente de una estrella?",
+   "o": [
+    "Su temperatura",
+    "Su distancia",
+    "Su edad",
+    "Su brillo visto desde la Tierra"
+   ],
+   "a": 3,
+   "e": "A menor valor de magnitud, más brillante se ve la estrella.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué año realizó Gagarin el primer vuelo tripulado al espacio?",
+   "o": [
+    "1957",
+    "1969",
+    "1975",
+    "1961"
+   ],
+   "a": 3,
+   "e": "Gagarin dio una vuelta a la Tierra en la nave Vostok 1 el 12 de abril de 1961.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué año se lanzó el Sputnik 1, el primer satélite artificial?",
+   "o": [
+    "1947",
+    "1961",
+    "1957",
+    "1969"
+   ],
+   "a": 2,
+   "e": "El Sputnik inició la carrera espacial entre la URSS y Estados Unidos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la nube de Oort?",
+   "o": [
+    "Una región lejana con muchos cometas",
+    "Una nube de gas de Júpiter",
+    "Un cinturón de asteroides",
+    "Una galaxia enana"
+   ],
+   "a": 0,
+   "e": "Se cree que rodea el sistema solar a miles de unidades astronómicas del Sol.",
+   "l": 3
+  },
+  {
+   "q": "¿Hacia dónde apunta la cola de un cometa?",
+   "o": [
+    "Hacia el Sol",
+    "En dirección contraria al Sol",
+    "Hacia atrás en su trayectoria siempre",
+    "Hacia la Tierra"
+   ],
+   "a": 1,
+   "e": "El viento solar empuja el gas y el polvo, alejándolos del Sol.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un cuásar?",
+   "o": [
+    "El núcleo muy luminoso de una galaxia lejana",
+    "Una estrella fugaz",
+    "Un planeta enano",
+    "Un satélite artificial"
+   ],
+   "a": 0,
+   "e": "Un cuásar es un agujero negro supermasivo que devora materia y emite enormes cantidades de energía.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué distingue a un planeta de un planeta enano?",
+   "o": [
+    "El tamaño del núcleo",
+    "Que tiene lunas",
+    "Que tiene atmósfera",
+    "El planeta ha despejado los alrededores de su órbita"
+   ],
+   "a": 3,
+   "e": "La definición de la UAI de 2006 exige dominar la órbita.",
+   "l": 3
+  },
+  {
+   "q": "¿A cuántos años luz está Próxima Centauri, la estrella más cercana al Sol?",
+   "o": [
+    "Unos 42",
+    "Unos 0,4",
+    "Unos 4,2",
+    "Unos 420"
+   ],
+   "a": 2,
+   "e": "Su luz tarda más de cuatro años en llegar hasta nosotros.",
+   "l": 3
+  },
+  {
+   "q": "¿Aproximadamente cuántas estrellas tiene la Vía Láctea?",
+   "o": [
+    "Unos 5.000 millones",
+    "Entre 100.000 y 400.000 millones",
+    "Unos 10.000",
+    "Unos 50 millones"
+   ],
+   "a": 1,
+   "e": "Es una estimación, porque no se pueden contar todas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué hay en el centro de la Vía Láctea?",
+   "o": [
+    "Una estrella gigante única",
+    "Un agujero negro supermasivo",
+    "Un enorme planeta",
+    "Nada, está vacío"
+   ],
+   "a": 1,
+   "e": "Se llama Sagitario A* y tiene unos cuatro millones de masas solares.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuánto tarda el Sol en dar una vuelta alrededor del centro galáctico?",
+   "o": [
+    "Unos 230 años",
+    "Unos 2 millones de años",
+    "Unos 230 millones de años",
+    "Unos 20.000 años"
+   ],
+   "a": 2,
+   "e": "Se conoce como año galáctico.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el perigeo?",
+   "o": [
+    "El punto de la órbita lunar más cercano a la Tierra",
+    "El punto más lejano de la Tierra",
+    "Un eclipse de Sol",
+    "Una fase de la Luna"
+   ],
+   "a": 0,
+   "e": "Lo contrario del perigeo es el apogeo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una superluna?",
+   "o": [
+    "Una Luna doble",
+    "Una Luna que no se ve",
+    "Una Luna con anillo",
+    "Una Luna llena cercana al perigeo"
+   ],
+   "a": 3,
+   "e": "En una superluna la Luna se ve algo más grande y brillante.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una luna azul?",
+   "o": [
+    "La segunda luna llena dentro de un mismo mes",
+    "Una Luna de color azul real",
+    "Una Luna sin fases",
+    "Un eclipse total"
+   ],
+   "a": 0,
+   "e": "El nombre no tiene que ver con el color del satélite.",
+   "l": 3
+  },
+  {
+   "q": "¿Por qué se ve rojiza la Luna en un eclipse total?",
+   "o": [
+    "Se calienta mucho",
+    "La atmósfera terrestre desvía hacia ella luz roja",
+    "Tiene un volcán",
+    "El Sol cambia de color"
+   ],
+   "a": 1,
+   "e": "Es el mismo efecto que enrojece los atardeceres.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la temperatura aproximada de la superficie del Sol?",
+   "o": [
+    "Unos 500 grados",
+    "Unos 15 millones de grados",
+    "Unos 5.500 grados Celsius",
+    "Unos 100.000 grados"
+   ],
+   "a": 2,
+   "e": "El núcleo, en cambio, supera los 15 millones de grados.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la temperatura aproximada del núcleo del Sol?",
+   "o": [
+    "Unos 5.500 grados",
+    "Unos 1.000 grados",
+    "Unos 100 millones de grados",
+    "Unos 15 millones de grados"
+   ],
+   "a": 3,
+   "e": "En el núcleo la presión y temperatura permiten la fusión del hidrógeno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué instrumento capta las ondas de radio procedentes del espacio?",
+   "o": [
+    "Radiotelescopio",
+    "Sismógrafo",
+    "Sextante",
+    "Barómetro"
+   ],
+   "a": 0,
+   "e": "Los radiotelescopios permitieron descubrir los púlsares y la radiación de fondo.",
+   "l": 3
+  },
+  {
+   "q": "¿Alrededor de qué planeta orbita Tritón?",
+   "o": [
+    "Urano",
+    "Neptuno",
+    "Saturno",
+    "Júpiter"
+   ],
+   "a": 1,
+   "e": "Tritón tiene una órbita retrógrada, lo que sugiere que fue capturado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué luna de Saturno expulsa chorros de agua helada por su polo sur?",
+   "o": [
+    "Titán",
+    "Ío",
+    "Europa",
+    "Encélado"
+   ],
+   "a": 3,
+   "e": "Los géiseres de Encélado alimentan uno de los anillos de Saturno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un meteoro?",
+   "o": [
+    "Una roca que cae al suelo",
+    "Un cometa",
+    "El trazo luminoso de una roca al entrar en la atmósfera",
+    "Una luna pequeña"
+   ],
+   "a": 2,
+   "e": "Si la roca llega al suelo, se llama meteorito.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama la misteriosa causa de la aceleración de la expansión del universo?",
+   "o": [
+    "Antimateria",
+    "Energía oscura",
+    "Gravedad cuántica",
+    "Radiación solar"
+   ],
+   "a": 1,
+   "e": "Se descubrió en 1998 observando supernovas lejanas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué sonda sobrevoló Plutón en 2015?",
+   "o": [
+    "New Horizons",
+    "Voyager 2",
+    "Cassini",
+    "Galileo"
+   ],
+   "a": 0,
+   "e": "New Horizons mostró un mundo con montañas de hielo y llanuras de nitrógeno helado.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llamó la primera estación espacial de Estados Unidos, lanzada en 1973?",
+   "o": [
+    "Mir",
+    "Salyut",
+    "Skylab",
+    "Tiangong"
+   ],
+   "a": 2,
+   "e": "Skylab reentró en la atmósfera en 1979.",
+   "l": 3
+  },
+  {
+   "q": "¿Cada cuántos años dura aproximadamente el ciclo de actividad solar?",
+   "o": [
+    "1 año",
+    "50 años",
+    "100 años",
+    "11 años"
+   ],
+   "a": 3,
+   "e": "El ciclo alterna máximos y mínimos de manchas y tormentas solares.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una llamarada solar?",
+   "o": [
+    "Una mancha oscura",
+    "Una explosión súbita de energía en la superficie del Sol",
+    "Un eclipse",
+    "Un cometa que se acerca"
+   ],
+   "a": 1,
+   "e": "Las llamaradas intensas pueden afectar a satélites y redes eléctricas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué son los cinturones de Van Allen?",
+   "o": [
+    "Regiones de partículas atrapadas por el campo magnético terrestre",
+    "Cinturones de asteroides",
+    "Anillos de la Tierra",
+    "Capas de nubes"
+   ],
+   "a": 0,
+   "e": "Fueron descubiertos en 1958 por el satélite Explorer 1.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la velocidad de escape de la Tierra?",
+   "o": [
+    "Unos 1,2 km/s",
+    "Unos 120 km/s",
+    "Unos 300.000 km/s",
+    "Unos 11,2 km/s"
+   ],
+   "a": 3,
+   "e": "Es la velocidad necesaria para alejarse de la Tierra sin propulsión adicional.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una órbita geoestacionaria?",
+   "o": [
+    "La de un satélite que cruza los polos",
+    "La de la Luna",
+    "La de un satélite que permanece sobre el mismo punto del ecuador",
+    "La de un cometa"
+   ],
+   "a": 2,
+   "e": "Se sitúa a unos 36.000 km de altura y se usa en comunicaciones y meteorología.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién demostró en 1924 que Andrómeda es otra galaxia?",
+   "o": [
+    "Albert Einstein",
+    "Carl Sagan",
+    "Johannes Kepler",
+    "Edwin Hubble"
+   ],
+   "a": 3,
+   "e": "Hubble midió su distancia con estrellas cefeidas, muy fuera de la Vía Láctea.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un sistema estelar binario?",
+   "o": [
+    "Una estrella con dos planetas",
+    "Dos galaxias unidas",
+    "Dos estrellas que orbitan una alrededor de la otra",
+    "Un cometa doble"
+   ],
+   "a": 2,
+   "e": "Muchas estrellas del cielo son en realidad sistemas dobles o múltiples.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el punto del cielo justo encima de nuestra cabeza?",
+   "o": [
+    "Cenit",
+    "Nadir",
+    "Ocaso",
+    "Horizonte"
+   ],
+   "a": 0,
+   "e": "El punto opuesto, bajo nuestros pies, se llama nadir.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el punto del cielo situado justo bajo nuestros pies?",
+   "o": [
+    "Cenit",
+    "Nadir",
+    "Meridiano",
+    "Ecuador"
+   ],
+   "a": 1,
+   "e": "Cenit y nadir son los puntos opuestos de la esfera celeste.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un solsticio?",
+   "o": [
+    "El momento en que el Sol alcanza su máxima o mínima altura al mediodía",
+    "El inicio de un eclipse",
+    "Una fase de la Luna",
+    "El paso de un cometa"
+   ],
+   "a": 0,
+   "e": "Hay dos al año: el de verano y el de invierno.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué descubrió Kepler sobre la forma de las órbitas de los planetas?",
+   "o": [
+    "Que son círculos perfectos",
+    "Que son elipses con el Sol en un foco",
+    "Que son cuadradas",
+    "Que no tienen forma fija"
+   ],
+   "a": 1,
+   "e": "Es la primera ley de Kepler, publicada en 1609.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científico propuso que la Tierra y los planetas giran alrededor del Sol en el siglo XVI?",
+   "o": [
+    "Isaac Newton",
+    "Edwin Hubble",
+    "Nicolás Copérnico",
+    "Albert Einstein"
+   ],
+   "a": 2,
+   "e": "La propuesta de Copérnico, publicada en 1543, inició la revolución científica.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la magnitud absoluta de una estrella?",
+   "o": [
+    "Su tamaño en kilómetros",
+    "Su edad en años",
+    "Su color visto desde la Tierra",
+    "Su brillo si estuviera a una distancia estándar de diez pársecs"
+   ],
+   "a": 3,
+   "e": "Permite comparar el brillo real de las estrellas, sin influencia de la distancia.",
+   "l": 3
+  }
+ ]
+}

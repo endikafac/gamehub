@@ -1,0 +1,305 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Qué vitamina produce el cuerpo con ayuda de la luz del sol?",
+   "o": [
+    "La vitamina C",
+    "La vitamina B12",
+    "La vitamina D",
+    "La vitamina K"
+   ],
+   "a": 2,
+   "e": "La piel fabrica vitamina D con los rayos solares, y esta ayuda a fijar el calcio en los huesos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico formuló la ley de la gravitación universal?",
+   "o": [
+    "Albert Einstein",
+    "Isaac Newton",
+    "Galileo Galilei",
+    "Charles Darwin"
+   ],
+   "a": 1,
+   "e": "Newton explicó que todos los cuerpos se atraen con una fuerza que depende de sus masas y de la distancia.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el hueso más largo del cuerpo humano?",
+   "o": [
+    "El fémur",
+    "El húmero",
+    "La tibia",
+    "El peroné"
+   ],
+   "a": 0,
+   "e": "El fémur está en el muslo y soporta gran parte del peso del cuerpo al caminar.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué inventó Johannes Gutenberg hacia 1450 en Europa?",
+   "o": [
+    "El telescopio",
+    "La pólvora",
+    "El reloj de péndulo",
+    "La imprenta de tipos móviles"
+   ],
+   "a": 3,
+   "e": "La imprenta permitió fabricar libros de forma más rápida y barata y extendió la cultura escrita.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el escritor de «Platero y yo»?",
+   "o": [
+    "Antonio Machado",
+    "Juan Ramón Jiménez",
+    "Miguel Hernández",
+    "Rafael Alberti"
+   ],
+   "a": 1,
+   "e": "Juan Ramón Jiménez ganó el Premio Nobel de Literatura en 1956; su obra cuenta la vida con un burrito.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué completa el refrán: «No hay mal que...»?",
+   "o": [
+    "por bien no venga",
+    "dure cien años",
+    "se escape del tiempo",
+    "no tenga solución"
+   ],
+   "a": 0,
+   "e": "El refrán significa que de las desgracias a veces salen cosas buenas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa la sigla ONU?",
+   "o": [
+    "Orden Nacional Universal",
+    "Oficina Nórdica Unida",
+    "Organización de las Naciones Unidas",
+    "Organización Nacional Unitaria"
+   ],
+   "a": 2,
+   "e": "La ONU se fundó en 1945 para promover la paz y la cooperación entre países.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué órgano filtra la sangre y produce la orina?",
+   "o": [
+    "El hígado",
+    "El páncreas",
+    "El bazo",
+    "El riñón"
+   ],
+   "a": 3,
+   "e": "Los dos riñones limpian la sangre de desechos y regulan la cantidad de agua del cuerpo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos jugadores de un equipo están en el campo en un partido de fútbol, portero incluido?",
+   "o": [
+    "Nueve",
+    "Siete",
+    "Trece",
+    "Once"
+   ],
+   "a": 3,
+   "e": "Cada equipo juega con once futbolistas sobre el campo, uno de ellos el portero.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pintor español pintó «Las meninas»?",
+   "o": [
+    "Francisco de Goya",
+    "Diego Velázquez",
+    "Pablo Picasso",
+    "Salvador Dalí"
+   ],
+   "a": 1,
+   "e": "Velázquez la pintó en 1656; muestra a la infanta Margarita con sus damas y al propio pintor trabajando.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué elemento químico tiene el símbolo O?",
+   "o": [
+    "Oxígeno",
+    "Oro",
+    "Osmio",
+    "Hierro"
+   ],
+   "a": 0,
+   "e": "El símbolo O viene de oxígeno; el oro se representa con Au, del latín «aurum».",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país es típica la paella?",
+   "o": [
+    "Portugal",
+    "Argentina",
+    "España",
+    "Francia"
+   ],
+   "a": 2,
+   "e": "La paella nació en la zona de Valencia y su ingrediente básico es el arroz.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué animal es el más rápido en tierra?",
+   "o": [
+    "El león",
+    "El caballo",
+    "El elefante",
+    "El guepardo"
+   ],
+   "a": 3,
+   "e": "El guepardo puede acelerar muy rápido en distancias cortas, más que cualquier otro animal terrestre.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué quiere decir «ser la oveja negra» de la familia?",
+   "o": [
+    "Ser el que se distingue negativamente del resto",
+    "Ser el más trabajador",
+    "Ser el más pequeño",
+    "Ser el que cuida el campo"
+   ],
+   "a": 0,
+   "e": "La expresión alude a la oveja de otro color en un rebaño blanco, que destaca entre las demás.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué personaje creó Arthur Conan Doyle?",
+   "o": [
+    "Hércules Poirot",
+    "Don Quijote",
+    "Sherlock Holmes",
+    "Tom Sawyer"
+   ],
+   "a": 2,
+   "e": "Sherlock Holmes es un detective famoso por su capacidad de deducción y su compañero el doctor Watson.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué parte de la planta absorbe el agua del suelo?",
+   "o": [
+    "La flor",
+    "La raíz",
+    "La hoja",
+    "El fruto"
+   ],
+   "a": 1,
+   "e": "Las raíces también sujetan la planta y toman del suelo las sales minerales.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el sistema de escritura para personas ciegas?",
+   "o": [
+    "Morse",
+    "Jeroglífico",
+    "Braille",
+    "Cuneiforme"
+   ],
+   "a": 2,
+   "e": "Louis Braille lo inventó en el siglo XIX con puntos en relieve que se leen con los dedos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué hace la clorofila en las plantas?",
+   "o": [
+    "Capta la luz para fabricar alimento",
+    "Da olor a las flores",
+    "Absorbe el agua",
+    "Protege del frío"
+   ],
+   "a": 0,
+   "e": "La clorofila da el color verde a las hojas y permite la fotosíntesis, con la que la planta fabrica su alimento.",
+   "l": 2
+  },
+  {
+   "q": "¿Con qué se toca habitualmente un violín?",
+   "o": [
+    "Con una baqueta",
+    "Con un soplido",
+    "Con un martillo",
+    "Con un arco"
+   ],
+   "a": 3,
+   "e": "El arco lleva crines tensadas que, al frotar las cuerdas, las hacen vibrar y producir sonido.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué director de cine creó el personaje de Charlot?",
+   "o": [
+    "Walt Disney",
+    "Charles Chaplin",
+    "Alfred Hitchcock",
+    "Orson Welles"
+   ],
+   "a": 1,
+   "e": "Chaplin interpretó a Charlot, un vagabundo con bombín y bastón, en muchas películas mudas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mide un barómetro?",
+   "o": [
+    "La humedad del suelo",
+    "La velocidad del viento",
+    "La presión atmosférica",
+    "La temperatura del agua"
+   ],
+   "a": 2,
+   "e": "El barómetro ayuda a predecir el tiempo, porque la presión baja suele indicar lluvia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué fruta seca se usa para hacer el turrón de Jijona?",
+   "o": [
+    "La almendra",
+    "La nuez",
+    "El cacahuete",
+    "La avellana"
+   ],
+   "a": 0,
+   "e": "El turrón blando de Jijona, en Alicante, se elabora con almendra molida, miel y azúcar.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el ADN?",
+   "o": [
+    "Un tipo de vitamina",
+    "La molécula que contiene la información genética",
+    "Una célula de la sangre",
+    "Un hueso pequeño"
+   ],
+   "a": 1,
+   "e": "El ADN guarda las instrucciones para construir y hacer funcionar a los seres vivos y se hereda de padres a hijos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué dice la frase hecha «estar en las nubes»?",
+   "o": [
+    "Estar de viaje",
+    "Estar enfermo",
+    "Estar enfadado",
+    "Estar distraído"
+   ],
+   "a": 3,
+   "e": "Se dice de quien no presta atención a lo que ocurre a su alrededor.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué inventó Alexander Graham Bell, al que se atribuye la patente en 1876?",
+   "o": [
+    "La radio",
+    "La televisión",
+    "El teléfono",
+    "El fonógrafo"
+   ],
+   "a": 2,
+   "e": "Bell patentó un aparato que convertía la voz en señales eléctricas y la devolvía como sonido en otro lugar.",
+   "l": 2
+  }
+ ]
+}

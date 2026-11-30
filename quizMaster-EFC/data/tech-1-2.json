@@ -1,0 +1,485 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Para qué sirve un puerto USB de un ordenador?",
+   "o": [
+    "Para cargar agua",
+    "Para enfriar el ordenador",
+    "Para conectar dispositivos como un ratón o un pendrive",
+    "Para escuchar la radio"
+   ],
+   "a": 2,
+   "e": "USB significa Universal Serial Bus y sirve para conectar y cargar muchos aparatos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace un buscador de internet?",
+   "o": [
+    "Apaga el ordenador",
+    "Ayuda a encontrar páginas web sobre un tema",
+    "Imprime documentos",
+    "Mide la velocidad de la luz"
+   ],
+   "a": 1,
+   "e": "Escribes unas palabras y el buscador muestra páginas relacionadas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un enlace o link en una página web?",
+   "o": [
+    "Un texto o imagen que lleva a otra página al pulsarlo",
+    "Una carta de papel",
+    "Una pila",
+    "Un tipo de teclado"
+   ],
+   "a": 0,
+   "e": "Los enlaces conectan unas páginas con otras, como una telaraña.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un archivo adjunto en un correo electrónico?",
+   "o": [
+    "La firma del correo",
+    "El nombre de la persona",
+    "La contraseña",
+    "Un documento o foto que se envía junto con el mensaje"
+   ],
+   "a": 3,
+   "e": "Puede ser una imagen, un PDF u otro archivo pegado al correo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un dron?",
+   "o": [
+    "Un coche de carreras",
+    "Un reloj inteligente",
+    "Una aeronave sin piloto a bordo que se maneja a distancia",
+    "Una consola"
+   ],
+   "a": 2,
+   "e": "Los drones se usan para hacer fotos, vigilar cultivos o entregar paquetes.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace una impresora 3D?",
+   "o": [
+    "Fabrica objetos añadiendo capas de material",
+    "Solo imprime fotos planas",
+    "Escanea fotos",
+    "Graba vídeos"
+   ],
+   "a": 0,
+   "e": "Una impresora 3D construye piezas capa a capa a partir de un diseño digital.",
+   "l": 1
+  },
+  {
+   "q": "¿Para qué sirve un código QR?",
+   "o": [
+    "Para dibujar",
+    "Para cocinar",
+    "Para medir la temperatura",
+    "Para guardar una dirección o información que se lee con la cámara"
+   ],
+   "a": 3,
+   "e": "Al escanearlo con el móvil, nos lleva a una página o muestra datos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace la realidad virtual?",
+   "o": [
+    "Cambia el color del cielo",
+    "Mete a la persona en un mundo digital con unas gafas especiales",
+    "Mide el peso",
+    "Convierte el sonido en comida"
+   ],
+   "a": 1,
+   "e": "Con las gafas de realidad virtual, parece que estés dentro de otro lugar.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es Bluetooth?",
+   "o": [
+    "Un tipo de cable",
+    "Un virus",
+    "Una marca de ordenadores",
+    "Una tecnología inalámbrica para conectar aparatos cercanos"
+   ],
+   "a": 3,
+   "e": "Se usa para conectar auriculares, altavoces o relojes al móvil sin cables.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un virus informático?",
+   "o": [
+    "Una enfermedad de las personas",
+    "Un cable roto",
+    "Un programa dañino que puede estropear datos del ordenador",
+    "Un tipo de ratón"
+   ],
+   "a": 2,
+   "e": "Los antivirus detectan y eliminan estos programas dañinos.",
+   "l": 1
+  },
+  {
+   "q": "¿Por qué no debemos compartir nuestras contraseñas con desconocidos?",
+   "o": [
+    "Porque podrían entrar en nuestras cuentas",
+    "Porque se gastan",
+    "Porque no funcionan",
+    "Porque pesan mucho"
+   ],
+   "a": 0,
+   "e": "Quien tiene tu contraseña puede acceder a tus mensajes y datos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué debemos hacer antes de publicar una foto de un amigo en internet?",
+   "o": [
+    "Cambiar el nombre",
+    "Pedir permiso a la persona y a sus padres",
+    "Imprimirla",
+    "Cortarla"
+   ],
+   "a": 1,
+   "e": "Cada persona tiene derecho a decidir si quiere que su imagen se difunda.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hacer si alguien desconocido nos escribe y nos pide datos personales?",
+   "o": [
+    "Darle nuestra dirección",
+    "Contarle dónde vivimos",
+    "Enviarle fotos",
+    "No responder y avisar a un adulto"
+   ],
+   "a": 3,
+   "e": "Los datos personales no se deben dar a desconocidos por internet.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién inventó la máquina de vapor mejorada en el siglo XVIII y da nombre a una unidad de potencia?",
+   "o": [
+    "Isaac Newton",
+    "Thomas Edison",
+    "James Watt",
+    "Samuel Morse"
+   ],
+   "a": 2,
+   "e": "La unidad de potencia vatio recuerda a James Watt.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué inventó Karl Benz en 1886?",
+   "o": [
+    "El primer automóvil con motor de gasolina",
+    "La radio",
+    "El avión",
+    "El teléfono"
+   ],
+   "a": 0,
+   "e": "Su Motorwagen se considera el primer coche práctico de gasolina.",
+   "l": 1
+  },
+  {
+   "q": "¿Quiénes inventaron el cinematógrafo y proyectaron las primeras películas en 1895?",
+   "o": [
+    "Los hermanos Wright",
+    "Los hermanos Lumière",
+    "Los hermanos Marx",
+    "Los hermanos Grimm"
+   ],
+   "a": 1,
+   "e": "En París, los Lumière mostraron películas a un público de pago por primera vez.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué invento permite enviar mensajes con puntos y rayas por cable en el siglo XIX?",
+   "o": [
+    "El telégrafo",
+    "La televisión",
+    "El cine",
+    "El ordenador"
+   ],
+   "a": 0,
+   "e": "Samuel Morse creó el código que lleva su nombre para el telégrafo.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país se inventó el papel?",
+   "o": [
+    "En Egipto",
+    "En Francia",
+    "En Perú",
+    "En China"
+   ],
+   "a": 3,
+   "e": "El papel se atribuye a Cai Lun, en China, hace unos dos mil años.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué invento chino ayuda a los marineros a saber dónde está el norte?",
+   "o": [
+    "El sextante",
+    "El cronómetro",
+    "La brújula",
+    "El astrolabio"
+   ],
+   "a": 2,
+   "e": "La brújula magnética se usó para navegar hace casi mil años.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una tableta?",
+   "o": [
+    "Un reloj de pulsera",
+    "Un ordenador plano con pantalla táctil",
+    "Una impresora",
+    "Un tipo de cable"
+   ],
+   "a": 1,
+   "e": "Se maneja con los dedos directamente sobre la pantalla.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una pantalla táctil?",
+   "o": [
+    "Una pantalla de cine",
+    "Una pantalla que responde al toque de los dedos",
+    "Una pantalla que huele",
+    "Una pantalla de papel"
+   ],
+   "a": 1,
+   "e": "Muchos móviles y tabletas usan este tipo de pantalla.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace un procesador de texto como Word?",
+   "o": [
+    "Edita vídeos",
+    "Navega por internet",
+    "Permite escribir y dar formato a documentos",
+    "Reproduce música"
+   ],
+   "a": 2,
+   "e": "Sirve para escribir cartas, trabajos e informes en el ordenador.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace una hoja de cálculo?",
+   "o": [
+    "Dibuja personajes en 3D",
+    "Reproduce música",
+    "Envía correos",
+    "Organiza datos en tablas y hace cálculos"
+   ],
+   "a": 3,
+   "e": "Se usa para llevar cuentas o listas con filas y columnas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un videojuego?",
+   "o": [
+    "Un juego que se juega en una pantalla con un ordenador o consola",
+    "Una película de cine",
+    "Un cuento en papel",
+    "Un libro de recetas"
+   ],
+   "a": 0,
+   "e": "Los videojuegos combinan imagen, sonido y reglas interactivas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una red social?",
+   "o": [
+    "Una calculadora",
+    "Un cable",
+    "Una plataforma para compartir mensajes y fotos con otras personas",
+    "Un enchufe"
+   ],
+   "a": 2,
+   "e": "En las redes sociales debemos cuidar qué compartimos y con quién.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué quiere decir «descargar» un archivo?",
+   "o": [
+    "Borrarlo",
+    "Traerlo de internet a nuestro dispositivo",
+    "Imprimirlo",
+    "Pegarlo en una pared"
+   ],
+   "a": 1,
+   "e": "Al descargarlo, el archivo se copia desde internet a tu aparato.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué quiere decir «subir» un archivo a internet?",
+   "o": [
+    "Mover el volumen",
+    "Borrar el disco",
+    "Ponerlo en la nevera",
+    "Enviar una copia desde nuestro dispositivo a un servidor"
+   ],
+   "a": 3,
+   "e": "Al subirlo, otras personas o dispositivos pueden acceder a él.",
+   "l": 1
+  },
+  {
+   "q": "¿Para qué sirve el botón de «papelera» en el ordenador?",
+   "o": [
+    "Para guardar archivos que queremos borrar",
+    "Para apagar el ordenador",
+    "Para imprimir",
+    "Para escuchar música"
+   ],
+   "a": 0,
+   "e": "Los archivos de la papelera se pueden recuperar hasta que la vaciamos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una carpeta en el ordenador?",
+   "o": [
+    "Un virus",
+    "Un lugar para organizar archivos",
+    "Un cable",
+    "Un programa de dibujo"
+   ],
+   "a": 1,
+   "e": "Las carpetas agrupan documentos por temas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué quiere decir «reiniciar» el ordenador?",
+   "o": [
+    "Romperlo",
+    "Cargar la batería",
+    "Apagarlo y volverlo a encender",
+    "Cambiar la pantalla"
+   ],
+   "a": 2,
+   "e": "A veces reiniciar soluciona pequeños problemas de funcionamiento.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué usamos para escuchar música en el móvil sin cables?",
+   "o": [
+    "Cargadores",
+    "Pendrives",
+    "Impresoras",
+    "Auriculares inalámbricos"
+   ],
+   "a": 3,
+   "e": "Los auriculares inalámbricos usan Bluetooth para recibir el sonido.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué hace un satélite artificial en el espacio?",
+   "o": [
+    "Gira alrededor de la Tierra y puede enviar señales",
+    "Se come las estrellas",
+    "Nada en el mar",
+    "Hace de luna nueva"
+   ],
+   "a": 0,
+   "e": "Los satélites ayudan a la televisión, el teléfono y el GPS.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué utiliza una calculadora para funcionar?",
+   "o": [
+    "Gasolina",
+    "Electricidad de una pila o placa solar",
+    "Agua",
+    "Viento"
+   ],
+   "a": 1,
+   "e": "Muchas calculadoras de bolsillo usan una pequeña placa solar.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un robot aspirador?",
+   "o": [
+    "Un aparato autónomo que limpia el suelo",
+    "Un robot que cocina",
+    "Un robot que escribe",
+    "Un robot de juguete"
+   ],
+   "a": 0,
+   "e": "Se mueve solo y evita obstáculos gracias a sensores.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué mide un reloj inteligente además de la hora?",
+   "o": [
+    "La lluvia",
+    "El viento",
+    "Los pasos y el pulso",
+    "La presión del mar"
+   ],
+   "a": 2,
+   "e": "Muchos relojes inteligentes cuentan pasos y miden la frecuencia cardiaca.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué tipo de energía usan los coches eléctricos para moverse?",
+   "o": [
+    "El viento de las velas",
+    "El gas natural licuado",
+    "El agua de los ríos",
+    "La energía almacenada en una batería"
+   ],
+   "a": 3,
+   "e": "Las baterías de iones de litio almacenan la electricidad que mueve el motor.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué aparato mide la velocidad a la que va un coche?",
+   "o": [
+    "El termómetro",
+    "El barómetro",
+    "El velocímetro",
+    "El cronómetro"
+   ],
+   "a": 2,
+   "e": "El velocímetro está en el salpicadero y muestra los kilómetros por hora.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es la inteligencia artificial?",
+   "o": [
+    "Programas que realizan tareas que antes requerían inteligencia humana",
+    "Un tipo de pila",
+    "Una marca de móviles",
+    "Un animal digital"
+   ],
+   "a": 0,
+   "e": "Se usa en traductores, asistentes de voz y recomendaciones.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un hacker ético?",
+   "o": [
+    "Un virus",
+    "Un experto que busca fallos de seguridad para que se corrijan",
+    "Un ladrón de datos",
+    "Un tipo de contraseña"
+   ],
+   "a": 1,
+   "e": "Los hackers éticos ayudan a las empresas a proteger sus sistemas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un navegador de internet como Chrome o Firefox?",
+   "o": [
+    "Un tipo de cable",
+    "Un videojuego",
+    "Una impresora",
+    "Un programa para visitar páginas web"
+   ],
+   "a": 3,
+   "e": "El navegador interpreta las páginas web y las muestra en pantalla.",
+   "l": 1
+  }
+ ]
+}

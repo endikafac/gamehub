@@ -1,0 +1,305 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Cuál es la capital de España?",
+   "o": [
+    "Madrid",
+    "Barcelona",
+    "Sevilla",
+    "Valencia"
+   ],
+   "a": 0,
+   "e": "Madrid está en el centro del país y es donde vive el Gobierno y el rey trabaja habitualmente.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el mar que baña la costa este de España?",
+   "o": [
+    "El mar Rojo",
+    "El mar Negro",
+    "El mar del Norte",
+    "El mar Mediterráneo"
+   ],
+   "a": 3,
+   "e": "El Mediterráneo baña las costas de Cataluña, Valencia, Murcia y Andalucía oriental.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es el agua del mar en los dibujos?",
+   "o": [
+    "Rojo",
+    "Amarilla",
+    "Azul",
+    "Negra"
+   ],
+   "a": 2,
+   "e": "El mar suele verse azul porque absorbe los colores cálidos de la luz solar y refleja el azul.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el lugar muy alto de tierra al que se sube en excursión, como el Teide?",
+   "o": [
+    "Valle",
+    "Montaña",
+    "Playa",
+    "Isla"
+   ],
+   "a": 1,
+   "e": "El Teide es una montaña de las islas Canarias y es el pico más alto de España.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el planeta donde vivimos?",
+   "o": [
+    "Marte",
+    "La Tierra",
+    "Júpiter",
+    "Venus"
+   ],
+   "a": 1,
+   "e": "La Tierra es el tercer planeta desde el Sol y el único que sabemos que tiene vida.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en una isla?",
+   "o": [
+    "Tierra rodeada de agua",
+    "Agua rodeada de tierra",
+    "Solo hielo",
+    "Solo arena"
+   ],
+   "a": 0,
+   "e": "Una isla es un trozo de tierra rodeado de agua por todas partes, como Mallorca.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué lugar hace mucho frío y hay hielo y osos polares?",
+   "o": [
+    "En el desierto del Sáhara",
+    "En la selva",
+    "En la playa tropical",
+    "En el Polo Norte"
+   ],
+   "a": 3,
+   "e": "El Polo Norte está en el Ártico, y allí viven los osos polares.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en el desierto?",
+   "o": [
+    "Muchos ríos",
+    "Mucha nieve",
+    "Mucha arena y poca lluvia",
+    "Muchos edificios altos"
+   ],
+   "a": 2,
+   "e": "Los desiertos reciben muy poca agua; algunos, como el Sáhara, son de arena y otros de piedra.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el río que pasa por Sevilla?",
+   "o": [
+    "El Guadalquivir",
+    "El Ebro",
+    "El Tajo",
+    "El Duero"
+   ],
+   "a": 0,
+   "e": "El Guadalquivir nace en la sierra de Cazorla y desemboca en el océano Atlántico.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué país tiene forma de bota?",
+   "o": [
+    "España",
+    "Italia",
+    "Francia",
+    "Grecia"
+   ],
+   "a": 1,
+   "e": "Italia, en el sur de Europa, se ve en el mapa como una bota que parece dar una patada a la isla de Sicilia.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal vive en la selva y es muy grande, con trompa?",
+   "o": [
+    "El pingüino",
+    "El oso polar",
+    "El elefante",
+    "La foca"
+   ],
+   "a": 2,
+   "e": "En África y Asia viven elefantes; los africanos viven en sabanas y selvas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el océano más grande del mundo?",
+   "o": [
+    "El océano Atlántico",
+    "El océano Índico",
+    "El océano Ártico",
+    "El océano Pacífico"
+   ],
+   "a": 3,
+   "e": "El Pacífico ocupa más de un tercio de la superficie de la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la montaña más alta de la Tierra?",
+   "o": [
+    "El Mont Blanc",
+    "El Everest",
+    "El Teide",
+    "El Aconcagua"
+   ],
+   "a": 1,
+   "e": "El Everest está en el Himalaya, entre Nepal y China, y mide casi 8.850 metros.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué continente es el más frío y está cubierto de hielo?",
+   "o": [
+    "África",
+    "Europa",
+    "La Antártida",
+    "Oceanía"
+   ],
+   "a": 2,
+   "e": "La Antártida rodea el Polo Sur y es el continente más frío del planeta.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es la bandera de España?",
+   "o": [
+    "Azul y blanca",
+    "Verde y blanca",
+    "Negra y roja",
+    "Roja y amarilla"
+   ],
+   "a": 3,
+   "e": "La bandera española tiene tres franjas: roja, amarilla (más ancha) y roja.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hay en un río?",
+   "o": [
+    "Agua dulce que corre hacia el mar",
+    "Agua salada quieta",
+    "Solo piedras",
+    "Nieve eterna"
+   ],
+   "a": 0,
+   "e": "Los ríos llevan agua que nace en las montañas y baja hasta el mar o un lago.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la capital de Francia, donde está la torre Eiffel?",
+   "o": [
+    "Londres",
+    "Roma",
+    "París",
+    "Berlín"
+   ],
+   "a": 2,
+   "e": "París está a orillas del río Sena, y la torre Eiffel es su símbolo más conocido.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el continente donde vivimos los españoles?",
+   "o": [
+    "América",
+    "África",
+    "Asia",
+    "Europa"
+   ],
+   "a": 3,
+   "e": "España está en el suroeste de Europa, en la península ibérica.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde se ven los cangrejos y las conchas?",
+   "o": [
+    "En la nieve",
+    "En la playa",
+    "En el desierto",
+    "En la montaña alta"
+   ],
+   "a": 1,
+   "e": "Los cangrejos viven en la orilla del mar, entre la arena y las rocas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué país es famoso por sus canales y bicicletas, con tulipanes?",
+   "o": [
+    "Los Países Bajos",
+    "Egipto",
+    "México",
+    "Canadá"
+   ],
+   "a": 0,
+   "e": "Los Países Bajos, también llamados Holanda, tienen muchos canales y campos de tulipanes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué estrella nos da luz y calor en la Tierra?",
+   "o": [
+    "La Luna",
+    "Marte",
+    "Sirio",
+    "El Sol"
+   ],
+   "a": 3,
+   "e": "El Sol es la estrella más cercana a la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas islas españolas está en el mar Mediterráneo?",
+   "o": [
+    "Tenerife",
+    "Gran Canaria",
+    "Mallorca",
+    "La Palma"
+   ],
+   "a": 2,
+   "e": "Mallorca es la mayor de las islas Baleares, y su capital es Palma.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el gran bosque tropical de América del Sur?",
+   "o": [
+    "La selva amazónica",
+    "El desierto de Atacama",
+    "La pampa",
+    "Los Alpes"
+   ],
+   "a": 0,
+   "e": "La Amazonia es el mayor bosque tropical del mundo y alberga millones de especies.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace la brújula cuando estás perdido?",
+   "o": [
+    "Dice la hora",
+    "Indica dónde está el norte",
+    "Calcula las distancias",
+    "Dibuja mapas"
+   ],
+   "a": 1,
+   "e": "La aguja imantada se orienta con el campo magnético de la Tierra y señala el norte.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué país es muy famoso por las pirámides y el río Nilo?",
+   "o": [
+    "Brasil",
+    "Egipto",
+    "Noruega",
+    "Australia"
+   ],
+   "a": 1,
+   "e": "Las pirámides están en el desierto cerca del Nilo, y la civilización egipcia surgió gracias a este río.",
+   "l": 0
+  }
+ ]
+}

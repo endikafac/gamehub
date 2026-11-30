@@ -1,0 +1,485 @@
+{
+ "cat": "tech",
+ "items": [
+  {
+   "q": "¿Qué aparato usamos para cambiar de canal sin levantarnos del sofá?",
+   "o": [
+    "La lavadora",
+    "El mando a distancia",
+    "El microondas",
+    "El ventilador"
+   ],
+   "a": 1,
+   "e": "El mando envía una señal invisible a la tele para que cambie de canal.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué máquina grande sirve para cavar la tierra en las obras?",
+   "o": [
+    "La bicicleta",
+    "La tostadora",
+    "La excavadora",
+    "La batidora"
+   ],
+   "a": 2,
+   "e": "La excavadora tiene una pala enorme para mover tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué máquina se usa en el campo para arar la tierra?",
+   "o": [
+    "El tractor",
+    "El submarino",
+    "El helicóptero",
+    "El patinete"
+   ],
+   "a": 0,
+   "e": "Los tractores tienen ruedas grandes para moverse por el campo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo lleva a las personas enfermas al hospital con una sirena?",
+   "o": [
+    "El tractor",
+    "La bicicleta",
+    "El camión de la basura",
+    "La ambulancia"
+   ],
+   "a": 3,
+   "e": "La ambulancia lleva sirena y luces para pasar rápido.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo sirve para apagar los incendios?",
+   "o": [
+    "El autobús escolar",
+    "El camión de bomberos",
+    "El camión de helados",
+    "El tren"
+   ],
+   "a": 1,
+   "e": "Los camiones de bomberos llevan mangueras y mucha agua.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo tiene hélices en el techo y vuela?",
+   "o": [
+    "El tren",
+    "El barco",
+    "El coche",
+    "El helicóptero"
+   ],
+   "a": 3,
+   "e": "Las hélices del techo giran muy deprisa y lo elevan en el aire.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato nos da la hora y se lleva en la muñeca?",
+   "o": [
+    "El reloj de pulsera",
+    "La nevera",
+    "La lámpara",
+    "El micrófono"
+   ],
+   "a": 0,
+   "e": "Un reloj de pulsera marca las horas, los minutos y a veces los segundos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato sirve para hacer que el sonido se oiga más fuerte?",
+   "o": [
+    "La plancha",
+    "El taladro",
+    "El altavoz",
+    "El peine"
+   ],
+   "a": 2,
+   "e": "El altavoz convierte la señal eléctrica en sonido.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato usamos para hablar y que nos oigan más lejos o más fuerte?",
+   "o": [
+    "La regadera",
+    "La escoba",
+    "El micrófono",
+    "El cepillo de dientes"
+   ],
+   "a": 2,
+   "e": "El micrófono recoge nuestra voz y la envía a un altavoz.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato saca en papel lo que vemos en el ordenador?",
+   "o": [
+    "La nevera",
+    "La impresora",
+    "El teléfono",
+    "La lámpara"
+   ],
+   "a": 1,
+   "e": "La impresora pone tinta sobre el papel para copiar el texto o las imágenes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato pequeño con ruedas limpia el suelo de casa él solito?",
+   "o": [
+    "El robot aspirador",
+    "La plancha",
+    "El horno",
+    "La cámara de fotos"
+   ],
+   "a": 0,
+   "e": "El robot aspirador recorre la casa y recoge el polvo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos al apretar el interruptor de la luz?",
+   "o": [
+    "Hacemos música",
+    "Abrimos la ventana",
+    "Llenamos la bañera",
+    "Encendemos o apagamos la luz"
+   ],
+   "a": 3,
+   "e": "El interruptor abre o cierra el paso de la electricidad.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde se mete el enchufe de un aparato para que tenga electricidad?",
+   "o": [
+    "En el grifo",
+    "En la maceta",
+    "En la toma de corriente",
+    "En el zapato"
+   ],
+   "a": 2,
+   "e": "Los enchufes se meten en la pared, pero siempre con ayuda de un adulto.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué máquina usa una persona para subir o bajar de un piso a otro sin escaleras?",
+   "o": [
+    "El ascensor",
+    "El tractor",
+    "El coche",
+    "La bicicleta"
+   ],
+   "a": 0,
+   "e": "El ascensor es una cabina que sube y baja por un hueco del edificio.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo de dos ruedas lleva motor y hace ruido?",
+   "o": [
+    "La bicicleta",
+    "La moto",
+    "El patinete sin motor",
+    "El monopatín"
+   ],
+   "a": 1,
+   "e": "La moto tiene un motor que la mueve y su ruido se oye de lejos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué máquina grande levanta cosas muy pesadas en las obras?",
+   "o": [
+    "El pincel",
+    "La silla",
+    "La cuchara",
+    "La grúa"
+   ],
+   "a": 3,
+   "e": "La grúa tiene un brazo largo y fuerte para subir materiales.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo cuelga de un cable y sube a la montaña?",
+   "o": [
+    "El teleférico",
+    "El autobús",
+    "El tren",
+    "El coche"
+   ],
+   "a": 0,
+   "e": "Los teleféricos cuelgan de cables y suben por las laderas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo flota en el aire gracias a un globo enorme lleno de aire caliente?",
+   "o": [
+    "El submarino",
+    "El globo aerostático",
+    "El coche",
+    "La moto"
+   ],
+   "a": 1,
+   "e": "El aire caliente es más ligero y hace que el globo suba.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato nos permite ver a una persona lejana mientras hablamos con ella?",
+   "o": [
+    "La radio",
+    "El altavoz",
+    "La lupa",
+    "La videollamada"
+   ],
+   "a": 3,
+   "e": "La videollamada usa una cámara, un micrófono y una pantalla.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para guardar los dibujos y fotos en el ordenador?",
+   "o": [
+    "Una cuchara",
+    "Un lápiz de cera",
+    "Una carpeta",
+    "Un zapato"
+   ],
+   "a": 2,
+   "e": "Las carpetas del ordenador ordenan los archivos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué parte del ordenador tiene letras y números que apretamos con los dedos?",
+   "o": [
+    "La pantalla",
+    "El teclado",
+    "El altavoz",
+    "El ratón"
+   ],
+   "a": 1,
+   "e": "Con el teclado escribimos palabras y números.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato en las esquinas de las calles se pone rojo, ámbar y verde?",
+   "o": [
+    "La farola",
+    "El coche",
+    "El semáforo",
+    "La señal de stop"
+   ],
+   "a": 2,
+   "e": "Rojo es parar, ámbar es precaución y verde es avanzar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué significa un semáforo en rojo para los coches?",
+   "o": [
+    "Que deben acelerar",
+    "Que deben tocar la bocina",
+    "Que deben girar",
+    "Que deben parar"
+   ],
+   "a": 3,
+   "e": "Con la luz roja, todos los vehículos deben detenerse.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato en la cocina tuesta el pan?",
+   "o": [
+    "La tostadora",
+    "La lavadora",
+    "La nevera",
+    "El ventilador"
+   ],
+   "a": 0,
+   "e": "La tostadora calienta el pan con unas resistencias.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato mezcla los ingredientes de un batido?",
+   "o": [
+    "La plancha",
+    "La batidora",
+    "La aspiradora",
+    "El secador"
+   ],
+   "a": 1,
+   "e": "La batidora tiene cuchillas que giran muy rápido.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato quita las arrugas de la ropa?",
+   "o": [
+    "La lavadora",
+    "El microondas",
+    "La plancha",
+    "La nevera"
+   ],
+   "a": 2,
+   "e": "La plancha calienta una placa que alisa los tejidos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato seca el pelo mojado con aire caliente?",
+   "o": [
+    "El secador",
+    "La nevera",
+    "La batidora",
+    "La aspiradora"
+   ],
+   "a": 0,
+   "e": "El secador sopla aire caliente para evaporar el agua del pelo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato quita el polvo del suelo?",
+   "o": [
+    "La plancha",
+    "El secador",
+    "La tostadora",
+    "La aspiradora"
+   ],
+   "a": 3,
+   "e": "La aspiradora succiona el polvo y la suciedad.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato lava la ropa por nosotros?",
+   "o": [
+    "La lavadora",
+    "La tostadora",
+    "El microondas",
+    "La nevera"
+   ],
+   "a": 0,
+   "e": "La lavadora mezcla agua y jabón con la ropa y la hace girar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué máquina nos permite ver cuántos kilos pesamos?",
+   "o": [
+    "El reloj",
+    "El espejo",
+    "La báscula",
+    "La brújula"
+   ],
+   "a": 2,
+   "e": "La báscula mide el peso de un objeto o de una persona.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato sirve para ver dónde está el norte?",
+   "o": [
+    "El reloj",
+    "La tostadora",
+    "El teléfono de juguete",
+    "La brújula"
+   ],
+   "a": 3,
+   "e": "La aguja de la brújula siempre señala hacia el norte.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo grande, con muchas ruedas, recoge la basura de la calle?",
+   "o": [
+    "La bicicleta",
+    "El camión de la basura",
+    "El triciclo",
+    "La moto"
+   ],
+   "a": 1,
+   "e": "Los camiones de la basura llevan los residuos hasta la planta de reciclaje.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pieza tiene una bicicleta para que podamos parar?",
+   "o": [
+    "Los pedales",
+    "El manillar",
+    "Los frenos",
+    "El sillín"
+   ],
+   "a": 2,
+   "e": "Al apretar los frenos, la bici reduce su velocidad.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace el casco cuando vamos en bici?",
+   "o": [
+    "Da música",
+    "Da luz",
+    "Hace volar",
+    "Protege la cabeza"
+   ],
+   "a": 3,
+   "e": "El casco amortigua los golpes y protege nuestro cerebro.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un robot de juguete?",
+   "o": [
+    "Se mueve con pilas o con un mando",
+    "Crece como una planta",
+    "Nace de un huevo",
+    "Come hojas"
+   ],
+   "a": 0,
+   "e": "Los robots de juguete usan motores pequeños y pilas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato se llena de agua caliente para ayudar a las manos a calentarse en invierno?",
+   "o": [
+    "Una nevera portátil",
+    "Una bolsa de agua caliente",
+    "Un congelador",
+    "Un ventilador"
+   ],
+   "a": 1,
+   "e": "La bolsa de agua caliente guarda calor durante un buen rato.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato en la pared nos da frío o calor en casa, según la estación?",
+   "o": [
+    "La televisión",
+    "El microondas",
+    "El enchufe",
+    "El aire acondicionado"
+   ],
+   "a": 3,
+   "e": "El aire acondicionado puede enfriar o calentar el aire de una habitación.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el teléfono que llevamos en el bolsillo y no tiene cable?",
+   "o": [
+    "El teléfono de disco",
+    "La cabina",
+    "El teléfono móvil",
+    "La centralita"
+   ],
+   "a": 2,
+   "e": "Los móviles se comunican por ondas, sin necesidad de cable.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacen las gafas de sol?",
+   "o": [
+    "Protegen los ojos de la luz fuerte",
+    "Hacen oír mejor",
+    "Nos hacen volar",
+    "Calientan las manos"
+   ],
+   "a": 0,
+   "e": "Las gafas con filtro protegen del exceso de luz del sol.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué aparato del coche nos dice por dónde ir con una voz?",
+   "o": [
+    "El limpiaparabrisas",
+    "El navegador GPS",
+    "El claxon",
+    "El cinturón"
+   ],
+   "a": 1,
+   "e": "El GPS usa señales de satélites para indicarnos el camino.",
+   "l": 0
+  }
+ ]
+}

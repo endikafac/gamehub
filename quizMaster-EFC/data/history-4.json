@@ -1,0 +1,305 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿Qué batalla naval de 1571 enfrentó a la Liga Santa con el Imperio otomano?",
+   "o": [
+    "Trafalgar",
+    "Lepanto",
+    "Actium",
+    "Salamina"
+   ],
+   "a": 1,
+   "e": "En Lepanto, la flota cristiana dirigida por Juan de Austria detuvo la expansión otomana por el Mediterráneo; Cervantes luchó en ella.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tratado de 1713 puso fin a la Guerra de Sucesión española y cedió Gibraltar a Inglaterra?",
+   "o": [
+    "El Tratado de Westfalia",
+    "El Tratado de Versalles",
+    "El Tratado de Utrecht",
+    "El Tratado de Tordesillas"
+   ],
+   "a": 2,
+   "e": "Felipe V fue reconocido rey de España, pero perdió las posesiones europeas y cedió Gibraltar y Menorca.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué dinastía reinó en España tras la muerte de Carlos II, último de los Austrias?",
+   "o": [
+    "Los Borbones",
+    "Los Trastámara",
+    "Los Habsburgo",
+    "Los Saboya"
+   ],
+   "a": 0,
+   "e": "Felipe de Anjou, nieto de Luis XIV, reinó como Felipe V desde 1700, tras una guerra de sucesión.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué rey dirigió el imperio de los Austrias con el lema «en cuyos dominios no se ponía el sol»?",
+   "o": [
+    "Carlos II",
+    "Felipe IV",
+    "Fernando VI",
+    "Felipe II"
+   ],
+   "a": 3,
+   "e": "Felipe II (1556-1598) gobernó España, Portugal y sus imperios, así como territorios en Italia y Países Bajos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué heroína francesa fue clave en la Guerra de los Cien Años y fue quemada en la hoguera en 1431?",
+   "o": [
+    "Juana de Arco",
+    "María Antonieta",
+    "Catalina de Médici",
+    "Leonor de Aquitania"
+   ],
+   "a": 0,
+   "e": "Juana de Arco ayudó a levantar el sitio de Orleans en 1429; fue juzgada por los ingleses y canonizada siglos después.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué provocó el final del Imperio bizantino en 1453?",
+   "o": [
+    "Una invasión vikinga",
+    "Una epidemia de peste",
+    "La conquista otomana de Constantinopla",
+    "Una revolución interna"
+   ],
+   "a": 2,
+   "e": "Mehmed II conquistó la ciudad con ayuda de artillería, poniendo fin al Imperio bizantino.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué filósofo alemán es autor de «Crítica de la razón pura»?",
+   "o": [
+    "Hegel",
+    "Nietzsche",
+    "Schopenhauer",
+    "Immanuel Kant"
+   ],
+   "a": 3,
+   "e": "Kant (1781) investigó los límites del conocimiento humano y marcó la filosofía moderna.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué dos bloques militares se enfrentaron en la Guerra Fría con la OTAN y el Pacto de Varsovia?",
+   "o": [
+    "Francia y Alemania",
+    "Occidente y la Unión Soviética con sus aliados",
+    "China y Japón",
+    "El Imperio austrohúngaro y Rusia"
+   ],
+   "a": 1,
+   "e": "La OTAN se creó en 1949 y el Pacto de Varsovia en 1955, como respuesta soviética.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué emperador romano dividió el Imperio entre Oriente y Occidente al morir en el 395?",
+   "o": [
+    "Constantino",
+    "Teodosio I",
+    "Diocleciano",
+    "Augusto"
+   ],
+   "a": 1,
+   "e": "Tras su muerte, sus hijos heredaron cada mitad; la occidental cayó en el 476 y la oriental duró hasta 1453.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué año cayó el Imperio romano de Occidente, según la fecha tradicional?",
+   "o": [
+    "410",
+    "395",
+    "476",
+    "1453"
+   ],
+   "a": 2,
+   "e": "En 476 Odoacro depuso a Rómulo Augústulo, fecha que se toma como inicio de la Edad Media.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué proceso histórico entre los siglos XVIII y XIX llevó a la independencia de la mayoría de colonias españolas en América?",
+   "o": [
+    "Las guerras de independencia hispanoamericanas",
+    "La Reconquista",
+    "Las cruzadas",
+    "Las guerras carlistas"
+   ],
+   "a": 0,
+   "e": "La crisis de la monarquía en 1808 y las ideas ilustradas impulsaron los movimientos independentistas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué reforma religiosa inició Martín Lutero en 1517?",
+   "o": [
+    "La Contrarreforma",
+    "El cisma de Oriente",
+    "La Reconquista",
+    "La Reforma protestante"
+   ],
+   "a": 3,
+   "e": "Lutero publicó sus 95 tesis, lo que dividió el cristianismo occidental y provocó guerras de religión.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué rey español impulsó reformas ilustradas como la mejora de Madrid y fue llamado «el mejor alcalde»?",
+   "o": [
+    "Carlos IV",
+    "Felipe IV",
+    "Carlos III",
+    "Fernando VII"
+   ],
+   "a": 2,
+   "e": "Carlos III (1759-1788) promovió obras públicas, la limpieza de calles y la modernización de la economía.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tratado de 1659 firmaron España y Francia y simbolizó el fin de la hegemonía española en Europa?",
+   "o": [
+    "El Tratado de Vervins",
+    "El Tratado de Cateau-Cambrésis",
+    "El Tratado de Madrid",
+    "La Paz de los Pirineos"
+   ],
+   "a": 3,
+   "e": "Firmada en 1659, cedió territorios a Francia como el Rosellón, marcando el declive de la hegemonía española.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué personaje fue el artífice de la unificación de Alemania en 1871 bajo Prusia?",
+   "o": [
+    "Otto von Bismarck",
+    "Konrad Adenauer",
+    "Federico II",
+    "Karl Marx"
+   ],
+   "a": 0,
+   "e": "Bismarck unificó Alemania mediante guerras contra Dinamarca, Austria y Francia, y proclamó el imperio en Versalles.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hecho de 1936 inició la Guerra Civil en España?",
+   "o": [
+    "La proclamación de la República",
+    "El golpe de Estado militar de julio",
+    "La muerte de Alfonso XIII",
+    "La Revolución de Asturias"
+   ],
+   "a": 1,
+   "e": "El 17-18 de julio se sublevaron militares en el Protectorado de Marruecos y en la península, y el golpe derivó en guerra.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué teoría económica defendía Adam Smith en «La riqueza de las naciones»?",
+   "o": [
+    "El libre mercado y la «mano invisible»",
+    "El mercantilismo estricto",
+    "El comunismo",
+    "El proteccionismo absoluto"
+   ],
+   "a": 0,
+   "e": "Publicada en 1776, es considerada la obra fundacional de la economía clásica.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué suceso de 1917 llevó a Estados Unidos a entrar en la Primera Guerra Mundial?",
+   "o": [
+    "El ataque a Pearl Harbor",
+    "La batalla del Marne",
+    "La invasión de Bélgica",
+    "La guerra submarina sin restricciones alemana y el telegrama Zimmermann"
+   ],
+   "a": 3,
+   "e": "El telegrama proponía una alianza de Alemania con México contra EE. UU. y, junto a los hundimientos de barcos, empujó a la guerra.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién fue Isabel I de Castilla en el contexto del viaje de Colón?",
+   "o": [
+    "Una gobernante mexicana",
+    "La esposa de Carlos V",
+    "La reina que financió la expedición",
+    "Reina de Inglaterra"
+   ],
+   "a": 2,
+   "e": "Isabel aceptó apoyar el viaje de Colón y firmó las Capitulaciones de Santa Fe en 1492.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país fue el primero en abolir la esclavitud en sus colonias en 1833 con una ley del Parlamento?",
+   "o": [
+    "Francia",
+    "Reino Unido",
+    "España",
+    "Portugal"
+   ],
+   "a": 1,
+   "e": "Su ley de abolición de la esclavitud entró en vigor en 1834 en la mayor parte de sus colonias, con compensaciones a los propietarios.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hecho ocurrió el 14 de julio de 1789 en París?",
+   "o": [
+    "La coronación de Napoleón",
+    "La toma de la Bastilla",
+    "La ejecución de Luis XVI",
+    "La declaración de la República"
+   ],
+   "a": 1,
+   "e": "Esta fortaleza-prisión era símbolo del poder real y su toma es la fecha emblemática de la Revolución francesa.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué cultura precolombina construyó las líneas de Nazca?",
+   "o": [
+    "Los nazcas, en el actual Perú",
+    "Los mayas",
+    "Los olmecas",
+    "Los toltecas"
+   ],
+   "a": 0,
+   "e": "Son enormes geoglifos en el desierto, dibujados hace unos 2.000 años, visibles desde el aire.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué suceso inició la Segunda Guerra Mundial en Europa?",
+   "o": [
+    "El ataque a Pearl Harbor",
+    "La batalla de Stalingrado",
+    "La invasión alemana de Polonia en 1939",
+    "La invasión de Francia"
+   ],
+   "a": 2,
+   "e": "El 1 de septiembre de 1939 Alemania invadió Polonia, y Francia y Reino Unido declararon la guerra dos días después.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué filósofo griego fue condenado a beber cicuta en Atenas?",
+   "o": [
+    "Platón",
+    "Aristóteles",
+    "Pitágoras",
+    "Sócrates"
+   ],
+   "a": 3,
+   "e": "Fue acusado de corromper a la juventud y no creer en los dioses de la ciudad; su método era el diálogo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué invento de Watt y Stephenson hizo posible el ferrocarril en el siglo XIX?",
+   "o": [
+    "La dinamo",
+    "La locomotora de vapor",
+    "El motor de explosión",
+    "El telégrafo"
+   ],
+   "a": 1,
+   "e": "La primera línea pública de pasajeros con locomotora de vapor se abrió en Inglaterra en 1825, entre Stockton y Darlington.",
+   "l": 4
+  }
+ ]
+}
