@@ -368,6 +368,7 @@ const PlatformHeader = {
             { href: `${root}crossword-EFC/index.html`,    icon: '✏️', label: 'Crucigrama',  key: '/crossword-EFC/'    },
             { href: `${root}geoQuiz-EFC/index.html`,      icon: '🗺️', label: 'GeoQuiz',        key: '/geoQuiz-EFC/'         },
             { href: `${root}tablaPeriodica-EFC/index.html`, icon: '🧪', label: 'Tabla periódica', key: '/tablaPeriodica-EFC/' },
+            { href: `${root}lecturas-EFC/index.html`,    icon: '📖', label: 'Lecturas',       key: '/lecturas-EFC/'        },
             { href: `${root}quizMaster-EFC/index.html`,   icon: '🧠', label: 'QuizMaster',     key: '/quizMaster-EFC/'      },
             { href: `${root}euskera-EFC/index.html`,      icon: IKURRINA,    label: 'Nor-Nori-Nork',  key: '/euskera-EFC/'      },
             { href: `${root}englishVerbs-EFC/index.html`, icon: UNION_JACK,  label: 'Irregular Verbs', key: '/englishVerbs-EFC/' },
@@ -460,7 +461,7 @@ const PlatformHeader = {
         if (typeof PlatformAuth !== 'undefined') await PlatformAuth.signOut();
         // If the current page is a game, redirect to hub
         const path = window.location.pathname;
-        if (path.includes('/mathMaster') || path.includes('/snake') || path.includes('/tableMaster') || path.includes('/typingMaster') || path.includes('/wordSearch') || path.includes('/crossword') || path.includes('/geoQuiz') || path.includes('/quizMaster')) {
+        if (path.includes('/mathMaster') || path.includes('/snake') || path.includes('/tableMaster') || path.includes('/typingMaster') || path.includes('/wordSearch') || path.includes('/crossword') || path.includes('/geoQuiz') || path.includes('/quizMaster') || path.includes('/lecturas')) {
             if (this._shell) this._loadPage('home.html');
             else window.location.href = this._opts.rootPath + 'home.html';
         }

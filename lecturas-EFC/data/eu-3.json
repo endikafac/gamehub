@@ -1,0 +1,666 @@
+{
+ "lang": "eu",
+ "items": [
+  {
+   "t": "Fotosintesia: eguzkia janari bihurtuta",
+   "c": "science",
+   "p": [
+    "Landareek ez dute jatorik behar gu bezala: eguzkiaren argia erabiliz, beren janaria fabrikatzen dute. Prozesu horri fotosintesia deritzo, eta hostoetako kloroplastoetan gertatzen da.",
+    "Kloroplastoek klorofila dute, hosto-berdearen erantzule den pigmentua. Klorofilak argia xurgatzen du, eta energia horrekin landareak ura eta airetik hartutako karbono dioxidoa glukosa bihurtzen ditu. Prozesuaren ondorioz, oxigenoa askatzen da.",
+    "Hori dela eta, landareak ezinbestekoak dira bizitzarako. Atmosferako oxigenoaren zati handi bat fotosintesiari zor zaio, eta, gainera, landareek karbono dioxidoa xurgatzen dute, klima-aldaketa moderatzen laguntzen duen gasa.",
+    "Udazkenean, zuhaitz askok hostoak horitu edo gorritzen dituzte: klorofila desegiten denean, hostoetan ezkutatuta zeuden beste pigmentuak ikusten dira.",
+    "Landareek ere arnasa hartzen dute, hau da, glukosa erabiltzen dute energia lortzeko, gu bezala. Hala ere, egunean zehar landareek kontsumitzen dutena baino oxigeno gehiago sortzen dute.",
+    "Algek eta zianobakterioek ere fotosintesia egiten dute, eta atmosferako oxigenoaren zati handia itsasoko algek sortzen dute. Beraz, itsasoak ere pulmoi gisa jokatzen du, ez soilik oihanek."
+   ],
+   "q": [
+    {
+     "q": "Non gertatzen da fotosintesia?",
+     "o": [
+      "Sustraietan soilik",
+      "Lurzoruaren azpian",
+      "Loreen petaloetan soilik",
+      "Hostoetako kloroplastoetan"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zer askatzen du fotosintesiak?",
+     "o": [
+      "Plastikoa",
+      "Karbono dioxidoa soilik",
+      "Gatza",
+      "Oxigenoa"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Berlingo harresiaren kontakizuna",
+   "c": "history",
+   "p": [
+    "Bigarren Mundu Gerra amaitu ondoren, Alemania lau zonatan banatu zuten garaileek, eta Berlin ere lau sektoretan, nahiz eta hiria Sobietar Batasunak kontrolatzen zuen zonaren barruan egon. Denborarekin, Berlin ekialdea eta mendebaldea bereizi ziren.",
+    "1961eko abuztuan, Ekialdeko Alemaniako gobernuak harresi bat altxatu zuen hiria zatitzeko. Hasieran alanbre-hesi bat zen, baina gero hormigoizko hormak, begiratokiak eta zaintza-eremuak jarri zituzten. Askok ihes egiteko saiakera egin zuten, eta batzuek bizia galdu zuten.",
+    "Harresia 1989ko azaroaren 9an ireki zen, ekialdeko gobernuaren iragarpen nahasi baten eta herritarren presioaren ondorioz. Jendeak harresia gaindituta ospatu zuen, eta, 1990ean, Alemania berriz bateratu zen. Gaur egun, harresiaren zati batzuk memoria-toki gisa kontserbatzen dira.",
+    "Harresiak 155 kilometro inguru neurtzen zituen Berlin mendebaldea inguratuz. Checkpoint Charlie izan zen pasabide ezagunenetakoa, atzerritarrentzat eta diplomatikoentzat.",
+    "Harresia altxatu baino lehen, 1948-1949an, Sobietar Batasunak Berlin mendebaldea blokeatu zuen. Mendebaldeko aliatuek aire-zubi bat antolatu zuten, eta hegazkinek janaria eta ikatza eraman zituzten hilabeteetan."
+   ],
+   "q": [
+    {
+     "q": "Noiz altxatu zen Berlingo harresia?",
+     "o": [
+      "1961ean",
+      "1945ean",
+      "1989an",
+      "1920an"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Noiz ireki zen harresia?",
+     "o": [
+      "1961eko abuztuan",
+      "1989ko azaroaren 9an",
+      "1990eko urtarrilean",
+      "1945ean"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Hubble teleskopio espaziala",
+   "c": "astronomy",
+   "p": [
+    "Hubble teleskopioa 1990ean jarri zuten orbitan, Lurretik 540 kilometro ingurura. Atmosferatik kanpo dagoenez, ez du airearen distortsiorik, eta irudi askoz zorrotzagoak lortzen ditu lurreko teleskopioek baino.",
+    "Hasieran arazo larri bat izan zuen: ispilu nagusiaren forma ez zen guztiz zuzena, eta irudiak lausoak ateratzen ziren. 1993an astronautek lente zuzentzaileak instalatu zituzten, eta teleskopioak asmatzen hasi zen.",
+    "Geroztik, milaka aurkikuntza egin ditu. Unibertsoaren adina zehazten lagundu du, galaxia urrunak argazkitu ditu eta beste izarren planeten atmosferak aztertu ditu. Bere irudiek, gainera, publiko zabalari zeruaren edertasuna erakutsi diote.",
+    "Hubble James Webb teleskopioarekin osatzen da: Webbek argi infragorria behatzen du eta 2021eko abenduan jaurti zuten. Hubblek, berriz, argi ikusgaia eta ultramorea behatzen ditu, eta bien arteko lana oso lagungarria da galaxia zaharrak ikertzeko.",
+    "Hubblek 13.000 milioi urtetik gorako argia harrapatu du. Hubble Deep Field izeneko irudi ospetsuak milaka galaxia erakusten ditu zeruaren puntu txiki batean."
+   ],
+   "q": [
+    {
+     "q": "Non dago Hubble teleskopioa?",
+     "o": [
+      "Lurraren orbitan",
+      "Ilargian",
+      "Marten",
+      "Eguzkian"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Nola konpondu zuten teleskopioaren arazoa?",
+     "o": [
+      "Teleskopioa Lurrera ekarri zuten",
+      "Astronautek lente zuzentzaileak instalatu zituzten",
+      "Espaziora argi gehiago bidali zuten",
+      "Beste ispilu bat itsatsi zuten Lurrean"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Bernard Etxepare eta lehen liburua",
+   "c": "euskadi",
+   "p": [
+    "1545ean, Bordelen, Bernard Etxepare nafarrak 'Linguae Vasconum Primitiae' liburua argitaratu zuen. Euskaraz inprimatutako lehen liburua da, eta euskal literaturaren abiapuntutzat hartzen da.",
+    "Etxepare Baxenafarroako Garazi inguruko apaiza zen. Liburuan, poema erlijiosoak eta maitasun-poemak biltzen ditu, baita euskara goraipatzeko olerki bat ere: 'Kontrapas'. Euskarari kantatzen dio, hizkuntza ez delako gutxiago beste edozein baino.",
+    "Liburuak hizkuntzaren inguruko ikuspegi berria erakusten du: euskaraz idatzi eta inprimatu daitekeela argi uzten du. 1545 hartan euskara ia guztiz ahozkoa zen, eta liburu horrek lehen urrats irmoa eman zuen idatzizko tradiziorantz.",
+    "Etxeparek bere liburuan euskaldunei euskaraz idazteko deia egiten die. Hori ausarta zen garai hartan, latina, frantsesa eta gaztelania baitziren idatzizko hizkuntza nagusiak. Gaur egun, haren lana euskal literaturaren hasiera gisa irakasten da.",
+    "Liburuaren izenburuak 'euskaldunen hizkuntzaren lehen fruituak' esan nahi du. Horrek erakusten du Etxeparek bazekiela zer-nolako urratsa ematen ari zen: euskaraz idazteko bidea irekitzen."
+   ],
+   "q": [
+    {
+     "q": "Zer da Etxeparen liburua?",
+     "o": [
+      "Lehen hiztegia",
+      "Lehen eliza liburua",
+      "Euskaraz inprimatutako lehen liburua",
+      "Lehen mapa"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Non argitaratu zen liburua?",
+     "o": [
+      "Madrilen",
+      "Erroman",
+      "Londresen",
+      "Bordelen"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Gernikako bonbardaketa",
+   "c": "history",
+   "p": [
+    "1937ko apirilaren 26an, Gernika bonbardatu zuten Kondor Legioko hegazkin alemaniarrek eta Aviazione Legionaria italiarrak, Espainiako Gerra Zibilean frankisten alde jokatuz. Astelehena zen, eta Gernikan azoka egiten zen; hori dela eta, hirian jende asko zegoen.",
+    "Bonbardaketak herriaren zati handi bat suntsitu zuen. Hildakoen kopurua eztabaidatua izan da, eta ikerketek ehunka biktima zenbatu dituzte. Gertaera hura mundu osoan ezagutu zen, eta oraindik gerraren krudelkeriaren sinbolo da.",
+    "Pablo Picassok 'Guernica' koadroa margotu zuen 1937an, Parisko Erakusketa Unibertsalerako. Lan erraldoi hori, zuri-beltzean eta grisetan eginikoa, bonbardaketaren izugarrikeria irudikatzen du eta bakearen aldeko deia da. Gaur egun Madrilen dago.",
+    "Frankismo garaian, Gernikako bonbardaketaz libre hitz egitea ezinezkoa zen. 1997an, Alemaniako presidente Roman Herzogek barkamena eskatu zien gernikarrei.",
+    "Gernika bakearen ikur bihurtu zen munduan. Gaur egun, hiriak Bakearen Museoa du, eta urtero apirilaren 26an omenaldiak egiten dira bonbardaketaren biktimen oroimenez."
+   ],
+   "q": [
+    {
+     "q": "Zein eguneko merkatu-eguna zen bonbardaketa gertatu zenean?",
+     "o": [
+      "Igandea",
+      "Astelehena",
+      "Larunbata",
+      "Ostirala"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zein artistak margotu zuen 'Guernica'?",
+     "o": [
+      "Eduardo Chillidak",
+      "Salvador Dalik",
+      "Frida Kahlok",
+      "Pablo Picassok"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Transistorea: txiparen oinarria",
+   "c": "tech",
+   "p": [
+    "1947an, Bell Laboratories-eko ikerlariek, John Bardeen, Walter Brattain eta William Shockley-k, transistorea asmatu zuten. Gailu txiki horrek seinale elektrikoak handitzeko edo etengailu gisa jarduteko aukera ematen du.",
+    "Lehen, ordenagailuek hodi hutsak erabiltzen zituzten, handiak, berotzen zirenak eta askotan hondatzen zirenak. Transistoreak txikiagoak, azkarragoak eta fidagarriagoak ziren. 1956an, hirurek Fisikako Nobel saria jaso zuten.",
+    "Gaur egun, txip batek milaka milioi transistore izan ditzake, hatz-ozka baten tamainako eremuan. Mugikorrak, ordenagailuak eta ia edozein gailu elektroniko horri esker funtzionatzen dute; horregatik, transistorea XX. mendeko asmakizun garrantzitsuenetako bat da.",
+    "Gordon Moorek, Intel enpresaren sortzaileetako batek, 1965ean iragarri zuen txip batean transistore-kopurua bi urtean behin bikoiztuko zela. Iragarpen horri Mooreren legea esaten zaio, eta hamarkadetan zehar nahiko ondo bete da.",
+    "Transistorea asmatu zuten laborategia New Jerseyn zegoen. Lehen transistoreak zentimetro batzuk handi ziren, eta eskuz egiten ziren. Gaur egun, haiek fabrikatzeko makinak munduko zehatzenen artean daude."
+   ],
+   "q": [
+    {
+     "q": "Noiz asmatu zuten transistorea?",
+     "o": [
+      "1847an",
+      "1947an",
+      "1997an",
+      "1747an"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer erabiltzen zuten ordenagailuek transistorearen aurretik?",
+     "o": [
+      "Mikrotxipak",
+      "Hodi hutsak",
+      "Argizariak",
+      "Leihoak"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Mariana hobia",
+   "c": "geography",
+   "p": [
+    "Mariana hobia Ozeano Barean dago, Filipinen ekialdean. Itsasoaren sakonune handiena da: Challenger Deep izeneko puntuak 10.900 metro baino gehiago ditu. Everest hobian sartuko balitz, bi kilometro inguru geratuko lirateke azaleraino.",
+    "Hobian, presioa izugarria da: azalekoa baino mila aldiz inguru handiagoa. 1960an Jacques Piccard eta Don Walsh igo ziren Trieste batiskafoan lehen aldiz, eta 2012an James Cameron zinemagileak bakarrik jaitsi zen.",
+    "Ilunpe osoa dagoen arren, bizitza badago: krustazeo txikiak, arrain batzuk eta mikroorganismoak aurkitu dituzte. Oraindik gutxi ezagutzen da eremu hori, eta zientzialariek ikerketak egiten jarraitzen dute.",
+    "Hobia lurrazalaren bi plaken talkaren ondorioz sortu zen: Ozeano Bareko plaka bat Filipinetako plakaren azpian sartzen da, subdukzio izeneko prozesuan. Horrek lurrikara handiak eta sumendiak ere sortzen ditu eskualdean.",
+    "Hobiaren hondora iristea oso zaila da: tenperatura 1-4 gradu ingurukoa da, eta ilunpe osoa dago. 2019an Victor Vescovo esploratzailea Challenger Deepera jaitsi zen, eta hondoan plastikozko poltsa bat aurkitu zuen."
+   ],
+   "q": [
+    {
+     "q": "Non dago Mariana hobia?",
+     "o": [
+      "Ozeano Barean",
+      "Ozeano Atlantikoan",
+      "Ozeano Artikoan",
+      "Mediterraneoan"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zein da Challenger Deep puntuaren sakonera gutxi gorabehera?",
+     "o": [
+      "100 metro",
+      "10.900 metro",
+      "1.000 metro",
+      "50.000 metro"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Zinema sortu zen eguna",
+   "c": "culture",
+   "p": [
+    "1895eko abenduaren 28an, Lumière anaiek, Auguste eta Louis-ek, lehen emanaldi publiko ordainduak egin zituzten Parisko Grand Café-ko saloi batean. Hogeita hamar bat ikuslek film labur batzuk ikusi zituzten, hamar bat minutuz.",
+    "Filmak oso laburrak ziren, minutu batekoak ez ziren ere. Ezagunenetako batean, langileak fabrika batetik ateratzen ziren. Beste batean, tren bat geltokira sartzen zen, eta kondaira bat dago esaten duena ikusleek beldurtuta ihes egin zutela, trena beraiengana zetorrelakoan.",
+    "Lumièreek ez zuten uste zinemak etorkizun handirik zuenik: 'Asmakizun hau etorkizunik gabekoa da', omen zioten. Baina urte gutxitan, zinema ikuskizun ezagun bihurtu zen mundu osoan.",
+    "Hasieran zinema mutua zen: ez zuen soinurik, eta musikariek pianoa jotzen zuten aretoan. Soinuzko lehen film arrakastatsua 1927an iritsi zen, 'The Jazz Singer', eta geroago koloreak ere sartu ziren.",
+    "Hasieran zinema-areto askok ez zuten behin betiko eraikinik: filmak barrakoietan eta feria-azoketan erakusten ziren. Gero zinema-areto egonkorrak sortu ziren, eta zinema entretenimendu masibo bihurtu zen."
+   ],
+   "q": [
+    {
+     "q": "Non egin zen lehen emanaldi publiko ordaindua?",
+     "o": [
+      "Londresko antzoki batean",
+      "Madrilgo plazan",
+      "Berlingo liburutegian",
+      "Parisko Grand Café-n"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Nork egin zuen emanaldia?",
+     "o": [
+      "Chaplinek",
+      "Lumière anaiek",
+      "Disney-k",
+      "Picassok"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Gure bakterioak",
+   "c": "science",
+   "p": [
+    "Gizakion gorputzak bakteria asko ditu, batez ere hesteetan. Multzo horri mikrobiota deritzo. Ikerketa berrienen arabera, gure gorputzak gutxi gorabehera zelula propioak adina bakteria ditu, eta ez hamar aldiz gehiago, lehen esaten zen bezala.",
+    "Bakteria horietako asko lagungarriak dira: elikagaiak digeritzen laguntzen dute, bitaminak sortzen dituzte eta organismo kaltegarriei leku egiten ez diete uzten. Gainera, sistema immunologikoaren garapenean parte hartzen dute.",
+    "Ahalik eta mikrobiota orekatuena izateko, dieta askotarikoa jatea komeni da, batez ere fibra duten elikagaiak. Antibiotikoek, baina, bakteria onak ere hil ditzakete, eta horregatik ezin dira behar ez denean hartu.",
+    "Gorputzean birus eta onddo ugari ere bizi dira, eta guztiek elkarrekin mikrobioma osatzen dute. Hesteko bakterioek garunarekin ere komunikatzen direla ikertzen ari dira, eta oraindik asko dago aztertzeko.",
+    "Haurtxoek mikrobiota amarengandik jasotzen dute, erditzean eta bularra emanez. Horrek sistema immunologikoa prestatzen laguntzen du. Heldutan, mikrobiota nahiko egonkorra da, baina dietak eta botikek alda dezakete."
+   ],
+   "q": [
+    {
+     "q": "Non daude bakteria gehienak gure gorputzean?",
+     "o": [
+      "Hesteetan",
+      "Hezurretan",
+      "Hortzetan soilik",
+      "Ilean"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zergatik ez dira antibiotikoak behar ez denean hartu behar?",
+     "o": [
+      "Garestiak direlako",
+      "Beti zaporea txarra dutelako",
+      "Bakteria onak ere hil ditzaketelako",
+      "Zuriak direlako"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Einstein, 1905eko urte miragarria",
+   "c": "people",
+   "p": [
+    "Albert Einstein 1879an jaio zen Ulm hirian, Alemanian. Gaztetan, Suitzako patentes bulegoan lan egiten zuen. Denbora librean, fisikaz pentsatzen zuen, eta 1905ean lau artikulu garrantzitsu argitaratu zituen, 'annus mirabilis' deitu den urtean.",
+    "Artikulu haien artean erlatibitate bereziaren teoria dago, argiaren abiadura konstantea dela oinarritzat hartzen duena; eta efektu fotoelektrikoaren azalpena ere bai. Lan horrengatik, 1921ean Fisikako Nobel saria jaso zuen, eta ez erlatibitateagatik, nahiz eta hori ezagunagoa den.",
+    "Geroago erlatibitate orokorra garatu zuen, grabitatea espazio-denboraren kurbadura gisa azaltzen duena. Teoria hori 1919ko eguzki-eklipse batean egindako behaketekin berretsi zen, eta Einstein ospetsu bihurtu zen mundu osoan.",
+    "Ospea lortu zuenean, Einsteinek bakezaletasuna defendatu zuen. 1933an, naziak boterera iritsi zirenean, Estatu Batuetara joan zen, eta Princetonen bizi izan zen 1955ean hil zen arte.",
+    "Einstein ospetsua zen arren, apala zen: 1952an Israelgo presidentetza eskaini zioten, baina uko egin zion. Biolina jotzea gustatzen zitzaion, eta nabigatzea ere bai."
+   ],
+   "q": [
+    {
+     "q": "Zergatik jaso zuen Einsteinek Nobel saria?",
+     "o": [
+      "Telefonoa asmatzeagatik",
+      "Efektu fotoelektrikoaren azalpenagatik",
+      "Penizilina aurkitzeagatik",
+      "Mapak egiteagatik"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Non lan egiten zuen Einsteinek 1905ean?",
+     "o": [
+      "Patentes bulego batean",
+      "Ospitale batean",
+      "Eliza batean",
+      "Aireportu batean"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Bakailaoa pil-pilean",
+   "c": "euskadi",
+   "p": [
+    "Bakailaoa pil-pilean euskal sukaldaritzaren plater ezagunenetako bat da. Gatzetan egondako bakailao puskak olio epelean egosten dira, baratxuriarekin eta, batzuetan, piper txikiarekin.",
+    "Saltsaren sekretua bakailaoak berak askatzen duen gelatina da. Zartagina astiro mugituz, gelatina eta olioa emultsionatu egiten dira, eta saltsa lodi eta zuri bat sortzen da. Izena sukaldean sortzen den soinutik omen dator: pil-pil.",
+    "Bakailaoa ez da Euskal Herrian harrapatzen, baina mendeetan zehar euskal arrantzaleek Ternuako ur hotzetan arrantzatu zuten, eta gatzetan kontserbatzen zuten. Horrela, bakailaoa euskal sukaldaritzaren oinarrizko osagaia bihurtu zen.",
+    "Pil-pila prestatzeko, bakailaoaren azala beherantz jarri behar da hasieran, gelatina askatu dadin. Prestatzen ari den bitartean, zartagina gutxi mugitu behar da, eta olioak ez du irakin behar. Teknika horrek pazientzia eta esperientzia behar ditu.",
+    "Pil-pila Gipuzkoan eta Bizkaian oso ezaguna da, eta sukaldari askok bere teknika propioa dute. Beste bakailao-plater ezagun batzuk Bizkaiko erara eta saltsa berdean dira."
+   ],
+   "q": [
+    {
+     "q": "Zerk ematen dio kontsistentzia pil-pil saltsari?",
+     "o": [
+      "Irinak",
+      "Esneak",
+      "Arrautzak",
+      "Bakailaoak askatzen duen gelatinak"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Non arrantzatu zuten euskal arrantzaleek bakailaoa?",
+     "o": [
+      "Mediterraneoan",
+      "Ternuan",
+      "Ozeano Indikoan",
+      "Ibaietan"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Mundakako olatua",
+   "c": "euskadi",
+   "p": [
+    "Mundaka Bizkaiko herri txiki bat da, Urdaibaiko estuarioaren sarreran. Bertan dagoen ezker-olatu luzea munduko olatu onenetakoa da, eta surflari askok esaten dute mundu osoan mitikoa dela.",
+    "Olatuak ondo funtzionatzeko baldintza zehatzak behar ditu: iparmendebaldeko olatu-trenak, hondar-bankua ondo antolatuta eta haize txikia lehorretik. Egoera horiek elkartzen direnean, olatua tubo perfektu batean hautsi daiteke, ehunka metrotan.",
+    "Mundakan, urtero, surf-probak egin izan dira, eta hura profesionalen zirkuituko lehiaketa ezagun bihurtu zen. Hala ere, herriak ez du turismo masiboa nahi: olatua zaintzeko eta ingurumena errespetatzeko ahalegina egiten da.",
+    "Mundakako olatua hauskorra da: hondar-bankua ibaiaren eta itsasoaren eraginez aldatzen da, eta horregatik olatua ez dago beti ondo. Surflariek diote urteko garai onena udazkena eta negua direla.",
+    "Mundakan surflari asko etortzen dira urrutitik olatuaren bila. Hala ere, olatua hartzeko maila handia behar da, eta hasiberriek ez dute bertan surfa egin behar, arriskutsua izan baitaiteke."
+   ],
+   "q": [
+    {
+     "q": "Zer motatako olatua da Mundakakoa?",
+     "o": [
+      "Eskuineko olatu laburra",
+      "Tsunami bat",
+      "Ur-jauzi bat",
+      "Ezker-olatu luzea"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Non dago Mundaka?",
+     "o": [
+      "Gipuzkoan",
+      "Bizkaian",
+      "Araban",
+      "Nafarroan"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Titanicaren hondoratzea",
+   "c": "history",
+   "p": [
+    "Titanic garai hartako itsasontzi handienetako bat zen, eta 'hondoraezina' zela esaten zen. 1912ko apirilaren 10ean, Southamptonetik atera zen New Yorkera joateko bere lehen bidaian.",
+    "Apirilaren 14ko gauean, Ternua inguruan, izotz-mendi batekin talka egin zuen. Ontziak itsasontziz ez zituen nahikoa salbamendu-txalupa: 1.178 lagunentzako lekua zegoen, baina 2.200 pertsona baino gehiago zeuden ontzian. Apirilaren 15eko goizaldean hondoratu zen, eta 1.500 lagun inguru hil ziren.",
+    "Tragediaren ondoren, itsas segurtasunerako arau berriak finkatu ziren: ontzi guztiek pertsona guztientzako salbamendu-txalupak izan behar dituzte, eta irrati-zerbitzua egunean 24 orduz egon behar da piztuta. Hondakinak 1985ean aurkitu zituzten, 3.800 metroko sakoneran.",
+    "Garai hartan, bidaiariak klaseen arabera zeuden banatuta. Lehen klaseko bidaiari askok salbatu ziren, eta hirugarren klasekoen proportzio handiagoa hil zen. Ontziko kapitaina, Edward Smith, ontzian hil zen.",
+    "Titanic Harland and Wolff ontziolak eraiki zuen Belfasten, 1909 eta 1912 artean. 269 metro luze zen eta 46.000 tona inguru zituen. Hala ere, ospe handiena hondoratzeagatik lortu zuen."
+   ],
+   "q": [
+    {
+     "q": "Zergatik hil ziren hainbeste pertsona?",
+     "o": [
+      "Ontzia sutan jarri zelako",
+      "Salbamendu-txalupa gutxiegi zeudelako",
+      "Ez zegoelako irratirik inon",
+      "Marea oso beroa zelako"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Noiz aurkitu zituzten hondakinak?",
+     "o": [
+      "1912an",
+      "1985ean",
+      "1950ean",
+      "2020an"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Sahara, basamortu berde izandakoa",
+   "c": "geography",
+   "p": [
+    "Sahara munduko basamortu beroenik handiena da: 9 milioi kilometro koadro inguru, Estatu Batuak adinakoa. Hala ere, ez da beti basamortua izan. Duela 11.000 eta 5.000 urte artean, 'Afrikako aro hezea' deituriko garaian, eskualdeak sabana berdeak, aintziraak eta animalia askoz osatzen zuen.",
+    "Frogak ugari dira: harkaitzetako margolan zaharretan behiak, hipopotamoak eta ehiztariak agertzen dira, eta lurpean fosil eta tresna asko aurkitu dira. Aintzira zaharren hondarrak ere ageri dira ikusgai.",
+    "Klima aldatu zen Lurraren orbitak eragindako aldaketa txikiengatik, eta euri-sasoiak iparralderantz lekualdatu ziren. Hainbat milaka urtetan, eskualdea lehortu egin zen, eta gaur egungo basamortua sortu zen.",
+    "Gaur egun Sahara oso lehorra da, eta eguneko tenperatura 50 graduetara hel daiteke, baina gauean izoztu daiteke. Hala ere, harea-dunak basamortuaren zati bat baino ez dira: gehienak harkaitzezko eremuak eta harri-lautadak dira.",
+    "Saharan jendea bizi da, tuaregak esaterako, eta oasietan nekazaritza egiten da. Mendeetan zehar kamelu-karabanek basamortua zeharkatu dute gatza eta beste salgaiak garraiatzeko."
+   ],
+   "q": [
+    {
+     "q": "Zenbat urte dira Sahara berdea izan zela, gutxi gorabehera?",
+     "o": [
+      "11.000-5.000 urte",
+      "100 urte",
+      "1.000 urte",
+      "10 milioi urte"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zerk eragin zuen klima aldaketa?",
+     "o": [
+      "Aintzira handi batek",
+      "Basoen moztuak",
+      "Lurraren orbitaren aldaketa txikiek",
+      "Hegazkinek"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Hartzak eta hibernazioa",
+   "c": "nature",
+   "p": [
+    "Hartz arrea neguan lo luzea egiten du. Haien bihotz-erritmoa minutuko 40-50 taupadatik 8-19ra jaisten da, eta gorputz-tenperatura gutxi bat baino ez da jaisten; horregatik, erraz esna daitezke.",
+    "Hibernazioan hartzek ez dute jaten, edaten, gernua egiten edo gorotzak kentzen. Metatutako gantzarekin bizi dira hilabete batzuk. Hibernazioan, emeek erditzen dituzte kumeak: oso txikiak, 400 gramo inguru.",
+    "Pirinioetako hartz arrea Europan galtzeko arriskuan egon zen. 1996an eta 1997an, Eslovenian harrapatutako hiru hartz askatu zituzten Pirinioetan, populazioa berreskuratzeko saiakeran.",
+    "Hibernatu aurretik, udazkenean, hartzek asko jaten dute: egunean 20.000 kaloria baino gehiago. Hartz arreak sagarrak, intxaurrak, laharrak eta intsektuak jaten ditu, eta batzuetan arrainak edo okela.",
+    "Hartzak animalia adimentsuak dira. Kumeek bi urte inguru ematen dituzte amarekin, eta amak oso kementsu defendatzen ditu. Horregatik, hartz-kumeak ikusten badituzu, ez zaitez inoiz hurbildu."
+   ],
+   "q": [
+    {
+     "q": "Zenbat jaisten da hartzaren bihotz-erritmoa hibernazioan?",
+     "o": [
+      "200 taupadara",
+      "0ra",
+      "Berdin mantentzen da",
+      "40-50 taupadatik 8-19ra"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Noiz erditzen dute hartz emeek?",
+     "o": [
+      "Udan",
+      "Udaberrian soilik",
+      "Hibernazioan",
+      "Inoiz ez"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Pi zenbakia",
+   "c": "science",
+   "p": [
+    "Pi zenbakia zirkulu baten zirkunferentziaren eta diametroaren arteko arrazoia da. Zirkulu guztietan balio bera du: 3,14159... Zifra hamartarrak ez dira inoiz amaitzen, eta ez dute erregulartasunik, hau da, zenbaki irrazionala da.",
+    "Antzinako zibilizazioek pi gutxi gorabehera kalkulatu zuten. Arkimedes greziarrak, K.a. III. mendean, 96 aldeko poligonoak erabili zituen, eta pi 223/71 eta 22/7 artean zegoela frogatu zuen, hau da, 3,14 inguruan.",
+    "Martxoaren 14an, pi eguna ospatzen da: AEBetako data-idazkeran, 3/14, hau da, 3,14. Egun horretan, mundu osoko eskoletan eta unibertsitateetan pi-ri buruzko jarduerak antolatzen dira, eta batzuek pastelak egiten dituzte, tarta eta pi hitzaren hotsa antzeko direlako ingelesez.",
+    "Ordenagailuei esker, pi-ren zifra hamartarrak bilioika kalkulatu dira. Hala ere, praktikan 15 bat zifra aski dira ia edozein kalkulutarako, eta NASAk, adibidez, 15 zifra inguru erabiltzen ditu bidaia espazialetan.",
+    "Pi zirkuluetan ez ezik, uhinetan, probabilitatean eta fisikako formula askotan ere agertzen da. Matematikaren konstante garrantzitsuenetakoa da."
+   ],
+   "q": [
+    {
+     "q": "Zer da pi zenbakia?",
+     "o": [
+      "Zirkunferentziaren eta diametroaren arteko arrazoia",
+      "Zirkuluaren azalera",
+      "Lerro baten luzera",
+      "Hiruki baten angeluak"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zer egin zuen Arkimedesek pi kalkulatzeko?",
+     "o": [
+      "96 aldeko poligonoak erabili",
+      "Zirkulu bat marraztu soilik",
+      "Hegan egin",
+      "Zenbakiak ahaztu"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Urdaibai, biosferaren erreserba",
+   "c": "euskadi",
+   "p": [
+    "Urdaibai Bizkaiko Oka ibaiaren estuarioa eta bere inguruak biltzen dituen eremua da. UNESCOk 1984an Biosferaren Erreserba izendatu zuen, eta Euskadin izendapen hori daukan bakarra da.",
+    "Eremuak habitat anitz ditu: padurak, hondartzak, harkaitzak, basoak eta labar-itsasertzak. Hegazti migratzaile ugarirentzako geldialdia ere bada: ehunka espezie ikusi dira. Garza-urdinak, esaterako.",
+    "Gainera, Urdaibain ondare historiko eta kultural handia dago, Gernikako Arbola eta Santimamiñe kobazuloa esaterako. Santimamiñeko kobazuloak, Kortezubin, Paleolito garaiko margolan ederrak ditu, 14.000 urte inguru dituztenak.",
+    "Estuarioko paduretan marea egunean birritan igotzen eta jaisten da, eta horrek lohi aberatsa uzten du: bertan karramarroak, mamorroak eta beste izaki txiki asko bizi dira, hegaztien janari.",
+    "Eremuak babes bereziak ditu: eraikuntza mugatuta dago eta zenbait lekutan ezin da sartu. Helburua da gizakiaren jarduerak eta natura elkarrekin bizitzea."
+   ],
+   "q": [
+    {
+     "q": "Noiz izendatu zuen UNESCOk Urdaibai Biosferaren Erreserba?",
+     "o": [
+      "1984an",
+      "1884an",
+      "1994an",
+      "2024an"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zein kobazulo dago Kortezubin?",
+     "o": [
+      "Santimamiñe",
+      "Altamira",
+      "Lascaux",
+      "Ekain"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Wright anaien lehen hegaldia",
+   "c": "tech",
+   "p": [
+    "1903ko abenduaren 17an, Orville eta Wilbur Wright anaiek lehen hegaldi motordun kontrolatua egin zuten, Ipar Karolinako Kitty Hawk-en. Orvillek 12 segundoz egin zuen hegan, eta 36 metro inguru egin zituen.",
+    "Egun berean, hiru saiakera gehiago egin zituzten, eta Wilbur-ek 59 segundoz egin zuen hegan, 260 metro inguruan. Hegazkina egurrez eta oihalez egina zen, eta motor txiki bat zuen.",
+    "Anaiak txirrindulari-dendan ari ziren lanean. Kontrola lortzeko, hegoen forma doitzeko sistema bat asmatu zuten, eta haizearen tunel txiki bat eraiki zuten datuak neurtzeko.",
+    "Haiek baino lehen, beste ikertzaile batzuek ere hegazkinak probatu zituzten, planeadoreak batez ere. Otto Lilienthal alemaniarrak ehunka hegaldi egin zituen planeadorearekin XIX. mendearen amaieran, eta Wright anaiak haren lanean oinarritu ziren. Lilienthal 1896an hil zen istripu batean.",
+    "Wrighten hegazkina 'Flyer' deitzen zen, eta 12 metro inguruko hego-zabalera zuen. Pilotua ahoz behera zegoen hegoen erdian etzanda. Jatorrizko Flyer Washingtongo Smithsonian museoan dago ikusgai."
+   ],
+   "q": [
+    {
+     "q": "Zenbat iraun zuen lehen hegaldiak?",
+     "o": [
+      "12 minutu",
+      "12 ordu",
+      "12 segundo",
+      "12 egun"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zer lan egiten zuten Wright anaiek hegazkina asmatu aurretik?",
+     "o": [
+      "Itsasoan arrantzatu",
+      "Eskoletan irakatsi",
+      "Medikuntza ikasi",
+      "Bizikletak konpondu eta saldu"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Bernardo Atxaga eta Obabakoak",
+   "c": "euskadi",
+   "p": [
+    "Bernardo Atxaga Asteasun (Gipuzkoa) jaio zen 1951n, eta Joseba Irazu da bere benetako izena. Euskal literaturaren idazle ezagunenetako bat da, eta lan asko euskaraz idatzi ditu, baita itzuli ere beste hizkuntza askotara.",
+    "Ezagunena 'Obabakoak' da, 1988an argitaratutako ipuin-bilduma. Obaba bere fikziozko herri bat da, mendi artean galdutakoa. Lan hori Euskadiko Literatura Saria eta, 1989an, Espainiako Narratiba Sari Nazionala irabazi zuen.",
+    "Atxagak umorea, fantasia eta zehaztasuna uztartzen ditu, eta ipuin eta eleberriez gain, haur-literatura ere idatzi du. Haren obra hamarnaka hizkuntzatara itzuli da, eta euskal literatura mundu osoan ezagutzen lagundu du.",
+    "Obabakoak liburuan, ipuinen artean lotura txikiak daude: pertsonaiak, tokiak eta gaiak errepikatzen dira, eta liburua mosaiko bat bezala irakurtzen da. Euskal Herriko tradizio narratiboa eta Europako literatura elkarrizketan jartzen ditu.",
+    "Haur-literaturan ere ezaguna da Atxaga: 'Behi euskaldun baten memoriak' liburua, esaterako, askotan irakurtzen da ikastetxeetan."
+   ],
+   "q": [
+    {
+     "q": "Zein da Atxagaren obra ezagunena?",
+     "o": [
+      "Gernika",
+      "Egunkaria",
+      "Obabakoak",
+      "Txalaparta"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zer da Obaba?",
+     "o": [
+      "Mendi bat",
+      "Zuhaitz bat",
+      "Museo bat",
+      "Fikziozko herri bat"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Mozart, haur mirakulutsua",
+   "c": "people",
+   "p": [
+    "Wolfgang Amadeus Mozart 1756an jaio zen Salzburgon, Austrian. Bere aitak, Leopoldok, musikari handia zen, eta haurtzaroan seme-alabei musika irakatsi zien. Wolfgangek bost urterekin sortu zituen lehen piezak, eta sei urterekin Europako gorteetan jotzen zuen.",
+    "Bere bizian zehar 600 obra baino gehiago konposatu zituen: sinfoniak, kontzertuak, operak eta kamera-musika. Horien artean, 'Figaroren ezkontza', 'Txirula magikoa' eta 'Requiem' daude. Azken hori ez zuen amaitu.",
+    "Mozart 1791n hil zen Vienan, 35 urte besterik ez zituela. Heriotza-arrazoia ez dago argi, eta kondaira asko sortu dira. Hala ere, bere musika mendeetan zehar maitatua izan da, eta oraindik ere mundu osoan interpretatzen da.",
+    "Mozarten musika zientzia-esperimentuetan ere erabili da: 'Mozarten efektua' deritzon ideiak dio haren musika entzuteak adimena hobetzen duela, baina ikerketek ez dute hori berretsi. Hala ere, musika entzutea lagungarria da erlaxatzeko eta kontzentratzeko.",
+    "Haren ezaugarria zen melodia argiak eta orekatuak sortzea. Klasizismoaren garaikoa da, eta Haydn eta Beethovenekin batera Vienako eskola klasikoaren hiru ikur nagusiak dira."
+   ],
+   "q": [
+    {
+     "q": "Zenbat urterekin sortu zituen Mozartek lehen piezak?",
+     "o": [
+      "Hogei urterekin",
+      "Bost urterekin",
+      "Berrogei urterekin",
+      "Bi urterekin"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Non hil zen Mozart?",
+     "o": [
+      "Vienan",
+      "Salzburgon",
+      "Parisen",
+      "Londresen"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

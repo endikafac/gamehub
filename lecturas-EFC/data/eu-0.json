@@ -1,0 +1,605 @@
+{
+ "lang": "eu",
+ "items": [
+  {
+   "t": "Zebra marradunak",
+   "c": "nature",
+   "p": [
+    "Zebrak marra beltzak eta zuriak ditu. Marra bakoitza desberdina da, eta zebra bat ez da beste bat bezalakoa.",
+    "Zebrak belarra jaten du eta oso azkar korrika egiten du."
+   ],
+   "q": [
+    {
+     "q": "Zer jaten du zebrak?",
+     "o": [
+      "Haragia",
+      "Arraina",
+      "Belarra",
+      "Fruta"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Nolakoak dira zebren marrak?",
+     "o": [
+      "Guztiak berdinak dira",
+      "Bakoitza desberdina da",
+      "Gorriak dira",
+      "Ez dute marrarik"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Eguzkia",
+   "c": "astronomy",
+   "p": [
+    "Eguzkia izar bat da. Oso handia eta oso beroa da.",
+    "Eguzkiari esker, Lurra argitsua eta epela da. Eguzkia ez da zuzenean begiratu behar."
+   ],
+   "q": [
+    {
+     "q": "Zer da eguzkia?",
+     "o": [
+      "Hodei bat",
+      "Ilargi bat",
+      "Izar bat",
+      "Mendi bat"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zer ematen digu eguzkiak?",
+     "o": [
+      "Elurra",
+      "Argia eta beroa",
+      "Euria",
+      "Haizea"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Erlea eta eztia",
+   "c": "nature",
+   "p": [
+    "Erleak lore artean hegan egiten du. Loreetako nektarra hartzen du.",
+    "Gero erlauntzean eztia egiten du. Eztia oso gozoa da."
+   ],
+   "q": [
+    {
+     "q": "Non egiten du erleak eztia?",
+     "o": [
+      "Itsasoan",
+      "Zuhaitzaren sustraietan",
+      "Etxeko sukaldean",
+      "Erlauntzean"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zer hartzen du erleak loreetatik?",
+     "o": [
+      "Ura",
+      "Harea",
+      "Hostoak",
+      "Nektarra"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Pilota-jokoa",
+   "c": "euskadi",
+   "p": [
+    "Euskal Herrian pilotan jolasten da. Pilotariek pilota horma handi batera jotzen dute.",
+    "Esku hutsez ere jokatzen da. Jokoa azkarra eta polita da."
+   ],
+   "q": [
+    {
+     "q": "Nora jotzen dute pilota pilotariek?",
+     "o": [
+      "Zerura",
+      "Lurrera soilik",
+      "Mahai batera",
+      "Horma handi batera"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Nola jokatu daiteke pilotan?",
+     "o": [
+      "Oinekin bakarrik",
+      "Buruarekin bakarrik",
+      "Esku hutsez",
+      "Makilarekin bakarrik"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Ura eta izotza",
+   "c": "science",
+   "p": [
+    "Ura likidoa da. Oso hotz egiten duenean, izotz bihurtzen da.",
+    "Berotzen denean, lurrun bihurtzen da. Euria ere ura da."
+   ],
+   "q": [
+    {
+     "q": "Zer bihurtzen da ura oso hotz egiten duenean?",
+     "o": [
+      "Lurrun",
+      "Izotz",
+      "Harri",
+      "Hautsa"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer bihurtzen da ura berotzen denean?",
+     "o": [
+      "Lurrun",
+      "Izotz",
+      "Elur",
+      "Harea"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Hegaztiak",
+   "c": "nature",
+   "p": [
+    "Hegaztiek lumak dituzte eta hegan egiten dute. Batzuek kantatzen dute.",
+    "Pinguinoek ez dute hegan egiten, baina oso ondo egiten dute igeri."
+   ],
+   "q": [
+    {
+     "q": "Zer dute hegaztiek gorputzean?",
+     "o": [
+      "Ilea",
+      "Azala zuria",
+      "Lumak",
+      "Hortz handiak"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zer egiten dute pinguinoek?",
+     "o": [
+      "Hegan egiten dute",
+      "Igeri egiten dute",
+      "Zuhaitzetan bizi dira",
+      "Basoan korrika egiten dute"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Ilargia",
+   "c": "astronomy",
+   "p": [
+    "Ilargia Lurraren inguruan dabil. Gauean ikusten dugu.",
+    "Batzuetan borobila da, eta beste batzuetan mehea. Ilargiak ez du argirik: eguzkiaren argia islatzen du."
+   ],
+   "q": [
+    {
+     "q": "Noiz ikusten dugu ilargia gehien?",
+     "o": [
+      "Eguerdian",
+      "Gauean",
+      "Goizean goiz soilik",
+      "Inoiz ez"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zeren argia islatzen du ilargiak?",
+     "o": [
+      "Izarrena",
+      "Lurrarena",
+      "Itsasoarena",
+      "Eguzkiarena"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Tximeletaren bidea",
+   "c": "nature",
+   "p": [
+    "Tximeleta bat har txiki bat zen lehenengo. Harrak hostoak jaten ditu.",
+    "Gero, harra kapsula batean sartzen da. Handik tximeleta ederra ateratzen da."
+   ],
+   "q": [
+    {
+     "q": "Zer zen tximeleta lehenengo?",
+     "o": [
+      "Erle bat",
+      "Arrain bat",
+      "Txori bat",
+      "Har bat"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zer jaten du harrak?",
+     "o": [
+      "Hostoak",
+      "Haragia",
+      "Ogia",
+      "Gazta"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Pintxoak",
+   "c": "euskadi",
+   "p": [
+    "Donostian pintxoak jaten dira. Pintxoa ogi puska bat da, gainean janari goxoarekin.",
+    "Jendea barrara joaten da eta pintxo asko probatzen ditu."
+   ],
+   "q": [
+    {
+     "q": "Zer da pintxoa?",
+     "o": [
+      "Edari bero bat",
+      "Jostailu bat",
+      "Ogi puska bat janariarekin gainean",
+      "Oihal bat"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Non jaten dira pintxoak?",
+     "o": [
+      "Eskolan bakarrik",
+      "Itsasontzian bakarrik",
+      "Barretan",
+      "Basoan bakarrik"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Zuhaitzak",
+   "c": "nature",
+   "p": [
+    "Zuhaitzak oso handiak izan daitezke. Sustraiak lurpean dituzte.",
+    "Hostoek aire garbia ematen digute. Udazkenean, zuhaitz batzuek hostoak galtzen dituzte."
+   ],
+   "q": [
+    {
+     "q": "Non dituzte zuhaitzek sustraiak?",
+     "o": [
+      "Hostoetan",
+      "Zerura begira",
+      "Lurpean",
+      "Itsasoan"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Noiz galtzen dituzte hostoak zuhaitz batzuek?",
+     "o": [
+      "Udazkenean",
+      "Udan",
+      "Gauean soilik",
+      "Inoiz ez"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Haurren hortzak",
+   "c": "science",
+   "p": [
+    "Haur batek hogei hortz txiki ditu. Ume-hortzak erortzen dira eta hortz handiak ateratzen dira.",
+    "Hortzak egunero garbitu behar dira, gutxienez bi aldiz."
+   ],
+   "q": [
+    {
+     "q": "Zenbat hortz ditu haur batek?",
+     "o": [
+      "Bi",
+      "Hirurogei",
+      "Hogei",
+      "Mila"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zer gertatzen da ume-hortzekin?",
+     "o": [
+      "Berdinak izaten dira beti",
+      "Urdinak bihurtzen dira",
+      "Erortzen dira",
+      "Hostoak ateratzen dituzte"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Elefantea",
+   "c": "nature",
+   "p": [
+    "Elefantea lehorreko animalia handiena da. Sudur luzea du.",
+    "Sudurrarekin edaten du, jaten du eta bere lagunak laztantzen ditu."
+   ],
+   "q": [
+    {
+     "q": "Zer da elefantea?",
+     "o": [
+      "Arrain txikia",
+      "Hegazti handia",
+      "Lehorreko animalia handiena",
+      "Intsektu bat"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zertarako erabiltzen du sudur luzea?",
+     "o": [
+      "Hegan egiteko",
+      "Edateko eta jateko",
+      "Margotzeko",
+      "Zulatzeko"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Euskara",
+   "c": "euskadi",
+   "p": [
+    "Euskara oso hizkuntza zaharra da. Euskal Herrian hitz egiten da.",
+    "Euskaraz 'kaixo' esaten da jendea agurtzeko. 'Eskerrik asko' esaten da laguntzen dizutenean."
+   ],
+   "q": [
+    {
+     "q": "Zer esaten da euskaraz jendea agurtzeko?",
+     "o": [
+      "Eskerrik asko",
+      "Kaixo",
+      "Zorionak",
+      "Gabon"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer esaten da laguntzen dizutenean?",
+     "o": [
+      "Kaixo",
+      "Eskerrik asko",
+      "Egun on",
+      "Agur"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Bizikleta",
+   "c": "tech",
+   "p": [
+    "Bizikletak bi gurpil ditu. Pedalak zangoekin mugitzen dira.",
+    "Bizikletak ez du gasolinarik behar. Osasuntsua eta garbia da."
+   ],
+   "q": [
+    {
+     "q": "Zenbat gurpil ditu bizikletak?",
+     "o": [
+      "Bat",
+      "Lau",
+      "Sei",
+      "Bi"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zer ez du behar bizikletak?",
+     "o": [
+      "Pedalak",
+      "Gurpilak",
+      "Gasolina",
+      "Zangoak"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Txalaparta",
+   "c": "euskadi",
+   "p": [
+    "Txalaparta euskal musika-tresna bat da. Egur zati handi batzuk ditu.",
+    "Bi pertsonak makilekin jotzen dute, txandaka. Soinua indartsua da."
+   ],
+   "q": [
+    {
+     "q": "Zerekin jotzen da txalaparta?",
+     "o": [
+      "Hankekin",
+      "Hatzekin soilik",
+      "Haizearekin",
+      "Makilekin"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zer materialez dago egina txalaparta?",
+     "o": [
+      "Beirazkoa",
+      "Plastikozkoa",
+      "Paperezkoa",
+      "Egurrez"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Hodeiak",
+   "c": "science",
+   "p": [
+    "Hodeiak ur-tanta txikiz osatuta daude. Hodei batzuk zuriak dira, beste batzuk grisak.",
+    "Hodei grisek euria ekar dezakete."
+   ],
+   "q": [
+    {
+     "q": "Zerez osatuta daude hodeiak?",
+     "o": [
+      "Kotoiz",
+      "Harriz",
+      "Hautsez",
+      "Ur-tanta txikiz"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zein hodeik ekar dezake euria?",
+     "o": [
+      "Hodei grisek",
+      "Hodei zuriek beti",
+      "Ilargiak",
+      "Izarrek"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Tximinoak",
+   "c": "nature",
+   "p": [
+    "Tximino askok zuhaitzetan bizi dira. Eskuekin fruituak hartzen dituzte.",
+    "Tximino batzuek isatsarekin zintzilikatzen dira. Oso jolasariak dira."
+   ],
+   "q": [
+    {
+     "q": "Non bizi dira tximino askok?",
+     "o": [
+      "Zuhaitzetan",
+      "Itsasoan",
+      "Lurpean",
+      "Hodeietan"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zerekin zintzilikatzen dira batzuk?",
+     "o": [
+      "Ahoarekin",
+      "Belarriekin",
+      "Isatsarekin",
+      "Sudurrarekin"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Futbola",
+   "c": "sports",
+   "p": [
+    "Futbolean bi taldek jolasten dute. Talde bakoitzak hamaika jokalari ditu zelaian.",
+    "Gol egiteko, pilota sarean sartu behar da. Atezainak eskuekin hartzen du pilota."
+   ],
+   "q": [
+    {
+     "q": "Zenbat jokalari ditu talde bakoitzak zelaian?",
+     "o": [
+      "Bi",
+      "Hamaika",
+      "Hiru",
+      "Berrogei"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer egin behar da gol egiteko?",
+     "o": [
+      "Pilota ezkutatu",
+      "Pilota zerura bota",
+      "Pilota etxera eraman",
+      "Pilota sarean sartu"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Sagarra",
+   "c": "euskadi",
+   "p": [
+    "Sagarra fruta bat da. Gorria, berdea edo horia izan daiteke.",
+    "Euskal Herrian sagarrondo asko daude. Sagarrak udazkenean batzen dira."
+   ],
+   "q": [
+    {
+     "q": "Zer da sagarra?",
+     "o": [
+      "Arrain bat",
+      "Harri bat",
+      "Fruta bat",
+      "Janzki bat"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Noiz batzen dira sagarrak?",
+     "o": [
+      "Udazkenean",
+      "Gauean soilik",
+      "Elur artean",
+      "Inoiz ez"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Itsasoa",
+   "c": "geography",
+   "p": [
+    "Itsasoa oso handia da eta ura gazia du. Arrain asko bizi dira itsasoan.",
+    "Hondartzan olatuak ikusten dira. Udan, jende asko joaten da itsasora bainatzera."
+   ],
+   "q": [
+    {
+     "q": "Nolakoa da itsasoko ura?",
+     "o": [
+      "Gozoa",
+      "Izotza",
+      "Berdea soilik",
+      "Gazia"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zer bizi da itsasoan?",
+     "o": [
+      "Behi asko",
+      "Zuhaitz asko",
+      "Arrain asko",
+      "Zaldi asko"
+     ],
+     "a": 2
+    }
+   ]
+  }
+ ]
+}

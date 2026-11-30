@@ -1,0 +1,665 @@
+{
+ "lang": "eu",
+ "items": [
+  {
+   "t": "CRISPR: genomaren argizaria",
+   "c": "tech",
+   "p": [
+    "CRISPR bakterioek birusen aurka duten defentsa-sistema naturala da. Bakterioek birus erasotzaile baten DNA zati txiki bat gordetzen dute bere genoman, eta, birusa berriro agertzen denean, zati hori erabiltzen dute hura ezagutu eta moztu ahal izateko. Sistema horren errepikapenak Francisco Mojica alikantearrak aurkitu zituen 1990eko hamarkadan.",
+    "2012an, Jennifer Doudnak eta Emmanuelle Charpentierrek frogatu zuten Cas9 izeneko proteina, ezarritako RNA gida batekin, DNAren edozein puntutan mozteko programatu zitekeela. Horrek ahalbidetu zuen gene bat zehaztasun handiz ezabatzea, aldatzea edo txertatzea. Biek 2020ko Kimikako Nobel saria jaso zuten.",
+    "Aplikazioak ugariak dira: gaixotasun genetikoak ikertzea, nekazaritzan landare erresistenteagoak lortzea eta hainbat terapia garatzea. 2023an, sendagai bat onartu zen zelula faltziformeko anemia tratatzeko, teknika honetan oinarritua, eta hori izan zen CRISPR erabiliz onartutako lehen terapietako bat.",
+    "Hala ere, teknikak eztabaida etikoak sortu ditu. 2018an, ikertzaile txinatar batek giza enbrioiak aldatu zituen, eta komunitate zientifikoak kritika gogorra egin zion. Gaur egun, gene-edizioa enbrioietan ez dago onartuta herrialde gehienetan, aldaketak ondorengoei transmitituko zaizkielako.",
+    "Teknika hau ez da bakarra: base-edizioa eta 'prime editing' bezalako metodo berriagoak ere sortu dira, DNA moztu gabe letra bakar bat aldatzeko. Zehaztasun handiagoa eta arrisku txikiagoa dute, eta gaur egun ikertzen ari dira."
+   ],
+   "q": [
+    {
+     "q": "Zein ikertzailek frogatu zuen Cas9 programatu zitekeela 2012an?",
+     "o": [
+      "Mojicak bakarrik",
+      "Watsonek eta Crickek",
+      "Doudnak eta Charpentierrek",
+      "Flemingek"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zergatik kritikatu zuen komunitate zientifikoak 2018ko ikertzailea?",
+     "o": [
+      "Bakterioak hil zituelako",
+      "Giza enbrioiak aldatu zituelako",
+      "Teknika ez zelako funtzionatzen ari",
+      "Sari bat lapurtu zuelako"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Elkano, lehen biraren kapitaina",
+   "c": "euskadi",
+   "p": [
+    "Juan Sebastian Elkano Getarian jaio zen XV. mendearen amaieran. Gaztetan, itsasoan ibili zen, eta merkataritza-ontzietan lan egin zuen. Gero, Magallaesen espedizioan sartu zen. 1519an, bost ontzi eta 240 gizon inguru abiatu ziren Sanlucar de Barramedatik, Maluku uharteetara mendebaldetik iristeko bidea bilatzen.",
+    "Bidaia oso gogorra izan zen: Hego Amerikako hegoaldeko itsas-pasabide bat aurkitu zuten, gaur Magallaesen itsasartea deritzona, eta Ozeano Barea zeharkatu zuten, askok gosea eta eskorbutoa jasan zutela. 1521ean, Magallaes bera hil zen Filipinetan, bertako batzuekin izandako borrokan.",
+    "Hori gertatu ondoren, Elkanok Victoria ontziaren agintea hartu zuen. Portugaldarren jazarpenari ihes egiteko, Ozeano Indikoa zeharkatu zuen eta Afrikako hegoaldea inguratu zuen. 1522ko irailaren 6an, Victoriak Sanlucarrera itzuli zen, 18 gizon bizirik zituela. Lehen bira osoa egin zuten munduari.",
+    "Karlos I.ak, aitorpen gisa, armarri bat eman zion, mundu-globoa eta 'Primus circumdedisti me' lemarekin, hau da, 'Zu izan zinen lehena nire inguruan ibili zena'. Elkano 1526an hil zen beste espedizio batean, Ozeano Barean, eta itsasoan lurperatu zuten.",
+    "Getarian haren estatua bat dago, eta herriaren itsas tradizioaren ikur da. Bere bidaiaren 500. urteurrena 2019 eta 2022 artean oroitu zen, ekitaldi ugarirekin, eta Elkano euskal itsasgizonen ikur ezagunena da gaur egun."
+   ],
+   "q": [
+    {
+     "q": "Zenbat gizon itzuli ziren Sanlucarrera Victoria ontzian?",
+     "o": [
+      "240",
+      "5",
+      "18",
+      "1.000"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Nork hartu zuen Victoriaren agintea Magallaes hil ondoren?",
+     "o": [
+      "Magallaesen semeak",
+      "Elkanok",
+      "Karlos I.ak",
+      "Kolonek"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Beste izarretako planetak",
+   "c": "astronomy",
+   "p": [
+    "1995ean, Michel Mayorrek eta Didier Queloz-ek, Genevako astronomoek, Eguzkiaren antzeko izar baten inguruan zebilen lehen planeta aurkitu zuten: 51 Pegasi b. Aurkikuntzak ikuspegia aldatu zuen, eta 2019an Fisikako Nobel saria jaso zuten. Ordura arte, besteen sistema planetarioen existentzia teorikoa zen gehienbat.",
+    "Gaur egun, 5.000 exoplaneta baino gehiago baieztatu dira. Bi metodo nagusi erabiltzen dira. Batean, izarraren distira apur bat gutxitzen den uneak bilatzen dira, planeta bat bere aurretik igarotzen delako. Bestean, izarraren mugimendu txikiak neurtzen dira, planetaren grabitateak eragindakoak.",
+    "NASAren Kepler teleskopio espazialak, 2009an jaurtia, milaka planeta aurkitu zituen lehen metodoa erabiliz. Planeta horien artean, tamaina eta tenperatura Lurrarenaren antzekoak dituztenak daude; zona bizigarrian daudenak, hau da, ur likidoa izan dezaketenak.",
+    "2017an, TRAPPIST-1 izar txikiaren inguruan zazpi planeta aurkitu zituzten, 40 argi-urtera. Hiru zona bizigarrian daude. Hala ere, bizitzarik baden jakiteko, atmosferak aztertu behar dira, eta horretan lanean ari dira teleskopio berriak, esaterako James Webb.",
+    "Planeta batzuk oso bitxiak dira: 'Jupiter beroak' deritzenak beren izarretik hain gertu daude, non urtebete egun gutxitan igarotzen den. Beste batzuek bi izar dituzte zeruan, zientzia-fikzioko Tatooine bezala."
+   ],
+   "q": [
+    {
+     "q": "Zein izan zen Eguzkiaren antzeko izar baten inguruan aurkitutako lehen planeta?",
+     "o": [
+      "TRAPPIST-1 b",
+      "Kepler-22",
+      "51 Pegasi b",
+      "Marte"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zenbat planeta aurkitu zituzten TRAPPIST-1 izarraren inguruan?",
+     "o": [
+      "Zazpi",
+      "Bi",
+      "Hirurogei",
+      "Bat"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Chillida eta haizearen orraztegia",
+   "c": "euskadi",
+   "p": [
+    "Eduardo Chillida Donostian jaio zen 1924an. Gaztetan futbolean aritu zen: atezaina zen Real Sociedadean, baina lesio larri batek kirol-karrera utzarazi zion. Arkitektura ikasten hasi zen, baina laga egin zuen eskultura egiteko, eta Parisera joan zen, 1948an, lanean hasteko.",
+    "Burdina, altzairua, granitoa eta alabastroa erabili zituen. Obra ezagunena Haizearen orrazia XV da, 1977an Donostiako Ondarreta hondartzaren muturrean jarria, Luis Peña Ganchegui arkitektoarekin batera. Hiru altzairuzko eskultura dira, harkaitzetan txertatuak, eta itsasoak eta haizeak haien artean jotzen dute.",
+    "Chillidaren obran, hutsunea eta espazioa material bezain garrantzitsuak dira. Askotan esaten zuen eskultura espazioa zehazteko modu bat dela. Haren lanak mundu osoan ikus daitezke: Gijonen 'Horizontearen laudorioa' dago, adibidez, eta Madrilen, Parisen eta Berlinen ere ageri dira bere obrak.",
+    "Hernanin Chillida-Leku museoa dago, artistak berak sortutako baserri-inguruan. 2000. urtean zabaldu zen, eta, itxita egon ondoren, 2019an berriro ireki zen. Chillida 2002an hil zen Donostian, eta bere obra euskal kulturaren ikur unibertsala da.",
+    "Eskulturez gain, marrazkiak eta grabatuak ere egin zituen, eta idazle eta filosofoekin harreman estua izan zuen. Haren obran, itsasoa, haizea eta harria behin eta berriz agertzen dira, Euskal Herriko paisaiaren oihartzun gisa."
+   ],
+   "q": [
+    {
+     "q": "Zein kirol egiten zuen Chillidak gaztetan?",
+     "o": [
+      "Pilota",
+      "Txirrindularitza",
+      "Aizkolaritza",
+      "Futbola, atezain gisa"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Non dago Haizearen orrazia?",
+     "o": [
+      "Bilbon",
+      "Gernikan",
+      "Gijonen",
+      "Donostiako Ondarreta hondartzan"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Idazketaren sorrera Mesopotamian",
+   "c": "history",
+   "p": [
+    "Idazketa orain dela 5.000 urte inguru sortu zen, Mesopotamian, gaur egungo Irakeko lurretan. Uruk hirian, erregistro-beharrak azaldu ziren: ekoizpena, grano-kopuruak, ardiak, garagardoa eta zorrak kontatu behar ziren. Lehen idazkera oso objektuei buruzkoa zen: zenbakiak eta gauzen irudiak zeuden.",
+    "Idazkerak denborarekin kuneiformea izena hartu zuen, latinezko 'cuneus' hitzetik, ziri esan nahi duena. Kanabera zorrotz bat buztin hezean sakatuz egiten ziren zeinuak, ziri formakoak. Buztina lehortu ondoren, tauletak ia betiko iraun zezakeen, eta horri esker milaka testu kontserbatu dira.",
+    "Kuneiformea hainbat hizkuntza idazteko erabili zen, sumeriera, akadiera eta hititera besteak beste. Haren bidez idatzi ziren Gilgamesh poema epikoa, gizateriaren lehen literatura-lanetako bat, eta Hammurabiren kodea, K.a. 1750 inguruan. Bi horiek bizirik iraun dute tauletan.",
+    "Mendeetan galduta egon ondoren, XIX. mendean deszifratu zen, Georg Grotefend eta Henry Rawlinson bezalako ikertzaileei esker. Gaur egun, milaka tauleta daude liburutegietan eta museoetan, eta oraindik asko irakurtzeko daude. Idazkerak historia ahozko memoriatik bereizi zuen eta jakintza erregistratzeko aukera eman zuen.",
+    "Idazle-ofizioa oso ohorezkoa zen Mesopotamian: eskribauek urte askoz ikasten zuten eskoletan, 'tauleta-etxeak' deituetan. Idazketa hasieran botere-tresna zen, eta gero ahozko ipuinak, otoitzak eta gutunak ere jaso zituen."
+   ],
+   "q": [
+    {
+     "q": "Zertarako sortu zen lehen idazkera?",
+     "o": [
+      "Poemak idazteko",
+      "Ekoizpena eta zorrak kontatzeko",
+      "Gutunak bidaltzeko",
+      "Mapak marrazteko"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer ikusten da kuneiformeko zeinuetan?",
+     "o": [
+      "Marra zuzenak bakarrik",
+      "Ziri formak",
+      "Zirkuluak bakarrik",
+      "Koloreak"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Bizkaiko Zubia, Nerbioiren gainean",
+   "c": "euskadi",
+   "p": [
+    "Bizkaiko Zubia Nerbioi ibaiaren ahoan dago, Portugalete eta Getxo lotuz. 1893an inauguratu zen, eta Alberto Palacio arkitektoak diseinatu zuen. Garai hartan itsasadarreko bi aldeak lotzeko arazoa zegoen: ontziek igaro behar zuten, eta, beraz, ezin zen zubi tradizional bat jarri.",
+    "Soluzioa zubi garraiatzailea izan zen. Burdinazko egitura bat da, 160 metro inguruko luzera eta 45 metro inguruko garaiera duena, eta egituratik zintzilik dagoen platforma mugikor bat dago. Platformak pertsonak eta ibilgailuak eramaten ditu ibaiaren alde batetik bestera, minutu gutxian.",
+    "Funtzionatzen jarraitzen duen mundu-mailako zubi garraiatzaile zaharrena da. Hori dela eta, UNESCOk 2006an Giza Ondare izendatu zuen. Zubia Bizkaiko industria-garaiaren ikur da, burdina meatzaritzak eta siderurgiak ekarritako aberastasunarena eta eraldaketarena.",
+    "Gaur egun, turistek eta bizilagunek erabiltzen dute. Platformaz gain, gora igo daiteke, oinezkoentzako pasabide batean, eta handik itsasadarraren ikuspegi ederra dago. Horri esker, Bizkaiko Zubia Bilbo inguruko ikur turistikoenetako bat da.",
+    "Zubiaren izena gaztelaniaz 'Puente Colgante' da, eta bertakoek, sinpleki, 'Zubia' esaten diote. Itsasadarraren bi aldeak batzen dituen sinboloa da, eta Nerbioiko herrien arteko lotura-ikurra."
+   ],
+   "q": [
+    {
+     "q": "Noiz inauguratu zen Bizkaiko Zubia?",
+     "o": [
+      "1793an",
+      "1993an",
+      "1893an",
+      "2006an"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zer eramaten du zubiaren platforma mugikorrak?",
+     "o": [
+      "Ura soilik",
+      "Tren-bagoiak bakarrik",
+      "Itsasontziak",
+      "Pertsonak eta ibilgailuak"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "DNAren egitura argitzen",
+   "c": "science",
+   "p": [
+    "1953ko apirilean, Nature aldizkarian, James Watsonek eta Francis Crickek DNAren egituraren eredu bat proposatu zuten: bi kate elkarren inguruan harilkatuta, helize bikoitz bat. Artikuluak orrialde bakarra besterik ez zuen, baina zientziaren historiako azalpen garrantzitsuenetako bat izan zen.",
+    "Aurkikuntza hartan funtsezkoa izan zen Rosalind Franklin ikertzailearen lana. Franklinek eta bere ikasle Raymond Goslingek X izpien bidez egindako irudi bat, 51. argazkia izenekoa, DNAren egitura helikoidala zela erakusten zuen. Watsonek eta Crickek datu horiek baliatu zituzten, Franklinen jakinarazpenik gabe.",
+    "Eredu horrek azaltzen du informazio genetikoa nola kopiatzen den. Kate bakoitzak lau base ditu: adenina, timina, guanina eta zitosina. Adenina beti timinarekin lotzen da, eta guanina zitosinarekin. Hori dela eta, kate bat zehazten bada, bestea ere zehaztuta dago, eta zelulak banatzean, DNA zehaztasunez kopia daiteke.",
+    "Watson, Crick eta Maurice Wilkins ikertzaileek Medikuntzako Nobel saria jaso zuten 1962an. Franklin 1958an hil zen, 37 urte zituela, eta Nobelak ez dira hildakoei ematen. 2003an Giza Genomaren Proiektua amaitu zen, eta gure DNAren 3.000 milioi base inguru irakurri ziren.",
+    "Gaur egun, DNA ikertzeak aukera ematen du gaixotasun genetikoak diagnostikatzeko, krimenak argitzeko eta gure arbasoen migrazioak ikertzeko. Zientzialari batzuek antzinako DNA ere berreskuratu dute fosiletatik, neandertalarenak adibidez."
+   ],
+   "q": [
+    {
+     "q": "Zein da DNAren forma?",
+     "o": [
+      "Zirkulu bakarra",
+      "Kate zuzen bakarra",
+      "Laukia",
+      "Helize bikoitza"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zein baserekin lotzen da adenina?",
+     "o": [
+      "Timinarekin",
+      "Guaninarekin",
+      "Zitosinarekin",
+      "Beste adeninarekin"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Jesse Owens Berlinen",
+   "c": "sports",
+   "p": [
+    "1936ko Olinpiar Jokoak Berlinen jokatu ziren, Hitlerren nazien gobernupean. Alemaniako erregimenak jokoak erabili nahi zituen arraza-nagusitasunaren ideia aldarrikatzeko. Hala ere, Jesse Owens, afroamerikar atleta batek, gertaeraren protagonista bihurtu zen.",
+    "Owensek lau urrezko domina irabazi zituen: 100 metroko lasterketan, 200 metrokoan, luzera-jauzian eta 4x100 metroko erreleboan. Garai hartako atletarik indartsuena zen. Esaten da luzera-jauzian Luz Long alemaniar lehiakideak aholku bat eman ziola, eta bien arteko adiskidetasuna izan zela jokoetako gertakari ezagunenetako bat.",
+    "Owens Alabaman jaio zen, 1913an, eta haurtzaroan familiarekin Ohiora joan zen. 1935eko maiatzean, Ann Arborren, hiru munduko marka hautsi eta laugarrena berdindu zuen 45 minutuan, eta unibertsitateko atleta ezaguna egin zen.",
+    "Hala ere, Estatu Batuetara itzuli zenean, banaketa arrazistak jarraitzen zuen. Ez zioten Etxe Zuriko ongietorririk egin, eta bizitzeko lan xumeak egin behar izan zituen. Gerora, 1976an, askatasun-domina jaso zuen. Owens heroi kirolariaren eta bere garaiko bidegabekeriaren ikur izan zen.",
+    "Owensen lorpena kirol-historiako unerik handienetakotzat jotzen da. Bere izena duten kaleak eta sariak daude mundu osoan, eta Berlinen, Olinpiar Estadioaren ondoan, Jesse-Owens-Allee kalea dago."
+   ],
+   "q": [
+    {
+     "q": "Zenbat urrezko domina irabazi zituen Owensek 1936an?",
+     "o": [
+      "Bat",
+      "Lau",
+      "Zortzi",
+      "Hamar"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Non ziren Olinpiar Jokoak 1936an?",
+     "o": [
+      "Parisen",
+      "Atenasen",
+      "Berlinen",
+      "Londresen"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Euskal sukaldaritza berria",
+   "c": "euskadi",
+   "p": [
+    "1970eko hamarkadan, Donostian eta Euskadin, sukaldari talde batek sukaldaritza berritzea erabaki zuen. Juan Mari Arzak eta Pedro Subijana ziren, besteak beste, mugimendu horren protagonistak, Frantziako 'nouvelle cuisine'-ren eraginez, baina tokiko produktuei lehentasuna emanez. Euskal sukaldaritza berria deitu zitzaion.",
+    "Oinarria euskal tradizioa zen: arrain freskoa, barazkiak, piperrak, bakailaoa eta okela. Berrikuntza zen prestakuntza erraztea, zuzenago egitea eta aurkezpena zaintzea. Teknika berriak ere erabili zituzten, baina saltsa astunak alde batera utzi eta jatorrizko zaporeak nabarmendu zituzten.",
+    "Arzak jatetxea Juan Mariren aitona-amonek sortu zuten 1897an, Donostiako Altzan. 1989an, hiru Michelin izar jaso zituen. Sukaldaritza hori Espainiako eta munduko gastronomiaren maila altuenera igo zen.",
+    "Gaur egun, Euskadik munduko Michelin izar-dentsitate handienetakoa du. Horrek ez du esan nahi jateko garestia bakarrik dagoenik: bizi-bizirik dago herri-sukaldaritza ere. Elkarte gastronomikoetan, tabernetan eta sagardotegietan, produktu onaren eta sukaldaritzaren balioa konpartitzen da.",
+    "Sukaldaritza ikasteko eskolak ere sortu ziren, eta Donostian Basque Culinary Center zentroa zabaldu zen 2011n, Gastronomia Zientzien fakultatea eta ikerketa-gunea biltzen dituena. Hala, euskal sukaldaritza prestakuntza eta ikerketa-gai ere bihurtu da."
+   ],
+   "q": [
+    {
+     "q": "Noiz jaso zituen Arzakek hiru Michelin izarrak?",
+     "o": [
+      "1897an",
+      "1970ean",
+      "1989an",
+      "2010ean"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zer bilatzen zuen euskal sukaldaritza berriak?",
+     "o": [
+      "Atzerriko produktuak soilik erabiltzea",
+      "Sukaldaritza mugatzea",
+      "Tokiko produktuak nabarmentzea",
+      "Saltsa astunak sortzea"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Alan Turing, ordenagailuen aitzindaria",
+   "c": "people",
+   "p": [
+    "Alan Turing Londresen jaio zen 1912an. 1936an, 'Zenbaki kalkulagarriak' artikulua argitaratu zuen, eta bertan makina abstraktu bat deskribatu zuen, gaur Turingen makina deritzona. Makina horrek edozein kalkulu egin dezake, aginte-sekuentzia egokia emanda. Gaur egungo ordenagailuen oinarri teorikoa da.",
+    "Bigarren Mundu Gerran, Bletchley Parkeko kodeak hausteko zentroan lan egin zuen. Alemaniak Enigma makina erabiltzen zuen mezuak zifratzeko, eta Turingek 'Bombe' izeneko gailu elektromekanikoaren diseinuan lagundu zuen, mezu horiek deszifratzeko. Historialari askoren ustez, horrek gerra urte batzuk laburtu zituen.",
+    "1950ean, makinek pentsa dezaketen galdetu zuen 'Computing Machinery and Intelligence' artikuluan, eta proba bat proposatu zuen: pertsona batek, elkarrizketa batean, ezin badu bereizi giza interlokutorea eta makina bat, makinak adimena duela esan daiteke. Proba hori Turingen proba izenaz ezagutzen da.",
+    "1952an, homosexuala izateagatik kondenatu zuten, garai hartan Erresuma Batuan delitu zelako. 1954an hil zen, 41 urte zituela. 2013an, erreginak barkamen ofiziala eman zion Isabel II.a erreginak. Gaur egun, haren irudia 50 liberako billetean ageri da, eta bere izena informatikaren sariaren, Turing Sariaren, izena da.",
+    "Turingek bere azken urteetan biologiaren matematikan ere lan egin zuen: animalien larruazaleko marrak eta orbanak nola sortzen diren azaltzen zuen eredu bat proposatu zuen. 'Turingen patroiak' deritze, eta gaur egun ere ikertzen dira."
+   ],
+   "q": [
+    {
+     "q": "Zein lan egin zuen Turingek Bigarren Mundu Gerran?",
+     "o": [
+      "Hegazkinak diseinatu",
+      "Enigma mezuak deszifratzen lagundu",
+      "Gerrako soldadu gisa borrokatu",
+      "Penizilina ikertu"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Noiz eman zioten barkamen ofiziala?",
+     "o": [
+      "1954an",
+      "1952an",
+      "1912an",
+      "2013an"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Koral-labar Handia",
+   "c": "nature",
+   "p": [
+    "Koral-labar Handia Australiako ipar-ekialdean dago, Koral itsasoan. Gutxi gorabehera 2.300 kilometroko luzera du, eta 2.900 arrezife eta 900 uharte inguru biltzen ditu. Munduko arrezife-sistemarik handiena da, eta 1981ean UNESCOk Giza Ondare izendatu zuen.",
+    "Koralak ez dira harriak, animalia txikiak baizik, polipoak deitzen direnak. Polipoek kareharrizko eskeleto bat sortzen dute, eta mendeetan zehar horrela eraikitzen dira arrezifeak. Gainera, polipoen barruan alga mikroskopikoak bizi dira: algek fotosintesiaren bidez polipoak elikatzen dituzte, eta koralei kolorea ematen diete.",
+    "Arrezifean 1.500 arrain-espezie baino gehiago, 400 koral-mota eta dortoka, balea eta itsas hegazti asko bizi dira. Hala ere, ekosistema hori hauskorra da. Itsasoaren tenperatura gehiegi igotzen denean, polipoek algak kanporatzen dituzte eta koralak zuri geratzen dira. Fenomeno horri zuritzea deritzo.",
+    "Zuritze gogorrak 2016an, 2017an, 2020an, 2022an eta 2024an gertatu dira. Koralak berreskura daitezke, baldin eta tenperatura jaisten bada, baina etengabeko berotzeak heriotza ekar dezake. Zientzialariek eta gobernuek ur-kalitatea hobetzeko eta berotegi-efektuko gasen isurketak murrizteko neurriak proposatzen dituzte.",
+    "Koral-labarra Lurretik oso urrutitik ikus daiteke: tamaina handiagatik, satelite-argazkietan ere ageri da. Turismoak eta arrantzak garrantzi handia dute ekonomian, eta Australiako gobernuak eremua babesteko plan bat du, 2050erako helburuekin."
+   ],
+   "q": [
+    {
+     "q": "Zer dira koralak?",
+     "o": [
+      "Animalia txikiak",
+      "Harriak",
+      "Algak soilik",
+      "Landareak"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zergatik zuritzen dira koralak?",
+     "o": [
+      "Eguzki-argirik ez dagoelako",
+      "Arrain gehiegi daudelako",
+      "Ura gezatzen delako",
+      "Itsasoko tenperatura gehiegi igotzen delako"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Islandia: bi plakaren artean",
+   "c": "geography",
+   "p": [
+    "Islandia Ozeano Atlantikoaren iparraldean dago, eta bere kokapenak izaera berezia ematen dio: Atlantiko Erdiko Gandorrean dago, Ipar Amerikako eta Eurasiako plaka tektonikoak bereizten diren lekuan. Plaka horiek urtean bi zentimetro inguru urruntzen dira, eta horrek sumendi, lurrikara eta ur beroko iturburu ugari eragiten ditu.",
+    "Þingvellir parke nazionalean, plakak bereizten diren zirrikitua ikus daiteke. Han, 930ean, Althing sortu zen, munduko parlamentu zaharrenetakoa. Bikingoek eta Islandiako lehen kolonoek lege-bilera handiak egiten zituzten han, urtero, eta eremua oso garrantzitsua da herrialdearen historian.",
+    "Islandian 30 sistema sumendi aktibo inguru daude. Geysir izeneko ur-iturburu beroa ezaguna da, eta ingelesezko 'geyser' hitza hortik dator. Bero geotermikoari esker, etxe gehienak berogailu naturalarekin berotzen dira, eta elektrizitatea ia guztiz berriztagarria da, ur-zentralen eta zentral geotermikoen bidez sortua.",
+    "Biztanleria 380.000 pertsona ingurukoa da, eta hiriburua Reykjavik. Mendiz, glaziarrez eta aintzirez betetako lurraldea da, eta udan gaueko eguzkia ikusten da. Neguan, aldiz, aurora boreala ikus daiteke. Natura-indar horiek, turismoa erakartzeaz gain, Islandiako bizimodua eta kultura moldatu dituzte.",
+    "Islandiera oso kontserbatzailea da: gaur egungo islandiarrek XIII. mendeko sagak irakur ditzakete nahiko erraz. Teknologia-hitz berri askok islandiar erroak dituzte, ingelesezko hitzak hartu beharrean."
+   ],
+   "q": [
+    {
+     "q": "Zein plaka bereizten dira Islandian?",
+     "o": [
+      "Ipar Amerikakoa eta Eurasiakoa",
+      "Afrikakoa eta Asiakoa",
+      "Antartikakoa eta Hego Amerikakoa",
+      "Australiakoa eta Europakoa"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zein hitz datorren Geysir iturburutik?",
+     "o": [
+      "Glaziar",
+      "Vulkan",
+      "Geyser",
+      "Fjord"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Hamar egun galdu ziren 1582an",
+   "c": "curiosity",
+   "p": [
+    "Espainian, Portugalen eta Italian, 1582ko urriaren 4ko osteguna igaro ondoren, hurrengo eguna ostirala izan zen, baina urriaren 15ekoa. Hamar egun desagertu ziren egutegitik, baina herritarrek ez zuten ezer galdu: kalendarioa zuzendu zen.",
+    "Garai hartan, Europan Kalendario Juliarra erabiltzen zen. Urtea 365,25 egunekoa zela suposatzen zuen, baina benetako urtea 365,2422 egunekoa da. Diferentzia txikiak, mendeetan, handitzen joan ziren, eta 1582rako udaberriaren hasiera ia hamar egun lehenago gertatzen zen, Pazkoaren data zehaztea zaildu zuen.",
+    "Gregorio XIII.a aita santuak kalendario berria ezarri zuen: Kalendario Gregorianoa. Hamar egun kendu zituen, eta urte bisurtuen arau berri bat finkatu zuen: lau urtean behin urte bisurtua da, baina mendeko urteak, 400 zenbakiaz zatigarriak ez badira, ez dira bisurtuak. Horregatik 1900. urtea ez zen bisurtua, baina 2000. urtea bai.",
+    "Herrialde guztiak ez ziren aldi berean aldatu. Erresuma Batuak 1752an onartu zuen, eta orduan hamaika egun kendu behar izan zituen. Errusiak 1918an egin zuen aldaketa, eta Greziak 1923an. Gaur egun, ia mundu osoak Kalendario Gregorianoa erabiltzen du.",
+    "Kalendario gregorianoa ez da perfektua: bere urtea benetako urte tropikala baino 26 segundo inguru luzeagoa da, eta horrela, 3.000 urte inguru igarotzean egun bateko errorea metatuko da."
+   ],
+   "q": [
+    {
+     "q": "Zer egun etorri zen 1582ko urriaren 4aren ostean Espainian?",
+     "o": [
+      "Urriaren 5a",
+      "Urriaren 15a",
+      "Urriaren 14a",
+      "Azaroaren 1a"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zergatik ez zen bisurtua 1900. urtea?",
+     "o": [
+      "Zenbaki bikoitia zelako",
+      "Mendeko urteak 400 zenbakiaz zatigarriak ez badira ez direlako bisurtuak",
+      "Gerra zegoelako",
+      "Kalendarioa ez zelako existitzen"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Frida Kahlo, mina eta margoa",
+   "c": "people",
+   "p": [
+    "Frida Kahlo Coyoacanen jaio zen, Mexikon, 1907an. Haurtzaroan poliomielitisa izan zuen, eta horrek hanka bat argalagoa utzi zion. 18 urterekin, 1925ean, bera zihoan autobusak tranbia batekin talka egin zuen, eta istripuan bizkarrezurra, aldaka eta hankak larri zauritu zituen. Hilabeteak eman zituen ohean.",
+    "Ohean zegoela, bere gurasoek margotzeko tresnak eta ohearen goiko aldean ispilu bat jarri zizkioten, eta Fridak bere burua margotzen hasi zen. Horrela hasi zen bere karrera artistikoa. Ondoren esan zuen: 'Neure burua margotzen dut, askotan bakarrik nagoelako'.",
+    "Obra osoan 143 pintura inguru ditu, eta horietatik 55 inguru autorretratuak dira. Haietan bere mina, bere identitate mexikarra eta bere sinbologia pertsonala adierazi zituen: loreak, animaliak, zauri irekiak eta Mexikoko tradizioko elementuak. Surrealismoarekin lotzen zuten, baina berak esan zuen bere errealitatea margotzen zuela.",
+    "1929an Diego Rivera pintore ezagunarekin ezkondu zen. Dibortziatu ziren 1939an eta 1940an berriro ezkondu ziren. Coyoacaneko Casa Azul bere etxea, gaur egun museoa da. 1954an hil zen, 47 urte zituela. Haren irudia ikur feminista eta kultural gisa mundu osoan ezaguna da gaur egun.",
+    "Fridak jantzi tradizional mexikarrak janzten zituen, tehuanak batez ere, eta bere nortasuna adierazteko modu gisa erabiltzen zituen. Gaur egun, haren irudia moda, argazkigintza eta arte garaikidean ere inspirazio-iturri da."
+   ],
+   "q": [
+    {
+     "q": "Zer gertatu zitzaion Fridari 1925ean?",
+     "o": [
+      "Tranbia-istripu larria",
+      "Biraketa-istripua",
+      "Eskola amaitu zuen",
+      "Beste herrialde batera joan zen"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zein gai du Fridaren obra askok?",
+     "o": [
+      "Paisaia hutsak",
+      "Autorretratuak",
+      "Itsasontziak",
+      "Eraikinak"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "GPS: zeruko erlojuak",
+   "c": "tech",
+   "p": [
+    "GPS, Global Positioning System, Estatu Batuetako Defentsa Sailak garatu zuen. Lehen sateliteak 1978an jaurti ziren, eta sistema guztiz martxan egon zen 1995ean. Hasieran armadarentzat zen, baina gaur egun milioika pertsonak erabiltzen dute mugikorretan, autoetan eta bestelako gailuetan, doan.",
+    "Sistemak 24 satelite baino gehiago ditu, Lurretik 20.200 kilometro inguruko garaieran. Satelite bakoitzak bere posizioa eta seinalea bidaltzen duen unea adierazten duten mezuak igortzen ditu. Hartzaileak, lau satelite gutxienez ikusita, distantziak kalkulatzen ditu eta bere posizioa zehazten du.",
+    "Funtzionatzeko, sateliteek erloju atomiko oso zehatzak behar dituzte. Mikrosegundo bateko errorea ere distantzia handiko akatsa da: argiak 300 metro egiten ditu mikrosegundoan. Horrez gain, Einsteinen erlatibitate-teoriak kontuan hartu behar dira: sateliteen erlojuak egunean 38 mikrosegundo aurreratzen dira.",
+    "Erlatibitatearen zuzenketarik gabe, GPS-ak egunean 10 kilometro inguruko errorea izango luke. Estatu Batuetako sistemaz gain, beste batzuk daude: Europako Galileo, Errusiako GLONASS eta Txinako BeiDou. Gaur egun, gailu askok batera erabiltzen dituzte, zehaztasun handiagoa lortzeko.",
+    "GPSak ordua ere ematen du: bankuek, telekomunikazio-sareek eta energia-sareek sateliteen erloju zehatzak erabiltzen dituzte beren sistemak sinkronizatzeko, ia inork konturatu gabe."
+   ],
+   "q": [
+    {
+     "q": "Zenbat satelite behar dira gutxienez posizioa kalkulatzeko?",
+     "o": [
+      "Bat",
+      "Hogeita lau",
+      "Lau",
+      "Bi"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zergatik zuzendu behar da erlatibitatea GPS-an?",
+     "o": [
+      "Sateliteen erlojuak gutxi gorabehera 38 mikrosegundo aurreratzen direlako egunean",
+      "Satelite guztiak gelditzen direlako",
+      "Lurra biratzeari uzten diolako",
+      "Mugikorrek ez dutelako erlojurik"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Balea-ehiztari euskaldunak Ternuan",
+   "c": "euskadi",
+   "p": [
+    "XVI. mendean, euskal arrantzaleek Ternua eta Labrador aldera abiatu ziren, bale-ehizan aritzeko. Itsaso hartan, Atlantikoko iparraldean, bale beltza eta Groenlandiako balea ugari zeuden. Euskal ontziek, Lapurdi eta Gipuzkoako portuetatik, hainbat mende lehenago ere Bizkaiko golkoan baleak ehizatzen zituzten.",
+    "Balearen koipea oso balios zen: urtu eta olio bihurtzen zen, argitzeko erabiltzen zena Europako hirietan. Horretarako, Kanadako kostan estazioak sortu zituzten, harrizko labeak eta kobrezko galdarak zituztenak. Olioa upeletan sartzen zuten eta Europara eramaten zuten. Ehiza txalupa txikietan egiten zen, arpoiekin, oso arriskutsua zena.",
+    "Red Bay Labradorren dago, Kanadan, eta mundu osoko euskal bale-ehizaren aztarna handienetakoa da. 1978an, Selma Barkham historialariak artxiboetan aurkitutako dokumentuei esker, San Juan galeoia aurkitu zen, 1565ean hondoratua. Hondakin horiek eta portuko aztarnek informazio asko eman dute.",
+    "Red Bay 2013an UNESCOk Giza Ondare izendatu zuen. Ehiza horrek gaur egun ez du zentzurik, bale-espezieak babesteko erabakiak hartu direlako, baina garai hartako euskal itsasgizonen trebetasunaren eta ausardiaren erakusle da. Hori guztia euskal itsasgizonen ezagutza eta ausardia handiko lana zen.",
+    "Kostaldeko herri askotan talaiak zeuden, hau da, lehorreko begiratokiak, baleak urrundik ikusi eta ehiztariei abisatzeko. Baleen irudia kostaldeko herri askoren armarrian ere ageri da, haien ehiza-tradizioaren ikur gisa."
+   ],
+   "q": [
+    {
+     "q": "Zertarako erabiltzen zuten balearen koipea?",
+     "o": [
+      "Olio bihurtzeko, argitzeko",
+      "Jateko soilik",
+      "Ontziak margotzeko",
+      "Jostailuak egiteko"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Non dago Red Bay?",
+     "o": [
+      "Bizkaian",
+      "Islandian",
+      "Groenlandian",
+      "Labradorren, Kanadan"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Aingirak: zeruaren azpiko bidaia luzea",
+   "c": "nature",
+   "p": [
+    "Aingira europarra, Anguilla anguilla, arrain zilindriko bitxia da. Bere bizitza-zikloa luzea eta misteriotsua da: Atlantikoko Sargazo itsasoan jaiotzen da, Bermudaren inguruan, baina inork ez du inoiz ikusi nola hazten diren arrautzak bertan. Zientzialariek hori ondorioztatu zuten XX. mendearen hasieran, larba txikiak han aurkitu zituztenean.",
+    "Larbak, leptozefaloak deituak, hostoaren formako eta gardenak dira. Itsas korronteek, Golf Korronteak batez ere, Europako kostaldera eramaten dituzte, bidean bi edo hiru urte inguru igaroz. Kostaldera iristean, zilindriko eta garden bihurtzen dira: horiek dira angulak, gure ibaietan harrapatzen direnak.",
+    "Angulak ibaietan sartzen dira, eta bertan hamar edo hogei urte ere iragan ditzakete, aingira horiak bihurtuta. Gero, ugalketa-garaia iristean, kolorea aldatzen dute, zilar-kolorekoak bihurtzen dira, eta Sargazo itsasorantz abiatzen dira, 5.000 kilometro baino gehiagoko bidaian. Han ugaltzen dira, eta dirudienez ondoren hil egiten dira.",
+    "Gaur egun, aingira europarra arrisku larrian dago. Populazioak mugatu egin dira kutsadura, presa eta zubien oztopoak, ehiza handia eta klima-aldaketa direla eta. Euskal Herrian angulak harrapatzea tradizio zaharra zen, baina gaur oso mugatuta dago, eta gula izenekoak surimiz egindako ordezkoak dira.",
+    "Zientzialariek aingirak laborategian ugaltzea lortu dute, baina larbak elikatzea oso zaila da, eta oraindik ez da merkataritzarako modu egonkorrean egiten. Horrek erakusten du espeziea oraindik ez dugula guztiz ulertzen."
+   ],
+   "q": [
+    {
+     "q": "Non jaiotzen dira aingira europarrak?",
+     "o": [
+      "Sargazo itsasoan",
+      "Bizkaiko golkoan",
+      "Mediterraneoan",
+      "Ibaietan"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Nola deitzen zaie ibaietara iristen diren aingira txikiei?",
+     "o": [
+      "Leptozefaloak",
+      "Txibiak",
+      "Antxoak",
+      "Angulak"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Beethoven, entzumenik gabeko musikaria",
+   "c": "culture",
+   "p": [
+    "Ludwig van Beethoven 1770ean jaio zen Bonnen. Gaztetan Vienara joan zen, eta pianista eta konpositore handi gisa lortu zuen ospea. Hogeita zortzi urte inguru zituela, entzumena galtzen hasi zen: burrunbak entzuten zituen, eta gero hizketa ulertzeko arazoak izan zituen.",
+    "1802an, Heiligenstadt herrian, Vienaren ondoan, anaiei gutun bat idatzi zien, bere etsipena kontatzen zuen testua: bere buruaz beste egitea pentsatu zuela esan zuen, baina musikak bizirik mantendu zuela. Gero, konpositzen jarraitu zuen. 1818 inguruan, ia erabat gor zegoen, eta bisitariek hitz egin ahal izateko, koaderno batean idazten zuten.",
+    "1824ko maiatzaren 7an, Vienan, bere Bederatzigarren Sinfonia estreinatu zen. Azken mugimenduak koru bat eta kantari-solistak ditu, eta Friedrich Schillerren 'Poza' olerkiaren bertsoak abesten dira. Kontatzen denez, amaieran, entzuleek txalo egin zuten, baina Beethovenek ez zuen entzun, eta kontralto batek buelta eman zion jendea ikusteko.",
+    "Sinfonia horretako 'Poza' ereserkia Europar Batasunaren ereserki bihurtu zen 1985ean, hitzik gabeko bertsio instrumentalean. Beethoven 1827an hil zen Vienan, 56 urte zituela. Haren musika Klasizismoaren eta Erromantizismoaren arteko zubia izan zen.",
+    "Beethovenek bederatzi sinfonia, bost piano-kontzertu, hogeita hamabi piano-sonata eta hamasei hari-laukote konposatu zituen. 'Ilargiaren argia' izeneko sonata eta 'Elisarentzat' piezak mundu osoan ezagunak dira."
+   ],
+   "q": [
+    {
+     "q": "Zer galdu zuen Beethovenek hogeita zortzi urte inguru zituela?",
+     "o": [
+      "Ikusmena",
+      "Ahotsa",
+      "Entzumena",
+      "Eskuak"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zein olerkiren bertsoak abesten dira Bederatzigarren Sinfonian?",
+     "o": [
+      "Goetheren 'Faust'",
+      "Dantearen 'Komedia'",
+      "Shakespeareren 'Hamlet'",
+      "Schillerren 'Poza'"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Maiak: zeruari begira",
+   "c": "history",
+   "p": [
+    "Maiek Mesoamerikan garatu zuten zibilizazioa, gaur egungo Mexikoko hego-ekialdean, Guatemalan, Belizen eta Hondurasen. Aro Klasikoan, K.o. 250 eta 900 artean inguru, Tikal, Palenque, Copan eta Calakmul bezalako hiri handiak eraiki zituzten, piramideekin, jauregiekin eta pilota-joko zelaiekin.",
+    "Idazkera hieroglifikoa garatu zuten, ehunka hierogliforekin, eta tenpluetan, harrian eta kodizeetan idatzi zuten. Matematikan, hogeikako sistema bat erabili zuten, eta zeroaren kontzeptua ere erabiltzen zuten, kontzeptu hori erabili zuen lehen kulturetako bat izanik.",
+    "Astronomia oso garrantzitsua zen beraientzat. Bi egutegi nagusi erabiltzen zituzten batera: Tzolkin, 260 egunekoa, eta Haab, 365 egunekoa. Bi egutegiak elkartzean, 52 urteko ziklo bat osatzen zen. Dresdeko kodizeak Artizarraren zikloen taulak ditu, eta horrek erakusten du haren mugimenduak zehaztasunez behatzen zituztela.",
+    "IX. mendean, hegoaldeko hiri asko utzi zituzten, lehorte luzeen, gerren eta baliabideen agortzearen ondorioz, ziurrenik. Hala ere, maiak ez ziren desagertu. Gaur egun, sei milioi pertsona inguruk hitz egiten dituzte maia hizkuntzak, eta kultura bizirik dago Mexikon eta Guatemalan.",
+    "Chichen Itza Mexikon, Maia aroaren amaieran loratu zen, eta bertan El Castillo piramidea dago: ekinoxioetan, eguzkiaren itzalak suge bat piramidearen eskailera nagusian jaisten ari dela erakusten du."
+   ],
+   "q": [
+    {
+     "q": "Zenbat egunekoa da Tzolkin egutegia?",
+     "o": [
+      "365",
+      "260",
+      "52",
+      "20"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer sistema numerikoa erabiltzen zuten maiek?",
+     "o": [
+      "Hamarrekoa soilik",
+      "Binarioa",
+      "Hamabiko soilik",
+      "Hogeikakoa"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Dinosauroen desagerpena",
+   "c": "science",
+   "p": [
+    "Duela 66 milioi urte inguru, Lurraren historiako desagerpen handienetako bat gertatu zen. Dinosauro ez-hegaldunak desagertu ziren, baita itsasoko ammonita eta narrasti handi asko ere. Garai hartako espezieen ehuneko 75 inguruk ez zuen aurrera egin.",
+    "1980an, Luis eta Walter Alvarez aitak eta semeak teoria bat proposatu zuten: 10 kilometroko asteroide batek talka egin zuen Lurrarekin. Haien frogak Italian aurkitutako iridio-geruza bat izan zen, harkaitzetan, K-Pg muga deritzon garai horretakoa. Iridioa Lurrean urria da, baina asteroideetan ugaria.",
+    "Teoria hori baieztatzeko, krater handi bat behar zen. 1970eko hamarkadan, Glen Penfield geologoak petrolio-ikerketan Yucatan penintsularen azpian egitura zirkular bat aurkitu zuen: Chicxulub krater, 180 kilometroko diametrokoa. Geroago, zundaketek harkaitz horrek talkaren seinaleak zituela baieztatu zuten.",
+    "Talkaren ondorioz, suteak, tsunamiak eta hautsaren hodei bat sortu ziren. Eguzkiaren argia hilabeteetan blokeatu zen, eta fotosintesia eten egin zen. Ugaztunek, sasoi hartan txikiek, bizirik iraun zuten. Hegaztiak ere bai: zientzialariek diote hegaztiak dinosauro txiki horien ondorengoak direla.",
+    "2016an, zientzialariek kraterraren zentroan zulaketa egin zuten, eta harkaitz-laginak atera zituzten. Laginek talkaren indarra baieztatu zuten, eta gertaeraren ondoren bizitza nola berreskuratu zen ikertzeko aukera eman zuten."
+   ],
+   "q": [
+    {
+     "q": "Non aurkitu zuten Chicxulub krater?",
+     "o": [
+      "Yucatan penintsulan",
+      "Antartikan",
+      "Groenlandian",
+      "Siberian"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zer frogatzen du iridio-geruzak?",
+     "o": [
+      "Asteroide baten talka",
+      "Sumendi baten irtetea",
+      "Itsas mailaren igoera",
+      "Glaziazio bat"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

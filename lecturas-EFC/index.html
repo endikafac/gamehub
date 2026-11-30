@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#6366f1">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Lecturas">
+    <link rel="apple-touch-icon" href="../icons/icon-192.png">
+    <meta name="description" content="Lecturas: textos cortos por niveles para aprender a leer en castellano, inglés y euskera.">
+    <title>Lecturas · Games Hub</title>
+    <script>if (self !== top) document.documentElement.classList.add('hub-embedded');try{document.documentElement.setAttribute('data-theme',localStorage.getItem('games_hub_theme')||'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
+    <link rel="stylesheet" href="../platform/platform.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="platform-header"></div>
+
+<main id="main-content" class="lc-main">
+
+    <!-- HOME -->
+    <section id="lc-home" class="lc-screen active" aria-labelledby="lc-title">
+        <h1 id="lc-title">📖 Lecturas</h1>
+        <p class="lc-sub">Textos cortos para aprender a leer en castellano, inglés y euskera. Curiosidades, historia, deporte, astronomía y mucho más.</p>
+
+        <h2 class="lc-h2">1. ¿En qué idioma quieres leer?</h2>
+        <div class="lc-grid lc-langs" id="lc-langs" role="radiogroup" aria-label="Idioma"></div>
+
+        <h2 class="lc-h2">2. Tu nivel</h2>
+        <div class="lc-grid" id="lc-bands" role="radiogroup" aria-label="Nivel de lectura"></div>
+
+        <h2 class="lc-h2">3. Temas</h2>
+        <div class="lc-grid" id="lc-cats" role="group" aria-label="Temas"></div>
+
+        <h2 class="lc-h2">4. ¿Qué lecturas quieres?</h2>
+        <div class="lc-grid lc-modes" id="lc-modes" role="radiogroup" aria-label="Filtro de lecturas">
+            <button type="button" class="lc-chip" role="radio" data-mode="new">✨ Nuevas</button>
+            <button type="button" class="lc-chip" role="radio" data-mode="done">✅ Ya leídas</button>
+            <button type="button" class="lc-chip" role="radio" data-mode="all">🔀 Todas</button>
+        </div>
+        <p class="lc-progress" id="lc-progress" aria-live="polite"></p>
+
+        <div class="lc-actions">
+            <button type="button" class="lc-btn lc-btn-primary" id="lc-start">Leer una al azar</button>
+            <button type="button" class="lc-btn lc-btn-ghost" id="lc-library">📚 Mi biblioteca</button>
+        </div>
+        <p class="lc-error" id="lc-error" role="alert" hidden></p>
+    </section>
+
+    <!-- LIBRARY -->
+    <section id="lc-lib" class="lc-screen" aria-labelledby="lc-lib-title">
+        <div class="lc-topbar">
+            <button type="button" class="lc-btn lc-btn-ghost lc-small" id="lc-lib-back">← Volver</button>
+            <h2 id="lc-lib-title" class="lc-lib-title">Mi biblioteca</h2>
+        </div>
+        <p class="lc-sub" id="lc-lib-info"></p>
+        <div id="lc-lib-list" class="lc-lib-list"></div>
+        <button type="button" class="lc-btn lc-btn-ghost lc-small" id="lc-reset" hidden>Borrar mi historial de este idioma</button>
+    </section>
+
+    <!-- READ -->
+    <section id="lc-read" class="lc-screen" aria-label="Lectura">
+        <div class="lc-topbar">
+            <button type="button" class="lc-btn lc-btn-ghost lc-small" id="lc-read-back">✕ Salir</button>
+            <div class="lc-tools" role="group" aria-label="Opciones de lectura">
+                <button type="button" class="lc-btn lc-btn-ghost lc-small" id="lc-smaller" aria-label="Letra más pequeña">A−</button>
+                <button type="button" class="lc-btn lc-btn-ghost lc-small" id="lc-bigger" aria-label="Letra más grande">A+</button>
+                <button type="button" class="lc-btn lc-btn-ghost lc-small" id="lc-speak" aria-pressed="false">🔊 Escuchar</button>
+            </div>
+        </div>
+        <article class="lc-card">
+            <p class="lc-cat" id="lc-r-cat"></p>
+            <h2 class="lc-r-title" id="lc-r-title" tabindex="-1"></h2>
+            <div class="lc-text" id="lc-r-text" lang="es"></div>
+            <button type="button" class="lc-btn lc-btn-primary" id="lc-done">¡Ya la he leído!</button>
+        </article>
+    </section>
+
+    <!-- QUESTIONS -->
+    <section id="lc-quiz" class="lc-screen" aria-label="Preguntas de comprensión">
+        <div class="lc-card">
+            <p class="lc-cat" id="lc-q-count"></p>
+            <h2 class="lc-r-title" id="lc-q-text" tabindex="-1"></h2>
+            <div class="lc-options" id="lc-q-opts" role="group" aria-labelledby="lc-q-text"></div>
+            <div class="lc-feedback" id="lc-q-fb" role="status" aria-live="polite" hidden></div>
+            <button type="button" class="lc-btn lc-btn-primary" id="lc-q-next" hidden>Siguiente</button>
+        </div>
+    </section>
+
+    <!-- RESULT -->
+    <section id="lc-result" class="lc-screen" aria-labelledby="lc-res-title">
+        <div class="lc-card lc-center">
+            <h2 id="lc-res-title" class="lc-r-title" tabindex="-1">¡Lectura completada!</h2>
+            <div class="lc-stars" id="lc-res-stars" aria-hidden="true"></div>
+            <p id="lc-res-msg" class="lc-sub"></p>
+            <div class="lc-actions lc-center-actions">
+                <button type="button" class="lc-btn lc-btn-primary" id="lc-next-read">Otra lectura</button>
+                <button type="button" class="lc-btn lc-btn-ghost" id="lc-again">Leer esta otra vez</button>
+                <button type="button" class="lc-btn lc-btn-ghost" id="lc-res-home">Inicio</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-firestore-compat.js"></script>
+<script src="../platform/firebase-config.js"></script>
+<script src="../platform/auth.js"></script>
+<script src="../platform/firestore.js"></script>
+<script src="../platform/i18n-platform.js"></script>
+<script src="../platform/achievements.js"></script>
+<script src="../platform/platform-header.js"></script>
+<script src="game.js"></script>
+<script>
+    PlatformHeader.init({ gameName: 'Lecturas', gameIcon: '📖', rootPath: '../' });
+    Lecturas.init();
+</script>
+<script src="../platform/register-sw.js"></script>
+</body>
+</html>
