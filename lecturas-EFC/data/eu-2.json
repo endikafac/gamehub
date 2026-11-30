@@ -1,0 +1,644 @@
+{
+ "lang": "eu",
+ "items": [
+  {
+   "t": "Nola sortzen da ostadarra?",
+   "c": "science",
+   "p": [
+    "Ostadarra euri-tantek eguzkiaren argia desbideratzean eta banatzean sortzen da. Argi zuriak kolore guztiak ditu, eta tanta bakoitzak kolore horiek bereizten ditu. Horregatik ikusten ditugu koloreak bandetan: kanpoan gorria, eta barruan more-bioleta.",
+    "Ostadarra ikusteko, eguzkia gure atzean egon behar da, eta euria aurrean. Egia esan, ostadarra zirkulu osoa da, baina lurrak gehienetan erdia ezkutatzen digu. Mendi baten gailurretik edo hegazkin batetik, batzuetan zirkulu osoa ikus daiteke.",
+    "Batzuetan, ostadar nagusiaren gainean bigarren ostadar ahulago bat ageri da. Bigarrenean koloreen ordena alderantzizkoa da: kanpoan more-bioleta eta barruan gorria. Bi ostadarren artean zerua ilunagoa ikusten da."
+   ],
+   "q": [
+    {
+     "q": "Non egon behar du eguzkiak ostadarra ikusteko?",
+     "o": [
+      "Gure aurrean",
+      "Lurpean",
+      "Gure atzean",
+      "Itsasoaren barruan"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zein kolore ikusten da ostadarraren kanpoko aldean?",
+     "o": [
+      "Morea",
+      "Berdea",
+      "Gorria",
+      "Beltza"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Gutenberg eta inprenta",
+   "c": "history",
+   "p": [
+    "Johannes Gutenberg alemaniarrak 1450 inguruan inprimategia garatu zuen Europan, letra mugikorrak erabiliz. Ordura arte liburuak eskuz kopiatzen ziren, eta hilabeteak behar ziren ale bakar bat egiteko.",
+    "Gutenbergen Biblia lehen liburu inprimatu handietako bat izan zen. Berrikuntza horri esker, liburuak merkeagoak ziren eta ideiak askoz azkarrago zabaldu ziren Europan.",
+    "Inprentaren aurretik, liburuak aberatsen eta monasterioen gauza ziren. Gero eta jende gehiagok ikasi zuen irakurtzen, eta horrek zientziaren eta Errenazimentuaren hedapena lagundu zuen. Euskaraz, lehen liburua 1545ean inprimatu zen.",
+    "Hasieran inprimatutako liburuak eskuz kopiatutakoen antzekoak ziren, eta letra handiak eskuz margotzen ziren. Hala ere, prozesua askoz azkarragoa zen: egun batzuetan hainbat ale egin zitezkeen."
+   ],
+   "q": [
+    {
+     "q": "Noiz inguruan garatu zuen Gutenbergek inprimategia?",
+     "o": [
+      "1050 inguruan",
+      "1450 inguruan",
+      "1950 inguruan",
+      "1750 inguruan"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer aldatu zuen inprentak?",
+     "o": [
+      "Liburuak merkeagoak izan ziren",
+      "Liburuak desagertu ziren",
+      "Jendea ez zen gehiago irakurri",
+      "Liburuak zorroztu ziren"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Zergatik da gazia itsasoa?",
+   "c": "geography",
+   "p": [
+    "Ibaiek harkaitzetako gatzak itsasora eramaten dituzte. Itsasoan, urak lurrunduta alde egiten du, baina gatza han geratzen da. Milioika urtez gertatu da hori, eta itsasoa gaziago bihurtu da.",
+    "Batez beste, litro bat itsas urek 35 gramo gatz inguru ditu. Itsaso Hila, Jordaniaren eta Israelen artean, askoz gaziagoa da, eta bertan jendea erraz flotatzen da.",
+    "Gatz kantitatea ez da leku guztietan berdina. Itsaso Baltikoan, esaterako, ibai asko isurtzen direnez, ura Atlantikokoa baino askoz gezagoa da. Itsaso beroetan, ura azkarrago lurruntzen da, eta gatza ugariagoa da.",
+    "Itsasoko urak gatzarekin batera magnesioa eta kaltzioa ere baditu. Gatza kentzea posible da, desalinizazio izeneko prozesuarekin, eta leku lehor askotan itsasoko ura edateko ur bihurtzen da."
+   ],
+   "q": [
+    {
+     "q": "Zenbat gatz du batez beste litro bat itsas urek?",
+     "o": [
+      "3 gramo",
+      "350 gramo",
+      "35 gramo inguru",
+      "3 kilo"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zer gertatzen da urak lurruntzen duenean?",
+     "o": [
+      "Gatza geratzen da",
+      "Gatza ere desagertzen da",
+      "Gatza hodeira igotzen da",
+      "Gatza azukre bihurtzen da"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Maratoia",
+   "c": "sports",
+   "p": [
+    "Maratoiaren distantzia 42,195 kilometrokoa da. Izena Maratoi herritik dator, Grezian. Kondairak dio soldadu batek Maratoitik Atenasera korrika egin zuela, borroka bat irabazi zela esateko.",
+    "Distantzia hori 1908ko Londresko Olinpiar Jokoetan finkatu zen, eta 1921ean estandar bihurtu zen. Gaur egun, maratoia herri guztietako korrikalarien proba ezaguna da.",
+    "Lehen maratoi olinpikoa 1896an jokatu zen Atenasen, eta Spyridon Louis greziarrak irabazi zuen. Emakumeen maratoia Olinpiar Jokoetan 1984an sartu zen, Los Angelesen.",
+    "Lehen mailako korrikalariek bi ordu pasatxo behar dituzte maratoia egiteko. Aficionatu askok lau edo bost ordu behar dituzte, eta horrek ere meritu handia du."
+   ],
+   "q": [
+    {
+     "q": "Zenbat kilometro ditu maratoi batek?",
+     "o": [
+      "21,000",
+      "10,000",
+      "42,195",
+      "100,000"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Non finkatu zen distantzia hori 1908an?",
+     "o": [
+      "Atenasen",
+      "Parisen",
+      "Londresko Olinpiar Jokoetan",
+      "Madrilen"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Aizkolaritza",
+   "c": "euskadi",
+   "p": [
+    "Aizkolaritza euskal herri-kirol bat da. Aizkolariek enbor lodiak mozten dituzte aizkora handiekin, ahalik eta denbora laburrenean. Proba batzuetan enborraren gainean jartzen dira, eta mozketa egiten dute haren gainean ibiliz.",
+    "Aizkolariak ez du indarra bakarrik behar: teknika eta erresistentzia ere ezinbestekoak dira. Probak bakarka edo binaka egiten dira, eta ikusleek gogoz jarraitzen dituzte.",
+    "Euskal herri-kirol gehiago daude: harri-jasotzea, sega-lanak, txingak eta idi-probak. Horiek lehen baserriko eta basoko lanetan oinarritzen ziren, eta gero lehiaketa bihurtu ziren plazetan.",
+    "Enborrak mozteko, aizkolariek gorputz osoa erabiltzen dute: sorbaldak, bizkarra eta hankak. Horregatik entrenamendu gogorra egiten dute, eta aizkorak zorroztuta egon behar du beti."
+   ],
+   "q": [
+    {
+     "q": "Zer mozten dute aizkolariek?",
+     "o": [
+      "Harriak",
+      "Enbor lodiak",
+      "Burdinak",
+      "Belarra"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer behar du aizkolariak indarraz gain?",
+     "o": [
+      "Baimen berezia",
+      "Teknika eta erresistentzia",
+      "Aingura bat",
+      "Sare bat"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Elefanteen taldea",
+   "c": "nature",
+   "p": [
+    "Elefanteen taldea eme zaharrenak gidatzen du, matriarka deritzonak. Matriarkak urtetan zehar gogoratzen du non dauden ur-iturriak, eta ezagutza hori gazteei erakusten die.",
+    "Elefanteek soinu oso baxuak erabiltzen dituzte elkarrekin komunikatzeko, eta gizakiok ia ez ditugu entzuten. Gainera, hildako senideen hezurrak arakatzen dituztela ikusi da.",
+    "Elefanteen bi espezie nagusi daude: afrikarra eta asiarra. Afrikarra handiagoa da eta belarri handiak ditu. Egunean ehun kilo baino gehiago jan dezakete, eta ur asko edaten dute.",
+    "Elefanteek oso ondo gogoratzen dute: 'elefante-memoria' esamoldea ezaguna da. Haien garuna gizakiarena baino handiagoa da, eta bideak, lagunak eta arriskuak urte askotan gogoratzeko gai dira."
+   ],
+   "q": [
+    {
+     "q": "Nork gidatzen du elefanteen taldea?",
+     "o": [
+      "Matriarkak",
+      "Ar gazte bat",
+      "Hegazti batek",
+      "Gizakiek"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zer soinu erabiltzen dute elefanteek komunikatzeko?",
+     "o": [
+      "Oso zorrotzak soilik",
+      "Musika klasikoa",
+      "Oso baxuak",
+      "Txistuak soilik"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Gagarin, lehen astronauta",
+   "c": "astronomy",
+   "p": [
+    "1961eko apirilaren 12an, Yuri Gagarin sobietarra espaziora joan zen lehen gizakia izan zen. Vostok 1 ontzian Lurraren inguruan buelta bat eman zuen, 108 minututan.",
+    "Itzultzean, ontzitik atera zen eta paraxutez lurreratu zen. Hilabete batzuk geroago, estatubatuarrak ere gizakiak espaziora bidaltzen hasi ziren.",
+    "Gagarinek itzultzean ospe handia lortu zuen munduan. 1968an hegaldi-entrenamendu batean hil zen, 34 urte zituela. Apirilaren 12a gaur egun Giza Espazio Hegaldiaren Nazioarteko Eguna da.",
+    "Gagarinen bidaiaren ondoren, lehia espaziala bizkortu zen Sobietar Batasunaren eta Estatu Batuen artean. Hilabete batzuen buruan, Alan Shepard estatubatuarra espaziora joan zen, baina ez zuen orbitatu."
+   ],
+   "q": [
+    {
+     "q": "Noiz joan zen Gagarin espaziora?",
+     "o": [
+      "1861ean",
+      "1961ean",
+      "1991ean",
+      "1931ean"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zenbat minutu iraun zuen bere bidaiak?",
+     "o": [
+      "8",
+      "1080",
+      "108",
+      "18"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Fleming eta penizilina",
+   "c": "people",
+   "p": [
+    "1928an, Alexander Fleming eskoziar bakteriologoak laborategian utzitako plaka batean moho bat aurkitu zuen. Moho horrek inguruko bakterioak hiltzen zituen. Hala sortu zen penizilina, lehen antibiotiko ezagunetako bat.",
+    "Geroago, Howard Florey eta Ernst Chain ikertzaileek sendagai bihurtu zuten, eta Bigarren Mundu Gerran milaka bizitza salbatu zituen. Hirurek Nobel saria jaso zuten 1945ean.",
+    "Penizilinaren aurretik, infekzio arruntek ere bizia kendu zezaketen: zauri txiki batek hil zezakeen. Antibiotikoei esker bizi-itxaropena asko igo da, baina bakterioak erresistenteak bihurtzen ari dira, eta horregatik ez dira behar ez denean erabili behar.",
+    "Penizilina Penicillium generoko moho batetik dator. Gaur egun antibiotiko askok jatorri naturala dute, eta beste batzuk laborategian sintetizatzen dira. Sendagai horiek bakterioen kontra bakarrik dabiltza, ez birusen kontra."
+   ],
+   "q": [
+    {
+     "q": "Zer aurkitu zuen Flemingek plakan?",
+     "o": [
+      "Harri bat",
+      "Intsektu bat",
+      "Moho bat bakterioak hiltzen zituena",
+      "Ur gazia"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Nork bihurtu zuten penizilina sendagai?",
+     "o": [
+      "Curie eta Einsteinek",
+      "Pasteurrek bakarrik",
+      "Florey eta Chainek",
+      "Newtonek"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Donostiako danborrada",
+   "c": "euskadi",
+   "p": [
+    "Donostiako danborrada urtarrilaren 20an ospatzen da, San Sebastian egunean. Egunaren hasieran, gauerdian, bandera altxatzen da Konstituzio Plazan, eta handik aurrera hiria danbor-hotsez betetzen da.",
+    "Jendea sukaldari eta soldadu jantzita ateratzen da, danborrak eta barrilak joz. Doinu ezaguna Raimundo Sarriegik konposatutako San Sebastian Martxa da.",
+    "Haurrek ere badute beren danborrada, Haurren Danborrada, urtarrilaren 20an goizean. Egun osoan, tabernak eta kaleak musikaz eta alaitasunez betetzen dira, eta ehunka konpainiak desfilatzen dute.",
+    "Danborrada egunean, jendea eguraldia edozein izanda ateratzen da kalera. Hasieran, soldaduen eta sukaldarien parodia bat zen, eta gaur egun Donostiako festarik ezagunena da."
+   ],
+   "q": [
+    {
+     "q": "Noiz ospatzen da Donostiako danborrada?",
+     "o": [
+      "Abuztuaren 20an",
+      "Urtarrilaren 20an",
+      "Maiatzaren 1ean",
+      "Abenduaren 25ean"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Nork konposatu zuen San Sebastian Martxa?",
+     "o": [
+      "Mozartek",
+      "Beethovenek",
+      "Chillidak",
+      "Raimundo Sarriegik"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Amazonas ibaia",
+   "c": "geography",
+   "p": [
+    "Amazonas ibaia Hego Amerikan dago, eta munduko ur-emari handiena du: ura beste edozein ibaik baino askoz gehiago isurtzen du itsasora. Hainbeste ur eramaten du, ezen itsasoan kilometroetan zehar ur gezaren ibai bat antzeman daitekeela.",
+    "Haren inguruko Amazoniako oihana munduko oihan tropikal handiena da. Ezagutzen diren espezieen ehuneko hamar inguru bertan bizi dira.",
+    "Amazonas ibaiak Andeetan hartzen du jaiotza eta Atlantikoan itsasoratzen da, Brasilen. Ia 6.400 kilometro ditu, eta Nilo ibaiarekin batera munduko luzeena zein den eztabaidatzen da.",
+    "Amazonas ibaian izurde arrosak eta piraina arrainak bizi dira. Ibaiaren ur-maila asko aldatzen da urtaroaren arabera: euri-sasoian, oihanaren zati handi bat urpean geratzen da."
+   ],
+   "q": [
+    {
+     "q": "Zer du handiena Amazonas ibaiak munduan?",
+     "o": [
+      "Luzera",
+      "Gazitasuna",
+      "Ur-emaria",
+      "Zubi-kopurua"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zenbat espezie bizi dira Amazoniako oihanean?",
+     "o": [
+      "Ehuneko bat",
+      "Ia guztiak",
+      "Bat bera ere ez",
+      "Ezagunen ehuneko hamar inguru"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Garuna lanean",
+   "c": "science",
+   "p": [
+    "Gizakiaren garunak 86.000 milioi neurona inguru ditu. Gorputzaren pisuaren ehuneko bi baino ez da, baina energiaren ehuneko 20 inguru kontsumitzen du.",
+    "Lo egiten dugunean, garunak lanean jarraitzen du: oroitzapenak ordenatzen ditu eta egunean ikasitakoa finkatzen du. Horregatik, ondo lo egitea oso garrantzitsua da ikasteko.",
+    "Garunak ez du mina sentitzen, ez baitu minik hartzeko hartzailerik. Horregatik, ebakuntza batzuetan pertsonak esna egon daitezke, eta zirujauek garunaren zati garrantzitsuak ondo dabiltzala egiaztatu dezakete.",
+    "Neuronek seinaleak elkarri bidaltzen dizkiote sinapsi izeneko lotuneen bidez. Ikasten dugunean, garunak lotura berriak sortzen ditu, eta horri neuroplastikotasuna deitzen zaio."
+   ],
+   "q": [
+    {
+     "q": "Zenbat energia kontsumitzen du garunak?",
+     "o": [
+      "Ehuneko 1",
+      "Ehuneko 90",
+      "Batere ez",
+      "Ehuneko 20 inguru"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zer egiten du garunak lo gaudenean?",
+     "o": [
+      "Itzali egiten da erabat",
+      "Ahaztu egiten du dena",
+      "Hazi egiten da gorputza baino gehiago",
+      "Oroitzapenak ordenatzen ditu"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Mari eta euskal mitologia",
+   "c": "euskadi",
+   "p": [
+    "Euskal mitologian Mari da izaki ezagunenetako bat. Lurpeko emakume indartsua da, eta mendi-kobazuloetan bizi omen da, adibidez Anbotoko kobazuloan.",
+    "Euria, trumoia eta haizea kontrolatzen ditu, kondairen arabera. Gizakiek hitza betetzen ez badute, zigortu egiten ditu. Euskal mitologian beste izaki ezagun batzuk basajaunak eta jentilak dira.",
+    "Mari gizonezko batekin lotzen da askotan: Sugaarrekin. Sugaar suge handi edo suge-itxurako izakia da, zeruan hedatzen omen dena. Elkartzen direnean, ekaitzak sortzen dira, kondairaren arabera.",
+    "Euskal mitologia ahoz transmititu zen mende luzez. XX. mendean, Jose Migel Barandiaran apaizak eta antropologoak kondaira horiek jaso eta ikertu zituen, eta horri esker gaur egun asko ezagutzen dira."
+   ],
+   "q": [
+    {
+     "q": "Non bizi omen da Mari?",
+     "o": [
+      "Itsasoaren hondoan",
+      "Hirien erdian",
+      "Hodeietan",
+      "Mendi-kobazuloetan"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zer kontrolatzen du Marik kondairen arabera?",
+     "o": [
+      "Euria, trumoia eta haizea",
+      "Soilik loreak",
+      "Soilik arrainak",
+      "Garraioa"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Txokolatearen historia",
+   "c": "food",
+   "p": [
+    "Kakaoa Ameriketako zuhaitz batetik dator. Mayek eta azteketek kakaoa edari gisa hartzen zuten, eta oso mingotsa zen. Europara XVI. mendean iritsi zen, eta handik laster azukrea gehitu zioten.",
+    "Gaur egun, munduko kakao gehiena Afrika mendebaldean ekoizten da, batez ere Boli Kostan eta Ghanan.",
+    "Mayek eta azteketek kakao-haziak diru gisa ere erabiltzen zituzten. Txokolate beltzak kakao gehiago du, eta esnezkoak esne-hautsa; kakao-gurina da txokolateari zapore leuna ematen diona.",
+    "Kakao zuhaitzak eguraldi bero eta hezea behar du, ekuatorearen inguruan. Fruituak eskuz biltzen dira, eta haziak hartzitu eta lehortu egiten dira txokolatea egin aurretik."
+   ],
+   "q": [
+    {
+     "q": "Zer gehitu zioten kakaoari Europan?",
+     "o": [
+      "Azukrea",
+      "Gatza",
+      "Ardoa",
+      "Harea"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Non ekoizten da kakao gehiena gaur egun?",
+     "o": [
+      "Afrika mendebaldean",
+      "Groenlandian",
+      "Antartikan",
+      "Islandian"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Basoko zuhaitzen sarea",
+   "c": "nature",
+   "p": [
+    "Basoko zuhaitzen sustraiak onddo-sare batekin lotuta daude, mikorrizak deitzen direnak. Sare horri esker, zuhaitzek ura eta mantenugaiak truka ditzakete lurpean.",
+    "Ikertzaile batzuen ustez, mezu kimikoak ere bidal ditzakete, adibidez izurri baten aurrean. Hala ere, zientzialariek oraindik eztabaidatzen dute zer neurritan gertatzen den hori.",
+    "Zuhaitz zaharrak sare horretako erdigune izan daitezke: hainbat zuhaitz gazte lotzen dituzte, eta janaria edo ura partekatzen dute. Basoak zaintzea garrantzitsua da, baita lurzoruaren azpian dagoen bizitza babesteko ere.",
+    "Zientzialariek lurpeko onddo-sare horri 'basoko internet' esan diote batzuetan. Metafora ezaguna da, baina ikerketa gehiago behar dira sareak benetan nola funtzionatzen duen ulertzeko."
+   ],
+   "q": [
+    {
+     "q": "Nola deitzen zaie zuhaitzak lotzen dituzten onddo-sareei?",
+     "o": [
+      "Mikorrizak",
+      "Antenak",
+      "Zubiak",
+      "Erlauntzak"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zer truka dezakete zuhaitzek sare horren bidez?",
+     "o": [
+      "Dirua",
+      "Liburuak",
+      "Ura eta mantenugaiak",
+      "Argazkiak"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Aurora boreala",
+   "c": "astronomy",
+   "p": [
+    "Aurora boreala zeruan ikus daitekeen argi-dantza da, poloetatik gertu gehienbat. Eguzkitik datozen partikula kargatuak Lurraren eremu magnetikoak atmosferara bideratzen ditu, eta han gasekin talka egiten dute, argia sortuz.",
+    "Oxigenoak berdea ematen du, eta nitrogenoak urdina edo morea. Iparraldean aurora boreala esaten zaio, eta hegoaldean aurora australa.",
+    "Aurora ikusteko, gau ilun eta garbi bat behar da, eta iparraldeko herrialdeetara joan behar da: Norvegia, Islandia, Suedia, Finlandia edo Kanada. Euskal Herrian oso gutxitan ikusi da, eguzki-ekaitz oso indartsuetan.",
+    "Aurora Lurrean ez ezik, beste planeta batzuetan ere gertatzen da, esaterako Jupiterren eta Saturnon. Hubble teleskopioak Jupiterreko auroren argazkiak ere atera ditu."
+   ],
+   "q": [
+    {
+     "q": "Zerk bideratzen ditu partikulak atmosferara?",
+     "o": [
+      "Itsasoak",
+      "Lurraren eremu magnetikoak",
+      "Haizeak",
+      "Elurrak"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zein kolore ematen du oxigenoak?",
+     "o": [
+      "Beltza",
+      "Zuria",
+      "Laranja",
+      "Berdea"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Santiago Bidea",
+   "c": "euskadi",
+   "p": [
+    "Santiago Bidea Galiziako Santiago de Compostelara doa. Erdi Aroan hasi ziren erromesak ibilbide horiek egiten, eta gaur egun ehunka mila lagunek egiten dute urtero.",
+    "Zenbait bide Euskal Herritik pasatzen dira. Iparraldeko Bidea Irundik Donostia eta Bilbo zeharkatzen ditu, eta Frantziako Bidea Orreagatik sartzen da, Iruñera.",
+    "Erromes asko oinez edo bizikletaz ibiltzen dira, eta bidean aterpetxe xumeetan gelditzen dira. Erromes-agiria, kredentziala, zigilatzen dute bidean, eta amaieran Santiagon 'konpostela' agiria jasotzen dute.",
+    "Aterpetxeetan erromesek elkar ezagutzen dute, eta askotan bideko adiskidetasunak bizitza osorako irauten du. Euskal Herrian, bidean bisitatzeko leku asko daude: eliza erromanikoak, monasterioak eta herri txikiak."
+   ],
+   "q": [
+    {
+     "q": "Nora doa Santiago Bidea?",
+     "o": [
+      "Santiago de Compostelara",
+      "Erromara",
+      "Parisera",
+      "Lisboara"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zein hiri zeharkatzen ditu Iparraldeko Bideak?",
+     "o": [
+      "Madril eta Sevilla",
+      "Paris eta Lyon",
+      "Irun, Donostia eta Bilbo",
+      "Barcelona eta Valentzia"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Euskara, hizkuntza isolatua",
+   "c": "euskadi",
+   "p": [
+    "Euskara Europako hizkuntza zaharrenetakoa da, eta ez dago ezagutzen den beste hizkuntza-familia batekin lotuta. Horregatik hizkuntza isolatua dela esaten da.",
+    "Gaur egun, Euskal Autonomia Erkidegoan, Nafarroan eta Iparraldean hitz egiten da. Euskara batua 1960ko hamarkadan hasi zen osatzen: Euskaltzaindiak Arantzazun hartu zituen oinarrizko erabakiak 1968an.",
+    "Gaur egun, euskaraz irakasten da eskoletan eta unibertsitatean, eta euskarazko telebista, irratia eta prentsa daude. Hizkuntza zahar baten eta egungo bizitzaren arteko lotura da.",
+    "Euskarak hitz asko hartu ditu latinetik, adibidez 'gurutze' edo 'bake'. Hala ere, berezko hitz ugari ditu, eta egituraz oso desberdina da inguruko hizkuntzekin alderatuta."
+   ],
+   "q": [
+    {
+     "q": "Zergatik esaten da euskara hizkuntza isolatua dela?",
+     "o": [
+      "Ez dagoelako ezagutzen den beste familia batekin lotuta",
+      "Oso gutxik hitz egiten dutelako",
+      "Idatzi gabe dagoelako",
+      "Etxean bakarrik erabiltzen delako"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Non hartu zituen Euskaltzaindiak euskara batuaren oinarrizko erabakiak 1968an?",
+     "o": [
+      "Arantzazun",
+      "Bilbon",
+      "Iruñean",
+      "Baionan"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Athletic Club",
+   "c": "euskadi",
+   "p": [
+    "Athletic Club 1898an sortu zen Bilbon. Bere politika berezia da: Euskal Herriko jokalariekin jokatzea. Politika hori gaur egun ere mantentzen da.",
+    "Futbol Ligak 1929an hasi zirenetik, Athletic beti egon da Lehen Mailan, Real Madril eta Bartzelonarekin batera. Hiru taldeak dira Lehen Mailatik inoiz jaitsi ez diren bakarrak.",
+    "Athleticen zelaia San Mames da, Bilbon. Zelai zaharrari katedrala esaten zitzaion, eta 2013an estadio berria zabaldu zen, zaharraren ondoan. Taldeak Kopa asko irabazi ditu, eta Liga ere bai.",
+    "Athleticek Lezama izeneko harrobi ospetsua du, eta bertan prestatzen dira gazte asko etorkizuneko jokalari profesional izateko. Emakumezkoen taldea ere badu, Lehen Mailan jokatzen duena."
+   ],
+   "q": [
+    {
+     "q": "Noiz sortu zen Athletic Club?",
+     "o": [
+      "1898an",
+      "1998an",
+      "1798an",
+      "1698an"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zein da Athleticen politika berezia?",
+     "o": [
+      "Euskal Herriko jokalariekin jokatzea",
+      "Atzerritarrekin soilik jokatzea",
+      "Atezainik gabe jokatzea",
+      "Zelairik gabe jokatzea"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Ilargiko lehen urratsak",
+   "c": "astronomy",
+   "p": [
+    "1969ko uztailaren 20an, Apollo 11 misioko Neil Armstrong eta Buzz Aldrin Ilargian ibili ziren lehen aldiz. Hirugarren astronauta, Michael Collins, orbitan geratu zen, Ilargiaren inguruan.",
+    "Armstrongek esan zuen: 'Urrats bat gizakiarentzat, jauzi erraldoia gizadiarentzat'. Zientzialariek, gainera, Ilargiko lagin batzuk ekarri zituzten Lurrera aztertzeko.",
+    "Apollo programak 1972ra arte iraun zuen, eta guztira hamabi gizon ibili ziren Ilargian. Astronautek zientzia-tresnak utzi zituzten bertan, eta Lurretik Ilargira dagoen distantzia neurtzeko ispiluak ere bai.",
+    "Apollo 11 Floridatik jaurti zuten, Saturn V suziriarekin. Ilargira iristeko lau egun inguru behar izan zituzten. Gero Lurrera itzuli ziren, Ozeano Barean lurreratuz."
+   ],
+   "q": [
+    {
+     "q": "Nor geratu zen orbitan Apollo 11 misioan?",
+     "o": [
+      "Neil Armstrong",
+      "Michael Collins",
+      "Buzz Aldrin",
+      "Yuri Gagarin"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Noiz ibili ziren lehen aldiz Ilargian?",
+     "o": [
+      "1869an",
+      "1969an",
+      "1999an",
+      "1959an"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Tourreko jertse horia",
+   "c": "sports",
+   "p": [
+    "Frantziako Tourra 1903an hasi zen, eta Maurice Garin frantziarrak irabazi zuen lehen edizioa. Probak hiru aste inguru irauten ditu, eta ziklistek milaka kilometro egiten dituzte, mendi handiak igoz.",
+    "Jertse horia 1919an agertu zen, probaren antolatzaile zen L'Auto egunkaria paper horian inprimatzen zelako. Liderrak jertse hori janzten du, eta irabazlea Parisera iristen da, Champs-Élysées etorbidera.",
+    "Mendi-etapak dira probaren zatirik gogorrenak: Alpeak eta Pirinioak igo behar dira. Batzuetan, ziklistek 2.000 metro baino gehiagoko garaiera igotzen dute egun batean.",
+    "Emakumezkoen Tourra ere badago: Tour de France Femmes 2022an berreskuratu zen, eta zortzi etapa inguru ditu. Mendi-etapak dira probaren zatirik gogorrenak."
+   ],
+   "q": [
+    {
+     "q": "Zergatik da horia lider-jertsea?",
+     "o": [
+      "Eguzkia ikusteko",
+      "Kolore bakarra zegoelako",
+      "Txirrindulariek horia maite dutelako",
+      "Antolatzaile zen egunkaria paper horian inprimatzen zelako"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Noiz hasi zen Frantziako Tourra?",
+     "o": [
+      "1803an",
+      "1953an",
+      "1903an",
+      "1993an"
+     ],
+     "a": 2
+    }
+   ]
+  }
+ ]
+}

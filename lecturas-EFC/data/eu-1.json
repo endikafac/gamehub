@@ -1,0 +1,626 @@
+{
+ "lang": "eu",
+ "items": [
+  {
+   "t": "Zergatik da urdina zerua?",
+   "c": "science",
+   "p": [
+    "Eguzkiaren argia zuria dirudi, baina kolore guztiak ditu. Argia airetik pasatzen denean, kolore urdina leku guztietara barreiatzen da.",
+    "Horregatik ikusten dugu zerua urdina egunez. Ilunabarrean, argiak bide luzeagoa egiten du, eta zerua gorrixka ikusten dugu.",
+    "Egunsentian ere gauza bera gertatzen da. Eguzkia horizontetik gertu dagoenean, argiak atmosfera gehiago zeharkatu behar du, eta kolore gorriak eta laranjak bakarrik iristen dira gure begietara."
+   ],
+   "q": [
+    {
+     "q": "Zer kolore barreiatzen da gehien airean?",
+     "o": [
+      "Urdina",
+      "Berdea",
+      "Beltza",
+      "Zuria"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Nolakoa ikusten dugu zerua ilunabarrean?",
+     "o": [
+      "Berdea",
+      "Beltza beti",
+      "Gorrixka",
+      "Morea soilik"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Gernikako Arbola",
+   "c": "euskadi",
+   "p": [
+    "Gernikako Arbola Bizkaiko askatasunen sinboloa da. Antzina, Bizkaiko batzarrak haritz baten azpian biltzen ziren, Gernikan.",
+    "Gaur egun, Euskadiko lehendakariak Gernikako Arbolaren aurrean egiten du zinea kargua hartzean.",
+    "Ondoan Batzar Etxea dago, eta bertan Bizkaiko Batzar Nagusiek bilkurak egiten dituzte. Arbola eta eraikin hori Euskal Herriko ondare politikoaren eta historikoaren ikurrak dira."
+   ],
+   "q": [
+    {
+     "q": "Non biltzen ziren Bizkaiko batzarrak antzina?",
+     "o": [
+      "Itsasontzi batean",
+      "Haritz baten azpian",
+      "Mendi gailur batean",
+      "Pilotalekuan"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Nork egiten du zinea Gernikako Arbolaren aurrean?",
+     "o": [
+      "Euskadiko lehendakariak",
+      "Erromesek",
+      "Pilotariek",
+      "Arrantzaleek"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Enaren bidaia luzea",
+   "c": "nature",
+   "p": [
+    "Enara asko neguan Afrikara joaten da. Udaberrian, berriz, gure herrietara itzultzen da.",
+    "Bidaia horretan, milaka kilometro egiten ditu. Askotan urtero habia berera itzultzen da.",
+    "Enarak intsektuak harrapatzen ditu hegan, eta horregatik itzultzen dira udaberrian: orduan dago janari gehien. Bidaiari ekin aurretik, askotan kableetan elkartzen dira ehunka enara."
+   ],
+   "q": [
+    {
+     "q": "Nora doa enara asko neguan?",
+     "o": [
+      "Groenlandiara",
+      "Afrikara",
+      "Antartikara",
+      "Japoniara"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Noiz itzultzen da gure herrietara?",
+     "o": [
+      "Neguan",
+      "Udazkenean",
+      "Udaberrian",
+      "Gauean soilik"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Lurraren biraketa",
+   "c": "astronomy",
+   "p": [
+    "Lurra bere inguruan biratzen da. Biraketa osoa egiteko 24 ordu behar ditu, hau da, egun bat.",
+    "Eguzkirantz dagoen aldean eguna da, eta beste aldean gaua. Lurrak Eguzkiaren inguruan ere biratzen du, eta horretarako urtebete behar du.",
+    "Biraketa horri esker ez dugu Lurra mugitzen sentitzen, baina Ekuatorean abiadura orduko 1.600 kilometro ingurukoa da. Gainera, Lurraren ardatza makurtuta dagoenez, urtaroak sortzen dira."
+   ],
+   "q": [
+    {
+     "q": "Zenbat ordu behar ditu Lurrak biraketa osoa egiteko?",
+     "o": [
+      "12",
+      "24",
+      "60",
+      "365"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zenbat denbora behar du Lurrak Eguzkiaren inguruan biratzeko?",
+     "o": [
+      "Egun bat",
+      "Ordu bat",
+      "Urtebete",
+      "Hamar urte"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Bertsolariak",
+   "c": "euskadi",
+   "p": [
+    "Bertsolariak kantuan inprobisatzen duten pertsonak dira. Gai bat ematen diete, eta orduan bertsoak asmatzen dituzte, aurrez prestatu gabe.",
+    "Neurria eta errima errespetatu behar dituzte. Bertsolari Txapelketa Nagusia lau urtez behin egin ohi da, eta irabazleak txapela jasotzen du.",
+    "Bertsoak entzuteko, jendea plazetara, tabernetara eta frontoietara joaten da. Bertsolaritza euskal kulturaren zati garrantzitsua da, eta gaur egun eskoletan ere lantzen da, haur eta gazteek ere bertsotan ikas dezaten."
+   ],
+   "q": [
+    {
+     "q": "Zer jasotzen du Txapelketa Nagusiko irabazleak?",
+     "o": [
+      "Dominak bakarrik",
+      "Txapela",
+      "Pilota bat",
+      "Sagar bat"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Nola kantatzen dituzte bertsoak bertsolariek?",
+     "o": [
+      "Liburu batetik irakurriz",
+      "Aurrez prestatu gabe",
+      "Isilik",
+      "Ordenagailu batekin"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Pinguinoak",
+   "c": "nature",
+   "p": [
+    "Pinguinoek ez dute hegan egiten, baina oso ondo egiten dute igeri. Gehienak hegoaldeko lurretan bizi dira.",
+    "Hotzetik babesteko, lumak oso estuak dituzte eta gantz-geruza lodia. Enperadore pinguinoak dira handienak, eta metro bat baino gehiago neurtzen dute.",
+    "Enperadore pinguinoetan, arrak arrautza bere hanketan eusten du bi hilabete inguruz, amak janaria bilatzen duen bitartean. Hotz handiari aurre egiteko, ehunka pinguino elkarri estutzen zaizkio."
+   ],
+   "q": [
+    {
+     "q": "Zerk babesten ditu pinguinoak hotzetik?",
+     "o": [
+      "Lumek eta gantz-geruzak",
+      "Larruzko berokiek",
+      "Zuhaitzek",
+      "Izotz-etxeek"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zein pinguino dira handienak?",
+     "o": [
+      "Txikiak",
+      "Enperadoreak",
+      "Hegalariak",
+      "Gorriak"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Egiptoko piramideak",
+   "c": "history",
+   "p": [
+    "Egipton, orain dela 4.500 urte inguru, piramide handiak eraiki zituzten. Gizako piramide handiena Keops faraoiarentzat egin zen.",
+    "Harri-blokeak oso astunak ziren, eta milaka langilek lan egin zuten bertan. Piramideak hilobi gisa erabiltzen ziren.",
+    "Gizako piramidea hasieran 146 metro garai zen, eta ia 4.000 urtez munduko eraikin garaiena izan zen. Antzinako Munduko Zazpi Miragarrietatik gaur egun zutik dagoen bakarra da."
+   ],
+   "q": [
+    {
+     "q": "Zertarako erabiltzen ziren piramideak?",
+     "o": [
+      "Merkatu gisa",
+      "Ikastetxe gisa",
+      "Kirol-zelai gisa",
+      "Hilobi gisa"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zein faraoirentzat egin zen Gizako piramide handiena?",
+     "o": [
+      "Ramsesentzat",
+      "Keopsentzat",
+      "Tutankamonentzat",
+      "Kleopatrarentzat"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Lehen Mundu Kopa",
+   "c": "sports",
+   "p": [
+    "Futbolaren Mundu Kopa lau urtean behin jokatzen da. Lehena 1930ean jokatu zen Uruguain, eta Uruguaik berak irabazi zuen.",
+    "Hasieran, hamahiru selekziok baino ez zuten parte hartu.",
+    "Mundu Kopa jokatu aurretik, selekzioek sailkapen-partidak jokatzen dituzte bi urtez inguru, finalerako txartela lortzeko. Kopa irabaztea selekzio batentzat ohorerik handiena da."
+   ],
+   "q": [
+    {
+     "q": "Non jokatu zen lehen Mundu Kopa?",
+     "o": [
+      "Uruguain",
+      "Japonian",
+      "Kanadan",
+      "Norvegian"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zenbat urtean behin jokatzen da Mundu Kopa?",
+     "o": [
+      "Urtero",
+      "Hamar urtean",
+      "Bi urtean",
+      "Lau urtean"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Idiazabalgo gazta",
+   "c": "euskadi",
+   "p": [
+    "Idiazabalgo gazta Euskal Herriko gazta ezaguna da. Ardi latxaren esnez egiten da.",
+    "Batzuetan kea hartzen du, eta horrek usain berezia ematen dio. Esnea ontzen da, eta gero gazta hilabeteetan lehortzen uzten da.",
+    "Idiazabalgo gaztak jatorri-izendapen babestua du: Euskal Herriko eta Nafarroako zenbait lekutan, ezarritako arauen arabera egindakoa bakarrik deitu daiteke horrela. Latxa ardiak mendian ibiltzen dira udan, belar freskoa jaten."
+   ],
+   "q": [
+    {
+     "q": "Zein animaliaren esnez egiten da Idiazabalgo gazta?",
+     "o": [
+      "Behi beltzaren",
+      "Ahuntzaren soilik",
+      "Ardi latxaren",
+      "Zaldiaren"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zer usain eman diezaioke gaztari kea hartzeak?",
+     "o": [
+      "Usain berezia",
+      "Lore-usaina",
+      "Itsasoaren usaina",
+      "Usain hutsik gabea"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Internet",
+   "c": "tech",
+   "p": [
+    "Internet mundu osoko ordenagailuak lotzen dituen sarea da. Haren bidez mezuak bidal ditzakegu, bideoak ikusi eta informazioa bilatu.",
+    "World Wide Web edo weba Tim Berners-Lee ingeniariak asmatu zuen 1989an, eta 1990eko hamarkadan zabaldu zen.",
+    "Gaur egun, internet ia edonon dago: etxean, eskolan, lanean eta mugikorrean. Hala ere, bertako informazio guztia ez da zuzena, eta iturriak ondo aukeratu behar dira."
+   ],
+   "q": [
+    {
+     "q": "Nork asmatu zuen weba?",
+     "o": [
+      "Leonardo da Vincik",
+      "Marie Curiek",
+      "Isaac Newtonek",
+      "Tim Berners-Lee-k"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Zer da internet?",
+     "o": [
+      "Liburu mota bat",
+      "Ordenagailuak lotzen dituen sarea",
+      "Jostailu bat",
+      "Hegazkin mota bat"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Marie Curie, zientzialaria",
+   "c": "people",
+   "p": [
+    "Marie Curie Poloniako zientzialaria izan zen, baina Frantzian bizi izan zen. Erradioaktibitatea ikertu zuen.",
+    "Bi Nobel sari irabazi zituen: Fisikakoa eta Kimikakoa. Lehen emakumea izan zen Nobel saria jasotzen.",
+    "Bere senarrak, Pierre Curiek, berarekin lan egin zuen, eta bi elementu kimiko berri aurkitu zituzten: poloniuma, Marieren jaioterriaren omenez izendatua, eta radioa."
+   ],
+   "q": [
+    {
+     "q": "Zenbat Nobel sari irabazi zituen Marie Curiek?",
+     "o": [
+      "Bat",
+      "Lau",
+      "Bi",
+      "Hamar"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Zein herrialdekoa zen Marie Curie jaiotzez?",
+     "o": [
+      "Poloniakoa",
+      "Brasilgoa",
+      "Egiptokoa",
+      "Japoniakoa"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Everest mendia",
+   "c": "geography",
+   "p": [
+    "Everest mendia Himalaian dago, Nepalen eta Txinaren artean. 8.849 metro inguru ditu, eta munduko mendirik garaiena da.",
+    "Edmund Hillary eta Tenzing Norgay 1953an iritsi ziren tontorrera lehen aldiz.",
+    "Everesteko tontorrean oso hotz egiten du, eta oxigeno gutxi dago. Horregatik, mendizale gehienek oxigeno-botilak eramaten dituzte igotzeko. Nepalen mendiari Sagarmatha esaten diote, eta Tibeten Chomolungma."
+   ],
+   "q": [
+    {
+     "q": "Non dago Everest mendia?",
+     "o": [
+      "Pirinioetan",
+      "Alpeetan",
+      "Andeetan",
+      "Himalaian"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Noiz iritsi ziren lehenak Everesteko tontorrera?",
+     "o": [
+      "1853an",
+      "1999an",
+      "1953an",
+      "1753an"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Sagardotegiak",
+   "c": "euskadi",
+   "p": [
+    "Sagardotegietan sagardoa edaten da, eta menu tradizionala jaten da: tortilla bakailaoarekin, bakailaoa piperrekin eta txuleta, besteak beste.",
+    "Urtarrilean, kupelak irekitzen dira. Jendeak txotx egiten du: sagardoa kupelaren txorrotatik zuzenean edaten da.",
+    "Sagardoa egiteko, sagarrak xehatu eta zukua kupeletan uzten da hartzitzen, hilabeteetan. Sagardotegien sasoia urtarriletik apirilera arte irauten du, gutxi gorabehera."
+   ],
+   "q": [
+    {
+     "q": "Zer egiten du jendeak txotx egitean?",
+     "o": [
+      "Sagardoa kupelatik zuzenean hartzen du",
+      "Ogia egiten du",
+      "Sagarrak biltzen ditu",
+      "Dantzan egiten du"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zein plater ohikoa da sagardotegiko menuan?",
+     "o": [
+      "Pizza",
+      "Hanburgesa",
+      "Tortilla bakailaoarekin",
+      "Sushia"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Dortokak",
+   "c": "nature",
+   "p": [
+    "Dortokek oskol gogorra dute, eta bertan sartzen dira arriskua dagoenean. Itsas dortoka batzuek 80 urte baino gehiago bizi daitezke.",
+    "Emeek hondartzan jartzen dituzte arrautzak, harean sartuta.",
+    "Arrautzak ateratzen direnean, dortoka txikiek itsasorako bidea egin behar dute gauez, hegaztien eta beste harrapakarien begietatik ihesi. Gutxi batzuk bakarrik heltzen dira helduak izatera."
+   ],
+   "q": [
+    {
+     "q": "Non jartzen dituzte arrautzak itsas dortoka emeek?",
+     "o": [
+      "Zuhaitzetan",
+      "Hondartzan, harean",
+      "Etxeetan",
+      "Hodeietan"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer egiten dute dortokek arriskua dagoenean?",
+     "o": [
+      "Hegan egiten dute",
+      "Iltzeak botatzen dituzte",
+      "Kantatu egiten dute",
+      "Oskolean sartzen dira"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "t": "Leonardo da Vinci, artista eta asmatzailea",
+   "c": "people",
+   "p": [
+    "Leonardo da Vinci Italiako Errenazimentuko artista eta zientzialaria izan zen. Mona Lisa margotu zuen.",
+    "Marrazki asko utzi zituen: hegan egiteko makinak eta giza gorputzaren azterketak. Askotan ispilu-idazkera erabiltzen zuen, eskuinetik ezkerrera.",
+    "Leonardo 1452an jaio zen Vinci herrian, Italian. Gauza askoz ikertu zuen: bere koadernoetan hegaztiak, urak, makinak eta anatomia agertzen dira, hamarkadetan zehar idatzitako oharrekin."
+   ],
+   "q": [
+    {
+     "q": "Zein koadro ezagun margotu zuen Leonardok?",
+     "o": [
+      "Gernika",
+      "Meninak",
+      "Argizaiola",
+      "Mona Lisa"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Nolako idazkera erabiltzen zuen askotan?",
+     "o": [
+      "Letra larriak bakarrik",
+      "Ispilu-idazkera",
+      "Zenbakiak bakarrik",
+      "Marrazki hutsak"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Marte, planeta gorria",
+   "c": "astronomy",
+   "p": [
+    "Marte planeta gorria da, bere lurzoruan burdin-oxidoa dagoelako. Egunak 24 ordu eta 37 minutu inguru irauten du.",
+    "Marten Eguzki Sistemako mendirik handiena dago: Olympus Mons. Everest baino bi aldiz baino gehiago garaiagoa da.",
+    "Martek bi ilargi txiki ditu: Fobos eta Deimos. Gaur egun, robotak ari dira bere lurzorua aztertzen, eta zientzialariek jakin nahi dute ea antzina ura eta bizitza egon ziren bertan."
+   ],
+   "q": [
+    {
+     "q": "Zergatik da gorria Marte?",
+     "o": [
+      "Itsasoa duelako",
+      "Eguzkitik gertu dagoelako",
+      "Burdin-oxidoa dagoelako lurzoruan",
+      "Elurrez estalia dagoelako"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Nola deitzen zaio Marteko mendi handienari?",
+     "o": [
+      "Olympus Mons",
+      "Everest",
+      "Mont Blanc",
+      "Aneto"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Trikitixa",
+   "c": "euskadi",
+   "p": [
+    "Trikitixa euskal musika-tresna bat da: akordeoi diatonikoa. Panderoarekin batera jotzen da.",
+    "Festetan eta erromerietan entzuten da, eta jendea dantzara animatzen du.",
+    "Trikitixa jotzen dutenei trikitilari esaten zaie. Doinu alaiak jotzen dituzte, eta batzuetan kantuak ere sartzen dituzte. Gaur egun eskoletan ere ikasten da.",
+    "Panderoak erritmoa markatzen du, eta trikitixak doinua. Horregatik, bi musikarik osatzen dute bikotea askotan, eta elkarri erantzunez jotzen dute."
+   ],
+   "q": [
+    {
+     "q": "Zer tresna da trikitixa?",
+     "o": [
+      "Akordeoi diatonikoa",
+      "Biolin bat",
+      "Txistu bat",
+      "Danbor handi bat"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Zerekin batera jotzen da trikitixa?",
+     "o": [
+      "Panderoarekin",
+      "Pianoarekin",
+      "Gitarra elektrikoarekin",
+      "Tronpetarekin"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "t": "Olinpiar Jokoak",
+   "c": "sports",
+   "p": [
+    "Antzinako Olinpiar Jokoak Grezian egiten ziren, Olinpian, lau urtean behin. Gaur egungo Jokoak 1896an berreskuratu ziren Atenasen.",
+    "Lehen Jokoetan gizonek bakarrik hartu zuten parte. Emakumeak geroago sartu ziren, 1900ean.",
+    "Jokoen sinboloa bost eraztun da. Bost eraztun horiek elkarri lotuta daude, eta bost kontinenteen arteko batasuna irudikatzen dute. Gaur egun, Jokoak udan eta neguan egiten dira, kirol desberdinekin."
+   ],
+   "q": [
+    {
+     "q": "Non berreskuratu ziren Jokoak 1896an?",
+     "o": [
+      "Atenasen",
+      "Parisen",
+      "Erroman",
+      "Berlinen"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Noiz hasi ziren emakumeak parte hartzen?",
+     "o": [
+      "1896an",
+      "1900ean",
+      "1980an",
+      "1700ean"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "t": "Kolibria",
+   "c": "nature",
+   "p": [
+    "Kolibria munduko hegazti txikienetako bat da. Segundoko hamarnaka aldiz mugitzen ditu hegoak, eta airean gelditu daiteke.",
+    "Atzerantz ere hegan egin dezake. Loreetako nektarra edaten du mihi luzearekin.",
+    "Kolibriaren bihotzak minutuko 1.200 taupada baino gehiago eman ditzake. Metabolismo oso azkarra du, eta egunean zehar askotan jan behar du. Gauean, batzuetan, ia lotan geratzen da energia aurrezteko."
+   ],
+   "q": [
+    {
+     "q": "Zer egin dezake kolibriak beste hegazti askok ezin dutena?",
+     "o": [
+      "Itsaso azpian igeri egin",
+      "Airean gelditu",
+      "Lurrean sartu",
+      "Elurretan lo egin"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zer edaten du kolibriak loreetan?",
+     "o": [
+      "Esnea",
+      "Ura gazia",
+      "Nektarra",
+      "Zukua soilik sagarrarena"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "t": "Guggenheim museoa",
+   "c": "euskadi",
+   "p": [
+    "Bilboko Guggenheim museoa 1997an zabaldu zen. Frank Gehry arkitektoak diseinatu zuen, eta titanioz estalitako forma kurbatuak ditu.",
+    "Museoaren ondoan Puppy dago, lorez betetako txakur erraldoi bat.",
+    "Museoak arte garaikidea erakusten du, eta mundu osoko artistak ekartzen ditu. Bilbo aldatu zuen: museoa zabaldu zenetik, turista asko etortzen dira hirira, eta ibaiertzak berritu ziren."
+   ],
+   "q": [
+    {
+     "q": "Nork diseinatu zuen Guggenheim museoa?",
+     "o": [
+      "Picassok",
+      "Frank Gehryk",
+      "Chillidak",
+      "Da Vincik"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Zein metalez dago estalita museoa?",
+     "o": [
+      "Urrez",
+      "Titanioz",
+      "Zilarrez",
+      "Brontzez"
+     ],
+     "a": 1
+    }
+   ]
+  }
+ ]
+}

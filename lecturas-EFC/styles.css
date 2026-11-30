@@ -1,0 +1,62 @@
+/* Lecturas - platform tokens, light by default, full width */
+.lc-main { width: 100%; padding: 16px var(--page-pad, 16px) 48px; font-family: var(--font-body); color: var(--text-primary); }
+.lc-screen { display: none; width: 100%; }
+.lc-screen.active { display: block; }
+#lc-title { font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 8px 0 4px; }
+.lc-sub { color: var(--text-secondary); margin: 0 0 16px; font-size: 1.05rem; line-height: 1.5; }
+.lc-h2 { font-size: 1.1rem; margin: 22px 0 10px; }
+.lc-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.lc-langs { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.lc-modes { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+
+.lc-chip {
+    min-height: 56px; padding: 10px 14px; font: inherit; font-weight: 500; text-align: left;
+    background: var(--bg-surface); color: var(--text-primary);
+    border: 2px solid var(--border-color); border-radius: var(--radius-md); cursor: pointer;
+    display: flex; align-items: center; gap: 10px;
+}
+.lc-chip:hover { border-color: var(--hub-brand-light); }
+.lc-chip[aria-checked="true"], .lc-chip[aria-pressed="true"] { border-color: var(--hub-brand-color); background: #e0e7ff; color: #1e1b4b; }
+.lc-chip small { display: block; color: var(--text-secondary); font-weight: 400; }
+.lc-ico { font-size: 1.5rem; }
+.lc-progress { margin: 14px 0 0; color: var(--text-secondary); font-weight: 500; min-height: 1.4em; }
+
+.lc-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.lc-center-actions { justify-content: center; }
+.lc-btn { min-height: 52px; padding: 12px 28px; font: inherit; font-weight: 700; border-radius: 999px; border: 2px solid transparent; cursor: pointer; }
+.lc-btn-primary { background: var(--hub-brand-color); color: #fff; }
+.lc-btn-primary:hover { background: var(--hub-brand-dark); }
+.lc-btn-ghost { background: var(--bg-surface); color: var(--text-primary); border-color: var(--border-color); }
+.lc-btn-ghost:hover { border-color: var(--hub-brand-light); }
+.lc-btn[aria-pressed="true"] { background: #e0e7ff; border-color: var(--hub-brand-color); }
+.lc-small { min-height: 44px; padding: 8px 16px; }
+.lc-error { color: #b91c1c; font-weight: 500; margin-top: 12px; }
+
+.lc-topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.lc-tools { display: flex; gap: 8px; flex-wrap: wrap; }
+.lc-lib-title { margin: 0; font-size: 1.4rem; }
+
+.lc-card { background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: clamp(16px, 3vw, 36px); box-shadow: var(--shadow-sm); }
+.lc-center { text-align: center; }
+.lc-cat { margin: 0 0 6px; color: var(--hub-brand-dark); font-weight: 700; font-size: .95rem; }
+.lc-r-title { font-size: clamp(1.4rem, 3vw, 2rem); margin: 0 0 14px; outline: none; line-height: 1.25; }
+.lc-text { font-size: var(--lc-font, 1.35rem); line-height: 1.75; max-width: 75ch; }
+.lc-text p { margin: 0 0 1em; }
+#lc-done { margin-top: 12px; }
+
+.lc-options { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.lc-opt { min-height: 60px; padding: 12px 16px; font: inherit; font-size: 1.05rem; text-align: left; background: var(--bg-page); color: var(--text-primary); border: 2px solid var(--border-color); border-radius: var(--radius-md); cursor: pointer; }
+.lc-opt:hover:not(:disabled) { border-color: var(--hub-brand-color); }
+.lc-opt.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+.lc-opt.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+.lc-opt:disabled { cursor: default; }
+.lc-feedback { margin: 16px 0 6px; padding: 12px 16px; border-radius: var(--radius-md); background: #eef2ff; color: #1e1b4b; }
+#lc-q-next { margin-top: 12px; }
+.lc-stars { font-size: 2.6rem; margin: 6px 0; }
+
+.lc-lib-list { display: grid; gap: 10px; margin: 12px 0 18px; }
+.lc-lib-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 10px 16px; }
+.lc-lib-item span { flex: 1 1 220px; }
+.lc-lib-item small { display: block; color: var(--text-secondary); }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
