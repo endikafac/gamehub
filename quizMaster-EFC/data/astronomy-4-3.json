@@ -1,0 +1,725 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué es el límite de Roche?",
+   "o": [
+    "La distancia a la luz del Sol",
+    "La altura de la atmósfera",
+    "El límite de una estrella",
+    "La distancia a la que la marea de un cuerpo desintegra a un satélite"
+   ],
+   "a": 3,
+   "e": "Explica por qué los anillos de los planetas gigantes no llegan a formar una luna.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué misión de la NASA devolvió a la Tierra muestras del asteroide Bennu?",
+   "o": [
+    "Hayabusa2",
+    "OSIRIS-REx",
+    "Dawn",
+    "Lucy"
+   ],
+   "a": 1,
+   "e": "La cápsula llegó a la Tierra en septiembre de 2023.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién fue el primer humano en caminar por el espacio, en 1965?",
+   "o": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Alexéi Leónov",
+    "Yuri Gagarin"
+   ],
+   "a": 2,
+   "e": "Leónov salió de la Vosjod 2 el 18 de marzo de 1965 durante unos doce minutos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el espectro electromagnético?",
+   "o": [
+    "Solo la luz visible",
+    "Una escala de color",
+    "El conjunto de todas las longitudes de onda de la luz",
+    "Una clase de estrellas"
+   ],
+   "a": 2,
+   "e": "Incluye ondas de radio, infrarrojo, visible, ultravioleta, rayos X y gamma.",
+   "l": 4
+  },
+  {
+   "q": "¿Dónde está el conjunto de radiotelescopios ALMA?",
+   "o": [
+    "En Arecibo, Puerto Rico",
+    "En el desierto de Atacama, en Chile",
+    "En Australia",
+    "En el Polo Sur"
+   ],
+   "a": 1,
+   "e": "Observa en ondas milimétricas y submilimétricas a gran altitud.",
+   "l": 4
+  },
+  {
+   "q": "¿Por qué descubrimiento recibieron el Nobel de Física 2020 Penrose, Genzel y Ghez?",
+   "o": [
+    "Por las ondas gravitacionales",
+    "Por los exoplanetas",
+    "Por la energía oscura",
+    "Por los agujeros negros"
+   ],
+   "a": 3,
+   "e": "Penrose por demostrar su formación; Genzel y Ghez por el agujero negro supermasivo de la Vía Láctea.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama el agujero negro supermasivo del centro de la Vía Láctea?",
+   "o": [
+    "Sagitario A*",
+    "Cygnus X-1",
+    "M87*",
+    "Mensa"
+   ],
+   "a": 0,
+   "e": "Se encuentra a unos 26.000 años luz y tiene unos cuatro millones de masas solares.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué se supone que es la energía oscura?",
+   "o": [
+    "La energía de los agujeros negros",
+    "Luz invisible",
+    "La energía de las estrellas",
+    "La causa de la expansión acelerada del universo"
+   ],
+   "a": 3,
+   "e": "Constituye cerca del 68 % del contenido del universo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la materia oscura?",
+   "o": [
+    "Materia muy fría",
+    "Materia que no emite luz pero ejerce gravedad",
+    "Polvo de nebulosas",
+    "Antimateria"
+   ],
+   "a": 1,
+   "e": "Se infiere por la rotación de las galaxias y las lentes gravitacionales.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué agujero negro se obtuvo la primera imagen, en 2019?",
+   "o": [
+    "Sagitario A*",
+    "Cygnus X-1",
+    "Phoenix A",
+    "M87*"
+   ],
+   "a": 3,
+   "e": "El Event Horizon Telescope fotografió la sombra del agujero negro de la galaxia M87.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de estrella es Sirio A?",
+   "o": [
+    "Gigante roja",
+    "Enana marrón",
+    "Púlsar",
+    "Blanca de secuencia principal"
+   ],
+   "a": 3,
+   "e": "Tiene una compañera enana blanca, Sirio B.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mide la constante de Hubble?",
+   "o": [
+    "La velocidad de la luz",
+    "La masa del Sol",
+    "La distancia a Andrómeda",
+    "La velocidad de expansión del universo"
+   ],
+   "a": 3,
+   "e": "Relaciona la velocidad de alejamiento de las galaxias con su distancia.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama la teoría que explica la formación del sistema solar a partir de un disco de gas y polvo?",
+   "o": [
+    "Hipótesis nebular",
+    "Teoría del Big Crunch",
+    "Hipótesis del tránsito",
+    "Modelo estacionario"
+   ],
+   "a": 0,
+   "e": "Una nube se contrajo y formó un disco protoplanetario hace unos 4.600 millones de años.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién calculó la circunferencia de la Tierra en el siglo III a. C.?",
+   "o": [
+    "Arquímedes",
+    "Aristóteles",
+    "Ptolomeo",
+    "Eratóstenes"
+   ],
+   "a": 3,
+   "e": "Comparó las sombras de Alejandría y Siena y obtuvo un valor muy cercano al real.",
+   "l": 4
+  },
+  {
+   "q": "¿Desde qué transbordador se desplegó el telescopio Hubble en 1990?",
+   "o": [
+    "Columbia",
+    "Challenger",
+    "Atlantis",
+    "Discovery"
+   ],
+   "a": 3,
+   "e": "Se desplegó el 25 de abril de 1990.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué provocó la destrucción del transbordador Challenger en 1986?",
+   "o": [
+    "Un meteorito",
+    "La falta de combustible",
+    "El fallo de una junta tórica",
+    "Un fallo informático"
+   ],
+   "a": 2,
+   "e": "La explosión ocurrió a los 73 segundos del despegue.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ocurrió con el transbordador Columbia en 2003?",
+   "o": [
+    "Explotó en la plataforma",
+    "Se desintegró al reentrar en la atmósfera",
+    "Se perdió en el espacio",
+    "Chocó con la ISS"
+   ],
+   "a": 1,
+   "e": "Un trozo de espuma aislante dañó el ala durante el despegue.",
+   "l": 4
+  },
+  {
+   "q": "¿En qué año voló por última vez el transbordador espacial de la NASA?",
+   "o": [
+    "1990",
+    "2020",
+    "2005",
+    "2011"
+   ],
+   "a": 3,
+   "e": "El último vuelo fue el del Atlantis en julio de 2011.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué agencia lanzó la sonda Hayabusa que recogió muestras del asteroide Itokawa?",
+   "o": [
+    "NASA",
+    "ESA",
+    "JAXA",
+    "ISRO"
+   ],
+   "a": 2,
+   "e": "La sonda japonesa trajo en 2010 las primeras muestras de un asteroide.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país asiático fue el primero en llegar a Marte con una sonda, en 2014?",
+   "o": [
+    "China",
+    "Japón",
+    "Corea del Sur",
+    "India"
+   ],
+   "a": 3,
+   "e": "La misión Mangalyaan de la ISRO entró en órbita marciana en septiembre de 2014.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué hace la misión Gaia de la ESA?",
+   "o": [
+    "Estudia el Sol",
+    "Cartografía las posiciones y movimientos de más de mil millones de estrellas",
+    "Lleva astronautas a la Luna",
+    "Explora Marte"
+   ],
+   "a": 1,
+   "e": "Gaia mide con precisión la estructura de la Vía Láctea.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la heliosfera?",
+   "o": [
+    "La capa externa de la Tierra",
+    "La burbuja de influencia del Sol en el espacio",
+    "La corona del Sol",
+    "El núcleo solar"
+   ],
+   "a": 1,
+   "e": "Está formada por el viento solar y se extiende más allá de Neptuno.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué afirma la segunda ley de Kepler sobre las áreas barridas?",
+   "o": [
+    "El radio vector barre áreas iguales en tiempos iguales",
+    "Las órbitas son círculos",
+    "El periodo no depende de la distancia",
+    "Los planetas se mueven a velocidad constante"
+   ],
+   "a": 0,
+   "e": "El planeta se mueve más rápido cuando está más cerca del Sol.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué elementos fusiona el Sol para generar energía?",
+   "o": [
+    "Helio en carbono",
+    "Oxígeno en hierro",
+    "Uranio en plomo",
+    "Hidrógeno en helio"
+   ],
+   "a": 3,
+   "e": "Cada segundo transforma unos 600 millones de toneladas de hidrógeno.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una gigante roja?",
+   "o": [
+    "Una estrella joven",
+    "Un planeta rojo",
+    "Una estrella en fase final que se ha expandido",
+    "Una estrella de neutrones"
+   ],
+   "a": 2,
+   "e": "El Sol será una gigante roja dentro de unos 5.000 millones de años.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ordena la clasificación espectral O, B, A, F, G, K, M?",
+   "o": [
+    "Las estrellas por su temperatura",
+    "Los planetas por su tamaño",
+    "Las galaxias por su forma",
+    "Los cometas por su órbita"
+   ],
+   "a": 0,
+   "e": "Las O son las más calientes y las M las más frías; el Sol es de tipo G.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la mayor luna del sistema solar?",
+   "o": [
+    "Titán",
+    "La Luna",
+    "Calisto",
+    "Ganímedes"
+   ],
+   "a": 3,
+   "e": "Con unos 5.268 km de diámetro, supera a Mercurio.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué planeta tiene los vientos más rápidos del sistema solar?",
+   "o": [
+    "Júpiter",
+    "Saturno",
+    "Neptuno",
+    "Venus"
+   ],
+   "a": 2,
+   "e": "En Neptuno los vientos alcanzan unos 2.000 km/h.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un asteroide troyano?",
+   "o": [
+    "Un asteroide de metal",
+    "Una luna pequeña",
+    "Un cometa",
+    "Un asteroide que comparte la órbita de un planeta"
+   ],
+   "a": 3,
+   "e": "Júpiter tiene miles de troyanos en los puntos L4 y L5 de su órbita.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué día es aproximadamente el equinoccio de primavera en el hemisferio norte?",
+   "o": [
+    "El 21 de junio",
+    "El 20 de marzo",
+    "El 23 de septiembre",
+    "El 21 de diciembre"
+   ],
+   "a": 1,
+   "e": "Ese día el día y la noche duran casi lo mismo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es una nova?",
+   "o": [
+    "Una estrella recién nacida",
+    "Un planeta nuevo",
+    "La explosión de una enana blanca que acumula gas",
+    "Un cometa"
+   ],
+   "a": 2,
+   "e": "En una nova la enana blanca aumenta su brillo temporalmente sin destruirse.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mide la luminosidad de una estrella?",
+   "o": [
+    "Su color",
+    "Su edad",
+    "La energía total que emite por segundo",
+    "Su velocidad"
+   ],
+   "a": 2,
+   "e": "Permite comparar estrellas independientemente de su distancia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estrella visible a simple vista es una gigante roja en Orión?",
+   "o": [
+    "Rigel",
+    "Betelgeuse",
+    "Bellatrix",
+    "Mintaka"
+   ],
+   "a": 1,
+   "e": "Betelgeuse tiene un diámetro cientos de veces mayor que el del Sol.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué descubrimiento contradijo la inmutabilidad de los cielos en 1572?",
+   "o": [
+    "Las lunas de Júpiter",
+    "La supernova observada por Tycho Brahe",
+    "Los anillos de Saturno",
+    "Las manchas solares"
+   ],
+   "a": 1,
+   "e": "Tycho comprobó que la estrella nueva estaba más lejos que la Luna.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos metros mide el espejo del Extremely Large Telescope de ESO?",
+   "o": [
+    "8 metros",
+    "100 metros",
+    "5 metros",
+    "39 metros"
+   ],
+   "a": 3,
+   "e": "Será el mayor telescopio óptico e infrarrojo cercano del mundo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué observatorio de la ESA cartografió el fondo de microondas, lanzado en 2009?",
+   "o": [
+    "Planck",
+    "Gaia",
+    "Herschel",
+    "Hipparcos"
+   ],
+   "a": 0,
+   "e": "Planck midió con gran precisión la radiación de fondo cósmica.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué misión china puso el rover Zhurong en Marte en 2021?",
+   "o": [
+    "Chang'e 5",
+    "Shenzhou",
+    "Tianwen-1",
+    "Yutu"
+   ],
+   "a": 2,
+   "e": "Aterrizó en Utopia Planitia en mayo de 2021.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué detecta el método de velocidad radial en un exoplaneta?",
+   "o": [
+    "El bamboleo de la estrella",
+    "Su atmósfera",
+    "Sus lunas",
+    "Sus anillos"
+   ],
+   "a": 0,
+   "e": "La gravedad del planeta hace oscilar a la estrella, lo que se nota en su espectro.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el espacio-tiempo?",
+   "o": [
+    "Una órbita",
+    "El tiempo entre eclipses",
+    "El tejido de cuatro dimensiones descrito por la relatividad",
+    "Un cometa"
+   ],
+   "a": 2,
+   "e": "La masa deforma el espacio-tiempo y esa curvatura la percibimos como gravedad.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuántos astronautas han pisado la Luna?",
+   "o": [
+    "6",
+    "24",
+    "3",
+    "12"
+   ],
+   "a": 3,
+   "e": "Doce astronautas en seis misiones Apolo entre 1969 y 1972.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estrella supergigante azul es una de las más brillantes de Orión?",
+   "o": [
+    "Betelgeuse",
+    "Antares",
+    "Aldebarán",
+    "Rigel"
+   ],
+   "a": 3,
+   "e": "Rigel brilla unas 120.000 veces más que el Sol.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué diferencia la rotación de la revolución en astronomía?",
+   "o": [
+    "Son lo mismo",
+    "Revolución es más rápida",
+    "Rotación es más grande",
+    "Rotación es girar sobre sí mismo y revolución orbitar otro astro"
+   ],
+   "a": 3,
+   "e": "La Tierra rota cada 24 horas y gira alrededor del Sol en un año.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué sacerdote belga propuso el «átomo primitivo», origen de la teoría del Big Bang?",
+   "o": [
+    "Giordano Bruno",
+    "Johannes Kepler",
+    "Georges Lemaître",
+    "Pierre Laplace"
+   ],
+   "a": 2,
+   "e": "Lemaître propuso en 1927 que el universo se expandía a partir de un estado inicial.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué afirma la ley de Hubble-Lemaître?",
+   "o": [
+    "Todas las galaxias son iguales",
+    "Las galaxias no se mueven",
+    "La luz es lenta",
+    "Las galaxias se alejan a más velocidad cuanto más lejos están"
+   ],
+   "a": 3,
+   "e": "Es la base observacional de la expansión del universo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué misión de la ESA depositó el módulo Huygens en Titán?",
+   "o": [
+    "Cassini-Huygens",
+    "Rosetta",
+    "Mars Express",
+    "Venus Express"
+   ],
+   "a": 0,
+   "e": "Huygens descendió en Titán el 14 de enero de 2005.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es un telescopio de radio?",
+   "o": [
+    "Un telescopio que usa radio de pilas",
+    "Un telescopio de bolsillo",
+    "Una antena que capta ondas de radio del cosmos",
+    "Un espejo de agua"
+   ],
+   "a": 2,
+   "e": "Detecta radiación que no se ve con ojos y atraviesa nubes de polvo.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el nombre del primer estadounidense en el espacio, en 1961?",
+   "o": [
+    "John Glenn",
+    "Alan Shepard",
+    "Neil Armstrong",
+    "Buzz Aldrin"
+   ],
+   "a": 1,
+   "e": "Shepard hizo un vuelo suborbital de 15 minutos a bordo de la Freedom 7.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el ciclo solar?",
+   "o": [
+    "El año del Sol",
+    "Un eclipse",
+    "Un periodo de unos 11 años de actividad del Sol",
+    "La rotación del Sol"
+   ],
+   "a": 2,
+   "e": "El número de manchas solares sube y baja con ese periodo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es la zona de Ricitos de Oro?",
+   "o": [
+    "Una nebulosa",
+    "Un cinturón de asteroides",
+    "Un tipo de estrella",
+    "La zona habitable de una estrella"
+   ],
+   "a": 3,
+   "e": "Ni muy cerca ni muy lejos de la estrella: justo para el agua líquida.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico aportó la ley de gravitación y el cálculo infinitesimal?",
+   "o": [
+    "Edwin Hubble",
+    "Carl Sagan",
+    "Nikola Tesla",
+    "Isaac Newton"
+   ],
+   "a": 3,
+   "e": "Newton publicó sus Principia en 1687.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué satélite de la ESA midió la posición de las estrellas con alta precisión entre 1989 y 1993?",
+   "o": [
+    "Gaia",
+    "Planck",
+    "Herschel",
+    "Hipparcos"
+   ],
+   "a": 3,
+   "e": "Hipparcos produjo un catálogo de más de cien mil estrellas.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué quiere decir que el universo es isótropo?",
+   "o": [
+    "Que no tiene fin",
+    "Que es frío",
+    "Que parece igual en todas las direcciones",
+    "Que es transparente"
+   ],
+   "a": 2,
+   "e": "Es una de las hipótesis del principio cosmológico.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estableció la tercera ley de Kepler?",
+   "o": [
+    "Los planetas giran en círculos",
+    "El cuadrado del periodo orbital es proporcional al cubo del semieje mayor",
+    "La velocidad es constante",
+    "El Sol está quieto en el centro"
+   ],
+   "a": 1,
+   "e": "Relaciona el tiempo de una órbita con su tamaño: los planetas lejanos tardan mucho más.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué es el diagrama de Hertzsprung-Russell?",
+   "o": [
+    "Un mapa de la Luna",
+    "Un calendario de eclipses",
+    "Un plano de la ISS",
+    "Un gráfico de la luminosidad frente a la temperatura de las estrellas"
+   ],
+   "a": 3,
+   "e": "Muestra la secuencia principal, las gigantes y las enanas blancas.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién descubrió la relación entre periodo y luminosidad de las estrellas cefeidas?",
+   "o": [
+    "Henrietta Leavitt",
+    "Cecilia Payne",
+    "Jocelyn Bell",
+    "Vera Rubin"
+   ],
+   "a": 0,
+   "e": "Su trabajo permitió a Hubble medir distancias a otras galaxias.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué astrónomo griego propuso por primera vez un sistema con el Sol en el centro?",
+   "o": [
+    "Hiparco",
+    "Ptolomeo",
+    "Eratóstenes",
+    "Aristarco de Samos"
+   ],
+   "a": 3,
+   "e": "Vivió en el siglo III a. C. y fue ignorado durante casi dieciocho siglos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra de Ptolomeo recogió el modelo geocéntrico?",
+   "o": [
+    "Principia",
+    "Almagesto",
+    "Cosmos",
+    "Timeo"
+   ],
+   "a": 1,
+   "e": "Sirvió de manual de astronomía en Europa y el mundo islámico durante siglos.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama el lugar donde las fuerzas gravitatorias de dos cuerpos se equilibran con la órbita de un tercero?",
+   "o": [
+    "Punto de Lagrange",
+    "Punto de Roche",
+    "Horizonte",
+    "Perihelio"
+   ],
+   "a": 0,
+   "e": "En L2, el Sol-Tierra, está el telescopio James Webb.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa que el universo es plano en cosmología?",
+   "o": [
+    "Que tiene forma de disco",
+    "Que es un cuadrado",
+    "Que la geometría del espacio es euclidiana a gran escala",
+    "Que no tiene profundidad"
+   ],
+   "a": 2,
+   "e": "Las mediciones del fondo de microondas indican una curvatura casi nula.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué se descubrió en 1998 sobre la expansión del universo?",
+   "o": [
+    "Que se frena",
+    "Que se detuvo",
+    "Que se está acelerando",
+    "Que no existe"
+   ],
+   "a": 2,
+   "e": "Los estudios de supernovas Ia llevaron al Nobel de Física de 2011.",
+   "l": 4
+  }
+ ]
+}

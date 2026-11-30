@@ -1,0 +1,725 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Con qué letra empieza la palabra «mono»?",
+   "o": [
+    "N",
+    "P",
+    "O",
+    "M"
+   ],
+   "a": 3,
+   "e": "Mono empieza por la letra M, de «mamá» y «mesa».",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué letra empieza la palabra «sapo»?",
+   "o": [
+    "C",
+    "Z",
+    "S",
+    "P"
+   ],
+   "a": 2,
+   "e": "Sapo se escribe con S al principio, como «sol» y «silla».",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué letra termina la palabra «luna»?",
+   "o": [
+    "L",
+    "U",
+    "N",
+    "A"
+   ],
+   "a": 3,
+   "e": "Luna termina en A, que es una vocal.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «pan»?",
+   "o": [
+    "Una",
+    "Dos",
+    "Tres",
+    "Cuatro"
+   ],
+   "a": 0,
+   "e": "Pan se dice de un golpe de voz: pan.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «casa»?",
+   "o": [
+    "Una",
+    "Tres",
+    "Dos",
+    "Cuatro"
+   ],
+   "a": 2,
+   "e": "Se divide en ca-sa.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «conejo»?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Cinco"
+   ],
+   "a": 1,
+   "e": "Se divide en co-ne-jo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «oso»?",
+   "o": [
+    "Una",
+    "Tres",
+    "Cuatro",
+    "Dos"
+   ],
+   "a": 3,
+   "e": "Se divide en o-so.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «teléfono»?",
+   "o": [
+    "Dos",
+    "Cuatro",
+    "Tres",
+    "Cinco"
+   ],
+   "a": 1,
+   "e": "Se divide en te-lé-fo-no.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «cama»?",
+   "o": [
+    "Silla",
+    "Rama",
+    "Mesa",
+    "Taza"
+   ],
+   "a": 1,
+   "e": "Rimar es que suenen igual las últimas letras: cama, rama, llama.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «rana»?",
+   "o": [
+    "Gato",
+    "Manzana",
+    "Perro",
+    "Pájaro"
+   ],
+   "a": 1,
+   "e": "Rana y manzana terminan en -ana.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «pelo»?",
+   "o": [
+    "Casa",
+    "Nube",
+    "Mano",
+    "Cielo"
+   ],
+   "a": 3,
+   "e": "Pelo y cielo terminan en -elo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «mar»?",
+   "o": [
+    "Jugar",
+    "Luz",
+    "Pan",
+    "Sol"
+   ],
+   "a": 2,
+   "e": "Mar y jugar terminan en -ar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «tren»?",
+   "o": [
+    "Bien",
+    "Gato",
+    "Casa",
+    "Pez"
+   ],
+   "a": 0,
+   "e": "Tren y bien terminan en -en.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «blando»?",
+   "o": [
+    "Suave",
+    "Nuevo",
+    "Duro",
+    "Largo"
+   ],
+   "a": 2,
+   "e": "Lo blando se aprieta fácil; lo duro, no.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «triste»?",
+   "o": [
+    "Cansado",
+    "Alegre",
+    "Enfadado",
+    "Pequeño"
+   ],
+   "a": 1,
+   "e": "Alegre y triste son palabras opuestas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «caliente»?",
+   "o": [
+    "Frío",
+    "Rojo",
+    "Grande",
+    "Duro"
+   ],
+   "a": 0,
+   "e": "Una sopa caliente se enfría con el tiempo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «gordo»?",
+   "o": [
+    "Delgado",
+    "Alto",
+    "Grande",
+    "Corto"
+   ],
+   "a": 0,
+   "e": "Delgado es lo contrario de gordo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «largo»?",
+   "o": [
+    "Ancho",
+    "Corto",
+    "Alto",
+    "Fuerte"
+   ],
+   "a": 1,
+   "e": "Una cuerda larga y otra corta.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «dulce»?",
+   "o": [
+    "Rico",
+    "Blando",
+    "Frío",
+    "Amargo"
+   ],
+   "a": 3,
+   "e": "Un caramelo es dulce; el limón sin azúcar es amargo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «lejos»?",
+   "o": [
+    "Cerca",
+    "Allí",
+    "Mañana",
+    "Siempre"
+   ],
+   "a": 0,
+   "e": "Lejos y cerca indican la distancia.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «empezar»?",
+   "o": [
+    "Comer",
+    "Saltar",
+    "Terminar",
+    "Subir"
+   ],
+   "a": 2,
+   "e": "Terminar y acabar significan lo mismo.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el plural de «niño»?",
+   "o": [
+    "Niñes",
+    "Niñoz",
+    "Niñas",
+    "Niños"
+   ],
+   "a": 3,
+   "e": "Para pasar al plural, añadimos S a las palabras que terminan en vocal.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el plural de «mesa»?",
+   "o": [
+    "Meses",
+    "Mesaes",
+    "Mesos",
+    "Mesas"
+   ],
+   "a": 3,
+   "e": "Se añade una S a la palabra.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el plural de «reloj»?",
+   "o": [
+    "Relojs",
+    "Relojes",
+    "Relojas",
+    "Relojos"
+   ],
+   "a": 1,
+   "e": "Al terminar en consonante se añade -es.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué letra empieza la palabra «zapato»?",
+   "o": [
+    "S",
+    "C",
+    "X",
+    "Z"
+   ],
+   "a": 3,
+   "e": "Zapato empieza por Z, aunque suene parecido a la S en muchos lugares.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué letra empieza la palabra «hormiga»?",
+   "o": [
+    "O",
+    "H",
+    "J",
+    "G"
+   ],
+   "a": 1,
+   "e": "La H es muda: no suena, pero se escribe.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe el animal que vuela y hace miel?",
+   "o": [
+    "Aveja",
+    "Abexa",
+    "Avexa",
+    "Abeja"
+   ],
+   "a": 3,
+   "e": "Abeja se escribe con B y con J.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe lo que usamos para beber agua?",
+   "o": [
+    "Baso",
+    "Vaso",
+    "Vazo",
+    "Bazo"
+   ],
+   "a": 1,
+   "e": "Vaso se escribe con V.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe el animal de granja que da leche?",
+   "o": [
+    "Baca",
+    "Vaca",
+    "Vacca",
+    "Bacca"
+   ],
+   "a": 1,
+   "e": "Vaca se escribe con V.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe el color de las nubes sin lluvia?",
+   "o": [
+    "Vlanco",
+    "Blanco",
+    "Blanko",
+    "Planco"
+   ],
+   "a": 1,
+   "e": "Blanco se escribe con B.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe lo que usamos para beber leche o café?",
+   "o": [
+    "Tasa",
+    "Tassa",
+    "Thaza",
+    "Taza"
+   ],
+   "a": 3,
+   "e": "Taza se escribe con Z.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se escribe la prenda que cubre los pies dentro del zapato?",
+   "o": [
+    "Calsetín",
+    "Calcetín",
+    "Kalcetín",
+    "Calzetín"
+   ],
+   "a": 1,
+   "e": "Se escribe con C y lleva tilde en la i.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué letra aparece dos veces en «casa»?",
+   "o": [
+    "A",
+    "C",
+    "S",
+    "E"
+   ],
+   "a": 0,
+   "e": "Casa tiene dos A: c-a-s-a.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra empieza con la letra «B»?",
+   "o": [
+    "Casa",
+    "Dedo",
+    "Foca",
+    "Barco"
+   ],
+   "a": 3,
+   "e": "Barco se escribe con B de «burro» y «bota».",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra empieza con la letra «D»?",
+   "o": [
+    "Barco",
+    "Dedo",
+    "Foca",
+    "Mesa"
+   ],
+   "a": 1,
+   "e": "Dedo empieza por D, la letra de «dado».",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es la letra que va después de la A en el abecedario?",
+   "o": [
+    "C",
+    "D",
+    "E",
+    "B"
+   ],
+   "a": 3,
+   "e": "El abecedario empieza A, B, C, D...",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas vocales tiene la palabra «oso»?",
+   "o": [
+    "Tres",
+    "Una",
+    "Dos",
+    "Cuatro"
+   ],
+   "a": 2,
+   "e": "Tiene la O dos veces; la S es consonante.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas letras es una consonante?",
+   "o": [
+    "A",
+    "E",
+    "O",
+    "M"
+   ],
+   "a": 3,
+   "e": "Las vocales son A, E, I, O, U; el resto son consonantes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué letra va justo antes de la «Z»?",
+   "o": [
+    "X",
+    "W",
+    "V",
+    "Y"
+   ],
+   "a": 3,
+   "e": "El abecedario termina X, Y, Z.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el signo que ponemos al final de una frase afirmativa?",
+   "o": [
+    "Coma",
+    "Punto",
+    "Interrogación",
+    "Paréntesis"
+   ],
+   "a": 1,
+   "e": "El punto indica que la oración ha terminado.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué signo usamos para separar las cosas de una lista, como «pan, leche, queso»?",
+   "o": [
+    "El punto final",
+    "El guion largo",
+    "La interrogación",
+    "La coma"
+   ],
+   "a": 3,
+   "e": "La coma hace una pequeña pausa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué signo usamos para mostrar sorpresa o alegría?",
+   "o": [
+    "Exclamación",
+    "Coma",
+    "Punto y coma",
+    "Guion"
+   ],
+   "a": 0,
+   "e": "Se escribe ¡así! al principio y al final.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra nombra a una persona?",
+   "o": [
+    "Correr",
+    "Rápido",
+    "Niño",
+    "Hoy"
+   ],
+   "a": 2,
+   "e": "Los nombres son palabras que sirven para llamar a personas, animales o cosas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra dice una acción?",
+   "o": [
+    "Casa",
+    "Azul",
+    "Saltar",
+    "Mesa"
+   ],
+   "a": 2,
+   "e": "Saltar, correr y comer son verbos, que dicen acciones.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra dice cómo es una cosa?",
+   "o": [
+    "Mirar",
+    "Grande",
+    "Mañana",
+    "Perro"
+   ],
+   "a": 1,
+   "e": "Grande, azul o suave son adjetivos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el nombre de la letra «Ñ»?",
+   "o": [
+    "Ñe",
+    "Eñe",
+    "Che",
+    "Efe"
+   ],
+   "a": 1,
+   "e": "La eñe es una letra propia del español.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la letra «H»?",
+   "o": [
+    "Ache",
+    "Aje",
+    "Ge",
+    "Hache"
+   ],
+   "a": 3,
+   "e": "La hache es muda en español.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál de estas palabras se escribe con «ch»?",
+   "o": [
+    "Casa",
+    "Chocolate",
+    "Dedo",
+    "Mesa"
+   ],
+   "a": 1,
+   "e": "La ch suena como en «chico».",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué se escribe «Madrid», con mayúscula o minúscula?",
+   "o": [
+    "Con mayúscula",
+    "Con minúscula",
+    "Con las dos",
+    "Sin letras"
+   ],
+   "a": 0,
+   "e": "Los nombres de lugares empiezan siempre por mayúscula.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas palabras hay en «Mi gato duerme»?",
+   "o": [
+    "Dos",
+    "Cuatro",
+    "Tres",
+    "Cinco"
+   ],
+   "a": 2,
+   "e": "Las palabras son mi, gato y duerme.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué letra empieza la palabra «globo»?",
+   "o": [
+    "J",
+    "G",
+    "C",
+    "B"
+   ],
+   "a": 1,
+   "e": "Globo empieza por G, de «gato» y «goma».",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué letra empieza la palabra «ratón»?",
+   "o": [
+    "T",
+    "N",
+    "R",
+    "P"
+   ],
+   "a": 2,
+   "e": "Ratón empieza por R, de «rana» y «rosa».",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué letra termina la palabra «camión»?",
+   "o": [
+    "M",
+    "O",
+    "A",
+    "N"
+   ],
+   "a": 3,
+   "e": "Camión termina en N, y lleva tilde en la O.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «ballena»?",
+   "o": [
+    "Dos",
+    "Cuatro",
+    "Cinco",
+    "Tres"
+   ],
+   "a": 3,
+   "e": "Se divide en ba-lle-na.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «zanahoria»?",
+   "o": [
+    "Cuatro",
+    "Tres",
+    "Cinco",
+    "Seis"
+   ],
+   "a": 0,
+   "e": "Se divide en za-na-ho-ria.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «silla»?",
+   "o": [
+    "Una",
+    "Dos",
+    "Tres",
+    "Cuatro"
+   ],
+   "a": 1,
+   "e": "Se divide en si-lla.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «cielo»?",
+   "o": [
+    "Pelo",
+    "Mar",
+    "Flor",
+    "Sol"
+   ],
+   "a": 0,
+   "e": "Cielo y pelo terminan igual: -elo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué palabra rima con «oso»?",
+   "o": [
+    "Casa",
+    "Pato",
+    "Luna",
+    "Mimoso"
+   ],
+   "a": 3,
+   "e": "Oso y mimoso terminan en -oso.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «ancho»?",
+   "o": [
+    "Largo",
+    "Alto",
+    "Pesado",
+    "Estrecho"
+   ],
+   "a": 3,
+   "e": "Un camino ancho y otro estrecho.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuál es el contrario de «bueno»?",
+   "o": [
+    "Rico",
+    "Alto",
+    "Malo",
+    "Amarillo"
+   ],
+   "a": 2,
+   "e": "Bueno y malo son palabras opuestas.",
+   "l": 0
+  }
+ ]
+}

@@ -1,0 +1,725 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Qué función tiene un verbo en una oración?",
+   "o": [
+    "Nombra a las personas",
+    "Describe a un nombre",
+    "Une dos oraciones",
+    "Expresa una acción, estado o proceso"
+   ],
+   "a": 3,
+   "e": "El verbo es el núcleo del predicado.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el plural de «ají»?",
+   "o": [
+    "Ajíes o ajís",
+    "Ajíz",
+    "Ajís solo",
+    "Ajíos"
+   ],
+   "a": 0,
+   "e": "La RAE admite ajíes y ajís como plural de ají.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta del plural de «hipótesis»?",
+   "o": [
+    "Hipótesis",
+    "Hipótesises",
+    "Hipótesas",
+    "Hipótesos"
+   ],
+   "a": 0,
+   "e": "Las palabras terminadas en -is no varían en plural si son llanas con S final: la hipótesis, las hipótesis.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el plural de «crisis»?",
+   "o": [
+    "Crisis",
+    "Crisises",
+    "Crises",
+    "Crisas"
+   ],
+   "a": 0,
+   "e": "Crisis tiene la misma forma en singular y plural.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra es un verbo en infinitivo?",
+   "o": [
+    "Cantando",
+    "Cantado",
+    "Canté",
+    "Cantar"
+   ],
+   "a": 3,
+   "e": "El infinitivo termina en -ar, -er o -ir.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra es un gerundio?",
+   "o": [
+    "Correr",
+    "Corrido",
+    "Corro",
+    "Corriendo"
+   ],
+   "a": 3,
+   "e": "El gerundio termina en -ando o -iendo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra es un participio?",
+   "o": [
+    "Dormir",
+    "Durmiendo",
+    "Dormido",
+    "Duerme"
+   ],
+   "a": 2,
+   "e": "Dormido sirve para formar los tiempos compuestos: «he dormido».",
+   "l": 2
+  },
+  {
+   "q": "¿En qué tiempo está «hemos comido»?",
+   "o": [
+    "Pretérito perfecto compuesto",
+    "Presente",
+    "Futuro simple",
+    "Pretérito imperfecto"
+   ],
+   "a": 0,
+   "e": "Se forma con el presente del verbo haber más el participio.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el pretérito perfecto simple de «ir» en tercera persona del singular?",
+   "o": [
+    "Iba",
+    "Irá",
+    "Va",
+    "Fue"
+   ],
+   "a": 3,
+   "e": "«Fue» sirve para los verbos ir y ser.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué verbo es irregular?",
+   "o": [
+    "Amar",
+    "Comer",
+    "Vivir",
+    "Tener"
+   ],
+   "a": 3,
+   "e": "Tener cambia de raíz: tengo, tuve, tendré.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra se escribe con «b»?",
+   "o": [
+    "Cavallo",
+    "Vaca",
+    "Cabeza",
+    "Avrir"
+   ],
+   "a": 2,
+   "e": "Cabeza se escribe con B; vaca, con V.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra se escribe con «v»?",
+   "o": [
+    "Vaca",
+    "Bebé",
+    "Barco",
+    "Beso"
+   ],
+   "a": 0,
+   "e": "Vaca se escribe con V; las otras, con B.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas palabras se escribe con «h»?",
+   "o": [
+    "Uevo",
+    "Ielo",
+    "Uerta",
+    "Hueso"
+   ],
+   "a": 3,
+   "e": "Hueso, huevo, hielo y huerta empiezan por H antes de los diptongos ue, ie.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra se escribe con «x»?",
+   "o": [
+    "Escuela",
+    "Ejercer",
+    "Examen",
+    "Ejemplo"
+   ],
+   "a": 2,
+   "e": "Examen se escribe con X; «ejercer» y «ejemplo», con J.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra se escribe con «z»?",
+   "o": [
+    "Ciudad",
+    "Cebolla",
+    "Cielo",
+    "Plaza"
+   ],
+   "a": 3,
+   "e": "Plaza se escribe con Z antes de A; antes de e, i suele ser C.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué frase está bien escrita con el verbo haber?",
+   "o": [
+    "Ay muchas personas",
+    "Hay muchas personas",
+    "Ahí muchas personas",
+    "Hai muchas personas"
+   ],
+   "a": 1,
+   "e": "«Hay» es la forma del verbo haber.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «No sé ___ ir al cine.»",
+   "o": [
+    "sin",
+    "ci",
+    "si",
+    "se"
+   ],
+   "a": 2,
+   "e": "«Si» sin tilde introduce una duda; «sí» con tilde es afirmación.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «Esto es ___ mí.»",
+   "o": [
+    "pasa",
+    "para",
+    "parra",
+    "pare"
+   ],
+   "a": 1,
+   "e": "«Para» es una preposición.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta?",
+   "o": [
+    "A ver si vienes",
+    "Aber si vienes",
+    "Haver si vienes",
+    "Haber si vienes"
+   ],
+   "a": 3,
+   "e": "«A ver» es preposición más verbo ver.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «Tengo ___ ayudarte.»",
+   "o": [
+    "que",
+    "cuyo",
+    "ke",
+    "cual"
+   ],
+   "a": 0,
+   "e": "«Tengo que» es una perífrasis de obligación; sin tilde.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «¿___ quieres?»",
+   "o": [
+    "Quien",
+    "Ke",
+    "Qué",
+    "Quen"
+   ],
+   "a": 2,
+   "e": "Con tilde cuando es interrogativo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «Quiero un té ___ azúcar.»",
+   "o": [
+    "con",
+    "cin",
+    "sinn",
+    "sin"
+   ],
+   "a": 3,
+   "e": "La preposición «sin» no lleva tilde.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa la palabra «efímero»?",
+   "o": [
+    "Que dura para siempre",
+    "Que es muy grande",
+    "Que es muy antiguo",
+    "Que dura poco tiempo"
+   ],
+   "a": 3,
+   "e": "Efímero viene del griego y se aplica a lo pasajero, como las flores de un día.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa «sigiloso»?",
+   "o": [
+    "Que grita mucho",
+    "Que corre rápido",
+    "Que actúa sin hacer ruido",
+    "Que es muy fuerte"
+   ],
+   "a": 2,
+   "e": "Un gato sigiloso se acerca sin ser oído.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un sinónimo de «lento»?",
+   "o": [
+    "Veloz",
+    "Rápido",
+    "Pausado",
+    "Ágil"
+   ],
+   "a": 2,
+   "e": "Pausado y lento indican poca velocidad.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un antónimo de «generoso»?",
+   "o": [
+    "Tacaño",
+    "Amable",
+    "Rico",
+    "Alto"
+   ],
+   "a": 0,
+   "e": "Tacaño y avaro son opuestos de generoso.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un sinónimo de «empezar»?",
+   "o": [
+    "Comenzar",
+    "Terminar",
+    "Parar",
+    "Dejar"
+   ],
+   "a": 0,
+   "e": "Empezar y comenzar significan lo mismo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un antónimo de «valiente»?",
+   "o": [
+    "Fuerte",
+    "Cobarde",
+    "Listo",
+    "Alto"
+   ],
+   "a": 1,
+   "e": "Cobarde es quien se asusta ante el peligro.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un antónimo de «silencio»?",
+   "o": [
+    "Calma",
+    "Paz",
+    "Descanso",
+    "Ruido"
+   ],
+   "a": 3,
+   "e": "Silencio es ausencia de ruido.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa «concisión»?",
+   "o": [
+    "Exceso de palabras",
+    "Dificultad",
+    "Rapidez al correr",
+    "Brevedad al expresarse"
+   ],
+   "a": 3,
+   "e": "Un texto conciso dice lo esencial con pocas palabras.",
+   "l": 2
+  },
+  {
+   "q": "Completa el refrán: «Más vale pájaro en mano ...»",
+   "o": [
+    "que dos en la jaula",
+    "que cien en el cielo",
+    "que un nido vacío",
+    "que ciento volando"
+   ],
+   "a": 3,
+   "e": "Aconseja valorar lo seguro frente a lo incierto.",
+   "l": 2
+  },
+  {
+   "q": "Completa el refrán: «Dime con quién andas, ...»",
+   "o": [
+    "y no sé quién soy",
+    "y te daré la mano",
+    "y te diré quién eres",
+    "y te vas a casa"
+   ],
+   "a": 2,
+   "e": "Sugiere que las amistades revelan cómo somos.",
+   "l": 2
+  },
+  {
+   "q": "Completa el refrán: «A cada cerdo ...»",
+   "o": [
+    "le llega su cena",
+    "le toca su plato",
+    "le llega la lluvia",
+    "le llega su San Martín"
+   ],
+   "a": 3,
+   "e": "San Martín, el 11 de noviembre, era la fecha tradicional de la matanza.",
+   "l": 2
+  },
+  {
+   "q": "Completa el refrán: «El que la sigue, ...»",
+   "o": [
+    "se cansa",
+    "la pierde",
+    "la olvida",
+    "la consigue"
+   ],
+   "a": 3,
+   "e": "Anima a ser persistente para lograr un objetivo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué significa el refrán «Camarón que se duerme se lo lleva la corriente»?",
+   "o": [
+    "Los camarones duermen mucho",
+    "Quien se descuida pierde la oportunidad",
+    "Hay que dormir más",
+    "El río es peligroso"
+   ],
+   "a": 1,
+   "e": "Se usa para recomendar estar atento.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué lengua procede la palabra «guitarra»?",
+   "o": [
+    "Del árabe",
+    "Del inglés",
+    "Del alemán",
+    "Del japonés"
+   ],
+   "a": 0,
+   "e": "Guitarra viene del árabe qitara y este del griego kithara.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué lengua procede la palabra «jardín»?",
+   "o": [
+    "Del japonés",
+    "Del náhuatl",
+    "Del quechua",
+    "Del francés"
+   ],
+   "a": 3,
+   "e": "Viene del antiguo francés jardin.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué lengua procede la palabra «fútbol»?",
+   "o": [
+    "Del francés",
+    "Del italiano",
+    "Del latín",
+    "Del inglés"
+   ],
+   "a": 3,
+   "e": "Es un anglicismo de football.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué lengua procede la palabra «pizza»?",
+   "o": [
+    "Del francés",
+    "Del italiano",
+    "Del portugués",
+    "Del inglés"
+   ],
+   "a": 1,
+   "e": "Es un italianismo ya adaptado al español.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué lengua procede «kimono»?",
+   "o": [
+    "Del chino",
+    "Del coreano",
+    "Del japonés",
+    "Del hindi"
+   ],
+   "a": 2,
+   "e": "Es una palabra japonesa que significa «cosa que se lleva puesta».",
+   "l": 2
+  },
+  {
+   "q": "¿Qué figura literaria usa «El tiempo es oro»?",
+   "o": [
+    "Metáfora",
+    "Comparación",
+    "Hipérbole",
+    "Onomatopeya"
+   ],
+   "a": 0,
+   "e": "Identifica dos cosas distintas sin usar «como».",
+   "l": 2
+  },
+  {
+   "q": "¿Qué figura literaria usa «Eres rápido como un rayo»?",
+   "o": [
+    "Metáfora",
+    "Comparación o símil",
+    "Aliteración",
+    "Personificación"
+   ],
+   "a": 1,
+   "e": "Usa «como» para comparar dos cosas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué figura es «Mil veces te lo he dicho»?",
+   "o": [
+    "Hipérbole",
+    "Metáfora",
+    "Anáfora",
+    "Elipsis"
+   ],
+   "a": 0,
+   "e": "La hipérbole exagera para dar más fuerza.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué figura es «El viento canta entre los árboles»?",
+   "o": [
+    "Comparación",
+    "Hipérbole",
+    "Antítesis",
+    "Personificación"
+   ],
+   "a": 3,
+   "e": "Atribuye acciones humanas a algo que no lo es.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué palabra imita un sonido?",
+   "o": [
+    "Casa",
+    "Mesa",
+    "Pum",
+    "Ayer"
+   ],
+   "a": 2,
+   "e": "Las onomatopeyas, como pum, tic-tac o miau, imitan sonidos.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién es el autor del «Quijote»?",
+   "o": [
+    "Miguel de Cervantes",
+    "Lope de Vega",
+    "Quevedo",
+    "Calderón de la Barca"
+   ],
+   "a": 0,
+   "e": "Se publicó en dos partes, en 1605 y 1615.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Platero y yo»?",
+   "o": [
+    "Antonio Machado",
+    "Federico García Lorca",
+    "Miguel Hernández",
+    "Juan Ramón Jiménez"
+   ],
+   "a": 3,
+   "e": "Juan Ramón Jiménez ganó el Nobel de Literatura en 1956.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Rimas y leyendas»?",
+   "o": [
+    "Rosalía de Castro",
+    "José Zorrilla",
+    "Espronceda",
+    "Gustavo Adolfo Bécquer"
+   ],
+   "a": 3,
+   "e": "Publicadas tras su muerte en 1871, son una joya del Romanticismo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué autor escribió «Fuenteovejuna»?",
+   "o": [
+    "Cervantes",
+    "Calderón de la Barca",
+    "Lope de Vega",
+    "Tirso de Molina"
+   ],
+   "a": 2,
+   "e": "Es una obra del teatro del Siglo de Oro.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el lugar de la Mancha donde vive don Quijote?",
+   "o": [
+    "Toledo",
+    "Un lugar de la Mancha",
+    "Madrid",
+    "Salamanca"
+   ],
+   "a": 1,
+   "e": "Cervantes no quiso acordarse del nombre exacto.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántas sílabas tiene la palabra «aire»?",
+   "o": [
+    "Dos",
+    "Una",
+    "Tres",
+    "Cuatro"
+   ],
+   "a": 0,
+   "e": "Ai-re: «ai» es un diptongo y cuenta como una sola sílaba.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un diptongo?",
+   "o": [
+    "Dos consonantes juntas",
+    "Una vocal sola",
+    "Una sílaba tónica",
+    "Dos vocales juntas en la misma sílaba"
+   ],
+   "a": 3,
+   "e": "Por ejemplo, «cuen-to» tiene el diptongo «ue».",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál de estas palabras tiene un hiato?",
+   "o": [
+    "Cielo",
+    "Aire",
+    "Río",
+    "Pie"
+   ],
+   "a": 2,
+   "e": "En «río» la «í» tónica separa las vocales en dos sílabas: rí-o.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tilde lleva «camión»?",
+   "o": [
+    "En la a",
+    "En la m",
+    "En la o",
+    "No lleva"
+   ],
+   "a": 2,
+   "e": "Camión es aguda terminada en -n: ca-mión.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la palabra llana con tilde?",
+   "o": [
+    "Mesa",
+    "Ratón",
+    "Árbol",
+    "Pared"
+   ],
+   "a": 2,
+   "e": "Árbol es llana pero termina en consonante distinta de n y s, por eso lleva tilde.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el plural de «tabú»?",
+   "o": [
+    "Tabúses",
+    "Tabus",
+    "Tabúz",
+    "Tabúes o tabús"
+   ],
+   "a": 3,
+   "e": "La RAE admite tabúes y tabús.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué clase de palabra es «rápidamente»?",
+   "o": [
+    "Adjetivo",
+    "Verbo",
+    "Adverbio",
+    "Pronombre"
+   ],
+   "a": 2,
+   "e": "Los adverbios acompañan a verbos, adjetivos u otros adverbios.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué clase de palabra es «nosotros»?",
+   "o": [
+    "Artículo",
+    "Verbo",
+    "Pronombre",
+    "Adverbio"
+   ],
+   "a": 2,
+   "e": "Es un pronombre personal de primera persona del plural.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué clase de palabra es «bajo» en «el árbol bajo»?",
+   "o": [
+    "Verbo",
+    "Preposición",
+    "Adverbio",
+    "Adjetivo"
+   ],
+   "a": 3,
+   "e": "Aquí «bajo» describe al nombre «árbol».",
+   "l": 2
+  },
+  {
+   "q": "¿Qué clase de palabra es «sobre» en «el libro está sobre la mesa»?",
+   "o": [
+    "Verbo",
+    "Adverbio",
+    "Preposición",
+    "Nombre"
+   ],
+   "a": 2,
+   "e": "Las preposiciones relacionan palabras: a, de, en, sobre, bajo, con.",
+   "l": 2
+  }
+ ]
+}

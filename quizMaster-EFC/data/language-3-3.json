@@ -1,0 +1,725 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Qué es una anáfora como figura retórica?",
+   "o": [
+    "La repetición de una palabra al comienzo de varios versos o frases",
+    "La exageración de un hecho",
+    "Atribuir cualidades humanas a un objeto",
+    "La imitación de un sonido"
+   ],
+   "a": 0,
+   "e": "Un ejemplo: «Ni por mucho madrugar... ni por mucho trasnochar...».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una personificación?",
+   "o": [
+    "Atribuir rasgos humanos a seres no humanos",
+    "Comparar con «como»",
+    "Repetir sonidos iguales",
+    "Exagerar"
+   ],
+   "a": 0,
+   "e": "«La luna sonríe» es una personificación.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la aliteración?",
+   "o": [
+    "La repetición de ideas",
+    "La repetición de sonidos en una frase",
+    "La unión de dos opuestos",
+    "La omisión de palabras"
+   ],
+   "a": 1,
+   "e": "«Con el ruido con que rueda la ronca tormenta» repite sonidos para producir un efecto.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una antítesis?",
+   "o": [
+    "La repetición de una palabra",
+    "La comparación de dos cosas",
+    "El cambio del orden de las palabras",
+    "La oposición de dos ideas contrarias"
+   ],
+   "a": 3,
+   "e": "Por ejemplo: «Es corto el amor y largo el olvido».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un oxímoron?",
+   "o": [
+    "La repetición de un verso",
+    "Una pregunta sin respuesta",
+    "La exageración de un hecho",
+    "La unión de dos palabras de significado opuesto"
+   ],
+   "a": 3,
+   "e": "«Silencio atronador» o «hielo abrasador» son ejemplos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la metonimia?",
+   "o": [
+    "Comparar dos cosas usando «como»",
+    "Designar algo por otro término con el que tiene relación",
+    "Repetir sonidos",
+    "Invertir el orden de las palabras"
+   ],
+   "a": 1,
+   "e": "«Bebimos una copa» designa el contenido por el continente.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una pregunta retórica?",
+   "o": [
+    "Una pregunta que no espera respuesta",
+    "Una pregunta de examen",
+    "Una pregunta con dos respuestas",
+    "Una pregunta sobre retórica"
+   ],
+   "a": 0,
+   "e": "Se formula para reforzar una idea, como «¿Quién no ha sentido miedo alguna vez?».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el polisíndeton?",
+   "o": [
+    "La omisión de conjunciones",
+    "La repetición de una palabra",
+    "La comparación",
+    "La repetición de conjunciones"
+   ],
+   "a": 3,
+   "e": "Por ejemplo: «y corre y salta y grita».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es el asíndeton?",
+   "o": [
+    "La repetición de conjunciones",
+    "La exageración",
+    "El cambio de orden",
+    "La omisión de conjunciones"
+   ],
+   "a": 3,
+   "e": "Por ejemplo: «Vine, vi, vencí».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un epíteto?",
+   "o": [
+    "Un verbo en infinitivo",
+    "Una conjunción",
+    "Un nombre propio",
+    "Un adjetivo que resalta una cualidad propia del nombre"
+   ],
+   "a": 3,
+   "e": "Como «la blanca nieve» o «la fría luna».",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas sílabas tiene un verso endecasílabo?",
+   "o": [
+    "Ocho",
+    "Once",
+    "Catorce",
+    "Seis"
+   ],
+   "a": 1,
+   "e": "Endecasílabo significa «de once sílabas» y es típico del soneto.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántas sílabas tiene un verso octosílabo?",
+   "o": [
+    "Seis",
+    "Ocho",
+    "Diez",
+    "Doce"
+   ],
+   "a": 1,
+   "e": "Es el verso más usado en el romance y en la poesía tradicional.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un alejandrino?",
+   "o": [
+    "Un verso de siete sílabas",
+    "Un verso de once sílabas",
+    "Una estrofa de cuatro versos",
+    "Un verso de catorce sílabas"
+   ],
+   "a": 3,
+   "e": "Se divide en dos hemistiquios de siete sílabas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántos versos tiene una cuarteta?",
+   "o": [
+    "Tres",
+    "Cuatro",
+    "Cinco",
+    "Dos"
+   ],
+   "a": 1,
+   "e": "La cuarteta es una estrofa de cuatro versos de arte menor con rima consonante.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántos versos tiene un terceto?",
+   "o": [
+    "Tres",
+    "Cuatro",
+    "Dos",
+    "Cinco"
+   ],
+   "a": 0,
+   "e": "El soneto tiene dos cuartetos y dos tercetos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la rima consonante?",
+   "o": [
+    "La coincidencia solo de las vocales",
+    "La falta de rima",
+    "La coincidencia de vocales y consonantes desde la última vocal acentuada",
+    "La repetición de la misma palabra"
+   ],
+   "a": 2,
+   "e": "«Mar» y «amar» tienen rima consonante.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es la rima asonante?",
+   "o": [
+    "La coincidencia de todos los sonidos",
+    "La repetición de una palabra",
+    "La falta de métrica",
+    "La coincidencia solo de las vocales desde la última vocal tónica"
+   ],
+   "a": 3,
+   "e": "«Casa» y «mano» riman en asonante a-o.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra escribió Fernando de Rojas?",
+   "o": [
+    "El Lazarillo",
+    "La Celestina",
+    "El Quijote",
+    "La Regenta"
+   ],
+   "a": 1,
+   "e": "Se publicó hacia 1499 y marcó el paso de la Edad Media al Renacimiento.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «La vida es sueño»?",
+   "o": [
+    "Lope de Vega",
+    "Quevedo",
+    "Calderón de la Barca",
+    "Tirso de Molina"
+   ],
+   "a": 2,
+   "e": "Es un drama barroco sobre el libre albedrío del príncipe Segismundo.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Fortunata y Jacinta»?",
+   "o": [
+    "Clarín",
+    "Pío Baroja",
+    "Benito Pérez Galdós",
+    "Blasco Ibáñez"
+   ],
+   "a": 2,
+   "e": "Es una de las grandes novelas del realismo español.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Rayuela»?",
+   "o": [
+    "Jorge Luis Borges",
+    "Mario Benedetti",
+    "Ernesto Sabato",
+    "Julio Cortázar"
+   ],
+   "a": 3,
+   "e": "Publicada en 1963, permite varias formas de lectura.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «El túnel»?",
+   "o": [
+    "Julio Cortázar",
+    "Borges",
+    "Ernesto Sabato",
+    "Bioy Casares"
+   ],
+   "a": 2,
+   "e": "Es una novela corta de 1948 narrada por el pintor Juan Pablo Castel.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «San Manuel Bueno, mártir»?",
+   "o": [
+    "Pío Baroja",
+    "Antonio Machado",
+    "Miguel de Unamuno",
+    "Azorín"
+   ],
+   "a": 2,
+   "e": "Es una novela corta de 1931 sobre fe y duda.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Poeta en Nueva York»?",
+   "o": [
+    "Rafael Alberti",
+    "Miguel Hernández",
+    "Luis Cernuda",
+    "Federico García Lorca"
+   ],
+   "a": 3,
+   "e": "Fue escrito durante su estancia en Nueva York en 1929-30.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Hijos de la ira»?",
+   "o": [
+    "Gabriel Celaya",
+    "Blas de Otero",
+    "Dámaso Alonso",
+    "Luis Rosales"
+   ],
+   "a": 2,
+   "e": "Publicado en 1944, marcó la poesía de posguerra.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra de Cervantes comienza con «En un lugar de la Mancha, de cuyo nombre no quiero acordarme»?",
+   "o": [
+    "La Galatea",
+    "Novelas ejemplares",
+    "Los trabajos de Persiles",
+    "Don Quijote de la Mancha"
+   ],
+   "a": 3,
+   "e": "Es una de las frases iniciales más famosas de la literatura.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un sustantivo abstracto?",
+   "o": [
+    "Una palabra que nombra objetos tangibles",
+    "Un verbo",
+    "Un adjetivo",
+    "Una palabra que nombra ideas o sentimientos"
+   ],
+   "a": 3,
+   "e": "Libertad, miedo o amor son sustantivos abstractos.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llaman las palabras que se escriben igual pero tienen significados distintos, como «banco»?",
+   "o": [
+    "Sinónimas",
+    "Antónimas",
+    "Parónimas",
+    "Homónimas"
+   ],
+   "a": 3,
+   "e": "El banco de sentarse y el banco financiero son homónimas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llaman las palabras que suenan casi igual pero se escriben distinto, como «vaca» y «baca»?",
+   "o": [
+    "Sinónimas",
+    "Antónimas",
+    "Homófonas",
+    "Polisémicas"
+   ],
+   "a": 2,
+   "e": "Vaca y baca se pronuncian igual.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál de estas palabras es un adverbio de modo?",
+   "o": [
+    "Siempre",
+    "Aquí",
+    "Muy",
+    "Rápidamente"
+   ],
+   "a": 3,
+   "e": "Los adverbios de modo suelen terminar en -mente.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué clase de palabra es «porque»?",
+   "o": [
+    "Preposición",
+    "Conjunción",
+    "Verbo",
+    "Adverbio"
+   ],
+   "a": 1,
+   "e": "«Porque» introduce una causa. «Porqué» es un nombre y «por qué» es interrogativo.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «Dime ___ lo hiciste.»",
+   "o": [
+    "porque",
+    "por qué",
+    "pues",
+    "sino"
+   ],
+   "a": 1,
+   "e": "«Por qué» se escribe separado y con tilde en las preguntas, directas o indirectas.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «No sé el ___ de su enfado.»",
+   "o": [
+    "porqué",
+    "por qué",
+    "como",
+    "aunque"
+   ],
+   "a": 0,
+   "e": "Cuando equivale a «motivo» se escribe junto, con tilde y va precedido de artículo.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la forma correcta? «Voy contigo, ___ es tarde.»",
+   "o": [
+    "aunqe",
+    "aunque",
+    "a un que",
+    "ahunque"
+   ],
+   "a": 1,
+   "e": "«Aunque» es una conjunción concesiva.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se escribe correctamente este adverbio de afirmación?",
+   "o": [
+    "También",
+    "Tanbién",
+    "Tan bién",
+    "Tambén"
+   ],
+   "a": 0,
+   "e": "«También» lleva tilde en la é, es aguda terminada en -n.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué frase condicional está bien escrita?",
+   "o": [
+    "Sino lo sabes, pregúntalo",
+    "Sinó lo sabes",
+    "Si nó lo sabes",
+    "Si no lo sabes, pregúntalo"
+   ],
+   "a": 3,
+   "e": "«Si no» condicional se escribe separado.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué quiere decir «ubérrimo»?",
+   "o": [
+    "Muy pequeño",
+    "Muy antiguo",
+    "Muy oscuro",
+    "Muy abundante y fértil"
+   ],
+   "a": 3,
+   "e": "«Tierra ubérrima» es una tierra muy fértil.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «inefable»?",
+   "o": [
+    "Que es feo",
+    "Que no puede expresarse con palabras",
+    "Que es breve",
+    "Que no tiene fin"
+   ],
+   "a": 1,
+   "e": "Lo inefable es tan grande o intenso que las palabras no bastan.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «prístino»?",
+   "o": [
+    "Muy antiguo y roto",
+    "Muy pesado",
+    "Oscuro",
+    "Original, primero, no estropeado"
+   ],
+   "a": 3,
+   "e": "Se usa para decir «un paisaje prístino», sin alterar.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «perentorio»?",
+   "o": [
+    "Lento",
+    "Eterno",
+    "Dudoso",
+    "Urgente"
+   ],
+   "a": 3,
+   "e": "Un plazo perentorio no admite demora.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «sibilino»?",
+   "o": [
+    "Muy claro",
+    "Muy simple",
+    "Misterioso, con sentido oculto",
+    "Muy ruidoso"
+   ],
+   "a": 2,
+   "e": "Viene de las sibilas, profetisas de la Antigüedad.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «parsimonia»?",
+   "o": [
+    "Rapidez",
+    "Nerviosismo",
+    "Tacañería sin más",
+    "Lentitud y calma al hacer algo"
+   ],
+   "a": 3,
+   "e": "Se usa en frases como «caminaba con parsimonia».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «verosímil»?",
+   "o": [
+    "Que es mentira",
+    "Que es raro",
+    "Que parece verdadero",
+    "Que es enorme"
+   ],
+   "a": 2,
+   "e": "Verosímil es lo que podría ser cierto aunque no lo sea.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «mordaz»?",
+   "o": [
+    "Que es dulce",
+    "Que es lento",
+    "Que critica con ironía y agudeza",
+    "Que es tímido"
+   ],
+   "a": 2,
+   "e": "Un comentario mordaz «muerde» con humor.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «lúgubre»?",
+   "o": [
+    "Alegre",
+    "Rápido",
+    "Triste y sombrío",
+    "Brillante"
+   ],
+   "a": 2,
+   "e": "Un cementerio por la noche resulta lúgubre.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa «deleznable»?",
+   "o": [
+    "Que es hermoso",
+    "Que es antiguo",
+    "Que se rompe fácilmente o es despreciable",
+    "Que es útil"
+   ],
+   "a": 2,
+   "e": "Se usa para algo frágil o digno de desprecio.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el uso de palabras de un idioma extranjero, como «marketing»?",
+   "o": [
+    "Extranjerismo",
+    "Neologismo",
+    "Arcaísmo",
+    "Dialecto"
+   ],
+   "a": 0,
+   "e": "Cuando es del inglés se llama anglicismo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un prefijo?",
+   "o": [
+    "Un elemento que se añade al final",
+    "Una vocal",
+    "Una conjunción",
+    "Un elemento que se antepone a una palabra para modificar su significado"
+   ],
+   "a": 3,
+   "e": "En «deshacer», des- es un prefijo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un sufijo?",
+   "o": [
+    "Un elemento que va al principio",
+    "Una raíz",
+    "Un elemento que se añade al final de una palabra",
+    "Un artículo"
+   ],
+   "a": 2,
+   "e": "En «cantante», -ante es un sufijo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una palabra derivada?",
+   "o": [
+    "La formada por dos palabras unidas",
+    "La que no cambia",
+    "La que tiene tilde",
+    "La formada con prefijos o sufijos a partir de otra"
+   ],
+   "a": 3,
+   "e": "«Zapatería» deriva de «zapato».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una palabra compuesta?",
+   "o": [
+    "La formada con sufijos",
+    "La que tiene dos tildes",
+    "La formada por la unión de dos palabras",
+    "La que tiene más de tres sílabas"
+   ],
+   "a": 2,
+   "e": "«Sacacorchos» es un compuesto de «sacar» y «corchos».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un gentilicio?",
+   "o": [
+    "El nombre de un lugar",
+    "Un apellido",
+    "Un sinónimo",
+    "El nombre que designa a los habitantes de un lugar"
+   ],
+   "a": 3,
+   "e": "«Gaditano» es el gentilicio de Cádiz.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un hiperónimo?",
+   "o": [
+    "Una palabra opuesta",
+    "Una palabra inventada",
+    "Una palabra de significado más general que otras",
+    "Una palabra con tilde"
+   ],
+   "a": 2,
+   "e": "«Flor» es hiperónimo de «rosa» y «tulipán».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una locución?",
+   "o": [
+    "Una sola palabra",
+    "Un verso",
+    "Un grupo de palabras con un significado fijo",
+    "Un párrafo"
+   ],
+   "a": 2,
+   "e": "«Sin embargo» o «a pesar de» son locuciones.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un verbo transitivo?",
+   "o": [
+    "El que lleva complemento directo",
+    "El que no lleva complemento",
+    "El que no tiene sujeto",
+    "El que no cambia"
+   ],
+   "a": 0,
+   "e": "«Comer» es transitivo en «comí una manzana».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un verbo copulativo?",
+   "o": [
+    "Un verbo irregular",
+    "Ser, estar o parecer, que unen el sujeto con un atributo",
+    "Un verbo sin sujeto",
+    "Un verbo reflexivo"
+   ],
+   "a": 1,
+   "e": "Sirven para atribuir una cualidad al sujeto.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el modo verbal de «ven aquí»?",
+   "o": [
+    "Indicativo",
+    "Imperativo",
+    "Subjuntivo",
+    "Infinitivo"
+   ],
+   "a": 1,
+   "e": "El imperativo expresa órdenes o ruegos.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el modo verbal de «ojalá llueva»?",
+   "o": [
+    "Indicativo",
+    "Subjuntivo",
+    "Imperativo",
+    "Gerundio"
+   ],
+   "a": 1,
+   "e": "El subjuntivo expresa deseo o duda.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es una oración subordinada sustantiva?",
+   "o": [
+    "La que no tiene verbo",
+    "La que va sola",
+    "La que funciona como un sustantivo dentro de otra",
+    "La que expresa pregunta"
+   ],
+   "a": 2,
+   "e": "En «quiero que vengas», «que vengas» es sustantiva.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un texto narrativo?",
+   "o": [
+    "El que describe un lugar",
+    "El que cuenta hechos",
+    "El que defiende una idea",
+    "El que da instrucciones"
+   ],
+   "a": 1,
+   "e": "Una novela es un texto narrativo.",
+   "l": 3
+  }
+ ]
+}

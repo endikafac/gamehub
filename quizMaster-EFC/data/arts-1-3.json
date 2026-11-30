@@ -1,0 +1,725 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Qué instrumento tiene 47 cuerdas y 7 pedales, y se toca con las dos manos?",
+   "o": [
+    "La guitarra",
+    "El arpa",
+    "El violonchelo",
+    "La zambomba"
+   ],
+   "a": 1,
+   "e": "El arpa de concierto tiene 47 cuerdas y siete pedales.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento de la orquesta es el más grave de las cuerdas frotadas?",
+   "o": [
+    "El violín",
+    "La viola",
+    "El contrabajo",
+    "La flauta"
+   ],
+   "a": 2,
+   "e": "Es tan grande que se toca de pie o sentado en un taburete alto.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estos instrumentos es de viento madera?",
+   "o": [
+    "El clarinete",
+    "La trompeta",
+    "El trombón",
+    "La tuba"
+   ],
+   "a": 0,
+   "e": "El clarinete usa una lengüeta de caña y pertenece a la familia de viento madera.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estos instrumentos es de viento metal?",
+   "o": [
+    "El clarinete",
+    "La trompeta",
+    "El oboe",
+    "La flauta travesera"
+   ],
+   "a": 1,
+   "e": "La trompeta, el trombón y la tuba son instrumentos de metal.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el instrumento de cuerda que usan los mariachis, con forma parecida a la guitarra pero más pequeña?",
+   "o": [
+    "Vihuela",
+    "Laúd",
+    "Banjo",
+    "Mandolina"
+   ],
+   "a": 0,
+   "e": "La vihuela es una guitarra pequeña de fondo abombado.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué país es típico el tango?",
+   "o": [
+    "México",
+    "Argentina",
+    "Chile",
+    "Perú"
+   ],
+   "a": 1,
+   "e": "El tango nació en el Río de la Plata, entre Buenos Aires y Montevideo.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué país procede la samba?",
+   "o": [
+    "Argentina",
+    "Brasil",
+    "México",
+    "Cuba"
+   ],
+   "a": 1,
+   "e": "La samba es un baile y un ritmo muy ligado al Carnaval de Río.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué país procede el baile del vals?",
+   "o": [
+    "España",
+    "México",
+    "Brasil",
+    "Austria"
+   ],
+   "a": 3,
+   "e": "El vals se hizo famoso en Viena, y compositores como Johann Strauss lo popularizaron.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué ciudad es famosa la ópera, con el teatro de La Scala?",
+   "o": [
+    "Madrid",
+    "Londres",
+    "Milán",
+    "París"
+   ],
+   "a": 2,
+   "e": "La Scala de Milán es uno de los teatros de ópera más prestigiosos del mundo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué famoso pintor se cortó parte de la oreja?",
+   "o": [
+    "Pablo Picasso",
+    "Vincent van Gogh",
+    "Claude Monet",
+    "Salvador Dalí"
+   ],
+   "a": 1,
+   "e": "Van Gogh vivió en Arlés y pintó girasoles y noches estrelladas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué pintor es famoso por sus relojes blandos?",
+   "o": [
+    "Pablo Picasso",
+    "Joan Miró",
+    "Diego Velázquez",
+    "Salvador Dalí"
+   ],
+   "a": 3,
+   "e": "Se ven en «La persistencia de la memoria», de 1931.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué famosa sonrisa misteriosa pintó Leonardo da Vinci?",
+   "o": [
+    "La Venus de Milo",
+    "La Dama de Elche",
+    "La niña con arete",
+    "La Gioconda o Mona Lisa"
+   ],
+   "a": 3,
+   "e": "El cuadro se conserva en el Museo del Louvre de París.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién pintó girasoles famosos?",
+   "o": [
+    "Leonardo da Vinci",
+    "Goya",
+    "Picasso",
+    "Vincent van Gogh"
+   ],
+   "a": 3,
+   "e": "Van Gogh pintó varias versiones de girasoles en jarrones.",
+   "l": 1
+  },
+  {
+   "q": "¿De qué país es el pintor Joan Miró?",
+   "o": [
+    "Francia",
+    "España",
+    "Italia",
+    "Holanda"
+   ],
+   "a": 1,
+   "e": "Miró nació en Barcelona y creó un mundo de colores y estrellas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el cuento en el que una niña con capa roja visita a su abuela?",
+   "o": [
+    "Blancanieves",
+    "La Cenicienta",
+    "Caperucita Roja",
+    "Pulgarcito"
+   ],
+   "a": 2,
+   "e": "Lo recogieron los hermanos Grimm y antes Charles Perrault.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el cuento de la niña de pelo dorado que prueba tres sopas?",
+   "o": [
+    "Caperucita Roja",
+    "Ricitos de Oro",
+    "La Bella Durmiente",
+    "Rapunzel"
+   ],
+   "a": 1,
+   "e": "Los osos aparecen al volver a su casa.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la princesa que se pincha el dedo con una rueca?",
+   "o": [
+    "Cenicienta",
+    "La Bella Durmiente",
+    "Blancanieves",
+    "Ariel"
+   ],
+   "a": 1,
+   "e": "Duerme cien años hasta que un príncipe la despierta.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el protagonista de «Aladino y la lámpara maravillosa»?",
+   "o": [
+    "Simbad",
+    "Aladino",
+    "Alí Babá",
+    "Sherezade"
+   ],
+   "a": 1,
+   "e": "El genio de la lámpara le concede tres deseos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el reino de las hadas donde vive Campanilla?",
+   "o": [
+    "El País de Nunca Jamás",
+    "Narnia",
+    "El País de las Maravillas",
+    "Oz"
+   ],
+   "a": 0,
+   "e": "Peter Pan vive allí con los Niños Perdidos.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «La vuelta al mundo en ochenta días»?",
+   "o": [
+    "Alexandre Dumas",
+    "Mark Twain",
+    "Julio Verne",
+    "Daniel Defoe"
+   ],
+   "a": 2,
+   "e": "Phileas Fogg apuesta que dará la vuelta al mundo en 80 días.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «Pippi Calzaslargas»?",
+   "o": [
+    "Roald Dahl",
+    "Michael Ende",
+    "Astrid Lindgren",
+    "Janosch"
+   ],
+   "a": 2,
+   "e": "Pippi es una niña sueca muy fuerte con coletas pelirrojas.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «Matilda»?",
+   "o": [
+    "J. K. Rowling",
+    "Roald Dahl",
+    "C. S. Lewis",
+    "Michael Ende"
+   ],
+   "a": 1,
+   "e": "Matilda es una niña muy inteligente con poderes telequinéticos.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «Momo»?",
+   "o": [
+    "Roald Dahl",
+    "Astrid Lindgren",
+    "Michael Ende",
+    "Enid Blyton"
+   ],
+   "a": 2,
+   "e": "Momo lucha contra los hombres grises que roban el tiempo.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién creó a «Los Simpson»?",
+   "o": [
+    "Walt Disney",
+    "William Hanna",
+    "Matt Groening",
+    "Hayao Miyazaki"
+   ],
+   "a": 2,
+   "e": "La serie se estrenó en 1989.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién creó a «Mafalda»?",
+   "o": [
+    "Goscinny",
+    "Hergé",
+    "Charles Schulz",
+    "Quino"
+   ],
+   "a": 3,
+   "e": "Mafalda es una niña argentina curiosa y respondona.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué personaje de Charles Schulz tiene un perro llamado Snoopy?",
+   "o": [
+    "Charlie Brown",
+    "Mortadelo",
+    "Astérix",
+    "Tintín"
+   ],
+   "a": 0,
+   "e": "«Peanuts» es una de las tiras cómicas más famosas del siglo XX.",
+   "l": 1
+  },
+  {
+   "q": "¿Quiénes son Astérix y Obélix?",
+   "o": [
+    "Dos galos que luchan contra los romanos",
+    "Dos vikingos",
+    "Dos piratas",
+    "Dos caballeros medievales"
+   ],
+   "a": 0,
+   "e": "Su aldea resiste gracias a una poción mágica.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué estudio de animación japonés creó «Mi vecino Totoro»?",
+   "o": [
+    "Studio Ghibli",
+    "Pixar",
+    "DreamWorks",
+    "Disney"
+   ],
+   "a": 0,
+   "e": "El director fue Hayao Miyazaki.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué estudio creó «Toy Story»?",
+   "o": [
+    "DreamWorks",
+    "Pixar",
+    "Studio Ghibli",
+    "Warner"
+   ],
+   "a": 1,
+   "e": "Toy Story, de 1995, fue la primera película de animación por ordenador.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué personaje de Disney es un ratoncito con orejas redondas?",
+   "o": [
+    "Stuart Little",
+    "Jerry",
+    "Mickey Mouse",
+    "Speedy González"
+   ],
+   "a": 2,
+   "e": "Mickey fue creado en 1928 por Walt Disney y Ub Iwerks.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién es el compañero fiel de Don Quijote?",
+   "o": [
+    "Sherlock Holmes",
+    "D'Artagnan",
+    "Sancho Panza",
+    "Robin Hood"
+   ],
+   "a": 2,
+   "e": "Es su escudero y le acompaña a lomos de un asno.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la famosa torre de París de hierro?",
+   "o": [
+    "Torre de Pisa",
+    "Torre de Londres",
+    "Torre Eiffel",
+    "Torre del Oro"
+   ],
+   "a": 2,
+   "e": "Fue construida en 1889 para la Exposición Universal.",
+   "l": 1
+  },
+  {
+   "q": "¿Dónde está la famosa Estatua de la Libertad?",
+   "o": [
+    "Londres",
+    "París",
+    "Roma",
+    "Nueva York"
+   ],
+   "a": 3,
+   "e": "Es un regalo de Francia a Estados Unidos, inaugurado en 1886.",
+   "l": 1
+  },
+  {
+   "q": "¿Dónde se encuentra la Sagrada Familia?",
+   "o": [
+    "Barcelona",
+    "Madrid",
+    "Sevilla",
+    "Valencia"
+   ],
+   "a": 0,
+   "e": "Es una obra de Antoni Gaudí que sigue en construcción.",
+   "l": 1
+  },
+  {
+   "q": "¿Dónde está el famoso museo del Prado?",
+   "o": [
+    "Madrid",
+    "Barcelona",
+    "Bilbao",
+    "Sevilla"
+   ],
+   "a": 0,
+   "e": "El Prado conserva obras de Velázquez, Goya y El Greco.",
+   "l": 1
+  },
+  {
+   "q": "¿Dónde se encuentra la Alhambra?",
+   "o": [
+    "Córdoba",
+    "Granada",
+    "Toledo",
+    "Sevilla"
+   ],
+   "a": 1,
+   "e": "La Alhambra es un conjunto palaciego nazarí del siglo XIV.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país tiene como monumento famoso las pirámides?",
+   "o": [
+    "Italia",
+    "Egipto",
+    "Francia",
+    "Perú"
+   ],
+   "a": 1,
+   "e": "Las pirámides de Guiza son las más famosas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país tiene el famoso Taj Mahal?",
+   "o": [
+    "China",
+    "Egipto",
+    "India",
+    "Turquía"
+   ],
+   "a": 2,
+   "e": "El Taj Mahal es un mausoleo de mármol blanco en Agra.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué monumento romano en forma de óvalo está en Roma?",
+   "o": [
+    "El Partenón",
+    "La Alhambra",
+    "El Coliseo",
+    "El Louvre"
+   ],
+   "a": 2,
+   "e": "El Coliseo albergaba combates de gladiadores.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas cuerdas tiene un ukelele?",
+   "o": [
+    "Seis",
+    "Ocho",
+    "Doce",
+    "Cuatro"
+   ],
+   "a": 3,
+   "e": "El ukelele es un instrumento originario de Hawái.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el instrumento tradicional de Escocia con una bolsa de aire?",
+   "o": [
+    "Flauta",
+    "Arpa",
+    "Gaita",
+    "Banjo"
+   ],
+   "a": 2,
+   "e": "La gaita escocesa se llama «bagpipe».",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento tocaba el Flautista de Hamelín?",
+   "o": [
+    "Un violín",
+    "Una flauta",
+    "Una trompeta",
+    "Un tambor"
+   ],
+   "a": 1,
+   "e": "En el cuento, la música atrajo a las ratas fuera de la ciudad.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué baile tradicional español se baila con castañuelas y vestido de volantes?",
+   "o": [
+    "Vals",
+    "Flamenco",
+    "Rock",
+    "Breakdance"
+   ],
+   "a": 1,
+   "e": "El flamenco nació en Andalucía y es Patrimonio de la Humanidad.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué baile hacen los bailarines con zapatos con puntas duras?",
+   "o": [
+    "Claqué",
+    "Ballet",
+    "Hip hop",
+    "Zumba"
+   ],
+   "a": 1,
+   "e": "En el ballet se baila de puntas con zapatillas reforzadas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué baile se hace con zapatos con chapitas metálicas que suenan?",
+   "o": [
+    "Claqué",
+    "Ballet",
+    "Vals",
+    "Tango"
+   ],
+   "a": 0,
+   "e": "El claqué se baila con planchas metálicas en las suelas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país es famoso por el anime y el manga?",
+   "o": [
+    "Brasil",
+    "Japón",
+    "Egipto",
+    "Suecia"
+   ],
+   "a": 1,
+   "e": "El manga son cómics japoneses y el anime, sus dibujos animados.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién creó el Pato Donald?",
+   "o": [
+    "Walt Disney",
+    "Hergé",
+    "Matt Groening",
+    "Charles Schulz"
+   ],
+   "a": 0,
+   "e": "El Pato Donald debutó en 1934.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué famosa niña se pierde en un mundo de fantasía tras caer por un agujero?",
+   "o": [
+    "Dorothy",
+    "Alicia",
+    "Caperucita",
+    "Heidi"
+   ],
+   "a": 1,
+   "e": "«Alicia en el país de las maravillas» es de Lewis Carroll.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién llega a la ciudad Esmeralda en «El mago de Oz»?",
+   "o": [
+    "Alicia",
+    "Wendy",
+    "Heidi",
+    "Dorothy"
+   ],
+   "a": 3,
+   "e": "Dorothy sigue el camino de baldosas amarillas.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién es el famoso detective de la calle Baker Street 221B?",
+   "o": [
+    "Hércules Poirot",
+    "Miss Marple",
+    "Sherlock Holmes",
+    "Columbo"
+   ],
+   "a": 2,
+   "e": "Es un personaje de Arthur Conan Doyle.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué artista francés hacía esculturas de bailarinas y caballos?",
+   "o": [
+    "Auguste Rodin",
+    "Pierre-Auguste Renoir",
+    "Édouard Manet",
+    "Edgar Degas"
+   ],
+   "a": 3,
+   "e": "Degas es también famoso por sus pinturas de bailarinas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un pentagrama?",
+   "o": [
+    "Las cinco líneas donde se escriben las notas",
+    "Un instrumento",
+    "Un tipo de ritmo",
+    "Una estrella de cinco puntas"
+   ],
+   "a": 0,
+   "e": "En el pentagrama se colocan las notas musicales, de abajo arriba.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una clave de sol?",
+   "o": [
+    "Un tipo de guitarra",
+    "Un tambor",
+    "Un signo al inicio del pentagrama que indica la altura de las notas",
+    "Una melodía"
+   ],
+   "a": 2,
+   "e": "La clave de sol fija la nota sol en la segunda línea.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una partitura?",
+   "o": [
+    "Un instrumento",
+    "Un teatro",
+    "Una canción cantada",
+    "El papel donde está escrita la música"
+   ],
+   "a": 3,
+   "e": "Los músicos leen la partitura para tocar una obra.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el grupo de cantantes que cantan juntos en una iglesia o un colegio?",
+   "o": [
+    "Orquesta",
+    "Banda de rock",
+    "Coro",
+    "Compañía de baile"
+   ],
+   "a": 2,
+   "e": "Un coro puede cantar a varias voces.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento de cuerda tiene forma de gran triángulo y se toca con los dedos?",
+   "o": [
+    "El violonchelo",
+    "La guitarra",
+    "El banjo",
+    "El arpa"
+   ],
+   "a": 3,
+   "e": "El arpa tiene 47 cuerdas y siete pedales.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento tienen los gaiteros gallegos?",
+   "o": [
+    "La zambomba",
+    "La gaita",
+    "El laúd",
+    "El arpa"
+   ],
+   "a": 1,
+   "e": "La gaita tiene un fuelle o bolsa de aire.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento típico español suena con un ritmo seco y es de madera, y se toca con los dedos?",
+   "o": [
+    "Las castañuelas",
+    "El piano",
+    "La trompeta",
+    "El violín"
+   ],
+   "a": 0,
+   "e": "Las castañuelas acompañan al flamenco y a la jota.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué instrumento andino se hace con cañas de distinta longitud?",
+   "o": [
+    "El piano",
+    "La zampoña",
+    "La gaita",
+    "La trompeta"
+   ],
+   "a": 1,
+   "e": "La zampoña está presente en la música de los Andes.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el famoso cuento de Cenicienta, donde un príncipe busca a la dueña de un zapato de cristal?",
+   "o": [
+    "La Bella Durmiente",
+    "Blancanieves",
+    "Cenicienta",
+    "Rapunzel"
+   ],
+   "a": 2,
+   "e": "La versión más conocida la recogió Charles Perrault en 1697.",
+   "l": 1
+  }
+ ]
+}

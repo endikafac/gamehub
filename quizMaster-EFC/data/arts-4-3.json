@@ -1,0 +1,725 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Quién pintó «El jardín de las delicias»?",
+   "o": [
+    "Brueghel el Viejo",
+    "Rubens",
+    "Durero",
+    "El Bosco"
+   ],
+   "a": 3,
+   "e": "Es un tríptico pintado hacia 1500 que se conserva en el Museo del Prado.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «La joven de la perla»?",
+   "o": [
+    "Rembrandt",
+    "Johannes Vermeer",
+    "Frans Hals",
+    "Jan Steen"
+   ],
+   "a": 1,
+   "e": "Se conserva en el museo Mauritshuis de La Haya.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «La muerte de Marat»?",
+   "o": [
+    "Eugène Delacroix",
+    "Ingres",
+    "Jacques-Louis David",
+    "Goya"
+   ],
+   "a": 2,
+   "e": "Es una de las imágenes más famosas de la Revolución Francesa.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Saturno devorando a su hijo»?",
+   "o": [
+    "El Greco",
+    "Francisco de Goya",
+    "Zurbarán",
+    "Ribera"
+   ],
+   "a": 1,
+   "e": "Es una de las «Pinturas negras» de la Quinta del Sordo.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «El sueño de la razón produce monstruos»?",
+   "o": [
+    "Francisco de Goya",
+    "Velázquez",
+    "Murillo",
+    "Zurbarán"
+   ],
+   "a": 0,
+   "e": "Es un grabado de la serie «Los caprichos».",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «La Venus del espejo»?",
+   "o": [
+    "Tiziano",
+    "Goya",
+    "Diego Velázquez",
+    "Rubens"
+   ],
+   "a": 2,
+   "e": "Es el único desnudo femenino conservado de Velázquez.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Las tres Gracias», con mujeres de formas generosas?",
+   "o": [
+    "Rembrandt",
+    "Velázquez",
+    "Rubens",
+    "Vermeer"
+   ],
+   "a": 2,
+   "e": "Peter Paul Rubens representa un estilo barroco exuberante.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pintor italiano del Barroco usa fuertes contrastes de luz en «La vocación de san Mateo»?",
+   "o": [
+    "Tiziano",
+    "Caravaggio",
+    "Tintoretto",
+    "Veronese"
+   ],
+   "a": 1,
+   "e": "Su estilo se llama tenebrismo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pintor es el principal representante del Romanticismo alemán con «El caminante sobre el mar de nubes»?",
+   "o": [
+    "Franz Marc",
+    "Max Beckmann",
+    "Caspar David Friedrich",
+    "Otto Dix"
+   ],
+   "a": 2,
+   "e": "El cuadro de 1818 representa a un hombre contemplando un paisaje.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pintor es el autor de «Los comedores de patatas»?",
+   "o": [
+    "Claude Monet",
+    "Vincent van Gogh",
+    "Paul Gauguin",
+    "Georges Seurat"
+   ],
+   "a": 1,
+   "e": "Es una de sus primeras obras, de 1885.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué pintor es el autor de «Los jugadores de cartas», una serie de cinco cuadros?",
+   "o": [
+    "Pierre-Auguste Renoir",
+    "Edgar Degas",
+    "Paul Cézanne",
+    "Édouard Manet"
+   ],
+   "a": 2,
+   "e": "Cézanne es considerado el padre del arte moderno.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Almuerzo de remeros»?",
+   "o": [
+    "Claude Monet",
+    "Pierre-Auguste Renoir",
+    "Édouard Manet",
+    "Camille Pissarro"
+   ],
+   "a": 1,
+   "e": "Renoir lo pintó en 1881 en Chatou.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Jinetes en la playa»?",
+   "o": [
+    "Ramón Casas",
+    "Joaquín Sorolla",
+    "Santiago Rusiñol",
+    "Darío de Regoyos"
+   ],
+   "a": 1,
+   "e": "Sorolla pintó este cuadro en 1909.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Muchacha en la ventana»?",
+   "o": [
+    "Joan Miró",
+    "Pablo Picasso",
+    "Juan Gris",
+    "Salvador Dalí"
+   ],
+   "a": 3,
+   "e": "Se conserva en el Museo Reina Sofía de Madrid.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué escultor suizo es famoso por sus figuras estilizadas y alargadas como «El hombre que camina»?",
+   "o": [
+    "Alberto Giacometti",
+    "Constantin Brâncuși",
+    "Henry Moore",
+    "Jean Arp"
+   ],
+   "a": 0,
+   "e": "Giacometti trabajó en París desde 1922.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué escultor español hizo «Peine del viento» en San Sebastián?",
+   "o": [
+    "Jorge Oteiza",
+    "Pablo Gargallo",
+    "Julio González",
+    "Eduardo Chillida"
+   ],
+   "a": 3,
+   "e": "Se inauguró en 1977 junto con el arquitecto Luis Peña Ganchegui.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué artista creó «La Fuente», un urinario como obra de arte?",
+   "o": [
+    "Andy Warhol",
+    "Marcel Duchamp",
+    "René Magritte",
+    "Joan Miró"
+   ],
+   "a": 1,
+   "e": "Duchamp lo presentó en 1917 como «ready-made».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué movimiento artístico representa Duchamp junto con otros que rechazaban el arte tradicional?",
+   "o": [
+    "Impresionismo",
+    "Dadaísmo",
+    "Fauvismo",
+    "Romanticismo"
+   ],
+   "a": 1,
+   "e": "El dadaísmo nació en Zúrich en 1916.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estilo arquitectónico domina la catedral de Santiago de Compostela en su fachada del Obradoiro?",
+   "o": [
+    "Gótico",
+    "Románico",
+    "Barroco",
+    "Neoclásico"
+   ],
+   "a": 2,
+   "e": "La fachada fue levantada en el siglo XVIII.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto diseñó el Guggenheim de Nueva York?",
+   "o": [
+    "Frank Gehry",
+    "Frank Lloyd Wright",
+    "Le Corbusier",
+    "Mies van der Rohe"
+   ],
+   "a": 1,
+   "e": "Su forma de espiral se inauguró en 1959.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto alemán diseñó el Pabellón de Barcelona de 1929?",
+   "o": [
+    "Walter Gropius",
+    "Mies van der Rohe",
+    "Le Corbusier",
+    "Gaudí"
+   ],
+   "a": 1,
+   "e": "Es un hito de la arquitectura moderna.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto diseñó la Ópera de Sídney?",
+   "o": [
+    "Frank Gehry",
+    "Norman Foster",
+    "Renzo Piano",
+    "Jørn Utzon"
+   ],
+   "a": 3,
+   "e": "Se inauguró en 1973 y es Patrimonio de la Humanidad.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto diseñó la catedral de San Pablo de Londres?",
+   "o": [
+    "Christopher Wren",
+    "Inigo Jones",
+    "Nicholas Hawksmoor",
+    "John Vanbrugh"
+   ],
+   "a": 0,
+   "e": "Fue reconstruida tras el Gran Incendio de 1666.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué arquitecto renacentista diseñó la cúpula de la catedral de Florencia?",
+   "o": [
+    "Leon Battista Alberti",
+    "Andrea Palladio",
+    "Donato Bramante",
+    "Filippo Brunelleschi"
+   ],
+   "a": 3,
+   "e": "La cúpula se terminó en 1436.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estilo arquitectónico triunfó en el siglo XIX recuperando formas medievales?",
+   "o": [
+    "Barroco",
+    "Neogótico",
+    "Románico",
+    "Futurismo"
+   ],
+   "a": 1,
+   "e": "Un ejemplo es el Parlamento de Londres.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor dejó inacabado su «Réquiem» al morir en 1791?",
+   "o": [
+    "Giuseppe Verdi",
+    "Wolfgang Amadeus Mozart",
+    "Gabriel Fauré",
+    "Johannes Brahms"
+   ],
+   "a": 1,
+   "e": "Mozart murió en 1791 sin terminarlo.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso «Las Cuatro Estaciones de Buenos Aires»?",
+   "o": [
+    "Carlos Gardel",
+    "Julio de Caro",
+    "Osvaldo Pugliese",
+    "Astor Piazzolla"
+   ],
+   "a": 3,
+   "e": "Piazzolla renovó el tango con el «nuevo tango».",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso «Un americano en París»?",
+   "o": [
+    "Aaron Copland",
+    "Leonard Bernstein",
+    "George Gershwin",
+    "Samuel Barber"
+   ],
+   "a": 2,
+   "e": "Se estrenó en 1928.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso «West Side Story»?",
+   "o": [
+    "Stephen Sondheim",
+    "Leonard Bernstein",
+    "Irving Berlin",
+    "Cole Porter"
+   ],
+   "a": 1,
+   "e": "Se estrenó en Broadway en 1957.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor húngaro es famoso por las «Rapsodias húngaras»?",
+   "o": [
+    "Béla Bartók",
+    "Zoltán Kodály",
+    "Johannes Brahms",
+    "Franz Liszt"
+   ],
+   "a": 3,
+   "e": "Liszt fue un virtuoso del piano.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso «Cuadros de una exposición»?",
+   "o": [
+    "Músorgski",
+    "Chaikovski",
+    "Rimski-Kórsakov",
+    "Borodín"
+   ],
+   "a": 0,
+   "e": "Ravel orquestó la versión sinfónica más famosa.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso la ópera «Aida»?",
+   "o": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gaetano Donizetti",
+    "Richard Wagner"
+   ],
+   "a": 0,
+   "e": "Se estrenó en El Cairo en 1871.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso «La Bohème»?",
+   "o": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Rossini",
+    "Mascagni"
+   ],
+   "a": 1,
+   "e": "Se estrenó en Turín en 1896.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «La máquina del tiempo»?",
+   "o": [
+    "Julio Verne",
+    "Isaac Asimov",
+    "Ray Bradbury",
+    "H. G. Wells"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1895.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Fundación»?",
+   "o": [
+    "Arthur C. Clarke",
+    "Philip K. Dick",
+    "Robert Heinlein",
+    "Isaac Asimov"
+   ],
+   "a": 3,
+   "e": "La saga de la Fundación narra la caída y renacimiento de un imperio galáctico.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Las uvas de la ira»?",
+   "o": [
+    "William Faulkner",
+    "Ernest Hemingway",
+    "F. Scott Fitzgerald",
+    "John Steinbeck"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1939 y ganó el Pulitzer.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «El guardián entre el centeno»?",
+   "o": [
+    "Jack Kerouac",
+    "Truman Capote",
+    "Norman Mailer",
+    "J. D. Salinger"
+   ],
+   "a": 3,
+   "e": "Su protagonista es Holden Caulfield.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Rebelión en la granja»?",
+   "o": [
+    "Aldous Huxley",
+    "George Orwell",
+    "Evelyn Waugh",
+    "Graham Greene"
+   ],
+   "a": 1,
+   "e": "La fábula de 1945 critica el totalitarismo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director japonés dirigió «Tokyo Monogatari» («Cuentos de Tokio»)?",
+   "o": [
+    "Yasujirō Ozu",
+    "Akira Kurosawa",
+    "Kenji Mizoguchi",
+    "Hayao Miyazaki"
+   ],
+   "a": 0,
+   "e": "Se estrenó en 1953.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director dirigió «Cantando bajo la lluvia» junto con Stanley Donen?",
+   "o": [
+    "Fred Astaire",
+    "Vincente Minnelli",
+    "Gene Kelly",
+    "Busby Berkeley"
+   ],
+   "a": 2,
+   "e": "La película de 1952 es un musical clásico.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «Vértigo» y «Con la muerte en los talones»?",
+   "o": [
+    "Billy Wilder",
+    "Fritz Lang",
+    "Alfred Hitchcock",
+    "John Ford"
+   ],
+   "a": 2,
+   "e": "Hitchcock es el maestro del suspense.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «Apocalypse Now»?",
+   "o": [
+    "Oliver Stone",
+    "Stanley Kubrick",
+    "Michael Cimino",
+    "Francis Ford Coppola"
+   ],
+   "a": 3,
+   "e": "Se estrenó en 1979 y está basada en «El corazón de las tinieblas».",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «La naranja mecánica»?",
+   "o": [
+    "Martin Scorsese",
+    "Stanley Kubrick",
+    "David Lynch",
+    "Ridley Scott"
+   ],
+   "a": 1,
+   "e": "Se estrenó en 1971.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «Metrópolis»?",
+   "o": [
+    "Fritz Lang",
+    "F. W. Murnau",
+    "Robert Wiene",
+    "G. W. Pabst"
+   ],
+   "a": 0,
+   "e": "Es un clásico del cine mudo alemán de 1927.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «Los 400 golpes»?",
+   "o": [
+    "Jean-Luc Godard",
+    "François Truffaut",
+    "Éric Rohmer",
+    "Claude Chabrol"
+   ],
+   "a": 1,
+   "e": "Se estrenó en 1959 y marcó la «nouvelle vague».",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «Las bodas de Caná»?",
+   "o": [
+    "Tiziano",
+    "Veronese",
+    "Tintoretto",
+    "Giorgione"
+   ],
+   "a": 1,
+   "e": "Es una enorme tela de 1563 que se conserva en el Louvre.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso «Peer Gynt»?",
+   "o": [
+    "Edvard Grieg",
+    "Jean Sibelius",
+    "Carl Nielsen",
+    "Antonín Dvořák"
+   ],
+   "a": 0,
+   "e": "Contiene el famoso «En la gruta del rey de la montaña».",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso la «Sinfonía del Nuevo Mundo»?",
+   "o": [
+    "Antonín Dvořák",
+    "Bedřich Smetana",
+    "Leoš Janáček",
+    "Béla Bartók"
+   ],
+   "a": 0,
+   "e": "La compuso en 1893 durante su estancia en Estados Unidos.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso la ópera «Nabucco»?",
+   "o": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gioachino Rossini",
+    "Gaetano Donizetti"
+   ],
+   "a": 0,
+   "e": "Su coro «Va, pensiero» es casi un himno italiano.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién compuso «Madama Butterfly»?",
+   "o": [
+    "Giacomo Puccini",
+    "Giuseppe Verdi",
+    "Pietro Mascagni",
+    "Ruggero Leoncavallo"
+   ],
+   "a": 0,
+   "e": "Se estrenó en 1904 en la Scala de Milán.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «La insoportable levedad del ser»?",
+   "o": [
+    "Václav Havel",
+    "Franz Kafka",
+    "Milan Kundera",
+    "Bohumil Hrabal"
+   ],
+   "a": 2,
+   "e": "Se publicó en 1984.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Lolita»?",
+   "o": [
+    "Vladimir Nabokov",
+    "J. D. Salinger",
+    "Philip Roth",
+    "John Updike"
+   ],
+   "a": 0,
+   "e": "Se publicó en 1955 y generó una gran polémica.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Por quién doblan las campanas»?",
+   "o": [
+    "F. Scott Fitzgerald",
+    "Ernest Hemingway",
+    "John Steinbeck",
+    "Mark Twain"
+   ],
+   "a": 1,
+   "e": "Se publicó en 1940 y está ambientada en la guerra civil española.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «En el camino»?",
+   "o": [
+    "Jack Kerouac",
+    "Allen Ginsberg",
+    "William Burroughs",
+    "Truman Capote"
+   ],
+   "a": 0,
+   "e": "Es una novela emblemática de la generación beat, de 1957.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Mrs. Dalloway»?",
+   "o": [
+    "Jane Austen",
+    "Katherine Mansfield",
+    "Daphne du Maurier",
+    "Virginia Woolf"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1925.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «Los siete samuráis»?",
+   "o": [
+    "Yasujirō Ozu",
+    "Kenji Mizoguchi",
+    "Takeshi Kitano",
+    "Akira Kurosawa"
+   ],
+   "a": 3,
+   "e": "Se estrenó en 1954.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «8½»?",
+   "o": [
+    "Michelangelo Antonioni",
+    "Luchino Visconti",
+    "Federico Fellini",
+    "Vittorio De Sica"
+   ],
+   "a": 2,
+   "e": "Es una película de 1963 sobre un director en crisis creativa.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién dirigió «Roma, ciudad abierta»?",
+   "o": [
+    "Federico Fellini",
+    "Vittorio De Sica",
+    "Luchino Visconti",
+    "Roberto Rossellini"
+   ],
+   "a": 3,
+   "e": "Es una película de 1945, clave del neorrealismo.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién pintó «La fragua de Vulcano»?",
+   "o": [
+    "Diego Velázquez",
+    "El Greco",
+    "Francisco de Goya",
+    "José de Ribera"
+   ],
+   "a": 0,
+   "e": "Velázquez la pintó en Roma hacia 1630.",
+   "l": 4
+  },
+  {
+   "q": "¿Quién escribió «Crimen y castigo» con el estudiante Raskólnikov?",
+   "o": [
+    "Lev Tolstói",
+    "Antón Chéjov",
+    "Iván Turguénev",
+    "Fiódor Dostoievski"
+   ],
+   "a": 3,
+   "e": "Se publicó por entregas en 1866.",
+   "l": 4
+  }
+ ]
+}

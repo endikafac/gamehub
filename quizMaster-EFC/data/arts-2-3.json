@@ -1,0 +1,725 @@
+{
+ "cat": "arts",
+ "items": [
+  {
+   "q": "¿Quién pintó «Las hilanderas»?",
+   "o": [
+    "Diego Velázquez",
+    "Francisco de Goya",
+    "El Greco",
+    "Murillo"
+   ],
+   "a": 0,
+   "e": "Es una obra de Velázquez que muestra el taller de tapices de Santa Isabel.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pintó «El entierro del conde de Orgaz»?",
+   "o": [
+    "Velázquez",
+    "El Greco",
+    "Goya",
+    "Zurbarán"
+   ],
+   "a": 1,
+   "e": "Se conserva en la iglesia de Santo Tomé, en Toledo.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pintó «La escuela de Atenas»?",
+   "o": [
+    "Rafael",
+    "Leonardo da Vinci",
+    "Miguel Ángel",
+    "Botticelli"
+   ],
+   "a": 0,
+   "e": "Este fresco se encuentra en el Vaticano y reúne a grandes filósofos de la Antigüedad.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién esculpió «El David», de más de cinco metros de altura?",
+   "o": [
+    "Miguel Ángel",
+    "Donatello",
+    "Bernini",
+    "Rodin"
+   ],
+   "a": 0,
+   "e": "Se conserva en la Galería de la Academia de Florencia.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pintó «Los girasoles»?",
+   "o": [
+    "Claude Monet",
+    "Vincent van Gogh",
+    "Paul Gauguin",
+    "Edgar Degas"
+   ],
+   "a": 1,
+   "e": "Van Gogh pintó varias versiones entre 1888 y 1889.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pintó «Nenúfares»?",
+   "o": [
+    "Pierre-Auguste Renoir",
+    "Édouard Manet",
+    "Claude Monet",
+    "Paul Cézanne"
+   ],
+   "a": 2,
+   "e": "Monet pintó series de nenúfares en su jardín de Giverny.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pintó «El beso», con fondo de pan de oro?",
+   "o": [
+    "Egon Schiele",
+    "Edvard Munch",
+    "Gustav Klimt",
+    "Marc Chagall"
+   ],
+   "a": 2,
+   "e": "Es un símbolo del Modernismo vienés.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pintor es el autor de «Las señoritas de Aviñón»?",
+   "o": [
+    "Joan Miró",
+    "Salvador Dalí",
+    "Henri Matisse",
+    "Pablo Picasso"
+   ],
+   "a": 3,
+   "e": "Pintada en 1907, abrió el camino al cubismo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pintor es el autor de «La persistencia de la memoria»?",
+   "o": [
+    "Salvador Dalí",
+    "René Magritte",
+    "Joan Miró",
+    "Max Ernst"
+   ],
+   "a": 0,
+   "e": "Representa relojes blandos en un paisaje onírico.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pintora mexicana se retrató con frecuencia en autorretratos y es famosa por sus cejas unidas?",
+   "o": [
+    "Tamara de Lempicka",
+    "Georgia O'Keeffe",
+    "Frida Kahlo",
+    "Remedios Varo"
+   ],
+   "a": 2,
+   "e": "Frida Kahlo vivió en la Casa Azul de Coyoacán.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué compositor escribió «Las cuatro estaciones»?",
+   "o": [
+    "Antonio Vivaldi",
+    "Johann Sebastian Bach",
+    "Wolfgang A. Mozart",
+    "Joseph Haydn"
+   ],
+   "a": 0,
+   "e": "Son cuatro conciertos para violín inspirados en la primavera, el verano, el otoño y el invierno.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué compositor escribió «La Pequeña Serenata Nocturna»?",
+   "o": [
+    "Beethoven",
+    "Bach",
+    "Mozart",
+    "Schubert"
+   ],
+   "a": 2,
+   "e": "«Eine kleine Nachtmusik» es de 1787.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué compositor era sordo y aun así escribió grandes sinfonías?",
+   "o": [
+    "Ludwig van Beethoven",
+    "Johann Strauss",
+    "Franz Liszt",
+    "Claude Debussy"
+   ],
+   "a": 0,
+   "e": "Perdió casi por completo el oído, pero siguió componiendo.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién compuso el «Himno a la alegría» de la Novena Sinfonía?",
+   "o": [
+    "Mozart",
+    "Haydn",
+    "Schubert",
+    "Beethoven"
+   ],
+   "a": 3,
+   "e": "Es el himno de la Unión Europea.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién compuso «El lago de los cisnes»?",
+   "o": [
+    "Prokófiev",
+    "Stravinski",
+    "Rajmáninov",
+    "Chaikovski"
+   ],
+   "a": 3,
+   "e": "Es uno de los ballets más famosos del mundo.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién compuso «Claro de luna» para piano?",
+   "o": [
+    "Frédéric Chopin",
+    "Claude Debussy",
+    "Liszt",
+    "Brahms"
+   ],
+   "a": 1,
+   "e": "Es la tercera pieza de la «Suite bergamasque».",
+   "l": 2
+  },
+  {
+   "q": "¿Quién compuso «Para Elisa»?",
+   "o": [
+    "Beethoven",
+    "Mozart",
+    "Schubert",
+    "Chopin"
+   ],
+   "a": 0,
+   "e": "Es una pieza para piano muy conocida.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué compositor, apodado «el Cisne de Pésaro», escribió «El barbero de Sevilla»?",
+   "o": [
+    "Giuseppe Verdi",
+    "Gioachino Rossini",
+    "Gaetano Donizetti",
+    "Vincenzo Bellini"
+   ],
+   "a": 1,
+   "e": "La ópera se estrenó en 1816.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento tiene 88 teclas?",
+   "o": [
+    "El órgano",
+    "El piano",
+    "El acordeón",
+    "El clavicémbalo"
+   ],
+   "a": 1,
+   "e": "Un piano estándar tiene 52 teclas blancas y 36 negras.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el instrumento de la orquesta que da la nota «la» para afinar?",
+   "o": [
+    "El violín",
+    "La trompeta",
+    "El timbal",
+    "El oboe"
+   ],
+   "a": 3,
+   "e": "Es costumbre que el oboe dé la afinación inicial.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la persona que compone música?",
+   "o": [
+    "Cantante",
+    "Compositor",
+    "Director",
+    "Violinista"
+   ],
+   "a": 1,
+   "e": "Los compositores escriben las partituras.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué quiere decir «piano» en una partitura?",
+   "o": [
+    "Suave",
+    "Fuerte",
+    "Rápido",
+    "Lento"
+   ],
+   "a": 0,
+   "e": "Su contrario es «forte».",
+   "l": 2
+  },
+  {
+   "q": "¿Qué quiere decir «forte» en una partitura?",
+   "o": [
+    "Suave",
+    "Fuerte",
+    "Rápido",
+    "Lento"
+   ],
+   "a": 1,
+   "e": "«Fortissimo» significa muy fuerte.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué quiere decir «andante» en música?",
+   "o": [
+    "Muy rápido",
+    "Muy lento",
+    "A paso moderado",
+    "Muy fuerte"
+   ],
+   "a": 2,
+   "e": "Viene del italiano «andare», «caminar».",
+   "l": 2
+  },
+  {
+   "q": "¿Qué quiere decir «adagio» en música?",
+   "o": [
+    "Lento",
+    "Rápido",
+    "Fuerte",
+    "Alegre"
+   ],
+   "a": 0,
+   "e": "Se toca despacio y con tranquilidad.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué ciudad se celebra el Carnaval más famoso de Brasil?",
+   "o": [
+    "São Paulo",
+    "Río de Janeiro",
+    "Brasilia",
+    "Salvador de Bahía"
+   ],
+   "a": 1,
+   "e": "En el sambódromo desfilan las escuelas de samba.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué famosa ópera de Bizet transcurre en Sevilla y tiene una gitana protagonista?",
+   "o": [
+    "La Traviata",
+    "Carmen",
+    "Aida",
+    "Tosca"
+   ],
+   "a": 1,
+   "e": "«Carmen» se estrenó en París en 1875.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué escritor creó a «Oliver Twist»?",
+   "o": [
+    "Jane Austen",
+    "Charles Dickens",
+    "Oscar Wilde",
+    "Mark Twain"
+   ],
+   "a": 1,
+   "e": "Es una novela de 1838 sobre un niño huérfano en Londres.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué escritor creó a «Tom Sawyer»?",
+   "o": [
+    "Dickens",
+    "Hemingway",
+    "Poe",
+    "Mark Twain"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1876.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué escritor es el autor de «Cuentos de la selva»?",
+   "o": [
+    "Jorge Luis Borges",
+    "Julio Cortázar",
+    "Roberto Arlt",
+    "Horacio Quiroga"
+   ],
+   "a": 3,
+   "e": "Son relatos para niños ambientados en Misiones.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué película de animación de Pixar trata de un robot en una Tierra abandonada?",
+   "o": [
+    "Cars",
+    "Up",
+    "Ratatouille",
+    "WALL·E"
+   ],
+   "a": 3,
+   "e": "WALL·E, de 2008, trata de un robot compactador de basura.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué película de animación narra la historia de un cocinero que es una rata en París?",
+   "o": [
+    "Cars",
+    "Ratatouille",
+    "Shrek",
+    "Madagascar"
+   ],
+   "a": 1,
+   "e": "Remy cocina junto al joven Linguini.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estudio hizo «El viaje de Chihiro»?",
+   "o": [
+    "Pixar",
+    "DreamWorks",
+    "Illumination",
+    "Studio Ghibli"
+   ],
+   "a": 3,
+   "e": "Ganó el Óscar a la mejor película de animación en 2003.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién dirigió «Parque Jurásico» y «La lista de Schindler»?",
+   "o": [
+    "Steven Spielberg",
+    "George Lucas",
+    "Martin Scorsese",
+    "James Cameron"
+   ],
+   "a": 0,
+   "e": "Es uno de los directores más influyentes de la historia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué director creó «Titanic» en 1997?",
+   "o": [
+    "Steven Spielberg",
+    "James Cameron",
+    "Ridley Scott",
+    "Peter Jackson"
+   ],
+   "a": 1,
+   "e": "Ganó once premios Óscar.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién dirigió la trilogía «El Señor de los Anillos» en cine?",
+   "o": [
+    "Tim Burton",
+    "Peter Jackson",
+    "Sam Raimi",
+    "Christopher Nolan"
+   ],
+   "a": 1,
+   "e": "Basada en la obra de J. R. R. Tolkien.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estilo arquitectónico usa arcos apuntados y vidrieras, como en Notre-Dame?",
+   "o": [
+    "Románico",
+    "Gótico",
+    "Barroco",
+    "Neoclásico"
+   ],
+   "a": 1,
+   "e": "El gótico surgió en Francia en el siglo XII.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estilo arquitectónico usa arcos de medio punto y muros gruesos?",
+   "o": [
+    "Gótico",
+    "Barroco",
+    "Románico",
+    "Moderno"
+   ],
+   "a": 2,
+   "e": "El románico se desarrolló entre los siglos XI y XIII.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estilo es típico de las mezquitas con el uso del arco de herradura?",
+   "o": [
+    "Arte hispanomusulmán",
+    "Gótico",
+    "Neoclásico",
+    "Barroco"
+   ],
+   "a": 0,
+   "e": "El arco de herradura es característico del arte andalusí, como en Córdoba.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué arquitecto diseñó la Casa Batlló?",
+   "o": [
+    "Lluís Domènech",
+    "Josep Puig i Cadafalch",
+    "Santiago Calatrava",
+    "Antoni Gaudí"
+   ],
+   "a": 3,
+   "e": "Está en el Paseo de Gracia de Barcelona.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué obra escultórica de Rodin representa a un hombre sentado pensando?",
+   "o": [
+    "El beso",
+    "Las puertas del infierno",
+    "El pensador",
+    "Eva"
+   ],
+   "a": 2,
+   "e": "«El pensador» se encuentra en el Museo Rodin de París.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué obra de Cervantes tiene como protagonista a un hidalgo que enloquece leyendo libros de caballerías?",
+   "o": [
+    "Rinconete y Cortadillo",
+    "La Galatea",
+    "El licenciado Vidriera",
+    "Don Quijote de la Mancha"
+   ],
+   "a": 3,
+   "e": "Es una de las obras más traducidas de la historia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué personaje de Shakespeare dice «Ser o no ser»?",
+   "o": [
+    "Romeo",
+    "Hamlet",
+    "Otelo",
+    "Macbeth"
+   ],
+   "a": 1,
+   "e": "El monólogo está en el acto tercero de la obra «Hamlet».",
+   "l": 2
+  },
+  {
+   "q": "¿Quién es el autor de «Otelo» y «Macbeth»?",
+   "o": [
+    "Christopher Marlowe",
+    "William Shakespeare",
+    "Ben Jonson",
+    "Oscar Wilde"
+   ],
+   "a": 1,
+   "e": "Shakespeare nació en Stratford-upon-Avon en 1564.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «El señor de las moscas»?",
+   "o": [
+    "George Orwell",
+    "Aldous Huxley",
+    "William Golding",
+    "Roald Dahl"
+   ],
+   "a": 2,
+   "e": "Se publicó en 1954.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué novela de Dickens comienza con «Era el mejor de los tiempos, era el peor de los tiempos»?",
+   "o": [
+    "Oliver Twist",
+    "David Copperfield",
+    "Grandes esperanzas",
+    "Historia de dos ciudades"
+   ],
+   "a": 3,
+   "e": "Transcurre durante la Revolución Francesa.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento es típico del jazz y tiene forma curva y se toca con boquilla?",
+   "o": [
+    "La flauta",
+    "El oboe",
+    "El fagot",
+    "El saxofón"
+   ],
+   "a": 3,
+   "e": "Lo inventó Adolphe Sax hacia 1840.",
+   "l": 2
+  },
+  {
+   "q": "¿De qué país es típica la danza haka?",
+   "o": [
+    "Australia",
+    "Fiyi",
+    "Tonga",
+    "Nueva Zelanda"
+   ],
+   "a": 3,
+   "e": "Los maoríes la usan en ceremonias y los All Blacks la hicieron mundialmente famosa.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué cantante apodado «el rey del pop» bailaba el «moonwalk»?",
+   "o": [
+    "Michael Jackson",
+    "Elvis Presley",
+    "Prince",
+    "Freddie Mercury"
+   ],
+   "a": 0,
+   "e": "El moonwalk se hizo famoso en 1983.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién esculpió «El pensador»?",
+   "o": [
+    "Auguste Rodin",
+    "Miguel Ángel",
+    "Donatello",
+    "Bernini"
+   ],
+   "a": 0,
+   "e": "Rodin trabajó el bronce y el mármol con gran expresividad.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pintó «La Gioconda» en el siglo XVI?",
+   "o": [
+    "Rafael",
+    "Leonardo da Vinci",
+    "Tiziano",
+    "Caravaggio"
+   ],
+   "a": 1,
+   "e": "Leonardo comenzó el retrato hacia 1503.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento tocaba Jimi Hendrix?",
+   "o": [
+    "La guitarra eléctrica",
+    "El saxofón",
+    "El piano",
+    "La batería"
+   ],
+   "a": 0,
+   "e": "Hendrix es considerado uno de los mejores guitarristas de la historia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento tocaba Louis Armstrong?",
+   "o": [
+    "El saxofón",
+    "El contrabajo",
+    "El trombón",
+    "La trompeta"
+   ],
+   "a": 3,
+   "e": "Fue uno de los grandes del jazz.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de música nació en Nueva Orleans a principios del siglo XX?",
+   "o": [
+    "La ópera",
+    "El flamenco",
+    "El jazz",
+    "La samba"
+   ],
+   "a": 2,
+   "e": "El jazz mezcla ritmos africanos y europeos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué grupo británico cantó «Bohemian Rhapsody»?",
+   "o": [
+    "The Beatles",
+    "Pink Floyd",
+    "The Who",
+    "Queen"
+   ],
+   "a": 3,
+   "e": "Se publicó en 1975 y su vocalista era Freddie Mercury.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Ricardo III» y «El rey Lear»?",
+   "o": [
+    "Christopher Marlowe",
+    "William Shakespeare",
+    "John Milton",
+    "Oscar Wilde"
+   ],
+   "a": 1,
+   "e": "Son dos tragedias del dramaturgo inglés.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Caperucita Roja» en versión clásica de 1697?",
+   "o": [
+    "Hans Christian Andersen",
+    "Hermanos Grimm",
+    "Carlo Collodi",
+    "Charles Perrault"
+   ],
+   "a": 3,
+   "e": "Perrault recopiló cuentos para la corte de Luis XIV.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «El patito feo»?",
+   "o": [
+    "Hans Christian Andersen",
+    "Charles Perrault",
+    "Hermanos Grimm",
+    "Esopo"
+   ],
+   "a": 0,
+   "e": "Andersen era danés y publicó el cuento en 1843.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «Las aventuras de Pinocho»?",
+   "o": [
+    "Hans Christian Andersen",
+    "Carlo Collodi",
+    "Charles Perrault",
+    "Rudyard Kipling"
+   ],
+   "a": 1,
+   "e": "Se publicó entre 1881 y 1883.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién escribió «El libro de la selva»?",
+   "o": [
+    "Rudyard Kipling",
+    "Lewis Carroll",
+    "Charles Dickens",
+    "J. M. Barrie"
+   ],
+   "a": 0,
+   "e": "Mowgli es el protagonista de estas historias de 1894.",
+   "l": 2
+  }
+ ]
+}

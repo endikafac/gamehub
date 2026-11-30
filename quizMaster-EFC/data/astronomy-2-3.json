@@ -1,0 +1,725 @@
+{
+ "cat": "astronomy",
+ "items": [
+  {
+   "q": "¿Qué nave espacial realizó en 2015 el primer sobrevuelo de Plutón?",
+   "o": [
+    "Pioneer 10",
+    "New Horizons",
+    "Cassini",
+    "Voyager 2"
+   ],
+   "a": 1,
+   "e": "New Horizons fue lanzada en 2006 y pasó junto a Plutón en julio de 2015.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es el cinturón de Kuiper?",
+   "o": [
+    "Una región de cuerpos helados más allá de Neptuno",
+    "Los anillos de Saturno",
+    "Una franja de estrellas",
+    "El cinturón de Orión"
+   ],
+   "a": 0,
+   "e": "Contiene muchos objetos helados, entre ellos Plutón, y es fuente de cometas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué astrónomo italiano descubrió las cuatro lunas mayores de Júpiter?",
+   "o": [
+    "Giovanni Schiaparelli",
+    "Giordano Bruno",
+    "Galileo Galilei",
+    "Evangelista Torricelli"
+   ],
+   "a": 2,
+   "e": "En 1610 vio Ío, Europa, Ganímedes y Calisto, hoy llamadas lunas galileanas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estación comienza en el solsticio de junio en el hemisferio norte?",
+   "o": [
+    "Invierno",
+    "Primavera",
+    "Otoño",
+    "Verano"
+   ],
+   "a": 3,
+   "e": "El solsticio de junio es el día más largo del año en el norte.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un eclipse solar anular?",
+   "o": [
+    "La Luna deja un anillo brillante del Sol a su alrededor",
+    "La Tierra tapa la Luna",
+    "Venus cruza el Sol",
+    "Dos planetas se juntan"
+   ],
+   "a": 0,
+   "e": "Ocurre cuando la Luna está algo lejos de la Tierra y su disco no cubre del todo al Sol.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué luna de Saturno tiene una atmósfera densa?",
+   "o": [
+    "Encélado",
+    "Mimas",
+    "Titán",
+    "Rea"
+   ],
+   "a": 2,
+   "e": "Titán es la segunda luna más grande del sistema solar y tiene lagos de metano líquido.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué provoca las mareas en los océanos de la Tierra?",
+   "o": [
+    "El viento marino",
+    "Los terremotos",
+    "La atracción de la Luna y del Sol",
+    "Las corrientes frías"
+   ],
+   "a": 2,
+   "e": "La gravedad de la Luna, sobre todo, estira el agua y crea pleamar y bajamar.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué ocurre durante el solsticio de invierno en el hemisferio norte?",
+   "o": [
+    "Es la noche más larga del año",
+    "Es el día más largo del año",
+    "El día y la noche duran igual",
+    "Hay un eclipse"
+   ],
+   "a": 0,
+   "e": "A partir del 21 de diciembre los días empiezan a alargarse de nuevo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué luna de Júpiter tiene volcanes activos?",
+   "o": [
+    "Calisto",
+    "Ío",
+    "Europa",
+    "Ganímedes"
+   ],
+   "a": 1,
+   "e": "Ío es el cuerpo más volcánico del sistema solar por las fuerzas de marea de Júpiter.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué nombre recibe el movimiento de la Tierra alrededor del Sol?",
+   "o": [
+    "Rotación",
+    "Precesión",
+    "Traslación",
+    "Nutación"
+   ],
+   "a": 2,
+   "e": "La traslación dura un año y, junto a la inclinación del eje, produce las estaciones.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el último planeta visitado por la sonda Voyager 2?",
+   "o": [
+    "Marte",
+    "Neptuno",
+    "Saturno",
+    "Venus"
+   ],
+   "a": 1,
+   "e": "La Voyager 2 sobrevoló Neptuno en 1989 y es la única nave que lo ha visitado.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué son las auroras polares?",
+   "o": [
+    "Reflejos del mar",
+    "Luces en el cielo causadas por partículas solares",
+    "Estrellas fugaces",
+    "Nubes luminosas"
+   ],
+   "a": 1,
+   "e": "Partículas del viento solar chocan con la atmósfera cerca de los polos y producen luz.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estación hay en el hemisferio sur cuando en el norte es invierno?",
+   "o": [
+    "Verano",
+    "Invierno",
+    "Primavera",
+    "Otoño"
+   ],
+   "a": 0,
+   "e": "Las estaciones están invertidas porque el eje inclinado expone cada hemisferio al Sol en momentos distintos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué sonda de la NASA estudió Saturno durante 13 años?",
+   "o": [
+    "Viking",
+    "Cassini",
+    "Juno",
+    "Dawn"
+   ],
+   "a": 1,
+   "e": "Cassini llegó a Saturno en 2004 y terminó en 2017 hundiéndose en su atmósfera.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos kilómetros mide aproximadamente el diámetro de la Tierra?",
+   "o": [
+    "Unos 1.200 km",
+    "Unos 120.000 km",
+    "Unos 500 km",
+    "Unos 12.700 km"
+   ],
+   "a": 3,
+   "e": "El diámetro medio es de 12.742 km, y el de la Luna es de unos 3.474 km.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta tiene un día de unas 10 horas?",
+   "o": [
+    "Júpiter",
+    "Mercurio",
+    "Venus",
+    "Marte"
+   ],
+   "a": 0,
+   "e": "Júpiter gira tan rápido que está achatado por los polos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estrella señala el norte en el cielo?",
+   "o": [
+    "Sirio",
+    "Rigel",
+    "Polaris",
+    "Capella"
+   ],
+   "a": 2,
+   "e": "Polaris está casi alineada con el eje de rotación terrestre y apenas se mueve.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta gira en sentido contrario al de la mayoría?",
+   "o": [
+    "Venus",
+    "Marte",
+    "Júpiter",
+    "Mercurio"
+   ],
+   "a": 0,
+   "e": "En Venus el Sol sale por el oeste.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué astrónomo alemán formuló tres leyes sobre el movimiento de los planetas?",
+   "o": [
+    "Isaac Newton",
+    "Johannes Kepler",
+    "Nicolás Copérnico",
+    "Tycho Brahe"
+   ],
+   "a": 1,
+   "e": "Kepler publicó sus leyes entre 1609 y 1619 usando los datos de Tycho Brahe.",
+   "l": 2
+  },
+  {
+   "q": "¿Dónde tiene la ESA su base de lanzamientos?",
+   "o": [
+    "En la Guayana Francesa",
+    "En Florida",
+    "En Siberia",
+    "En Japón"
+   ],
+   "a": 0,
+   "e": "Kourou está cerca del ecuador, y eso da un impulso extra a los cohetes.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un agujero negro?",
+   "o": [
+    "Una estrella apagada",
+    "Un planeta oscuro",
+    "Una región con gravedad tan fuerte que ni la luz escapa",
+    "Un hueco en el espacio"
+   ],
+   "a": 2,
+   "e": "Suele formarse cuando una estrella muy masiva colapsa sobre sí misma.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántas constelaciones del zodiaco hay?",
+   "o": [
+    "8",
+    "10",
+    "12",
+    "20"
+   ],
+   "a": 2,
+   "e": "El zodiaco incluye doce constelaciones que el Sol parece recorrer a lo largo del año.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué región entre Marte y Júpiter contiene millones de rocas?",
+   "o": [
+    "Nube de Oort",
+    "Cinturón de Kuiper",
+    "Anillo de fuego",
+    "Cinturón de asteroides"
+   ],
+   "a": 3,
+   "e": "Son restos que nunca llegaron a formar un planeta, a causa de la gravedad de Júpiter.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la luna más grande de Saturno?",
+   "o": [
+    "Titán",
+    "Encélado",
+    "Mimas",
+    "Rea"
+   ],
+   "a": 0,
+   "e": "Titán mide unos 5.150 km de diámetro y es la única luna con atmósfera densa.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mide una unidad astronómica?",
+   "o": [
+    "La distancia media Tierra-Sol",
+    "La distancia Tierra-Luna",
+    "El diámetro del Sol",
+    "Un año luz"
+   ],
+   "a": 0,
+   "e": "Una UA equivale a unos 150 millones de kilómetros.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tipo de galaxia es la Vía Láctea?",
+   "o": [
+    "Elíptica",
+    "Irregular",
+    "Espiral barrada",
+    "Anular"
+   ],
+   "a": 2,
+   "e": "Tiene brazos espirales y una barra de estrellas en el centro.",
+   "l": 2
+  },
+  {
+   "q": "¿Por qué Venus es tan brillante en el cielo?",
+   "o": [
+    "Produce su propia luz",
+    "Está muy lejos",
+    "Sus nubes reflejan mucha luz solar",
+    "Es muy pequeño"
+   ],
+   "a": 2,
+   "e": "Las nubes de ácido sulfúrico reflejan cerca del 70 % de la luz que reciben.",
+   "l": 2
+  },
+  {
+   "q": "¿En qué sentido gira la Tierra sobre su eje?",
+   "o": [
+    "De este a oeste",
+    "De norte a sur",
+    "De oeste a este",
+    "No gira"
+   ],
+   "a": 2,
+   "e": "Por eso el Sol parece salir por el este.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento antiguo servía para medir la altura de los astros?",
+   "o": [
+    "Sismógrafo",
+    "Barómetro",
+    "Astrolabio",
+    "Termómetro"
+   ],
+   "a": 2,
+   "e": "Permitía calcular la hora y la latitud observando el Sol o las estrellas.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuánto dura aproximadamente un ciclo completo de fases de la Luna?",
+   "o": [
+    "7 días",
+    "15 días",
+    "60 días",
+    "29,5 días"
+   ],
+   "a": 3,
+   "e": "De una luna nueva a la siguiente transcurren unos 29 días y medio.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué astrónoma descubrió el primer púlsar en 1967?",
+   "o": [
+    "Marie Curie",
+    "Jocelyn Bell",
+    "Caroline Herschel",
+    "Cecilia Payne"
+   ],
+   "a": 1,
+   "e": "Jocelyn Bell Burnell detectó señales de radio muy regulares de una estrella de neutrones.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué gas da a Marte su atmósfera, muy fina?",
+   "o": [
+    "Dióxido de carbono",
+    "Oxígeno",
+    "Nitrógeno",
+    "Metano"
+   ],
+   "a": 0,
+   "e": "El 95 % de su atmósfera es CO2 y su presión es menos del 1 % de la terrestre.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué sonda cruzó en 2012 hacia el espacio interestelar?",
+   "o": [
+    "Voyager 2",
+    "Voyager 1",
+    "Pioneer 11",
+    "Cassini"
+   ],
+   "a": 1,
+   "e": "La Voyager 1 es el objeto humano más lejano de la Tierra.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué lluvia de estrellas se ve cada agosto?",
+   "o": [
+    "Perseidas",
+    "Gemínidas",
+    "Leónidas",
+    "Líridas"
+   ],
+   "a": 0,
+   "e": "Las Perseidas se ven hacia el 12 de agosto y se conocen como Lágrimas de San Lorenzo.",
+   "l": 2
+  },
+  {
+   "q": "¿Dónde estaba el gran radiotelescopio de Arecibo?",
+   "o": [
+    "En Chile",
+    "En Australia",
+    "En Puerto Rico",
+    "En España"
+   ],
+   "a": 2,
+   "e": "Funcionó desde 1963 y colapsó en diciembre de 2020.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico propuso en el siglo XVI que la Tierra gira alrededor del Sol?",
+   "o": [
+    "Copérnico",
+    "Aristóteles",
+    "Ptolomeo",
+    "Newton"
+   ],
+   "a": 0,
+   "e": "Nicolás Copérnico publicó su teoría heliocéntrica en 1543.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es un meteorito?",
+   "o": [
+    "Una estrella fugaz",
+    "Un cometa",
+    "Un asteroide",
+    "Un fragmento de roca espacial que llega al suelo"
+   ],
+   "a": 3,
+   "e": "El meteoroide se llama meteoro al arder en el aire y meteorito si sobrevive y cae.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el planeta más pequeño del sistema solar?",
+   "o": [
+    "Marte",
+    "Venus",
+    "Neptuno",
+    "Mercurio"
+   ],
+   "a": 3,
+   "e": "Mercurio mide unos 4.880 km de diámetro, apenas más que la Luna.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuántos años luz está la estrella más cercana al Sol, Próxima Centauri?",
+   "o": [
+    "40 años luz",
+    "400 años luz",
+    "0,4 años luz",
+    "Algo más de 4 años luz"
+   ],
+   "a": 3,
+   "e": "Próxima Centauri está a unos 4,24 años luz.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta tiene un sistema de lunas llamadas galileanas?",
+   "o": [
+    "Saturno",
+    "Marte",
+    "Júpiter",
+    "Neptuno"
+   ],
+   "a": 2,
+   "e": "Son Ío, Europa, Ganímedes y Calisto, descubiertas por Galileo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mineral da a Marte su color rojo?",
+   "o": [
+    "Cobre",
+    "Sal",
+    "Óxido de hierro",
+    "Azufre puro"
+   ],
+   "a": 2,
+   "e": "El polvo de la superficie contiene óxido de hierro.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué provoca una estrella fugaz?",
+   "o": [
+    "Una estrella al caer",
+    "Un rayo",
+    "Un meteoroide que se quema en la atmósfera",
+    "Un cometa que choca"
+   ],
+   "a": 2,
+   "e": "Los meteoroides entran a decenas de km/s y se calientan por la fricción con el aire.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuándo se produce un eclipse total de Luna?",
+   "o": [
+    "Cuando la Luna tapa al Sol",
+    "Cuando hay luna nueva",
+    "Cuando Marte pasa cerca",
+    "Cuando la Tierra se interpone entre el Sol y la Luna llena"
+   ],
+   "a": 3,
+   "e": "La Luna se ve roja por la luz solar que se filtra por nuestra atmósfera.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué instrumento mide la dirección de un astro y se usa en la navegación nocturna?",
+   "o": [
+    "Reloj de arena",
+    "Sextante",
+    "Balanza",
+    "Cronómetro de cocina"
+   ],
+   "a": 1,
+   "e": "El sextante mide el ángulo entre un astro y el horizonte.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama el cráter lunar visible a simple vista, famoso por sus rayos?",
+   "o": [
+    "Copérnico",
+    "Aristarco",
+    "Kepler",
+    "Tycho"
+   ],
+   "a": 3,
+   "e": "Tycho es un cráter joven con rayos brillantes que se extienden cientos de kilómetros.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué región de la Luna se llama «mar de la Tranquilidad»?",
+   "o": [
+    "El lugar de alunizaje del Apolo 11",
+    "Un océano lunar",
+    "El polo norte",
+    "El lado oculto"
+   ],
+   "a": 0,
+   "e": "Los mares lunares son llanuras de lava endurecida, sin agua.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llama la estación espacial modular de China?",
+   "o": [
+    "Mir",
+    "Tiangong",
+    "Salyut",
+    "Skylab"
+   ],
+   "a": 1,
+   "e": "Tiangong es la estación modular china, completada en órbita a partir de 2021.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué observó la sonda Huygens en 2005?",
+   "o": [
+    "La superficie de Titán",
+    "La superficie de Venus",
+    "Un cometa",
+    "La Luna"
+   ],
+   "a": 0,
+   "e": "La sonda Huygens, de la ESA, descendió en Titán y mandó imágenes desde su superficie.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué fenómeno ocurre en el equinoccio?",
+   "o": [
+    "El día es más largo",
+    "La noche es más larga",
+    "El día y la noche duran casi lo mismo",
+    "Hay un eclipse"
+   ],
+   "a": 2,
+   "e": "Ocurre hacia el 20 de marzo y el 22 o 23 de septiembre.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué constelación tiene forma de W o de M?",
+   "o": [
+    "Orión",
+    "Escorpio",
+    "Leo",
+    "Casiopea"
+   ],
+   "a": 3,
+   "e": "Casiopea se ve en el cielo del norte durante todo el año.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué astro es el principal causante de las mareas, después de la Luna?",
+   "o": [
+    "Júpiter",
+    "El Sol",
+    "Marte",
+    "Venus"
+   ],
+   "a": 1,
+   "e": "Aunque el Sol es más masivo, la Luna está más cerca y por eso tiene mayor efecto.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico inglés demostró que la luz blanca se compone de colores?",
+   "o": [
+    "Charles Darwin",
+    "Michael Faraday",
+    "James Watt",
+    "Isaac Newton"
+   ],
+   "a": 3,
+   "e": "Con un prisma descompuso la luz del Sol en el espectro del arcoíris.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta tiene el Gran Cañón del Sistema Solar llamado Valles Marineris?",
+   "o": [
+    "Venus",
+    "Marte",
+    "Mercurio",
+    "Júpiter"
+   ],
+   "a": 1,
+   "e": "Valles Marineris mide unos 4.000 km de largo, más que toda Europa de este a oeste.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estrella forma, con Alfa y Beta Centauri, el grupo más cercano al Sol?",
+   "o": [
+    "Sirio",
+    "Próxima Centauri",
+    "Vega",
+    "Polaris"
+   ],
+   "a": 1,
+   "e": "Alfa Centauri es un sistema triple, y Próxima es el miembro más cercano a nosotros.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué nombre reciben las lunas más grandes de Júpiter descubiertas en 1610?",
+   "o": [
+    "Lunas troyanas",
+    "Lunas pastoras",
+    "Lunas lagrangianas",
+    "Lunas galileanas"
+   ],
+   "a": 3,
+   "e": "Son Ío, Europa, Ganímedes y Calisto.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estación termina cuando empieza el solsticio de invierno en el hemisferio norte?",
+   "o": [
+    "Otoño",
+    "Verano",
+    "Primavera",
+    "Invierno"
+   ],
+   "a": 0,
+   "e": "El invierno astronómico empieza hacia el 21 de diciembre.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué planeta tiene el año más largo de todos?",
+   "o": [
+    "Mercurio",
+    "Neptuno",
+    "Marte",
+    "Júpiter"
+   ],
+   "a": 1,
+   "e": "Neptuno tarda unos 165 años terrestres en dar una vuelta al Sol.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el planeta más lejano al que ha llegado una sonda en un sobrevuelo?",
+   "o": [
+    "Neptuno",
+    "Urano",
+    "Saturno",
+    "Plutón"
+   ],
+   "a": 0,
+   "e": "La Voyager 2 lo visitó en 1989.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué es una estrella doble?",
+   "o": [
+    "Una estrella muy grande",
+    "Dos estrellas que giran una alrededor de la otra",
+    "Una estrella dos veces más caliente",
+    "Un cometa"
+   ],
+   "a": 1,
+   "e": "Muchas estrellas del cielo forman parejas o grupos ligados por la gravedad.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué científico propuso que la Luna y los planetas no eran perfectos, al ver las manchas del Sol?",
+   "o": [
+    "Galileo",
+    "Copérnico",
+    "Ptolomeo",
+    "Aristóteles"
+   ],
+   "a": 0,
+   "e": "Sus observaciones contradijeron la idea de que los cielos eran perfectos e inmutables.",
+   "l": 2
+  }
+ ]
+}

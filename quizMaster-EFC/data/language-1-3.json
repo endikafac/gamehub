@@ -1,0 +1,725 @@
+{
+ "cat": "language",
+ "items": [
+  {
+   "q": "¿Cuál es el femenino de «emperador»?",
+   "o": [
+    "Emperadora",
+    "Emperatriz",
+    "Emperadriz",
+    "Emperadria"
+   ],
+   "a": 1,
+   "e": "Algunas palabras tienen una forma propia para el femenino: actor, actriz; emperador, emperatriz.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el femenino de «toro»?",
+   "o": [
+    "Toroa",
+    "Vaca",
+    "Torita",
+    "Terna"
+   ],
+   "a": 1,
+   "e": "Algunos animales tienen nombre distinto para el macho y la hembra.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el masculino de «yegua»?",
+   "o": [
+    "Caballo",
+    "Yegüo",
+    "Potro",
+    "Mulo"
+   ],
+   "a": 0,
+   "e": "La yegua es la hembra del caballo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de naves de guerra?",
+   "o": [
+    "Manada",
+    "Rebaño",
+    "Enjambre",
+    "Flota"
+   ],
+   "a": 3,
+   "e": "Una flota es un conjunto de barcos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de ovejas?",
+   "o": [
+    "Manada",
+    "Bandada",
+    "Enjambre",
+    "Rebaño"
+   ],
+   "a": 3,
+   "e": "Un rebaño es un grupo de ovejas o cabras.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de aves que vuelan juntas?",
+   "o": [
+    "Rebaño",
+    "Piara",
+    "Bandada",
+    "Jauría"
+   ],
+   "a": 2,
+   "e": "Una bandada de patos cruza el cielo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de perros de caza?",
+   "o": [
+    "Bandada",
+    "Jauría",
+    "Piara",
+    "Manada"
+   ],
+   "a": 1,
+   "e": "Una jauría es un grupo de perros que cazan juntos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es un sinónimo de «bonito»?",
+   "o": [
+    "Feo",
+    "Hermoso",
+    "Sucio",
+    "Antiguo"
+   ],
+   "a": 1,
+   "e": "Los sinónimos son palabras que significan casi lo mismo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es un sinónimo de «cansado»?",
+   "o": [
+    "Fuerte",
+    "Agotado",
+    "Alegre",
+    "Valiente"
+   ],
+   "a": 1,
+   "e": "Agotado y cansado indican poca energía.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es un sinónimo de «hablar»?",
+   "o": [
+    "Callar",
+    "Dormir",
+    "Conversar",
+    "Comer"
+   ],
+   "a": 2,
+   "e": "Conversar es hablar con otra persona.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el antónimo de «subir»?",
+   "o": [
+    "Saltar",
+    "Correr",
+    "Andar",
+    "Bajar"
+   ],
+   "a": 3,
+   "e": "Antónimos son palabras de significado contrario.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el antónimo de «cerca»?",
+   "o": [
+    "Aquí",
+    "Junto",
+    "Lejos",
+    "Dentro"
+   ],
+   "a": 2,
+   "e": "Cerca y lejos se refieren a la distancia.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el antónimo de «feliz»?",
+   "o": [
+    "Contento",
+    "Alegre",
+    "Dichoso",
+    "Desdichado"
+   ],
+   "a": 3,
+   "e": "Desdichado, triste y desgraciado son opuestos de feliz.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se escribe correctamente esta fruta redonda, roja o verde?",
+   "o": [
+    "Mansana",
+    "Manzanna",
+    "Manzanah",
+    "Manzana"
+   ],
+   "a": 3,
+   "e": "Manzana se escribe con Z.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se escribe el órgano con el que vemos?",
+   "o": [
+    "Ojo",
+    "Oxo",
+    "Ogo",
+    "Oyo"
+   ],
+   "a": 0,
+   "e": "Ojo se escribe con J.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estas palabras se escribe con «g»?",
+   "o": [
+    "Jirafa",
+    "Gigante",
+    "Jabón",
+    "Jarra"
+   ],
+   "a": 1,
+   "e": "Gigante lleva g en la primera y la segunda sílaba; jirafa, con j.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estas palabras se escribe con «j»?",
+   "o": [
+    "Gente",
+    "Gigante",
+    "Jirafa",
+    "Girasol"
+   ],
+   "a": 2,
+   "e": "Jirafa se escribe con J, aunque suene igual que la G de «gente».",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál de estas palabras se escribe con «y»?",
+   "o": [
+    "Playa",
+    "Pollo",
+    "Llave",
+    "Llama"
+   ],
+   "a": 0,
+   "e": "Playa se escribe con Y, como «yema» y «mayo».",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se escribe el lugar donde se guardan los libros?",
+   "o": [
+    "Bibliotega",
+    "Viblioteca",
+    "Bivlioteca",
+    "Biblioteca"
+   ],
+   "a": 3,
+   "e": "Biblioteca se escribe con B en las dos sílabas.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra está escrita correctamente?",
+   "o": [
+    "Ierba",
+    "Yerva",
+    "Hierba",
+    "Hierva"
+   ],
+   "a": 2,
+   "e": "Hierba, con H y B, es la planta verde que crece en el campo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra lleva tilde?",
+   "o": [
+    "Casa",
+    "Mesa",
+    "Libro",
+    "Música"
+   ],
+   "a": 3,
+   "e": "Música es esdrújula y todas las esdrújulas llevan tilde.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es aguda?",
+   "o": [
+    "Cama",
+    "Árbol",
+    "Mesa",
+    "Canción"
+   ],
+   "a": 3,
+   "e": "Canción tiene el golpe de voz en la última sílaba.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es llana?",
+   "o": [
+    "Canción",
+    "Teléfono",
+    "Mesa",
+    "Papel"
+   ],
+   "a": 2,
+   "e": "Mesa tiene el golpe de voz en la penúltima sílaba (me-).",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra es esdrújula?",
+   "o": [
+    "Pared",
+    "Ratón",
+    "Mesa",
+    "Pájaro"
+   ],
+   "a": 3,
+   "e": "Pájaro tiene el acento en la antepenúltima sílaba: pá-ja-ro.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas sílabas tiene «helicóptero»?",
+   "o": [
+    "Tres",
+    "Cinco",
+    "Cuatro",
+    "Seis"
+   ],
+   "a": 1,
+   "e": "Se divide en he-li-cóp-te-ro.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas sílabas tiene «ventana»?",
+   "o": [
+    "Dos",
+    "Cuatro",
+    "Tres",
+    "Cinco"
+   ],
+   "a": 2,
+   "e": "Se divide en ven-ta-na.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas sílabas tiene «avión»?",
+   "o": [
+    "Tres",
+    "Dos",
+    "Una",
+    "Cuatro"
+   ],
+   "a": 1,
+   "e": "Se divide en a-vión, porque «io» forma un diptongo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué clase de palabra es «saltar»?",
+   "o": [
+    "Nombre",
+    "Verbo",
+    "Adjetivo",
+    "Artículo"
+   ],
+   "a": 1,
+   "e": "Los verbos dicen acciones y terminan en -ar, -er o -ir.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué clase de palabra es «pequeño»?",
+   "o": [
+    "Verbo",
+    "Nombre",
+    "Adjetivo",
+    "Pronombre"
+   ],
+   "a": 2,
+   "e": "Los adjetivos nos dicen cómo es algo.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué clase de palabra es «el» en «el perro»?",
+   "o": [
+    "Artículo",
+    "Verbo",
+    "Adjetivo",
+    "Adverbio"
+   ],
+   "a": 0,
+   "e": "Los artículos acompañan al nombre: el, la, los, las, un, una.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llaman las palabras «yo, tú, él»?",
+   "o": [
+    "Verbos",
+    "Pronombres",
+    "Adjetivos",
+    "Nombres"
+   ],
+   "a": 1,
+   "e": "Los pronombres sustituyen al nombre.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el diminutivo de «mesa»?",
+   "o": [
+    "Mesona",
+    "Mesita",
+    "Mesón",
+    "Mesaza"
+   ],
+   "a": 1,
+   "e": "Los diminutivos hacen la palabra más pequeña o cariñosa.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el aumentativo de «libro»?",
+   "o": [
+    "Librito",
+    "Librote",
+    "Libreta",
+    "Libruco"
+   ],
+   "a": 1,
+   "e": "Los aumentativos hacen más grande: -ote, -ón, -azo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el diminutivo de «pájaro»?",
+   "o": [
+    "Pajarito",
+    "Pajarote",
+    "Pajarón",
+    "Pajaruco"
+   ],
+   "a": 0,
+   "e": "El diminutivo usual se forma con -ito.",
+   "l": 1
+  },
+  {
+   "q": "¿Con qué letra empieza siempre un nombre propio, como «Lucía»?",
+   "o": [
+    "Con mayúscula",
+    "Con minúscula",
+    "Con cualquier letra",
+    "Con tilde"
+   ],
+   "a": 0,
+   "e": "Los nombres de personas, ciudades y países empiezan por mayúscula.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué quiere decir la palabra «veloz»?",
+   "o": [
+    "Lento",
+    "Rápido",
+    "Pesado",
+    "Silencioso"
+   ],
+   "a": 1,
+   "e": "Veloz es sinónimo de rápido.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué palabra rima con «pájaro»?",
+   "o": [
+    "Cántaro",
+    "Árbol",
+    "Lápiz",
+    "Cama"
+   ],
+   "a": 0,
+   "e": "Pájaro y cántaro terminan en -aro.",
+   "l": 1
+  },
+  {
+   "q": "¿Quién escribió «El Principito», un libro sobre un niño de otro planeta?",
+   "o": [
+    "Julio Verne",
+    "Miguel de Cervantes",
+    "Antoine de Saint-Exupéry",
+    "Gloria Fuertes"
+   ],
+   "a": 2,
+   "e": "Publicado en 1943, es uno de los libros más traducidos del mundo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el libro donde encontramos el significado de las palabras?",
+   "o": [
+    "Diccionario",
+    "Atlas",
+    "Calendario",
+    "Álbum"
+   ],
+   "a": 0,
+   "e": "En el diccionario las palabras están ordenadas alfabéticamente.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la persona que escribe poemas?",
+   "o": [
+    "Pintor",
+    "Poeta",
+    "Panadero",
+    "Cartero"
+   ],
+   "a": 1,
+   "e": "Los poetas escriben versos, que a veces riman.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la persona que escribe novelas?",
+   "o": [
+    "Músico",
+    "Arquitecto",
+    "Novelista",
+    "Cocinero"
+   ],
+   "a": 2,
+   "e": "Don Quijote de la Mancha es una novela escrita por Cervantes.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un cuento?",
+   "o": [
+    "Una historia corta con personajes",
+    "Un tipo de mapa",
+    "Una receta",
+    "Un diccionario"
+   ],
+   "a": 0,
+   "e": "Los cuentos tienen principio, nudo y desenlace.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es una adivinanza?",
+   "o": [
+    "Una receta",
+    "Una carta",
+    "Un acertijo para adivinar una respuesta",
+    "Una lista de la compra"
+   ],
+   "a": 2,
+   "e": "«Blanca por dentro, verde por fuera... la pera» es una adivinanza clásica.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué es un trabalenguas?",
+   "o": [
+    "Una canción de cuna",
+    "Una frase difícil de pronunciar",
+    "Una receta de cocina",
+    "Una carta formal"
+   ],
+   "a": 1,
+   "e": "«Tres tristes tigres» es el más famoso.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuántas letras tiene la palabra «mariposa»?",
+   "o": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "a": 0,
+   "e": "Se cuenta m-a-r-i-p-o-s-a: ocho letras.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama una frase que pregunta algo?",
+   "o": [
+    "Exclamativa",
+    "Afirmativa",
+    "Interrogativa",
+    "Negativa"
+   ],
+   "a": 2,
+   "e": "Las preguntas se escriben entre signos de interrogación.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el signo «¿»?",
+   "o": [
+    "Interrogación de apertura",
+    "Paréntesis",
+    "Exclamación de cierre",
+    "Guion"
+   ],
+   "a": 0,
+   "e": "En español se escribe al principio y al final de las preguntas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el plural de «raíz»?",
+   "o": [
+    "Raízes",
+    "Raíz",
+    "Raízs",
+    "Raíces"
+   ],
+   "a": 3,
+   "e": "Se cambia la Z por C y se añade -es.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el femenino de «príncipe»?",
+   "o": [
+    "Príncipa",
+    "Princesa",
+    "Princeza",
+    "Prínciple"
+   ],
+   "a": 1,
+   "e": "Hay palabras con una forma femenina distinta de la masculina.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el femenino de «gallo»?",
+   "o": [
+    "Galla",
+    "Gallinera",
+    "Gallota",
+    "Gallina"
+   ],
+   "a": 3,
+   "e": "Gallo y gallina son macho y hembra.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de estrellas?",
+   "o": [
+    "Constelación",
+    "Rebaño",
+    "Piara",
+    "Jauría"
+   ],
+   "a": 0,
+   "e": "Una constelación es un grupo de estrellas que forma una figura.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el conjunto de hojas de un libro?",
+   "o": [
+    "Páginas",
+    "Rebaño",
+    "Piara",
+    "Bandada"
+   ],
+   "a": 0,
+   "e": "Un libro tiene muchas páginas.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «grande»?",
+   "o": [
+    "Pequeño",
+    "Enorme",
+    "Diminuto",
+    "Estrecho"
+   ],
+   "a": 1,
+   "e": "Enorme y grande se parecen en significado.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «casa»?",
+   "o": [
+    "Calle",
+    "Tienda",
+    "Jardín",
+    "Hogar"
+   ],
+   "a": 3,
+   "e": "Hogar es el lugar donde vivimos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «coche»?",
+   "o": [
+    "Bicicleta",
+    "Tren",
+    "Automóvil",
+    "Avión"
+   ],
+   "a": 2,
+   "e": "Coche y automóvil son sinónimos.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «amigo»?",
+   "o": [
+    "Compañero",
+    "Enemigo",
+    "Desconocido",
+    "Rival"
+   ],
+   "a": 0,
+   "e": "Un amigo es un compañero de confianza.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «mirar»?",
+   "o": [
+    "Observar",
+    "Cerrar",
+    "Oír",
+    "Tocar"
+   ],
+   "a": 0,
+   "e": "Observar es mirar con atención.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es un sinónimo de «empezar»?",
+   "o": [
+    "Iniciar",
+    "Terminar",
+    "Acabar",
+    "Dejar"
+   ],
+   "a": 0,
+   "e": "Iniciar y empezar significan lo mismo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el antónimo de «ligero»?",
+   "o": [
+    "Rápido",
+    "Fino",
+    "Bajo",
+    "Pesado"
+   ],
+   "a": 3,
+   "e": "Una pluma es ligera; un saco de arena, pesado.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el antónimo de «sucio»?",
+   "o": [
+    "Gordo",
+    "Limpio",
+    "Feo",
+    "Alto"
+   ],
+   "a": 1,
+   "e": "Una cara sucia se lava y queda limpia.",
+   "l": 1
+  }
+ ]
+}
