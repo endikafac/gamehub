@@ -1,0 +1,305 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Qué completa el refrán: «En casa del herrero...»?",
+   "o": [
+    "nunca falta hierro",
+    "todo es de acero",
+    "siempre hay fragua",
+    "cuchillo de palo"
+   ],
+   "a": 3,
+   "e": "Alude a que a veces quien más sabe de algo no lo tiene en su propia casa.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actriz protagonizó «Desayuno con diamantes» en 1961?",
+   "o": [
+    "Marilyn Monroe",
+    "Grace Kelly",
+    "Audrey Hepburn",
+    "Ingrid Bergman"
+   ],
+   "a": 2,
+   "e": "Hepburn encarnó a Holly Golightly en la película dirigida por Blake Edwards y basada en la novela de Truman Capote.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué artista española del cante y el baile era conocida como «la Faraona»?",
+   "o": [
+    "Concha Piquer",
+    "Lola Flores",
+    "Marifé de Triana",
+    "Isabel Pantoja"
+   ],
+   "a": 1,
+   "e": "Lola Flores, «la Faraona», fue una gran figura del folclore y del cine español del siglo XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué programa de TVE, presentado por Chicho Ibáñez Serrador, asustaba a los espectadores desde 1966?",
+   "o": [
+    "Historias para no dormir",
+    "Un, dos, tres",
+    "Estudio 1",
+    "Si lo sé no vengo"
+   ],
+   "a": 0,
+   "e": "Chicho Ibáñez Serrador creó esta serie de relatos de terror y misterio que marcó a varias generaciones.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué concurso español de TVE se hizo famoso con la frase «Un, dos, tres, responda otra vez»?",
+   "o": [
+    "Cifras y letras",
+    "Saber y ganar",
+    "La unión hace la fuerza",
+    "Un, dos, tres"
+   ],
+   "a": 3,
+   "e": "Se emitió desde 1972 y fue uno de los programas más populares de la televisión en España.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué refrán dice «Dime con quién andas y...»?",
+   "o": [
+    "te diré quién eres",
+    "te diré dónde vas",
+    "sabré qué piensas",
+    "no te diré nada"
+   ],
+   "a": 0,
+   "e": "Significa que las amistades de una persona dicen mucho sobre su carácter.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué escritor portugués ganó el Premio Nobel de Literatura en 1998 y escribió «Ensayo sobre la ceguera»?",
+   "o": [
+    "Fernando Pessoa",
+    "Eça de Queirós",
+    "José Saramago",
+    "António Lobo Antunes"
+   ],
+   "a": 2,
+   "e": "Saramago recibió el Nobel en 1998 y vivió sus últimos años en Lanzarote.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el primer ser humano en viajar al espacio, en 1961?",
+   "o": [
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "Buzz Aldrin",
+    "John Glenn"
+   ],
+   "a": 1,
+   "e": "Gagarin completó una órbita a la Tierra a bordo de la Vostok 1 el 12 de abril de 1961.",
+   "l": 5
+  },
+  {
+   "q": "¿Quién fue el primer hombre en pisar la Luna en 1969?",
+   "o": [
+    "Buzz Aldrin",
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Michael Collins"
+   ],
+   "a": 2,
+   "e": "Armstrong, comandante del Apolo 11, pisó la superficie lunar el 20 de julio de 1969; le siguió Buzz Aldrin.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué grupo británico, formado en Liverpool, lanzó el disco «Sgt. Pepper's Lonely Hearts Club Band»?",
+   "o": [
+    "The Beatles",
+    "The Rolling Stones",
+    "The Who",
+    "The Kinks"
+   ],
+   "a": 0,
+   "e": "Publicado en 1967, es uno de los álbumes más influyentes de la música popular.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor interpretó a Rhett Butler en «Lo que el viento se llevó»?",
+   "o": [
+    "Cary Grant",
+    "Clark Gable",
+    "James Stewart",
+    "Gary Cooper"
+   ],
+   "a": 1,
+   "e": "Gable encarnó al galán de la película de 1939, junto a Vivien Leigh como Scarlett O'Hara.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué poeta español escribió «Campos de Castilla» y «Soledades»?",
+   "o": [
+    "Miguel Hernández",
+    "Gerardo Diego",
+    "Luis Cernuda",
+    "Antonio Machado"
+   ],
+   "a": 3,
+   "e": "Machado publicó «Campos de Castilla» en 1912; sus versos describen el paisaje y el alma castellanos.",
+   "l": 5
+  },
+  {
+   "q": "¿Cómo se llama la ópera de Verdi en la que aparece el famoso brindis «Libiamo»?",
+   "o": [
+    "Aida",
+    "Rigoletto",
+    "La traviata",
+    "Nabucco"
+   ],
+   "a": 2,
+   "e": "«Libiamo ne' lieti calici» es el brindis del primer acto de «La traviata», estrenada en 1853.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué comediante, conocido como «El Gordo» junto a «El Flaco», formó dúo con Stan Laurel?",
+   "o": [
+    "Buster Keaton",
+    "Oliver Hardy",
+    "Harold Lloyd",
+    "Groucho Marx"
+   ],
+   "a": 1,
+   "e": "Laurel y Hardy fueron una pareja cómica del cine mudo y sonoro, conocida en español como «el Gordo y el Flaco».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué refrán completa: «Camarón que se duerme...»?",
+   "o": [
+    "se queda sin cena",
+    "pierde la concha",
+    "no verá la luz",
+    "se lo lleva la corriente"
+   ],
+   "a": 3,
+   "e": "Advierte que quien se descuida pierde oportunidades.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué aparato se popularizó en los hogares españoles en los años 60 y sustituyó a la radio como centro del salón?",
+   "o": [
+    "El televisor",
+    "El microondas",
+    "El ordenador personal",
+    "El teléfono móvil"
+   ],
+   "a": 0,
+   "e": "La televisión llegó a España en 1956 y se extendió en los hogares a lo largo de los años sesenta.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso pintor valenciano es conocido por sus cuadros llenos de luz mediterránea, como «Paseo a orillas del mar»?",
+   "o": [
+    "Joaquín Sorolla",
+    "Ignacio Zuloaga",
+    "Santiago Rusiñol",
+    "Mariano Fortuny"
+   ],
+   "a": 0,
+   "e": "Sorolla, luminista, retrató playas, niños y escenas valencianas a finales del siglo XIX y principios del XX.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cantante francesa era llamada «el gorrión de París»?",
+   "o": [
+    "Brigitte Bardot",
+    "Édith Piaf",
+    "Juliette Gréco",
+    "Dalida"
+   ],
+   "a": 1,
+   "e": "Piaf, intérprete de «La vie en rose», es un icono de la canción francesa.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué filósofo español escribió «La rebelión de las masas» y dijo «Yo soy yo y mi circunstancia»?",
+   "o": [
+    "Miguel de Unamuno",
+    "Julián Marías",
+    "José Ortega y Gasset",
+    "Fernando Savater"
+   ],
+   "a": 2,
+   "e": "Ortega y Gasset publicó «La rebelión de las masas» en 1930; la frase aparece en «Meditaciones del Quijote».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué actor español protagonizó «Bienvenido, Mister Marshall» y «El verdugo»?",
+   "o": [
+    "Fernando Fernán Gómez",
+    "Paco Martínez Soria",
+    "Alfredo Landa",
+    "José Isbert"
+   ],
+   "a": 3,
+   "e": "José Isbert interpretó al alcalde de Villar del Río en la comedia de Berlanga de 1953, y también a don Amadeo en «El verdugo».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué libro de Antoine de Saint-Exupéry cuenta la historia de un niño que viaja de planeta en planeta?",
+   "o": [
+    "Platero y yo",
+    "El principito",
+    "Alicia en el país de las maravillas",
+    "Pinocho"
+   ],
+   "a": 1,
+   "e": "Publicado en 1943, «El principito» es uno de los libros más traducidos de la historia.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué refrán dice: «Quien a buen árbol se arrima...»?",
+   "o": [
+    "buena sombra le cobija",
+    "nunca teme la tormenta",
+    "da fruto a su tiempo",
+    "pierde el camino"
+   ],
+   "a": 0,
+   "e": "Aconseja buscar buenas compañías y protectores, que ofrecen amparo.",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famoso cantaor flamenco, de nombre artístico Camarón, era de San Fernando (Cádiz)?",
+   "o": [
+    "Paco de Lucía",
+    "Antonio Mairena",
+    "Enrique Morente",
+    "Camarón de la Isla"
+   ],
+   "a": 3,
+   "e": "José Monge Cruz «Camarón» revolucionó el flamenco con discos como «La leyenda del tiempo» (1979).",
+   "l": 5
+  },
+  {
+   "q": "¿Qué cómico del cine mudo era llamado «el hombre que nunca sonreía»?",
+   "o": [
+    "Charles Chaplin",
+    "Harold Lloyd",
+    "Buster Keaton",
+    "Stan Laurel"
+   ],
+   "a": 2,
+   "e": "Keaton mantenía una expresión seria e imperturbable mientras hacía acrobacias increíbles en películas como «El maquinista de la General».",
+   "l": 5
+  },
+  {
+   "q": "¿Qué famosa cantante estadounidense de jazz era conocida como «la primera dama de la canción»?",
+   "o": [
+    "Billie Holiday",
+    "Nina Simone",
+    "Ella Fitzgerald",
+    "Aretha Franklin"
+   ],
+   "a": 2,
+   "e": "Ella Fitzgerald destacó por su voz y por su improvisación vocal, llamada «scat».",
+   "l": 5
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Cuál es la capital de Canadá?",
+   "o": [
+    "Toronto",
+    "Vancouver",
+    "Ottawa",
+    "Montreal"
+   ],
+   "a": 2,
+   "e": "Ottawa se encuentra en la provincia de Ontario, junto al río Ottawa, y no es la ciudad más grande del país.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la capital de Australia?",
+   "o": [
+    "Sídney",
+    "Canberra",
+    "Melbourne",
+    "Perth"
+   ],
+   "a": 1,
+   "e": "Canberra se eligió en 1908 como solución de compromiso entre las rivales Sídney y Melbourne.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el río más largo de Sudamérica y el de mayor caudal del mundo?",
+   "o": [
+    "El Orinoco",
+    "El Paraná",
+    "El Magdalena",
+    "El Amazonas"
+   ],
+   "a": 3,
+   "e": "El Amazonas transporta más agua que ningún otro río y atraviesa Perú, Colombia y Brasil.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la cordillera más larga de América, que recorre el oeste de Sudamérica?",
+   "o": [
+    "Los Andes",
+    "Las Rocosas",
+    "Los Apalaches",
+    "La Sierra Madre"
+   ],
+   "a": 0,
+   "e": "Los Andes se extienden unos 7.000 km desde Venezuela hasta Chile y Argentina.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país tiene la mayor población del mundo hispanohablante?",
+   "o": [
+    "España",
+    "Argentina",
+    "México",
+    "Colombia"
+   ],
+   "a": 2,
+   "e": "México supera a España en número de hablantes de español, y su capital es Ciudad de México.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mar es el más salado, donde se flota con facilidad por su alta salinidad?",
+   "o": [
+    "El mar Muerto",
+    "El mar Rojo",
+    "El mar Negro",
+    "El mar Báltico"
+   ],
+   "a": 0,
+   "e": "Su salinidad es casi diez veces la del océano, y se encuentra entre Israel, Jordania y Cisjordania.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la capital de Egipto?",
+   "o": [
+    "Alejandría",
+    "El Cairo",
+    "Luxor",
+    "Asuán"
+   ],
+   "a": 1,
+   "e": "El Cairo se alza a orillas del Nilo, cerca de las pirámides de Guiza.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el estrecho que separa España de África?",
+   "o": [
+    "El estrecho de Bering",
+    "El estrecho de Magallanes",
+    "El estrecho de Mesina",
+    "El estrecho de Gibraltar"
+   ],
+   "a": 3,
+   "e": "En su punto más estrecho, mide unos 14 km entre la península ibérica y Marruecos.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el pico más alto de España peninsular, en Sierra Nevada?",
+   "o": [
+    "El Aneto",
+    "El Mulhacén",
+    "El Teide",
+    "El Veleta"
+   ],
+   "a": 1,
+   "e": "El Mulhacén mide 3.479 m; el Aneto, en los Pirineos, es la cima más alta de ellos con 3.404 m.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la capital de Argentina?",
+   "o": [
+    "Buenos Aires",
+    "Córdoba",
+    "Rosario",
+    "Mendoza"
+   ],
+   "a": 0,
+   "e": "Buenos Aires está a orillas del Río de la Plata y es famosa como cuna del tango.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país africano es famoso por sus safaris en el Serengueti, junto con Kenia?",
+   "o": [
+    "Nigeria",
+    "Marruecos",
+    "Tanzania",
+    "Egipto"
+   ],
+   "a": 2,
+   "e": "El parque del Serengueti, en Tanzania, es famoso por la gran migración de ñus y cebras.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué río atraviesa Londres?",
+   "o": [
+    "El Sena",
+    "El Rin",
+    "El Danubio",
+    "El Támesis"
+   ],
+   "a": 3,
+   "e": "El Támesis nace en Gloucestershire y desemboca en el mar del Norte.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la capital de Turquía?",
+   "o": [
+    "Ankara",
+    "Estambul",
+    "Esmirna",
+    "Antalya"
+   ],
+   "a": 0,
+   "e": "Estambul es la ciudad más grande, pero Atatürk estableció la capital en Ankara en 1923.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país de Europa está formado por una gran bota y dos islas, Sicilia y Cerdeña?",
+   "o": [
+    "Grecia",
+    "Portugal",
+    "España",
+    "Italia"
+   ],
+   "a": 3,
+   "e": "Italia incluye la península y las dos mayores islas del Mediterráneo central.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país tiene su capital en Lima?",
+   "o": [
+    "Bolivia",
+    "Perú",
+    "Ecuador",
+    "Colombia"
+   ],
+   "a": 1,
+   "e": "Lima fue fundada por Francisco Pizarro en 1535 y está junto al Pacífico.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mar baña el norte de España con costa en Galicia, Asturias, Cantabria y el País Vasco?",
+   "o": [
+    "El mar Mediterráneo",
+    "El mar Báltico",
+    "El mar Cantábrico",
+    "El mar Negro"
+   ],
+   "a": 2,
+   "e": "El Cantábrico es la parte del Atlántico que baña la costa norte de España.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es el país más pequeño del mundo?",
+   "o": [
+    "Mónaco",
+    "El Vaticano",
+    "San Marino",
+    "Liechtenstein"
+   ],
+   "a": 1,
+   "e": "El Vaticano mide menos de 0,5 km² y está dentro de la ciudad de Roma.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué río divide Francia y Alemania en parte de su frontera?",
+   "o": [
+    "El Rin",
+    "El Sena",
+    "El Loira",
+    "El Ródano"
+   ],
+   "a": 0,
+   "e": "El Rin nace en los Alpes suizos, forma frontera entre varios países y desemboca en el mar del Norte.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué desierto se encuentra en el norte de Chile y es de los más secos del mundo?",
+   "o": [
+    "El Gobi",
+    "El Kalahari",
+    "El Sáhara",
+    "El Atacama"
+   ],
+   "a": 3,
+   "e": "En algunas zonas del Atacama pasan años sin llover.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la capital de Japón?",
+   "o": [
+    "Osaka",
+    "Kioto",
+    "Tokio",
+    "Hiroshima"
+   ],
+   "a": 2,
+   "e": "Tokio es la capital desde 1868; antes lo fue Kioto durante más de mil años.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué isla del Caribe es la más grande?",
+   "o": [
+    "La Española",
+    "Jamaica",
+    "Puerto Rico",
+    "Cuba"
+   ],
+   "a": 3,
+   "e": "Cuba es la mayor isla del Caribe, con capital en La Habana.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país es conocido como «la tierra de los mil lagos»?",
+   "o": [
+    "Noruega",
+    "Suiza",
+    "Finlandia",
+    "Canadá"
+   ],
+   "a": 2,
+   "e": "Finlandia tiene unos 188.000 lagos, aunque Canadá tiene más en total.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la capital de Rusia?",
+   "o": [
+    "Moscú",
+    "San Petersburgo",
+    "Kiev",
+    "Novosibirsk"
+   ],
+   "a": 0,
+   "e": "Moscú está a orillas del río Moscova y alberga el Kremlin.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué estrecho divide la ciudad de Estambul entre Europa y Asia?",
+   "o": [
+    "El estrecho de Gibraltar",
+    "El Bósforo",
+    "El canal de la Mancha",
+    "El estrecho de Mesina"
+   ],
+   "a": 1,
+   "e": "El Bósforo une el mar Negro con el mar de Mármara y, de ahí, con el Mediterráneo.",
+   "l": 2
+  },
+  {
+   "q": "¿Cuál es la capital de Marruecos?",
+   "o": [
+    "Casablanca",
+    "Marrakech",
+    "Rabat",
+    "Tánger"
+   ],
+   "a": 2,
+   "e": "Casablanca es la ciudad más grande, pero la capital administrativa es Rabat, junto al Atlántico.",
+   "l": 2
+  }
+ ]
+}

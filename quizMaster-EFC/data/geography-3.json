@@ -1,0 +1,305 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Qué tipo de clima predomina en la costa mediterránea española?",
+   "o": [
+    "Oceánico, lluvioso todo el año",
+    "Polar",
+    "Mediterráneo, de veranos secos y cálidos",
+    "Ecuatorial"
+   ],
+   "a": 2,
+   "e": "Inviernos suaves, veranos calurosos y lluvias concentradas en otoño y primavera caracterizan este clima.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué río atraviesa Zaragoza?",
+   "o": [
+    "El Tajo",
+    "El Ebro",
+    "El Duero",
+    "El Júcar"
+   ],
+   "a": 1,
+   "e": "El Ebro cruza La Rioja, Navarra, Aragón y Cataluña antes de desembocar en el Mediterráneo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué río pasa por Toledo y Lisboa?",
+   "o": [
+    "El Duero",
+    "El Guadiana",
+    "El Miño",
+    "El Tajo"
+   ],
+   "a": 3,
+   "e": "El Tajo es el río más largo de la península ibérica, con unos 1.007 km, y desemboca en el Atlántico en Lisboa.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué cordillera marca el límite entre Europa y Asia en Rusia?",
+   "o": [
+    "Los Urales",
+    "Los Alpes",
+    "El Cáucaso",
+    "Los Cárpatos"
+   ],
+   "a": 0,
+   "e": "Los Urales recorren de norte a sur unos 2.500 km y son uno de los límites convencionales entre ambos continentes.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el mayor lago de África?",
+   "o": [
+    "El lago Victoria",
+    "El lago Chad",
+    "El lago Tanganica",
+    "El lago Malaui"
+   ],
+   "a": 0,
+   "e": "Es compartido por Uganda, Kenia y Tanzania, y de él nace el Nilo Blanco.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué océano baña la costa oeste de África?",
+   "o": [
+    "El Índico",
+    "El Pacífico",
+    "El Atlántico",
+    "El Ártico"
+   ],
+   "a": 2,
+   "e": "La costa occidental africana, desde Marruecos hasta Sudáfrica, mira al Atlántico.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama la zona de clima templado que predomina en Galicia y la cornisa cantábrica?",
+   "o": [
+    "Desértico",
+    "Oceánico",
+    "Continental",
+    "Tropical"
+   ],
+   "a": 1,
+   "e": "Es lluvioso y de temperaturas suaves por la influencia del Atlántico, por eso allí el paisaje es verde.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la ciudad más poblada de Brasil?",
+   "o": [
+    "Brasilia",
+    "Río de Janeiro",
+    "Salvador",
+    "São Paulo"
+   ],
+   "a": 3,
+   "e": "Brasilia es la capital, construida a finales de los años 50, pero São Paulo es mucho más grande.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué isla de España es la más grande de las Baleares?",
+   "o": [
+    "Mallorca",
+    "Menorca",
+    "Ibiza",
+    "Formentera"
+   ],
+   "a": 0,
+   "e": "Mallorca ocupa unos 3.600 km² y concentra la mayor parte de la población del archipiélago.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué cadena montañosa une Francia, Suiza e Italia, y tiene el Mont Blanc como cima?",
+   "o": [
+    "Los Pirineos",
+    "Los Alpes",
+    "Los Apeninos",
+    "Los Cárpatos"
+   ],
+   "a": 1,
+   "e": "El Mont Blanc, de casi 4.808 m, es la cumbre más alta de los Alpes y de Europa occidental.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el país más poblado de África?",
+   "o": [
+    "Egipto",
+    "Etiopía",
+    "Nigeria",
+    "Sudáfrica"
+   ],
+   "a": 2,
+   "e": "Nigeria es el país con más habitantes de África, aunque su capital es Abuya, no Lagos.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama el mayor desierto de Asia, que se extiende entre Mongolia y China?",
+   "o": [
+    "El Sáhara",
+    "El Namib",
+    "El Néguev",
+    "El desierto de Gobi"
+   ],
+   "a": 3,
+   "e": "El Gobi tiene un clima extremo con inviernos muy fríos y veranos cálidos.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país tiene como capital Nairobi?",
+   "o": [
+    "Kenia",
+    "Tanzania",
+    "Uganda",
+    "Etiopía"
+   ],
+   "a": 0,
+   "e": "Nairobi es la capital de Kenia y está a unos 1.700 metros de altitud.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué río africano cruza la Selva del Congo y desemboca en el Atlántico?",
+   "o": [
+    "El Níger",
+    "El Nilo",
+    "El Congo",
+    "El Limpopo"
+   ],
+   "a": 2,
+   "e": "El río Congo es el más caudaloso de África y el segundo de la Tierra por caudal, tras el Amazonas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estado de EE. UU. es un archipiélago volcánico del Pacífico?",
+   "o": [
+    "Alaska",
+    "Hawái",
+    "Florida",
+    "Texas"
+   ],
+   "a": 1,
+   "e": "Hawái fue anexado en 1898 y se convirtió en el estado número 50 en 1959.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la capital de Suiza?",
+   "o": [
+    "Zúrich",
+    "Ginebra",
+    "Basilea",
+    "Berna"
+   ],
+   "a": 3,
+   "e": "Zúrich es la mayor ciudad, pero la sede del Gobierno federal es Berna.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el paralelo que marca el límite sur de la zona tropical?",
+   "o": [
+    "El trópico de Cáncer",
+    "El trópico de Capricornio",
+    "El círculo polar ártico",
+    "El ecuador"
+   ],
+   "a": 1,
+   "e": "Los trópicos están a unos 23,4 grados de latitud del ecuador, donde el Sol alcanza el cénit una vez al año.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es la capital de Colombia?",
+   "o": [
+    "Medellín",
+    "Cali",
+    "Cartagena",
+    "Bogotá"
+   ],
+   "a": 3,
+   "e": "Bogotá está a unos 2.600 metros de altitud, en una meseta de los Andes.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué río atraviesa Budapest, Viena y Belgrado?",
+   "o": [
+    "El Rin",
+    "El Elba",
+    "El Danubio",
+    "El Vístula"
+   ],
+   "a": 2,
+   "e": "El Danubio recorre diez países y desemboca en el mar Negro.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el mayor archipiélago del mundo por número de islas?",
+   "o": [
+    "Indonesia",
+    "Filipinas",
+    "Japón",
+    "Maldivas"
+   ],
+   "a": 0,
+   "e": "Indonesia cuenta con más de 17.000 islas, entre ellas Java, Sumatra y Borneo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué océano baña las costas de la India?",
+   "o": [
+    "El océano Índico",
+    "El océano Pacífico",
+    "El océano Atlántico",
+    "El océano Ártico"
+   ],
+   "a": 0,
+   "e": "El océano Índico recibe su nombre por la India.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué ciudad es la capital de Cataluña?",
+   "o": [
+    "Tarragona",
+    "Gerona",
+    "Lérida",
+    "Barcelona"
+   ],
+   "a": 3,
+   "e": "Barcelona es la capital de Cataluña y la segunda ciudad más grande de España.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el lago más profundo del mundo, en Siberia?",
+   "o": [
+    "El lago Titicaca",
+    "El lago Baikal",
+    "El lago Superior",
+    "El lago Victoria"
+   ],
+   "a": 1,
+   "e": "El Baikal supera los 1.600 metros de profundidad y contiene gran parte del agua dulce líquida del planeta.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país europeo tiene como capital Atenas y miles de islas en los mares Egeo y Jónico?",
+   "o": [
+    "Italia",
+    "Croacia",
+    "Grecia",
+    "Bulgaria"
+   ],
+   "a": 2,
+   "e": "Grecia es cuna de la democracia y de la filosofía occidental.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué zona del mundo tiene la fosa de las Marianas, la más profunda del océano?",
+   "o": [
+    "El océano Atlántico",
+    "El océano Índico",
+    "El océano Pacífico",
+    "El mar Mediterráneo"
+   ],
+   "a": 2,
+   "e": "La fosa de las Marianas supera los 10.900 metros de profundidad.",
+   "l": 3
+  }
+ ]
+}

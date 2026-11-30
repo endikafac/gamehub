@@ -1,0 +1,305 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿Qué acontecimiento de 1914 desencadenó la Primera Guerra Mundial?",
+   "o": [
+    "La invasión de Polonia",
+    "El asesinato del archiduque Francisco Fernando en Sarajevo",
+    "El hundimiento del Lusitania",
+    "La Revolución rusa"
+   ],
+   "a": 1,
+   "e": "El atentado del 28 de junio de 1914 activó el sistema de alianzas y llevó a la guerra en pocas semanas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tratado de 1919 puso fin oficialmente a la Primera Guerra Mundial con Alemania?",
+   "o": [
+    "El Tratado de Tordesillas",
+    "El Tratado de Utrecht",
+    "El Tratado de Maastricht",
+    "El Tratado de Versalles"
+   ],
+   "a": 3,
+   "e": "Impuso a Alemania reparaciones, pérdida de territorios y limitaciones militares, lo que generó resentimiento.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué crisis económica mundial comenzó en 1929 con el hundimiento de la bolsa de Nueva York?",
+   "o": [
+    "La Gran Depresión",
+    "La crisis del petróleo",
+    "La burbuja inmobiliaria",
+    "La Revolución Industrial"
+   ],
+   "a": 0,
+   "e": "El «crac del 29» provocó quiebras, paro masivo y tensiones políticas en todo el mundo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué movimiento ilustrado del siglo XVIII defendía la razón y el progreso frente a la superstición?",
+   "o": [
+    "El Barroco",
+    "El Romanticismo",
+    "La Ilustración",
+    "El Feudalismo"
+   ],
+   "a": 2,
+   "e": "Pensadores como Voltaire, Rousseau y Montesquieu inspiraron las revoluciones liberales.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál fue el lema de la Revolución francesa?",
+   "o": [
+    "Dios, patria, rey",
+    "Libertad, igualdad, fraternidad",
+    "Paz, pan y tierra",
+    "Orden y progreso"
+   ],
+   "a": 1,
+   "e": "El lema resume los ideales de 1789, y hoy es el lema oficial de Francia.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué batalla de 1815 supuso la derrota definitiva de Napoleón?",
+   "o": [
+    "Trafalgar",
+    "Austerlitz",
+    "Waterloo",
+    "Borodino"
+   ],
+   "a": 2,
+   "e": "En Waterloo, Napoleón fue vencido por los ejércitos británico y prusiano; después fue desterrado a Santa Elena.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué bloque de países se enfrentó a EE. UU. durante la Guerra Fría?",
+   "o": [
+    "La Unión Soviética",
+    "El Imperio otomano",
+    "El Tercer Reich",
+    "El Imperio japonés"
+   ],
+   "a": 0,
+   "e": "Ambas superpotencias se enfrentaron sin guerra directa entre 1947 y 1991, con carrera armamentística y espacial.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué año cayó el Muro de Berlín?",
+   "o": [
+    "1961",
+    "1975",
+    "1991",
+    "1989"
+   ],
+   "a": 3,
+   "e": "El 9 de noviembre de 1989 se abrió el muro que dividía la ciudad desde 1961, y Alemania se reunificó en 1990.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué general dirigió el bando sublevado en la Guerra Civil española y gobernó hasta 1975?",
+   "o": [
+    "Miguel Primo de Rivera",
+    "Emilio Mola",
+    "Francisco Franco",
+    "José Sanjurjo"
+   ],
+   "a": 2,
+   "e": "Franco fue jefe del Estado desde 1939 hasta su muerte en 1975, y después se inició la transición a la democracia.",
+   "l": 3
+  },
+  {
+   "q": "¿En qué año se aprobó la actual Constitución española?",
+   "o": [
+    "1978",
+    "1975",
+    "1981",
+    "1986"
+   ],
+   "a": 0,
+   "e": "Se votó en referéndum el 6 de diciembre de 1978 y consolidó la democracia parlamentaria.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país lanzó las bombas atómicas sobre Hiroshima y Nagasaki en 1945?",
+   "o": [
+    "Alemania",
+    "Reino Unido",
+    "La Unión Soviética",
+    "Estados Unidos"
+   ],
+   "a": 3,
+   "e": "Las bombas, lanzadas en agosto de 1945, precipitaron la rendición de Japón y el final de la Segunda Guerra Mundial.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué paz de 1648 puso fin a la Guerra de los Treinta Años en Europa?",
+   "o": [
+    "La Paz de Utrecht",
+    "La Paz de Westfalia",
+    "La Paz de Augsburgo",
+    "La Paz de Viena"
+   ],
+   "a": 1,
+   "e": "Westfalia sentó las bases de un sistema de Estados soberanos y reconoció la independencia de las Provincias Unidas.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué filósofo ilustrado escribió «El contrato social» en 1762?",
+   "o": [
+    "Jean-Jacques Rousseau",
+    "Voltaire",
+    "Montesquieu",
+    "Diderot"
+   ],
+   "a": 0,
+   "e": "Rousseau defendió que la autoridad legítima nace del acuerdo de los ciudadanos, idea clave de la soberanía popular.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué documento aprobado en 1776 proclamó la independencia de las Trece Colonias?",
+   "o": [
+    "La Carta Magna",
+    "La Constitución de Cádiz",
+    "La Declaración de los Derechos del Hombre",
+    "La Declaración de Independencia de EE. UU."
+   ],
+   "a": 3,
+   "e": "Redactada sobre todo por Thomas Jefferson, se adoptó el 4 de julio de 1776.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué nombre recibe la política de segregación racial que existió en Sudáfrica hasta 1994?",
+   "o": [
+    "Holocausto",
+    "Apartheid",
+    "Colonialismo",
+    "Esclavitud"
+   ],
+   "a": 1,
+   "e": "El apartheid separaba a las personas por su raza y negaba derechos a la mayoría negra; Nelson Mandela fue un símbolo de su lucha.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué Constitución española de 1812 se proclamó durante la guerra contra Napoleón?",
+   "o": [
+    "La Constitución de Bayona",
+    "La Constitución de 1876",
+    "La Constitución de Cádiz",
+    "La Constitución de 1931"
+   ],
+   "a": 2,
+   "e": "Conocida como «la Pepa», reconoció la soberanía nacional y la división de poderes.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país fue gobernado por Mao Zedong desde 1949?",
+   "o": [
+    "Japón",
+    "India",
+    "China",
+    "Vietnam"
+   ],
+   "a": 2,
+   "e": "Mao proclamó la República Popular China tras la victoria comunista en la guerra civil china.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué reino fue el último reducto musulmán en la península ibérica, conquistado en 1492?",
+   "o": [
+    "El reino nazarí de Granada",
+    "El reino de Valencia",
+    "El califato de Córdoba",
+    "El reino de Toledo"
+   ],
+   "a": 0,
+   "e": "El 2 de enero de 1492 Boabdil entregó Granada a los Reyes Católicos, poniendo fin a la Reconquista.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país de Europa tuvo como dictador a Benito Mussolini?",
+   "o": [
+    "Alemania",
+    "España",
+    "Portugal",
+    "Italia"
+   ],
+   "a": 3,
+   "e": "Mussolini fundó el fascismo y gobernó Italia desde 1922 hasta 1943.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué personaje, nacido en Córcega, fue vencido en Rusia por el invierno y la falta de suministros en 1812?",
+   "o": [
+    "Carlos XII de Suecia",
+    "Napoleón Bonaparte",
+    "Luis XIV",
+    "Federico el Grande"
+   ],
+   "a": 1,
+   "e": "La campaña rusa de 1812 destruyó la Grande Armée por el frío, el hambre y las enfermedades.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué derecho consiguieron las mujeres españolas en la Constitución de 1931?",
+   "o": [
+    "El derecho a la educación gratuita",
+    "El derecho a conducir",
+    "El derecho a heredar",
+    "El derecho al voto"
+   ],
+   "a": 3,
+   "e": "Clara Campoamor defendió el sufragio femenino, que se ejerció por primera vez en las elecciones de 1933.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué país fue la cuna de la Revolución Industrial a mediados del siglo XVIII?",
+   "o": [
+    "España",
+    "Gran Bretaña",
+    "Rusia",
+    "Japón"
+   ],
+   "a": 1,
+   "e": "La disponibilidad de carbón, capital y mercados coloniales ayudó a que la industrialización comenzara allí.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué suceso de 1898 supuso la pérdida de Cuba, Puerto Rico y Filipinas para España?",
+   "o": [
+    "La guerra con Estados Unidos",
+    "La batalla de Lepanto",
+    "La Guerra de Sucesión",
+    "La Guerra de la Independencia"
+   ],
+   "a": 0,
+   "e": "El Desastre del 98 provocó una profunda crisis de identidad que dio nombre a la Generación del 98.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué acuerdo de 1939 repartió Polonia entre Alemania y la Unión Soviética antes de la guerra?",
+   "o": [
+    "El Tratado de Brest-Litovsk",
+    "El Tratado de Rapallo",
+    "El pacto Ribbentrop-Mólotov",
+    "Los Acuerdos de Múnich"
+   ],
+   "a": 2,
+   "e": "El pacto de no agresión se firmó el 23 de agosto de 1939 y tenía un protocolo secreto de reparto.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué guerra enfrentó a los estados del norte y del sur de EE. UU. entre 1861 y 1865?",
+   "o": [
+    "La guerra de Independencia",
+    "La guerra de Vietnam",
+    "La guerra de Secesión",
+    "La guerra hispano-estadounidense"
+   ],
+   "a": 2,
+   "e": "Estalló en parte por la esclavitud, y tras la victoria del norte se abolió la esclavitud con la Decimotercera Enmienda.",
+   "l": 3
+  }
+ ]
+}

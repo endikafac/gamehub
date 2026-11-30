@@ -1,0 +1,305 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Qué proceso permite a las plantas fabricar su alimento con luz solar?",
+   "o": [
+    "La respiración celular",
+    "La fotosíntesis",
+    "La fermentación",
+    "La digestión"
+   ],
+   "a": 1,
+   "e": "En la fotosíntesis la planta usa luz, agua y dióxido de carbono para producir azúcares y libera oxígeno.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién escribió «Cien años de soledad»?",
+   "o": [
+    "Mario Vargas Llosa",
+    "Julio Cortázar",
+    "Gabriel García Márquez",
+    "Pablo Neruda"
+   ],
+   "a": 2,
+   "e": "Publicada en 1967, es la novela más conocida del realismo mágico y de su autor colombiano, Nobel en 1982.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué científica descubrió el polonio y el radio y ganó dos premios Nobel?",
+   "o": [
+    "Rosalind Franklin",
+    "Ada Lovelace",
+    "Lise Meitner",
+    "Marie Curie"
+   ],
+   "a": 3,
+   "e": "Marie Curie ganó el Nobel de Física en 1903 y el de Química en 1911, y estudió la radiactividad.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuál es el símbolo químico del oro?",
+   "o": [
+    "Au",
+    "Ag",
+    "Or",
+    "Go"
+   ],
+   "a": 0,
+   "e": "Au viene del latín «aurum»; Ag, la plata, procede de «argentum».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué nombre recibe el miedo a los espacios cerrados?",
+   "o": [
+    "Agorafobia",
+    "Acrofobia",
+    "Claustrofobia",
+    "Aracnofobia"
+   ],
+   "a": 2,
+   "e": "La claustrofobia es el temor a lugares cerrados; la agorafobia es el temor a espacios abiertos o multitudes.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué obra de teatro de Shakespeare tiene como protagonistas a dos jóvenes de familias enfrentadas en Verona?",
+   "o": [
+    "Hamlet",
+    "Otelo",
+    "Macbeth",
+    "Romeo y Julieta"
+   ],
+   "a": 3,
+   "e": "Romeo Montesco y Julieta Capuleto se enamoran a pesar del odio entre sus familias, con un final trágico.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué completa el refrán: «Más vale pájaro en mano que...»?",
+   "o": [
+    "ciento volando",
+    "dos en el nido",
+    "un gato en casa",
+    "una jaula vacía"
+   ],
+   "a": 0,
+   "e": "Aconseja valorar lo seguro frente a lo incierto, aunque parezca más prometedor.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué órgano produce la insulina?",
+   "o": [
+    "El hígado",
+    "El páncreas",
+    "El estómago",
+    "La vesícula biliar"
+   ],
+   "a": 1,
+   "e": "La insulina regula el nivel de azúcar en la sangre; su falta o ineficacia causa la diabetes.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué famosa pintura de Picasso retrata el bombardeo de una localidad vasca en 1937?",
+   "o": [
+    "El Guernica",
+    "Las señoritas de Aviñón",
+    "La vida",
+    "El viejo guitarrista"
+   ],
+   "a": 0,
+   "e": "Picasso pintó el Guernica para el pabellón español de la Exposición de París de 1937 como denuncia de la guerra.",
+   "l": 3
+  },
+  {
+   "q": "¿Cuántos jugadores tiene un equipo de baloncesto en pista?",
+   "o": [
+    "Seis",
+    "Siete",
+    "Cinco",
+    "Cuatro"
+   ],
+   "a": 2,
+   "e": "El baloncesto se juega con cinco jugadores por equipo en pista, y se anota encestando el balón en la canasta rival.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué mineral es el más duro de la escala de Mohs?",
+   "o": [
+    "El cuarzo",
+    "El acero",
+    "El granito",
+    "El diamante"
+   ],
+   "a": 3,
+   "e": "El diamante ocupa el 10 de la escala de Mohs y solo puede rayarse con otro diamante.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué se celebra el 1 de mayo en gran parte del mundo?",
+   "o": [
+    "El Día de la Madre",
+    "El Día del Trabajo",
+    "El Día de la Tierra",
+    "El Día de la Constitución"
+   ],
+   "a": 1,
+   "e": "Conmemora las luchas obreras por la jornada de ocho horas, nacidas a finales del siglo XIX en Chicago.",
+   "l": 3
+  },
+  {
+   "q": "¿Quién es el autor de las «Novelas ejemplares», publicadas en 1613?",
+   "o": [
+    "Lope de Vega",
+    "Miguel de Cervantes",
+    "Francisco de Quevedo",
+    "Calderón de la Barca"
+   ],
+   "a": 1,
+   "e": "Cervantes reunió doce relatos en las «Novelas ejemplares», entre ellas «Rinconete y Cortadillo».",
+   "l": 3
+  },
+  {
+   "q": "¿Qué es un haiku?",
+   "o": [
+    "Un poema breve de origen japonés",
+    "Un plato de pescado crudo",
+    "Un tipo de kimono",
+    "Un arte marcial"
+   ],
+   "a": 0,
+   "e": "El haiku suele tener tres versos de 5, 7 y 5 sílabas y suele evocar la naturaleza.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué arquitecto catalán diseñó la Sagrada Familia de Barcelona?",
+   "o": [
+    "Santiago Calatrava",
+    "Josep Puig i Cadafalch",
+    "Ricardo Bofill",
+    "Antoni Gaudí"
+   ],
+   "a": 3,
+   "e": "Gaudí se dedicó a la Sagrada Familia desde 1883 hasta su muerte en 1926 y la obra siguió después sin él.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué estudia la meteorología?",
+   "o": [
+    "Los terremotos",
+    "Los meteoritos únicamente",
+    "Los fenómenos de la atmósfera y el tiempo",
+    "Las rocas"
+   ],
+   "a": 2,
+   "e": "Se ocupa de la lluvia, el viento, las nubes y la temperatura para predecir el tiempo.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué tipo de sangre se considera donante universal de glóbulos rojos?",
+   "o": [
+    "O negativo",
+    "AB positivo",
+    "A positivo",
+    "B positivo"
+   ],
+   "a": 0,
+   "e": "La sangre O negativo carece de antígenos A, B y Rh, por lo que puede transfundirse en casos de urgencia.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué escritor inglés creó al personaje de Oliver Twist?",
+   "o": [
+    "Jane Austen",
+    "Oscar Wilde",
+    "Rudyard Kipling",
+    "Charles Dickens"
+   ],
+   "a": 3,
+   "e": "Dickens publicó «Oliver Twist» en 1838 y denunció las duras condiciones de vida de los niños pobres.",
+   "l": 3
+  },
+  {
+   "q": "¿Cómo se llama la lengua artificial creada por Zamenhof para facilitar la comunicación internacional?",
+   "o": [
+    "Latín",
+    "Esperanto",
+    "Volapük",
+    "Klingon"
+   ],
+   "a": 1,
+   "e": "Ludwik Zamenhof publicó el esperanto en 1887 con la idea de una lengua neutra y fácil de aprender.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué significa la expresión «tirar la casa por la ventana»?",
+   "o": [
+    "Mudarse de casa",
+    "Hacer limpieza general",
+    "Gastar mucho dinero en una ocasión",
+    "Perder las llaves"
+   ],
+   "a": 2,
+   "e": "Se usa cuando se hace un gasto exagerado, por ejemplo en una fiesta o una celebración.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué instrumento mide los terremotos?",
+   "o": [
+    "El barómetro",
+    "El sismógrafo",
+    "El anemómetro",
+    "El higrómetro"
+   ],
+   "a": 1,
+   "e": "El sismógrafo registra las vibraciones del suelo y permite estimar la intensidad de un temblor.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué película de 1942, con Humphrey Bogart e Ingrid Bergman, transcurre en una ciudad marroquí y lleva su nombre?",
+   "o": [
+    "Lo que el viento se llevó",
+    "Ciudadano Kane",
+    "El halcón maltés",
+    "Casablanca"
+   ],
+   "a": 3,
+   "e": "Dirigida por Michael Curtiz y protagonizada por Humphrey Bogart e Ingrid Bergman, es un clásico del cine.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué quiere decir la palabra «herbívoro»?",
+   "o": [
+    "Animal que se alimenta de plantas",
+    "Animal que come carne",
+    "Animal que come de todo",
+    "Animal que solo come insectos"
+   ],
+   "a": 0,
+   "e": "Un herbívoro, como la vaca o el conejo, basa su dieta en vegetales.",
+   "l": 3
+  },
+  {
+   "q": "¿A qué grupo pertenece el delfín: peces o mamíferos?",
+   "o": [
+    "Peces",
+    "Reptiles",
+    "Mamíferos",
+    "Anfibios"
+   ],
+   "a": 2,
+   "e": "El delfín respira aire con pulmones, es de sangre caliente y amamanta a sus crías.",
+   "l": 3
+  },
+  {
+   "q": "¿Qué líquido corporal transporta oxígeno gracias a la hemoglobina?",
+   "o": [
+    "La saliva",
+    "La bilis",
+    "La sangre",
+    "El sudor"
+   ],
+   "a": 2,
+   "e": "La hemoglobina de los glóbulos rojos se une al oxígeno y le da su color rojo a la sangre.",
+   "l": 3
+  }
+ ]
+}

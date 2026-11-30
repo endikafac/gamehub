@@ -1,0 +1,305 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Cuántos dedos tiene una mano normal?",
+   "o": [
+    "Tres",
+    "Siete",
+    "Diez",
+    "Cinco"
+   ],
+   "a": 3,
+   "e": "Cada mano tiene cinco dedos: el pulgar, el índice, el corazón, el anular y el meñique.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué parte del cuerpo vemos?",
+   "o": [
+    "Con las orejas",
+    "Con los ojos",
+    "Con la nariz",
+    "Con las manos"
+   ],
+   "a": 1,
+   "e": "Los ojos reciben la luz y envían la información al cerebro, que forma la imagen.",
+   "l": 0
+  },
+  {
+   "q": "¿De qué color es el cielo en un día soleado sin nubes?",
+   "o": [
+    "Azul",
+    "Verde",
+    "Rojo",
+    "Negro"
+   ],
+   "a": 0,
+   "e": "La luz del Sol se dispersa en la atmósfera y vemos sobre todo el color azul.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal dice «miau»?",
+   "o": [
+    "El perro",
+    "La vaca",
+    "El gato",
+    "El pato"
+   ],
+   "a": 2,
+   "e": "Los gatos maúllan para comunicarse con las personas y con otros gatos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué bebida producen las vacas?",
+   "o": [
+    "Leche",
+    "Zumo",
+    "Refresco",
+    "Agua"
+   ],
+   "a": 0,
+   "e": "Las vacas dan leche, con la que se hacen también queso, yogur y mantequilla.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas ruedas tiene una bicicleta?",
+   "o": [
+    "Cuatro",
+    "Dos",
+    "Tres",
+    "Seis"
+   ],
+   "a": 1,
+   "e": "La bicicleta tiene dos ruedas, por eso su nombre empieza por «bi», que significa dos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para lavarnos los dientes?",
+   "o": [
+    "Un peine",
+    "Una esponja de baño",
+    "Un cepillo y pasta de dientes",
+    "Un tenedor"
+   ],
+   "a": 2,
+   "e": "Lavarse los dientes después de comer evita las caries y mantiene la boca sana.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué fruta es amarilla y alargada?",
+   "o": [
+    "La fresa",
+    "La manzana roja",
+    "La uva",
+    "El plátano"
+   ],
+   "a": 3,
+   "e": "El plátano o banana tiene una cáscara amarilla que se quita antes de comerlo.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal pone huevos?",
+   "o": [
+    "El caballo",
+    "El conejo",
+    "El perro",
+    "La gallina"
+   ],
+   "a": 3,
+   "e": "Las gallinas ponen huevos, y de algunos de ellos nacen pollitos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué estación del año es la más calurosa?",
+   "o": [
+    "El invierno",
+    "El verano",
+    "El otoño",
+    "La primavera"
+   ],
+   "a": 1,
+   "e": "En verano los días son más largos y el Sol calienta más.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usamos para escribir en un cuaderno?",
+   "o": [
+    "Una cuchara",
+    "Un zapato",
+    "Un lápiz",
+    "Una toalla"
+   ],
+   "a": 2,
+   "e": "El lápiz deja una marca de grafito que se puede borrar con una goma.",
+   "l": 0
+  },
+  {
+   "q": "¿Cuántas patas tiene un perro?",
+   "o": [
+    "Cuatro",
+    "Dos",
+    "Seis",
+    "Ocho"
+   ],
+   "a": 0,
+   "e": "El perro es un animal cuadrúpedo: camina con cuatro patas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué órgano del cuerpo late en el pecho?",
+   "o": [
+    "El estómago",
+    "El corazón",
+    "El pie",
+    "La nariz"
+   ],
+   "a": 1,
+   "e": "El corazón bombea la sangre por todo el cuerpo sin parar, incluso mientras dormimos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué comida hacen las abejas?",
+   "o": [
+    "Miel",
+    "Chocolate",
+    "Pan",
+    "Mermelada"
+   ],
+   "a": 0,
+   "e": "Las abejas recogen el néctar de las flores y lo transforman en miel.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hace un bombero?",
+   "o": [
+    "Cura dientes",
+    "Conduce autobuses",
+    "Apaga incendios",
+    "Hace pan"
+   ],
+   "a": 2,
+   "e": "Los bomberos apagan fuegos y también ayudan a las personas en accidentes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué número va después del 9?",
+   "o": [
+    "El 8",
+    "El 11",
+    "El 7",
+    "El 10"
+   ],
+   "a": 3,
+   "e": "Después del nueve viene el diez, el primer número de dos cifras.",
+   "l": 0
+  },
+  {
+   "q": "¿Para qué sirve un paraguas?",
+   "o": [
+    "Para cortar papel",
+    "Para escuchar música",
+    "Para no mojarnos con la lluvia",
+    "Para dormir"
+   ],
+   "a": 2,
+   "e": "El paraguas se abre sobre nuestra cabeza y el agua resbala por encima.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué color sale al mezclar azul y amarillo?",
+   "o": [
+    "Rojo",
+    "Verde",
+    "Morado",
+    "Naranja"
+   ],
+   "a": 1,
+   "e": "Mezclando pintura azul y amarilla se obtiene verde, como las hojas de los árboles.",
+   "l": 0
+  },
+  {
+   "q": "¿Dónde viven los peces?",
+   "o": [
+    "En el agua",
+    "En los árboles",
+    "En las cuevas de montaña",
+    "En el desierto"
+   ],
+   "a": 0,
+   "e": "Los peces respiran bajo el agua gracias a unas partes llamadas branquias.",
+   "l": 0
+  },
+  {
+   "q": "¿Con qué parte del cuerpo olemos?",
+   "o": [
+    "Con la rodilla",
+    "Con el codo",
+    "Con el pelo",
+    "Con la nariz"
+   ],
+   "a": 3,
+   "e": "La nariz detecta los olores del aire y nos avisa, por ejemplo, de la comida rica.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal tiene una trompa muy larga?",
+   "o": [
+    "El león",
+    "El conejo",
+    "El elefante",
+    "La tortuga"
+   ],
+   "a": 2,
+   "e": "El elefante usa su trompa para beber, oler, coger comida y saludar a otros elefantes.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué astro nos da luz y calor de día?",
+   "o": [
+    "La Luna",
+    "El Sol",
+    "Una estrella fugaz",
+    "Un planeta lejano"
+   ],
+   "a": 1,
+   "e": "El Sol es una estrella enorme; sin su luz y su calor no podría haber vida en la Tierra.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacemos con la boca cuando comemos?",
+   "o": [
+    "Aplaudir",
+    "Parpadear",
+    "Oler",
+    "Masticar"
+   ],
+   "a": 3,
+   "e": "Masticamos para triturar la comida con los dientes antes de tragarla.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama el animal pequeño que da seda y se convierte en mariposa?",
+   "o": [
+    "La oruga",
+    "La hormiga",
+    "La araña",
+    "El saltamontes"
+   ],
+   "a": 0,
+   "e": "La oruga se encierra en un capullo y, después de un tiempo, sale convertida en mariposa.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué prenda nos ponemos en los pies antes de los zapatos?",
+   "o": [
+    "Los guantes",
+    "Los calcetines",
+    "El gorro",
+    "La bufanda"
+   ],
+   "a": 1,
+   "e": "Los calcetines mantienen los pies calentitos y evitan rozaduras con el zapato.",
+   "l": 0
+  }
+ ]
+}

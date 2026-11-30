@@ -1,0 +1,305 @@
+{
+ "cat": "general",
+ "items": [
+  {
+   "q": "¿Qué autor escribió «La Regenta», ambientada en la ciudad de Vetusta?",
+   "o": [
+    "Benito Pérez Galdós",
+    "Emilia Pardo Bazán",
+    "Leopoldo Alas «Clarín»",
+    "Juan Valera"
+   ],
+   "a": 2,
+   "e": "Publicada en 1884-1885, es una de las grandes novelas realistas españolas y retrata la vida provinciana.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué filósofo es autor de la frase «Pienso, luego existo»?",
+   "o": [
+    "René Descartes",
+    "Immanuel Kant",
+    "David Hume",
+    "Friedrich Nietzsche"
+   ],
+   "a": 0,
+   "e": "Descartes la formuló en el «Discurso del método» (1637) como primera verdad indudable del conocimiento.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama el efecto por el cual un sonido parece más agudo al acercarse su fuente?",
+   "o": [
+    "Efecto invernadero",
+    "Efecto Doppler",
+    "Efecto mariposa",
+    "Efecto Coriolis"
+   ],
+   "a": 1,
+   "e": "El efecto Doppler es el cambio de frecuencia de una onda por el movimiento relativo entre emisor y observador, como la sirena de una ambulancia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué científico propuso la teoría de la evolución por selección natural?",
+   "o": [
+    "Gregor Mendel",
+    "Louis Pasteur",
+    "Alfred Wegener",
+    "Charles Darwin"
+   ],
+   "a": 3,
+   "e": "Darwin la expuso en «El origen de las especies» (1859), tras su viaje a bordo del Beagle.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué director rodó «Psicosis» en 1960?",
+   "o": [
+    "Stanley Kubrick",
+    "Billy Wilder",
+    "Orson Welles",
+    "Alfred Hitchcock"
+   ],
+   "a": 3,
+   "e": "Hitchcock, maestro del suspense, filmó la escena de la ducha con decenas de planos cortos y muy medidos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué quiere decir «ad hoc»?",
+   "o": [
+    "Para esto, para un fin concreto",
+    "Hasta el infinito",
+    "Por casualidad",
+    "En contra de"
+   ],
+   "a": 0,
+   "e": "Es una locución latina usada para algo hecho o dispuesto específicamente para un propósito.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué escritor argentino es autor de «El Aleph» y «Ficciones»?",
+   "o": [
+    "Ernesto Sabato",
+    "Jorge Luis Borges",
+    "Adolfo Bioy Casares",
+    "Julio Cortázar"
+   ],
+   "a": 1,
+   "e": "Borges, maestro del relato breve, exploró temas como el infinito, los laberintos y los espejos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué órgano del cuerpo humano es el más grande?",
+   "o": [
+    "El hígado",
+    "El intestino delgado",
+    "La piel",
+    "El cerebro"
+   ],
+   "a": 2,
+   "e": "La piel cubre todo el cuerpo, nos protege y regula la temperatura; el hígado es la mayor glándula interna.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué compositor sordo escribió la Novena Sinfonía con el «Himno a la alegría»?",
+   "o": [
+    "Johannes Brahms",
+    "Ludwig van Beethoven",
+    "Franz Schubert",
+    "Joseph Haydn"
+   ],
+   "a": 1,
+   "e": "Beethoven estrenó la Novena en 1824, cuando ya no oía casi nada; su melodía es el himno de la Unión Europea.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa «in vitro»?",
+   "o": [
+    "En un recipiente de laboratorio, fuera del organismo",
+    "Dentro del cuerpo",
+    "En el mar",
+    "Con ayuda de máquinas únicamente"
+   ],
+   "a": 0,
+   "e": "Del latín «en el vidrio», se aplica a procesos realizados en tubos de ensayo o placas, como la fecundación in vitro.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el metal líquido a temperatura ambiente?",
+   "o": [
+    "El plomo",
+    "El aluminio",
+    "El mercurio",
+    "El estaño"
+   ],
+   "a": 2,
+   "e": "El mercurio funde a unos 39 grados bajo cero y se usó mucho en termómetros antiguos, aunque es tóxico.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué novela de Orwell describe un Estado totalitario dirigido por el Gran Hermano?",
+   "o": [
+    "Rebelión en la granja",
+    "Un mundo feliz",
+    "Fahrenheit 451",
+    "1984"
+   ],
+   "a": 3,
+   "e": "La novela de George Orwell, publicada en 1949, popularizó términos como «Gran Hermano» o «neolengua».",
+   "l": 4
+  },
+  {
+   "q": "¿Qué rama de la economía estudia el comportamiento de los precios y el consumo de toda la economía de un país?",
+   "o": [
+    "La microeconomía",
+    "La macroeconomía",
+    "La econometría",
+    "La demografía"
+   ],
+   "a": 1,
+   "e": "La macroeconomía analiza variables globales como el PIB, el desempleo o la inflación.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué artista creó la escultura «El pensador»?",
+   "o": [
+    "Auguste Rodin",
+    "Donatello",
+    "Miguel Ángel",
+    "Constantin Brancusi"
+   ],
+   "a": 0,
+   "e": "Rodin la concibió como parte de «La puerta del Infierno» inspirada en la «Divina comedia» de Dante.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué ley física afirma que a toda acción corresponde una reacción igual y contraria?",
+   "o": [
+    "La ley de Ohm",
+    "La ley de Boyle",
+    "La tercera ley de Newton",
+    "La primera ley de Kepler"
+   ],
+   "a": 2,
+   "e": "Es el principio de acción y reacción, base, por ejemplo, de cómo se propulsan los cohetes.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué quiere decir la expresión «pasar el Rubicón»?",
+   "o": [
+    "Cruzar un río grande",
+    "Retirarse de un lugar",
+    "Rendirse sin luchar",
+    "Tomar una decisión irreversible"
+   ],
+   "a": 3,
+   "e": "Alude a Julio César, que cruzó el río Rubicón con sus tropas en el 49 a. C. iniciando una guerra civil.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el nombre de la fobia a las alturas?",
+   "o": [
+    "Hidrofobia",
+    "Xenofobia",
+    "Claustrofobia",
+    "Acrofobia"
+   ],
+   "a": 3,
+   "e": "Acrofobia viene del griego «acro», altura, y «fobos», miedo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué escultor renacentista italiano creó el David de mármol que se expone en Florencia?",
+   "o": [
+    "Donatello",
+    "Bernini",
+    "Miguel Ángel",
+    "Cellini"
+   ],
+   "a": 2,
+   "e": "Miguel Ángel esculpió el David entre 1501 y 1504, a partir de un bloque de mármol que otros habían abandonado.",
+   "l": 4
+  },
+  {
+   "q": "¿De qué país procede el queso Edam, de corteza roja y forma esférica?",
+   "o": [
+    "Suiza",
+    "Países Bajos",
+    "Italia",
+    "Dinamarca"
+   ],
+   "a": 1,
+   "e": "El Edam toma su nombre de la ciudad neerlandesa de Edam, y la corteza roja es una cera protectora.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué bebida alcohólica se obtiene fermentando el zumo de uva?",
+   "o": [
+    "El vino",
+    "La cerveza",
+    "La sidra",
+    "El whisky"
+   ],
+   "a": 0,
+   "e": "El vino resulta de la fermentación del mosto de uva, en la que las levaduras convierten el azúcar en alcohol.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué obra de Federico García Lorca trata de una madre que impone un luto severo a sus cinco hijas?",
+   "o": [
+    "La casa de Bernarda Alba",
+    "Bodas de sangre",
+    "Yerma",
+    "Mariana Pineda"
+   ],
+   "a": 0,
+   "e": "Terminada en 1936, poco antes de la muerte del autor, se estrenó en 1945 en Buenos Aires.",
+   "l": 4
+  },
+  {
+   "q": "¿Cómo se llama el tipo de energía que aprovecha el calor del interior de la Tierra?",
+   "o": [
+    "Energía eólica",
+    "Energía mareomotriz",
+    "Energía geotérmica",
+    "Energía solar fotovoltaica"
+   ],
+   "a": 2,
+   "e": "La geotérmica usa el calor subterráneo, por ejemplo en zonas volcánicas como Islandia.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué libro sagrado del Islam recoge las revelaciones al profeta Mahoma?",
+   "o": [
+    "El Talmud",
+    "El Corán",
+    "El Rigveda",
+    "El Avesta"
+   ],
+   "a": 1,
+   "e": "El Corán está escrito en árabe y se divide en 114 capítulos llamados suras.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué famoso galeón inglés fue el barco de Francis Drake en su vuelta al mundo?",
+   "o": [
+    "El Titanic",
+    "El Mayflower",
+    "El Victory",
+    "El Golden Hind"
+   ],
+   "a": 3,
+   "e": "Drake circunnavegó el globo entre 1577 y 1580 a bordo del Golden Hind, que antes se llamó Pelican.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué significa la palabra «ecosistema»?",
+   "o": [
+    "Un tipo de energía",
+    "Conjunto de seres vivos y su entorno que interactúan",
+    "Una región seca",
+    "Una ciencia médica"
+   ],
+   "a": 1,
+   "e": "Incluye a plantas, animales, microbios y el medio físico, como un bosque, un lago o un arrecife.",
+   "l": 4
+  }
+ ]
+}

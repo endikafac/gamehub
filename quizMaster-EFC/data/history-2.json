@@ -1,0 +1,305 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿Qué imperio fue conquistado por Hernán Cortés entre 1519 y 1521?",
+   "o": [
+    "El imperio inca",
+    "El imperio otomano",
+    "El imperio persa",
+    "El imperio azteca"
+   ],
+   "a": 3,
+   "e": "Cortés, con aliados indígenas, tomó Tenochtitlan en 1521, lo que llevó al dominio español sobre México.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién fue el conquistador del imperio inca?",
+   "o": [
+    "Hernán Cortés",
+    "Vasco Núñez de Balboa",
+    "Francisco Pizarro",
+    "Pedro de Valdivia"
+   ],
+   "a": 2,
+   "e": "Pizarro capturó al inca Atahualpa en Cajamarca en 1532 y la conquista se completó en pocas décadas.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué batalla de 1805 enfrentó a la flota británica con la franco-española y acabó con la muerte de Nelson?",
+   "o": [
+    "Lepanto",
+    "Trafalgar",
+    "Waterloo",
+    "Bailén"
+   ],
+   "a": 1,
+   "e": "En Trafalgar, la victoria inglesa dio a Gran Bretaña el dominio de los mares durante el siglo XIX.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué pueblo del norte de África y Oriente Próximo conquistó la península ibérica a partir del 711?",
+   "o": [
+    "Los musulmanes",
+    "Los romanos",
+    "Los vikingos",
+    "Los mongoles"
+   ],
+   "a": 0,
+   "e": "Al-Ándalus se extendió por gran parte de la península y duró casi ocho siglos, hasta 1492.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué reyes completaron la Reconquista con la toma de Granada en 1492?",
+   "o": [
+    "Carlos I y Felipe II",
+    "Alfonso X y Sancho IV",
+    "Los Reyes Católicos",
+    "Jaime I y Pedro III"
+   ],
+   "a": 2,
+   "e": "Isabel y Fernando conquistaron Granada, último reino musulmán de la península.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué movimiento cultural nació en Italia en el siglo XIV y recuperó el interés por la antigüedad clásica?",
+   "o": [
+    "El Barroco",
+    "La Ilustración",
+    "El Romanticismo",
+    "El Renacimiento"
+   ],
+   "a": 3,
+   "e": "En el Renacimiento florecieron artistas como Leonardo, Miguel Ángel y Rafael.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué documento de 1215 limitó el poder del rey de Inglaterra?",
+   "o": [
+    "La Carta Magna",
+    "La Declaración de Independencia",
+    "El Código de Hammurabi",
+    "La Constitución de Cádiz"
+   ],
+   "a": 0,
+   "e": "La Carta Magna estableció que el rey también debía cumplir las leyes, un paso hacia los gobiernos limitados.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué nombre recibe el periodo de la historia que comienza con la invención de la escritura?",
+   "o": [
+    "La Prehistoria",
+    "La Historia",
+    "El Neolítico",
+    "La Edad del Bronce"
+   ],
+   "a": 1,
+   "e": "Se llama Prehistoria a lo anterior a la escritura, hacia el 3300 a. C. en Mesopotamia.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país fue el escenario de la Revolución de 1917 que llevó a los bolcheviques al poder?",
+   "o": [
+    "Francia",
+    "China",
+    "Alemania",
+    "Rusia"
+   ],
+   "a": 3,
+   "e": "Dirigida por Lenin, la revolución puso fin al zarismo y dio origen a la Unión Soviética en 1922.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué nombre recibe la guerra civil española que comenzó en 1936?",
+   "o": [
+    "Guerra Civil Española",
+    "Guerra de la Independencia",
+    "Guerra de Sucesión",
+    "Guerra de Cuba"
+   ],
+   "a": 0,
+   "e": "Terminó en 1939 con la victoria del bando de Franco, y dio paso a una dictadura que duró hasta 1975.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué filósofo griego fue maestro de Alejandro Magno?",
+   "o": [
+    "Sócrates",
+    "Platón",
+    "Aristóteles",
+    "Epicuro"
+   ],
+   "a": 2,
+   "e": "Aristóteles educó a Alejandro en Macedonia y más tarde fundó su propia escuela, el Liceo.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué civilización construyó el Partenón en la Acrópolis de Atenas?",
+   "o": [
+    "Los egipcios",
+    "Los griegos",
+    "Los romanos",
+    "Los persas"
+   ],
+   "a": 1,
+   "e": "El Partenón, templo dedicado a Atenea, se construyó en el siglo V a. C., en la época de Pericles.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién lideró la independencia de Venezuela, Colombia, Ecuador, Perú y Bolivia?",
+   "o": [
+    "José de San Martín",
+    "Benito Juárez",
+    "Pancho Villa",
+    "Simón Bolívar"
+   ],
+   "a": 3,
+   "e": "Bolívar es llamado «el Libertador»; Bolivia lleva su nombre en su honor.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué tratado de 1494 repartió entre España y Portugal las tierras del Atlántico?",
+   "o": [
+    "El Tratado de Versalles",
+    "El Tratado de Utrecht",
+    "El Tratado de Tordesillas",
+    "El Tratado de Westfalia"
+   ],
+   "a": 2,
+   "e": "Dividió el mundo extraeuropeo con una línea al oeste de Cabo Verde, que explica por qué Brasil habla portugués.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué invento de Watt mejoró la máquina de vapor y fue clave en la Revolución Industrial?",
+   "o": [
+    "La dinamo",
+    "El condensador separado",
+    "El telar mecánico",
+    "La locomotora"
+   ],
+   "a": 1,
+   "e": "James Watt mejoró en 1769 la máquina de Newcomen, haciéndola mucho más eficiente.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué general francés se proclamó emperador en 1804?",
+   "o": [
+    "Napoleón Bonaparte",
+    "Luis XIV",
+    "Carlomagno",
+    "Charles de Gaulle"
+   ],
+   "a": 0,
+   "e": "Napoleón extendió su imperio por Europa hasta su derrota en Waterloo en 1815.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué suceso ocurrió el 2 de mayo de 1808 en Madrid?",
+   "o": [
+    "La coronación de Carlos IV",
+    "La proclamación de la república",
+    "La firma de la Constitución",
+    "Un levantamiento contra los franceses"
+   ],
+   "a": 3,
+   "e": "Fue el inicio de la Guerra de la Independencia española, retratada por Goya en dos famosos cuadros.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué antigua civilización tenía su capital en Babilonia y creó uno de los primeros códigos de leyes?",
+   "o": [
+    "Los babilonios",
+    "Los fenicios",
+    "Los hititas",
+    "Los etruscos"
+   ],
+   "a": 0,
+   "e": "El rey Hammurabi, hacia el 1750 a. C., hizo grabar sus leyes en una estela de piedra.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién fue el último rey de Francia guillotinado durante la Revolución francesa?",
+   "o": [
+    "Luis XIV",
+    "Carlos X",
+    "Luis XVI",
+    "Napoleón III"
+   ],
+   "a": 2,
+   "e": "Luis XVI fue ejecutado en 1793, tras ser juzgado por la Convención.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué gran peste mató a un tercio de la población europea en el siglo XIV?",
+   "o": [
+    "La viruela",
+    "La peste negra",
+    "La gripe española",
+    "El cólera"
+   ],
+   "a": 1,
+   "e": "La peste negra llegó en 1347 desde Asia y provocó una gran crisis social y económica.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué país lanzó el primer satélite artificial, el Sputnik, en 1957?",
+   "o": [
+    "Estados Unidos",
+    "China",
+    "La Unión Soviética",
+    "Francia"
+   ],
+   "a": 2,
+   "e": "El Sputnik 1 inició la carrera espacial entre las dos grandes potencias.",
+   "l": 2
+  },
+  {
+   "q": "¿Quién pronunció «Tengo un sueño» en Washington en 1963?",
+   "o": [
+    "Malcolm X",
+    "Martin Luther King",
+    "Abraham Lincoln",
+    "Barack Obama"
+   ],
+   "a": 1,
+   "e": "King lideró el movimiento por los derechos civiles, que luchaba contra la segregación racial en Estados Unidos.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué rey francés fue llamado «el Rey Sol» y construyó el palacio de Versalles?",
+   "o": [
+    "Luis XIV",
+    "Luis XVI",
+    "Francisco I",
+    "Enrique IV"
+   ],
+   "a": 0,
+   "e": "Luis XIV reinó 72 años, desde 1643 hasta 1715, y es el símbolo de la monarquía absoluta.",
+   "l": 2
+  },
+  {
+   "q": "¿Qué mar separa Europa de África y fue la gran ruta de comercio en la antigüedad?",
+   "o": [
+    "El mar Caspio",
+    "El mar Báltico",
+    "El mar Rojo",
+    "El Mediterráneo"
+   ],
+   "a": 3,
+   "e": "El Mediterráneo fue cuna de civilizaciones como la fenicia, la griega y la romana.",
+   "l": 2
+  },
+  {
+   "q": "¿Cómo se llamaba el sistema social medieval basado en la relación entre señor y vasallo?",
+   "o": [
+    "El feudalismo",
+    "El capitalismo",
+    "El socialismo",
+    "La democracia"
+   ],
+   "a": 0,
+   "e": "En el feudalismo, el señor ofrecía protección y tierras (feudo) a cambio de fidelidad y servicios militares.",
+   "l": 2
+  }
+ ]
+}

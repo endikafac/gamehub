@@ -1,0 +1,305 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Cuál es el río más largo de España que desemboca en el Mediterráneo?",
+   "o": [
+    "El Tajo",
+    "El Duero",
+    "El Ebro",
+    "El Guadiana"
+   ],
+   "a": 2,
+   "e": "El Ebro nace en Cantabria y desemboca en un delta, en Tarragona; es el río más caudaloso de España.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la capital de Italia?",
+   "o": [
+    "Milán",
+    "Roma",
+    "Venecia",
+    "Nápoles"
+   ],
+   "a": 1,
+   "e": "Roma es la capital de Italia desde 1871 y conserva monumentos como el Coliseo.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el océano que separa Europa de América?",
+   "o": [
+    "El Pacífico",
+    "El Índico",
+    "El Ártico",
+    "El Atlántico"
+   ],
+   "a": 3,
+   "e": "El Atlántico fue cruzado por Colón en 1492 y une Europa y África con América.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el país más grande del mundo por superficie?",
+   "o": [
+    "Rusia",
+    "Canadá",
+    "China",
+    "Estados Unidos"
+   ],
+   "a": 0,
+   "e": "Rusia se extiende por Europa del este y todo el norte de Asia, y ocupa más de 17 millones de km².",
+   "l": 1
+  },
+  {
+   "q": "¿En qué continente está Australia?",
+   "o": [
+    "Oceanía",
+    "Asia",
+    "África",
+    "Antártida"
+   ],
+   "a": 0,
+   "e": "Australia es el país más grande de Oceanía, un continente formado sobre todo por islas del océano Pacífico.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué cordillera separa España de Francia?",
+   "o": [
+    "Los Alpes",
+    "Los Andes",
+    "Los Pirineos",
+    "Los Cárpatos"
+   ],
+   "a": 2,
+   "e": "Los Pirineos recorren unos 430 km desde el Mediterráneo hasta el Cantábrico.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la capital de Portugal?",
+   "o": [
+    "Oporto",
+    "Faro",
+    "Coímbra",
+    "Lisboa"
+   ],
+   "a": 3,
+   "e": "Lisboa se alza junto al estuario del río Tajo y es la ciudad más grande de Portugal.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el desierto más grande del mundo cálido, situado en África?",
+   "o": [
+    "El Gobi",
+    "El Sáhara",
+    "El Kalahari",
+    "El Atacama"
+   ],
+   "a": 1,
+   "e": "El Sáhara ocupa gran parte del norte de África y es casi del tamaño de Estados Unidos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué isla de las Canarias es la más grande en superficie?",
+   "o": [
+    "Gran Canaria",
+    "Tenerife",
+    "Lanzarote",
+    "La Gomera"
+   ],
+   "a": 1,
+   "e": "Tenerife tiene unos 2.034 km² y en ella se encuentra el Teide.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la capital de Alemania?",
+   "o": [
+    "Múnich",
+    "Hamburgo",
+    "Fráncfort",
+    "Berlín"
+   ],
+   "a": 3,
+   "e": "Berlín fue dividida por un muro entre 1961 y 1989.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el río más largo de Europa?",
+   "o": [
+    "El Danubio",
+    "El Rin",
+    "El Volga",
+    "El Sena"
+   ],
+   "a": 2,
+   "e": "El Volga, en Rusia, mide unos 3.500 km y desemboca en el mar Caspio.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué continente está Egipto?",
+   "o": [
+    "En África",
+    "En Asia",
+    "En Europa",
+    "En América"
+   ],
+   "a": 0,
+   "e": "Egipto está en el noreste de África, aunque la península del Sinaí pertenece a Asia.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el país de las tierras llamadas «del sol naciente»?",
+   "o": [
+    "China",
+    "Corea del Sur",
+    "India",
+    "Japón"
+   ],
+   "a": 3,
+   "e": "Japón significa «origen del sol» y su bandera tiene un círculo rojo sobre fondo blanco.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama el mar entre Europa y África?",
+   "o": [
+    "El mar Mediterráneo",
+    "El mar Báltico",
+    "El mar Caspio",
+    "El mar Muerto"
+   ],
+   "a": 0,
+   "e": "Su nombre significa «mar entre tierras» y limita con tres continentes.",
+   "l": 1
+  },
+  {
+   "q": "¿En qué país de América del Sur se celebra el famoso carnaval de Río de Janeiro?",
+   "o": [
+    "Chile",
+    "Brasil",
+    "Argentina",
+    "Perú"
+   ],
+   "a": 1,
+   "e": "Brasil es el país más grande de América del Sur y habla portugués.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la capital de Reino Unido?",
+   "o": [
+    "Manchester",
+    "Liverpool",
+    "Londres",
+    "Edimburgo"
+   ],
+   "a": 2,
+   "e": "Londres está en el río Támesis y alberga monumentos como el Big Ben.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué comunidad autónoma española tiene como capital a Santiago de Compostela?",
+   "o": [
+    "Asturias",
+    "Cantabria",
+    "Navarra",
+    "Galicia"
+   ],
+   "a": 3,
+   "e": "Santiago es la capital de Galicia y destino del Camino de Santiago.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el río más largo de África?",
+   "o": [
+    "El Congo",
+    "El Níger",
+    "El Nilo",
+    "El Zambeze"
+   ],
+   "a": 2,
+   "e": "El Nilo cruza varios países y desemboca en el Mediterráneo, en el delta egipcio.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llaman las islas del archipiélago español en el océano Atlántico, frente a África?",
+   "o": [
+    "Las islas Baleares",
+    "Las islas Canarias",
+    "Las islas Cíes",
+    "Las islas Azores"
+   ],
+   "a": 1,
+   "e": "Canarias tiene siete islas principales, entre ellas Tenerife, Gran Canaria y Lanzarote.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país es famoso por su forma alargada y estrecha en la costa del Pacífico de América del Sur?",
+   "o": [
+    "Chile",
+    "Bolivia",
+    "Uruguay",
+    "Paraguay"
+   ],
+   "a": 0,
+   "e": "Chile mide más de 4.000 km de norte a sur, pero en promedio apenas unos 180 km de ancho.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es la capital de Estados Unidos?",
+   "o": [
+    "Nueva York",
+    "Los Ángeles",
+    "Washington D. C.",
+    "Chicago"
+   ],
+   "a": 2,
+   "e": "Washington D. C. no pertenece a ningún estado, y la capital tiene el nombre del primer presidente.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué país tiene la bandera con una hoja de arce?",
+   "o": [
+    "Canadá",
+    "Suiza",
+    "Noruega",
+    "Nueva Zelanda"
+   ],
+   "a": 0,
+   "e": "La hoja de arce roja sobre franja blanca es el símbolo de Canadá.",
+   "l": 1
+  },
+  {
+   "q": "¿Cuál es el punto cardinal opuesto al norte?",
+   "o": [
+    "El este",
+    "El sur",
+    "El oeste",
+    "El noreste"
+   ],
+   "a": 1,
+   "e": "Los cuatro puntos cardinales son norte, sur, este y oeste.",
+   "l": 1
+  },
+  {
+   "q": "¿Cómo se llama la línea imaginaria que divide la Tierra en dos mitades: norte y sur?",
+   "o": [
+    "El meridiano de Greenwich",
+    "El trópico de Cáncer",
+    "El círculo polar",
+    "El ecuador"
+   ],
+   "a": 3,
+   "e": "El ecuador es la línea que rodea la Tierra a igual distancia de los dos polos.",
+   "l": 1
+  },
+  {
+   "q": "¿Qué ciudad española es famosa por la Sagrada Familia?",
+   "o": [
+    "Barcelona",
+    "Valencia",
+    "Zaragoza",
+    "Bilbao"
+   ],
+   "a": 0,
+   "e": "Barcelona está en Cataluña, y la basílica de la Sagrada Familia fue diseñada por Gaudí.",
+   "l": 1
+  }
+ ]
+}

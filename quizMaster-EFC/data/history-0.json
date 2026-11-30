@@ -1,0 +1,305 @@
+{
+ "cat": "history",
+ "items": [
+  {
+   "q": "¿Qué animales gigantes vivieron hace muchísimos años y hoy ya no existen?",
+   "o": [
+    "Los dinosaurios",
+    "Los gatos",
+    "Los conejos",
+    "Los delfines"
+   ],
+   "a": 0,
+   "e": "Los dinosaurios vivieron hace millones de años, mucho antes de que existieran las personas.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llamaba la casa donde vivían los reyes en los cuentos de hace siglos?",
+   "o": [
+    "La cabaña",
+    "El castillo",
+    "El iglú",
+    "La tienda"
+   ],
+   "a": 1,
+   "e": "Los castillos eran grandes edificios con murallas y torres, donde vivían reyes y nobles.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llaman las personas que luchaban con armadura y espada en la Edad Media?",
+   "o": [
+    "Astronautas",
+    "Payasos",
+    "Bomberos",
+    "Caballeros"
+   ],
+   "a": 3,
+   "e": "Los caballeros iban a caballo, protegidos con una armadura de metal.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacían los hombres y mujeres de la prehistoria para calentarse y cocinar?",
+   "o": [
+    "Encendían la calefacción",
+    "Usaban el microondas",
+    "Hacían fuego",
+    "Ponían una estufa eléctrica"
+   ],
+   "a": 2,
+   "e": "Descubrir cómo hacer fuego fue muy importante para cocinar, dar calor y protegerse de los animales.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué vivían las personas de la prehistoria cuando buscaban refugio?",
+   "o": [
+    "En cuevas",
+    "En rascacielos",
+    "En naves espaciales",
+    "En submarinos"
+   ],
+   "a": 0,
+   "e": "Las cuevas protegían del frío, de la lluvia y de los animales peligrosos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué construían los antiguos egipcios para enterrar a sus faraones?",
+   "o": [
+    "Puentes colgantes",
+    "Estadios",
+    "Pirámides",
+    "Aeropuertos"
+   ],
+   "a": 2,
+   "e": "Las pirámides eran enormes tumbas de piedra; la más famosa es la Gran Pirámide de Guiza.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo viajaban las personas antes de que existieran los coches?",
+   "o": [
+    "En avión",
+    "En tren de alta velocidad",
+    "En cohete",
+    "En caballo y en carro"
+   ],
+   "a": 3,
+   "e": "Antes se viajaba andando, a caballo o en carros tirados por animales.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué objeto usaban los piratas para guiarse en los mapas del tesoro?",
+   "o": [
+    "Un teléfono móvil",
+    "Una brújula",
+    "Un semáforo",
+    "Un reloj digital"
+   ],
+   "a": 1,
+   "e": "La brújula tiene una aguja que señala siempre el norte y ayudaba a no perderse en el mar.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué barco llevaba a Cristóbal Colón en su viaje de 1492, junto a la Pinta y la Niña?",
+   "o": [
+    "El Titanic",
+    "El Mayflower",
+    "La Victoria",
+    "La Santa María"
+   ],
+   "a": 3,
+   "e": "Colón cruzó el océano Atlántico con tres barcos: la Santa María, la Pinta y la Niña.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se alumbraban las personas por la noche hace muchos años, antes de la luz eléctrica?",
+   "o": [
+    "Con linternas de pilas",
+    "Con velas",
+    "Con farolas LED",
+    "Con pantallas"
+   ],
+   "a": 1,
+   "e": "Las velas y las antorchas daban la luz en las casas antes de que se inventara la electricidad.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué usaban los antiguos para escribir antes del papel de hoy?",
+   "o": [
+    "Tablillas de arcilla y papiro",
+    "Ordenadores",
+    "Bolígrafos de colores",
+    "Impresoras"
+   ],
+   "a": 0,
+   "e": "En Mesopotamia se escribía sobre arcilla y en Egipto sobre papiro, una planta.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llaman los reyes del antiguo Egipto?",
+   "o": [
+    "Emperadores romanos",
+    "Sultanes",
+    "Faraones",
+    "Samuráis"
+   ],
+   "a": 2,
+   "e": "Los faraones eran considerados casi como dioses y gobernaban Egipto.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué animal usaron los antiguos pueblos para tirar de los carros y arar los campos?",
+   "o": [
+    "El delfín",
+    "El buey",
+    "El pingüino",
+    "El canguro"
+   ],
+   "a": 1,
+   "e": "Los bueyes eran fuertes y ayudaban a labrar la tierra mucho antes de que existieran los tractores.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llamaba el famoso caballo de madera que los griegos usaron para entrar en la ciudad de Troya?",
+   "o": [
+    "El caballo de Atila",
+    "El caballo de Santiago",
+    "El caballo de Napoleón",
+    "El caballo de Troya"
+   ],
+   "a": 3,
+   "e": "Los griegos se escondieron dentro de un gran caballo de madera, y los troyanos lo metieron en su ciudad.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué descubrieron los hermanos Wright con su aparato en 1903?",
+   "o": [
+    "Que se podía ir a la Luna",
+    "Que se podía hablar por teléfono",
+    "Que se podía volar con un avión",
+    "Que se podía ver la televisión"
+   ],
+   "a": 2,
+   "e": "Orville y Wilbur Wright hicieron el primer vuelo con un avión de motor, aunque muy corto.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué grandes edificios construyeron los romanos para llevar el agua a las ciudades?",
+   "o": [
+    "Acueductos",
+    "Rascacielos",
+    "Faros de playa",
+    "Parques de atracciones"
+   ],
+   "a": 0,
+   "e": "El acueducto de Segovia es un gran ejemplo; sus arcos de piedra llevaban el agua desde lejos.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacían los antiguos cazadores de la prehistoria para conseguir comida?",
+   "o": [
+    "Compraban en el supermercado",
+    "Pedían comida a domicilio",
+    "Cultivaban en invernaderos",
+    "Cazaban animales y recogían frutos"
+   ],
+   "a": 3,
+   "e": "Eran nómadas: se movían de un sitio a otro buscando alimento.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llama la época en la que vivían los caballeros, los castillos y los reyes de los cuentos?",
+   "o": [
+    "La Edad Media",
+    "La Edad de Hielo",
+    "El futuro",
+    "La era digital"
+   ],
+   "a": 0,
+   "e": "La Edad Media duró unos mil años, aproximadamente entre los siglos V y XV.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué vehículo se inventó antes: el carro o el avión?",
+   "o": [
+    "El avión",
+    "Los dos a la vez",
+    "El carro",
+    "Ninguno de los dos"
+   ],
+   "a": 2,
+   "e": "El carro con ruedas es muy antiguo, tiene miles de años; el avión se inventó hace poco más de cien.",
+   "l": 0
+  },
+  {
+   "q": "¿En qué país están las pirámides de Guiza?",
+   "o": [
+    "En Francia",
+    "En Egipto",
+    "En Japón",
+    "En Canadá"
+   ],
+   "a": 1,
+   "e": "Las pirámides de Guiza, cerca de El Cairo, tienen más de 4.000 años.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué invento permite ver a lo lejos las estrellas y que usó Galileo?",
+   "o": [
+    "El microondas",
+    "El patinete",
+    "El paraguas",
+    "El telescopio"
+   ],
+   "a": 3,
+   "e": "Galileo Galilei usó un telescopio en 1609 para observar la Luna, los planetas y las estrellas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué pueblo de la antigüedad construyó el Coliseo, donde había espectáculos de gladiadores?",
+   "o": [
+    "Los vikingos",
+    "Los mayas",
+    "Los romanos",
+    "Los esquimales"
+   ],
+   "a": 2,
+   "e": "El Coliseo está en Roma, en Italia, y podía reunir a decenas de miles de personas.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué hacían los vikingos con sus barcos largos?",
+   "o": [
+    "Navegaban por los mares",
+    "Volaban por el cielo",
+    "Cruzaban el desierto",
+    "Excavaban túneles"
+   ],
+   "a": 0,
+   "e": "Los vikingos eran grandes navegantes del norte de Europa y llegaron a lugares muy lejanos.",
+   "l": 0
+  },
+  {
+   "q": "¿Cómo se llamaba la mujer que fue reina de Egipto y es muy famosa por su historia?",
+   "o": [
+    "Cenicienta",
+    "Cleopatra",
+    "Blancanieves",
+    "Caperucita"
+   ],
+   "a": 1,
+   "e": "Cleopatra fue la última gobernante del antiguo Egipto, hace más de dos mil años.",
+   "l": 0
+  },
+  {
+   "q": "¿Qué científico dicen que se dio cuenta de la gravedad cuando vio caer una manzana?",
+   "o": [
+    "Cristóbal Colón",
+    "Leonardo da Vinci",
+    "Pablo Picasso",
+    "Isaac Newton"
+   ],
+   "a": 3,
+   "e": "La historia de la manzana es una leyenda, pero Newton sí explicó por qué los objetos caen hacia el suelo.",
+   "l": 0
+  }
+ ]
+}

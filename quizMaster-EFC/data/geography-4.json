@@ -1,0 +1,305 @@
+{
+ "cat": "geography",
+ "items": [
+  {
+   "q": "¿Qué línea imaginaria se toma como referencia para medir la longitud, pasando por Greenwich?",
+   "o": [
+    "El ecuador",
+    "El trópico de Cáncer",
+    "El meridiano 0",
+    "El paralelo 40"
+   ],
+   "a": 2,
+   "e": "Fue fijado como meridiano de referencia internacional en 1884; la longitud se mide al este y al oeste de él.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué estrecho separa Asia de América del Norte, entre Rusia y Alaska?",
+   "o": [
+    "El estrecho de Magallanes",
+    "El estrecho de Bering",
+    "El estrecho de Malaca",
+    "El estrecho de Ormuz"
+   ],
+   "a": 1,
+   "e": "El de Bering mide unos 85 km en su parte más estrecha y comunica el Ártico con el Pacífico.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el punto más bajo de la superficie terrestre emergida?",
+   "o": [
+    "El valle de la Muerte",
+    "La depresión del Caspio",
+    "El lago Eyre",
+    "La orilla del mar Muerto"
+   ],
+   "a": 3,
+   "e": "El mar Muerto está a unos 430 m bajo el nivel del mar, es el punto más bajo en tierra firme.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el único mar sin costa, rodeado por una corriente oceánica?",
+   "o": [
+    "El mar de los Sargazos",
+    "El mar Caspio",
+    "El mar Muerto",
+    "El mar Báltico"
+   ],
+   "a": 0,
+   "e": "Está en el Atlántico norte y se define por corrientes marinas, no por tierra, y lleva algas sargazo.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál de estos países es atravesado por el meridiano de Greenwich?",
+   "o": [
+    "Italia",
+    "Alemania",
+    "España",
+    "Portugal"
+   ],
+   "a": 2,
+   "e": "El meridiano 0 cruza Reino Unido, Francia, España y varios países de África occidental; Portugal queda al oeste de él.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué río desemboca en un delta formando el Parque Nacional de Doñana, en Andalucía?",
+   "o": [
+    "El Guadalquivir",
+    "El Guadiana",
+    "El Tajo",
+    "El Segura"
+   ],
+   "a": 0,
+   "e": "Su desembocadura forma marismas de gran valor ecológico, refugio de aves migratorias.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué sistema montañoso, con las sierras de Gredos y Guadarrama, divide la Meseta Central en dos mitades?",
+   "o": [
+    "La cordillera Cantábrica",
+    "Sierra Morena",
+    "Los Montes de Toledo",
+    "El Sistema Central"
+   ],
+   "a": 3,
+   "e": "Atraviesa la península de noreste a suroeste y separa la submeseta norte de la submeseta sur.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país es el más grande de Oceanía por superficie y ocupa un continente-isla?",
+   "o": [
+    "Nueva Zelanda",
+    "Australia",
+    "Papúa Nueva Guinea",
+    "Fiyi"
+   ],
+   "a": 1,
+   "e": "Australia mide unos 7,7 millones de km² y su capital es Canberra.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de montañas son los Himalayas?",
+   "o": [
+    "Montañas de plegamiento",
+    "Volcanes activos",
+    "Mesetas planas",
+    "Dunas"
+   ],
+   "a": 0,
+   "e": "Se formaron por el choque de las placas india y euroasiática, y siguen creciendo ligeramente cada año.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué cinturón de actividad volcánica y sísmica rodea el océano Pacífico?",
+   "o": [
+    "La Dorsal Mesoatlántica",
+    "El Rift africano",
+    "El Cinturón de Fuego",
+    "La falla de San Andrés"
+   ],
+   "a": 2,
+   "e": "Concentra más del 75 % de los volcanes del mundo y muchos terremotos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué mar interior, hoy en gran parte desecado por el desvío de ríos, fue uno de los mayores lagos del mundo?",
+   "o": [
+    "El mar Caspio",
+    "El mar de Aral",
+    "El mar Negro",
+    "El mar Muerto"
+   ],
+   "a": 1,
+   "e": "El mar de Aral, en Asia Central, perdió gran parte de su agua desde los años 60 por el riego intensivo.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el país de mayor extensión de América Latina?",
+   "o": [
+    "Argentina",
+    "México",
+    "Colombia",
+    "Brasil"
+   ],
+   "a": 3,
+   "e": "Brasil ocupa casi la mitad de Sudamérica y comparte frontera con casi todos los demás países.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país sudamericano no tiene salida al mar y tiene sus capitales constitucional y administrativa en dos ciudades?",
+   "o": [
+    "Bolivia",
+    "Paraguay",
+    "Uruguay",
+    "Ecuador"
+   ],
+   "a": 0,
+   "e": "Bolivia tiene a Sucre como capital constitucional y La Paz como sede del gobierno; otro país sin mar es Paraguay.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la ciudad más grande de Turquía, situada entre dos continentes?",
+   "o": [
+    "Ankara",
+    "Estambul",
+    "Esmirna",
+    "Bursa"
+   ],
+   "a": 1,
+   "e": "Estambul se extiende por Europa y Asia a ambos lados del Bósforo.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país atraviesa la línea del ecuador y tiene este nombre como parte de su identidad?",
+   "o": [
+    "Perú",
+    "Chile",
+    "Ecuador",
+    "Venezuela"
+   ],
+   "a": 2,
+   "e": "El país se llama así porque el ecuador cruza su territorio, y su capital, Quito, está muy cerca de la línea.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué cadena montañosa es la mayor de Europa oriental y se curva por Eslovaquia, Polonia, Rumanía y Ucrania?",
+   "o": [
+    "Los Alpes",
+    "Los Balcanes",
+    "Los Urales",
+    "Los Cárpatos"
+   ],
+   "a": 3,
+   "e": "Los Cárpatos se extienden unos 1.500 km y sirven de frontera natural entre varios países.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué tipo de relieve se forma cuando una meseta es erosionada por un río y forma un valle profundo y estrecho?",
+   "o": [
+    "Un delta",
+    "Un atolón",
+    "Un cañón",
+    "Una duna"
+   ],
+   "a": 2,
+   "e": "El Gran Cañón del Colorado, en Arizona, es el ejemplo más famoso, con hasta 1.800 m de profundidad.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es el nombre de la meseta central de la península ibérica?",
+   "o": [
+    "La Depresión del Ebro",
+    "La Cordillera Penibética",
+    "La Llanura Manchega",
+    "La Meseta Central"
+   ],
+   "a": 3,
+   "e": "Ocupa gran parte del interior peninsular, con una altitud media de unos 600 a 700 metros.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué corriente oceánica calienta el clima de Europa occidental?",
+   "o": [
+    "La corriente del Golfo",
+    "La corriente de Humboldt",
+    "La corriente de Benguela",
+    "La corriente de Kuroshio"
+   ],
+   "a": 0,
+   "e": "Transporta aguas cálidas del golfo de México hacia el Atlántico norte y suaviza los inviernos europeos.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país tiene su capital en una ciudad llamada Ulán Bator?",
+   "o": [
+    "Kazajistán",
+    "Mongolia",
+    "Nepal",
+    "Bután"
+   ],
+   "a": 1,
+   "e": "Ulán Bator es la capital de Mongolia y una de las capitales más frías del mundo.",
+   "l": 4
+  },
+  {
+   "q": "¿Cuál es la ciudad más poblada de España?",
+   "o": [
+    "Barcelona",
+    "Valencia",
+    "Madrid",
+    "Sevilla"
+   ],
+   "a": 2,
+   "e": "Madrid es la capital y, con unos 3 millones de habitantes, la mayor ciudad española.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué país del sur de África fue sede de la política del apartheid y tiene tres capitales?",
+   "o": [
+    "Namibia",
+    "Sudáfrica",
+    "Zimbabue",
+    "Botsuana"
+   ],
+   "a": 1,
+   "e": "Pretoria (ejecutiva), Ciudad del Cabo (legislativa) y Bloemfontein (judicial) son las tres capitales.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué lago separa Estados Unidos y Canadá y es el mayor de agua dulce del mundo por superficie?",
+   "o": [
+    "El lago Michigan",
+    "El lago Erie",
+    "El lago Ontario",
+    "El lago Superior"
+   ],
+   "a": 3,
+   "e": "El Superior tiene unos 82.000 km², más que cualquier otro lago de agua dulce.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué océano es el más pequeño y el menos profundo del planeta?",
+   "o": [
+    "El océano Ártico",
+    "El océano Índico",
+    "El océano Atlántico",
+    "El océano Antártico"
+   ],
+   "a": 0,
+   "e": "El Ártico rodea el Polo Norte y buena parte de su superficie está cubierta de hielo marino.",
+   "l": 4
+  },
+  {
+   "q": "¿Qué canal artificial une los océanos Atlántico y Pacífico por América Central?",
+   "o": [
+    "El canal de Panamá",
+    "El canal de Suez",
+    "El canal de Corinto",
+    "El canal de Kiel"
+   ],
+   "a": 0,
+   "e": "Se inauguró en 1914 y evita rodear Sudamérica por el cabo de Hornos.",
+   "l": 4
+  }
+ ]
+}
