@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#6366f1">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Verbos">
+    <link rel="apple-touch-icon" href="../icons/icon-192.png">
+    <meta name="description" content="Verbos: aprende y practica verbos en euskera, inglés y castellano, con todas sus formas.">
+    <title>Verbos · Games Hub</title>
+    <script>if (self !== top) document.documentElement.classList.add('hub-embedded');try{document.documentElement.setAttribute('data-theme',localStorage.getItem('games_hub_theme')||'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
+    <link rel="stylesheet" href="../platform/platform.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="platform-header"></div>
+
+<main id="main-content" class="vm-main">
+
+    <!-- HOME -->
+    <section id="vm-home" class="vm-screen active" aria-labelledby="vm-title">
+        <h1 id="vm-title">🔤 Verbos</h1>
+        <p class="vm-sub">Aprende las formas de los verbos más importantes: en euskera (izan, ukan, dizkiot...), en inglés y en castellano. Primero mira la tabla, luego practica.</p>
+
+        <h2 class="vm-h2">1. Idioma</h2>
+        <div class="vm-grid" id="vm-langs" role="radiogroup" aria-label="Idioma"></div>
+
+        <h2 class="vm-h2">2. Tema</h2>
+        <div class="vm-grid vm-packs" id="vm-packs" role="radiogroup" aria-label="Tema"></div>
+        <p class="vm-intro" id="vm-intro"></p>
+
+        <h2 class="vm-h2">3. Elige una tabla</h2>
+        <div class="vm-actions vm-top">
+            <button type="button" class="vm-btn vm-btn-primary" id="vm-mix">🔀 Mezcla de todo el tema</button>
+        </div>
+        <div class="vm-tables" id="vm-tables"></div>
+    </section>
+
+    <!-- LEARN -->
+    <section id="vm-learn" class="vm-screen" aria-labelledby="vm-l-title">
+        <div class="vm-topbar">
+            <button type="button" class="vm-btn vm-btn-ghost vm-small" id="vm-l-back">← Volver</button>
+        </div>
+        <article class="vm-card">
+            <h2 class="vm-r-title" id="vm-l-title" tabindex="-1"></h2>
+            <p class="vm-hint" id="vm-l-hint"></p>
+            <div class="vm-tablewrap"><table class="vm-table" id="vm-l-table"></table></div>
+            <div class="vm-actions">
+                <button type="button" class="vm-btn vm-btn-primary" id="vm-l-choose">Practicar: elegir</button>
+                <button type="button" class="vm-btn vm-btn-ghost" id="vm-l-type">Practicar: escribir</button>
+            </div>
+        </article>
+    </section>
+
+    <!-- PLAY -->
+    <section id="vm-play" class="vm-screen" aria-label="Práctica">
+        <div class="vm-topbar">
+            <button type="button" class="vm-btn vm-btn-ghost vm-small" id="vm-p-back">✕ Salir</button>
+            <p class="vm-count" id="vm-p-count" aria-live="polite"></p>
+        </div>
+        <div class="vm-card">
+            <p class="vm-cat" id="vm-p-table"></p>
+            <h2 class="vm-r-title" id="vm-p-q" tabindex="-1"></h2>
+            <p class="vm-hint" id="vm-p-gloss"></p>
+            <div class="vm-options" id="vm-p-opts" role="group" aria-labelledby="vm-p-q"></div>
+            <form id="vm-p-form" class="vm-form" autocomplete="off" hidden>
+                <label for="vm-p-input" class="vm-label">Escribe la forma correcta</label>
+                <input id="vm-p-input" class="vm-input" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" lang="">
+                <button type="submit" class="vm-btn vm-btn-primary">Comprobar</button>
+            </form>
+            <div class="vm-feedback" id="vm-p-fb" role="status" aria-live="polite" hidden></div>
+            <button type="button" class="vm-btn vm-btn-primary" id="vm-p-next" hidden>Siguiente</button>
+        </div>
+    </section>
+
+    <!-- RESULT -->
+    <section id="vm-result" class="vm-screen" aria-labelledby="vm-res-title">
+        <div class="vm-card vm-center">
+            <h2 id="vm-res-title" class="vm-r-title" tabindex="-1">Resultado</h2>
+            <div class="vm-stars" id="vm-res-stars" aria-hidden="true"></div>
+            <p id="vm-res-msg" class="vm-sub"></p>
+            <div id="vm-res-fails" class="vm-fails"></div>
+            <div class="vm-actions vm-center-actions">
+                <button type="button" class="vm-btn vm-btn-primary" id="vm-res-again">Repetir</button>
+                <button type="button" class="vm-btn vm-btn-ghost" id="vm-res-learn">Ver la tabla</button>
+                <button type="button" class="vm-btn vm-btn-ghost" id="vm-res-home">Inicio</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.9.1/firebase-firestore-compat.js"></script>
+<script src="../platform/firebase-config.js"></script>
+<script src="../platform/auth.js"></script>
+<script src="../platform/firestore.js"></script>
+<script src="../platform/i18n-platform.js"></script>
+<script src="../platform/achievements.js"></script>
+<script src="../platform/platform-header.js"></script>
+<script src="game.js"></script>
+<script>
+    PlatformHeader.init({ gameName: 'Verbos', gameIcon: '🔤', rootPath: '../' });
+    VerbMaster.init();
+</script>
+<script src="../platform/register-sw.js"></script>
+</body>
+</html>
